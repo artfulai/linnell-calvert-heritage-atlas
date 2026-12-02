@@ -21,7 +21,6 @@
       <div class="crest-badge" aria-hidden="true">L&amp;C</div>
       <div>
         <h1 class="site-title">The Linnell &amp; Calvert Grand Family Tree</h1>
-        <p class="site-sub">Drag anywhere to explore · Click any person for their story, photos &amp; map</p>
       </div>
     </div>
 
@@ -36,26 +35,23 @@
         <input id="tree-search" type="search" placeholder="Find a relative…" autocomplete="off" />
         <div id="search-results" class="search-dropdown hidden"></div>
       </div>
-      <div class="zoom-group">
-        <button id="btn-zoom-center" class="icon-btn text-btn" title="Return to Geoffrey &amp; Tessa" type="button">Center on Geoff &amp; Tessa</button>
-        <button id="btn-zoom-fit" class="icon-btn text-btn" title="Zoom out to see the whole tree" type="button">See Whole Tree</button>
-      </div>
     </div>
   </header>
 
   <!-- VIEW 1: TRADITIONAL PARCHMENT GRAND FAMILY TREE (164 INDIVIDUAL PLACED NODES, 1520-PRESENT) -->
   <main id="tree-view" class="tree-view">
     <div id="parchment-viewport" class="parchment-viewport">
+      <!-- Simple Top-Center Zoom Controls -->
+      <div class="top-center-zoom" aria-label="Zoom Controls">
+        <button id="btn-zoom-in" class="tz-btn" type="button" title="Zoom In">Zoom In +</button>
+        <button id="btn-zoom-out" class="tz-btn" type="button" title="Zoom Out">Zoom Out −</button>
+      </div>
+
       <div id="tree-stage" class="tree-stage">
+        <div id="tree-groups" class="tree-groups" aria-hidden="true"></div>
         <svg id="tree-lines" class="tree-lines" aria-hidden="true"></svg>
         <div id="tree-nodes" class="tree-nodes"></div>
       </div>
-
-      <!-- Subtle side lineage markers -->
-      <div class="wing-label wing-left">← Paternal · Linnell · Loughton · Kay · Donnaven (to 1520)</div>
-      <div class="wing-label wing-right">Maternal · Calvert · Sowerby · Ogilvie · Macklam (to 1565) →</div>
-
-      <div class="drag-hint" id="drag-hint">Drag anywhere to move · Pinch or scroll to zoom · Click any person</div>
     </div>
 
     <!-- FLOATING SINGLE-PERSON HEIRLOOM DOSSIER CARD -->
@@ -96,9 +92,9 @@
       </div>
     </aside>
 
-    <!-- BOTTOM ANCIENT & MEDIEVAL HERITAGE TABS -->
+    <!-- BOTTOM ANCIENT & MEDIEVAL HERITAGE CHAPTERS (3x PROMINENT DOCK) -->
     <footer class="ancient-tabs-bar" aria-label="Ancient & Medieval Roots">
-      <span class="ancient-bar-label">Ancient Roots:</span>
+      <div class="ancient-bar-kicker">Ancient &amp; Medieval Family Origins — Click Any Chapter to Read</div>
       <div id="ancient-tabs" class="ancient-tabs"></div>
     </footer>
 

@@ -9,20 +9,22 @@
 (function () {
   const PEOPLE = window.HERITAGE_PEOPLE || [];
   const LOCATIONS = window.HERITAGE_LOCATIONS || [];
-  const HL = window.HERITAGE_LAYOUT || { STAGE_W: 6200, STAGE_H: 3900, CX: 3100, CY: 1820, LAYOUT: {}, EDGES: [] };
+  const HL = window.HERITAGE_LAYOUT || { STAGE_W: 7400, STAGE_H: 4400, CX: 3700, CY: 2050, COL_X: {}, LAYOUT: {}, FAMILIES: [], EXTRA_LINKS: [] };
 
   const STAGE_W = HL.STAGE_W;
   const STAGE_H = HL.STAGE_H;
   const CX = HL.CX;
   const CY = HL.CY;
-  const LAYOUT = HL.LAYOUT;
-  const EDGES = HL.EDGES;
+  const COL_X = HL.COL_X || {};
+  const LAYOUT = HL.LAYOUT || {};
+  const FAMILIES = HL.FAMILIES || [];
+  const EXTRA_LINKS = HL.EXTRA_LINKS || [];
 
   const peopleById = Object.fromEntries(PEOPLE.map(p => [p.id, p]));
   const locById = Object.fromEntries(LOCATIONS.map(l => [l.id, l]));
 
   // State
-  let scale = 0.72;
+  let scale = 0.66;
   let tx = 0, ty = 0;
   let isDragging = false, dragStartX = 0, dragStartY = 0, startTx = 0, startTy = 0;
   let activePersonId = null;
@@ -34,6 +36,7 @@
 
   const viewport = document.getElementById('parchment-viewport');
   const stage = document.getElementById('tree-stage');
+  const groupsWrap = document.getElementById('tree-groups');
   const svgLines = document.getElementById('tree-lines');
   const nodesWrap = document.getElementById('tree-nodes');
   const drawer = document.getElementById('person-drawer');
@@ -67,7 +70,54 @@
     return `https://www.google.com/maps/search/?api=1&query=${loc.lat.toFixed(5)},${loc.lon.toFixed(5)}`;
   }
 
-  // ================= BUILD TRADITIONAL PARCHMENT TREE =================
+  // ================= BUILD TRADITIONAL ORTHOGONAL PARCHMENT TREE =================
+  function cardHalfWidth(id) {
+    if (id === 'CENTER_GEOFF' || id === 'CENTER_TESSA') return 182;
+    const pos = LAYOUT[id];
+    const t = pos ? pos.tier : 'standard';
+    if (t === 'featured') return 121;
+    if (t === 'compact') return 102;
+    return 112;
+  }
+
+  function cardHalfHeight(id) {
+    if (id === 'CENTER_GEOFF' || id === 'CENTER_TESSA') return 66;
+    const pos = LAYOUT[id];
+    const t = pos ? pos.tier : 'standard';
+    if (t === 'featured') return 47;
+    if (t === 'compact') return 34;
+    return 41;
+  }
+
+  // Build crisp 90-degree orthogonal SVG path with subtle 7px corner fillets
+  function orthoPath(pts, r = 7) {
+    if (pts.length < 2) return '';
+    // Deduplicate consecutive coincident points
+    const clean = [pts[0]];
+    for (let i = 1; i < pts.length; i++) {
+      const prev = clean[clean.length - 1];
+      if (Math.hypot(pts[i][0] - prev[0], pts[i][1] - prev[1]) > 0.5) clean.push(pts[i]);
+    }
+    if (clean.length === 2) return `M ${clean[0][0]} ${clean[0][1]} L ${clean[1][0]} ${clean[1][1]}`;
+    let d = `M ${clean[0][0]} ${clean[0][1]}`;
+    for (let i = 1; i < clean.length - 1; i++) {
+      const [x0, y0] = clean[i - 1];
+      const [x1, y1] = clean[i];
+      const [x2, y2] = clean[i + 1];
+      const d1 = Math.hypot(x1 - x0, y1 - y0);
+      const d2 = Math.hypot(x2 - x1, y2 - y1);
+      const cr = Math.min(r, d1 / 2, d2 / 2);
+      const ax = x1 - ((x1 - x0) / d1) * cr;
+      const ay = y1 - ((y1 - y0) / d1) * cr;
+      const bx = x1 + ((x2 - x1) / d2) * cr;
+      const by = y1 + ((y2 - y1) / d2) * cr;
+      d += ` L ${ax.toFixed(1)} ${ay.toFixed(1)} Q ${x1} ${y1} ${bx.toFixed(1)} ${by.toFixed(1)}`;
+    }
+    const last = clean[clean.length - 1];
+    d += ` L ${last[0]} ${last[1]}`;
+    return d;
+  }
+
   function renderTree() {
     stage.style.width = `${STAGE_W}px`;
     stage.style.height = `${STAGE_H}px`;
@@ -75,56 +125,207 @@
     svgLines.setAttribute('height', STAGE_H);
     svgLines.setAttribute('viewBox', `0 0 ${STAGE_W} ${STAGE_H}`);
 
-    // Generation etched watermarks along top of parchment
+    // Generation etched watermarks aligned directly above true generation columns
     const genHeaders = [
-      { x: CX - 360,  label: 'Parents' },
-      { x: CX - 760,  label: 'Grandparents & Aunts/Uncles' },
-      { x: CX - 1180, label: 'Great-Grandparents' },
-      { x: CX - 1600, label: '2× Great' },
-      { x: CX - 2020, label: '3× Great' },
-      { x: CX - 2440, label: '4× Great · 1600s–1700s' },
-      { x: CX - 2840, label: '1500s–1600s Tudor Forebears' },
-      { x: CX + 360,  label: 'Parents' },
-      { x: CX + 760,  label: 'Grandparents & Aunts/Uncles' },
-      { x: CX + 1180, label: 'Great-Grandparents' },
-      { x: CX + 1600, label: '2× Great' },
-      { x: CX + 2020, label: '3× Great · 1600s–1800s' },
-      { x: CX + 2440, label: '4× Great · 1650–1790' },
-      { x: CX + 2840, label: '5×–6× Great · 1565–1750' }
+      { x: COL_X.P0, label: 'Siblings & 1st Cousins' },
+      { x: COL_X.P1, label: 'Parents & Aunts / Uncles' },
+      { x: COL_X.P2, label: 'Grandparents & Siblings' },
+      { x: COL_X.P3, label: 'Great-Grandparents' },
+      { x: COL_X.P4, label: '2× Great-Grandparents' },
+      { x: COL_X.P5, label: '3× Great-Grandparents' },
+      { x: COL_X.P6, label: '4× Great · 1600s–1700s' },
+      { x: COL_X.P7, label: '1500s Tudor Roots' },
+      { x: COL_X.M0, label: 'Half-Sister & 1st Cousins' },
+      { x: COL_X.M1, label: 'Parents, Aunts / Uncles & Cousins' },
+      { x: COL_X.M2, label: 'Grandparents & Siblings' },
+      { x: COL_X.M3, label: 'Great-Grandparents' },
+      { x: COL_X.M4, label: '2× Great-Grandparents' },
+      { x: COL_X.M5, label: '3× Great · 1600s–1800s' },
+      { x: COL_X.M6, label: '4× Great · 1650–1790' },
+      { x: COL_X.M7, label: '5×–6× Great · 1565–1750' }
     ];
     genHeaders.forEach(g => {
+      if (!g.x) return;
       const el = document.createElement('div');
       el.className = 'gen-watermark';
       el.style.left = `${g.x}px`;
-      el.style.top = `68px`;
+      el.style.top = `72px`;
       el.textContent = g.label;
       nodesWrap.appendChild(el);
     });
 
-    // 1. Draw smooth heirloom SVG pedigree curves
     const ptOf = (id) => {
-      if (id === 'CENTER_GEOFF') return { x: CX - 155, y: CY };
-      if (id === 'CENTER_TESSA') return { x: CX + 155, y: CY };
+      if (id === 'CENTER_GEOFF') return { x: CX, y: CY, edgeL: CX - 182, edgeR: CX + 182 };
+      if (id === 'CENTER_TESSA') return { x: CX, y: CY, edgeL: CX - 182, edgeR: CX + 182 };
       const p = LAYOUT[id];
-      return p ? { x: p.x, y: p.y } : null;
+      if (!p) return null;
+      const hw = cardHalfWidth(id);
+      return { x: p.x, y: p.y, edgeL: p.x - hw, edgeR: p.x + hw };
     };
 
-    const svgFrag = [];
-    EDGES.forEach(([a, b, style]) => {
-      const p1 = ptOf(a), p2 = ptOf(b);
-      if (!p1 || !p2) return;
-      const mx = (p1.x + p2.x) / 2;
-      const d = `M ${p1.x} ${p1.y} C ${mx} ${p1.y}, ${mx} ${p2.y}, ${p2.x} ${p2.y}`;
-      let stroke = '#a57a2e', width = 1.5, dash = '';
-      if (style === 'direct-p') { stroke = '#1e4d3b'; width = 2.1; }
-      else if (style === 'direct-m') { stroke = '#7e2629'; width = 2.1; }
-      else if (style === 'couple') { stroke = '#a57a2e'; width = 1.9; dash = '4 3'; }
-      else { stroke = '#9b7b4c'; width = 1.2; dash = '3 4'; }
-      svgFrag.push(`<path d="${d}" fill="none" stroke="${stroke}" stroke-width="${width}" ${dash ? `stroke-dasharray="${dash}"` : ''} opacity="0.68" />`);
+    // 1. Render Heirloom Sibling Group Frames behind sibling clusters
+    if (groupsWrap) groupsWrap.innerHTML = '';
+    FAMILIES.forEach(fam => {
+      if (!fam.showBox) return;
+      const kids = fam.children.filter(c => LAYOUT[c]);
+      if (kids.length < 2) return;
+      const xs = kids.map(c => LAYOUT[c].x);
+      const topY = Math.min(...kids.map(c => LAYOUT[c].y - cardHalfHeight(c)));
+      const botY = Math.max(...kids.map(c => LAYOUT[c].y + cardHalfHeight(c)));
+      const centerX = xs[0];
+      const maxHW = Math.max(...kids.map(c => cardHalfWidth(c)));
+      const padX = 14;
+      const box = document.createElement('div');
+      box.className = `sibling-group-box sgb-${fam.branch}`;
+      box.style.left = `${centerX - maxHW - padX}px`;
+      box.style.top = `${topY - 26}px`;
+      box.style.width = `${(maxHW + padX) * 2}px`;
+      box.style.height = `${(botY - topY) + 38}px`;
+      if (fam.label) {
+        box.innerHTML = `<span class="sibling-group-label">${escapeHtml(fam.label)}</span>`;
+      }
+      if (groupsWrap) groupsWrap.appendChild(box);
     });
-    svgLines.innerHTML = svgFrag.join('');
 
-    // 2. Render Center Cartouche: Geoffrey & Tessa (noting Kristian & Philip)
+    // 2. Draw Traditional Orthogonal Family-Tree Brackets (Couples = Gold Double Bar + Sibling Comb)
+    const svgBack = [];
+    const svgFront = [];
+    // Track vertical spine lanes per (gutterKey) to prevent overlapping vertical lines
+    const usedSpines = {};
+    function claimSpineX(gutterKey, idealX, yMin, yMax, dir) {
+      const list = usedSpines[gutterKey] || (usedSpines[gutterKey] = []);
+      let x = idealX;
+      for (let tries = 0; tries < 10; tries++) {
+        const clash = list.some(s => Math.abs(s.x - x) < 9 && !(yMax < s.yMin - 6 || yMin > s.yMax + 6));
+        if (!clash) break;
+        const step = Math.ceil((tries + 1) / 2) * 11 * (tries % 2 === 0 ? -dir : dir);
+        x = idealX + step;
+      }
+      list.push({ x, yMin, yMax });
+      return x;
+    }
+
+    FAMILIES.forEach(fam => {
+      const pPts = fam.parents.map(id => ({ id, pt: ptOf(id) })).filter(x => x.pt);
+      const cPts = fam.children.map(id => ({ id, pt: ptOf(id) })).filter(x => x.pt);
+      if (!pPts.length || !cPts.length) return;
+
+      const isPaternal = fam.branch === 'paternal';
+      const dir = isPaternal ? 1 : -1; // +1 = paternal parents left -> children right; -1 = maternal right -> left
+      const directColor = isPaternal ? '#1e4d3b' : '#7e2629';
+      const sibColor = '#8a642e';
+      const goldColor = '#b08434';
+
+      // Parent anchor & couple marriage bar
+      let trunkStartX, trunkStartY;
+      const parentColX = pPts[0].pt.x;
+
+      if (pPts.length === 2) {
+        const pA = pPts[0].pt, pB = pPts[1].pt;
+        const yTop = Math.min(pA.y, pB.y), yBot = Math.max(pA.y, pB.y);
+        const yMid = (yTop + yBot) / 2;
+        const isNonMarital = fam.id === 'fam_gbs3_eliza_calvert';
+        const coupleOffset = isNonMarital ? 164 : 142;
+        const coupleX = parentColX + dir * coupleOffset;
+        const edgeA = dir > 0 ? pA.edgeR : pA.edgeL;
+        const edgeB = dir > 0 ? pB.edgeR : pB.edgeL;
+
+        // Horizontal ticks from both parents into the couple bar
+        svgFront.push(`<path d="M ${edgeA} ${pA.y} L ${coupleX} ${pA.y}" fill="none" stroke="${goldColor}" stroke-width="2" />`);
+        svgFront.push(`<path d="M ${edgeB} ${pB.y} L ${coupleX} ${pB.y}" fill="none" stroke="${goldColor}" stroke-width="2" />`);
+
+        if (isNonMarital) {
+          // Single refined dashed lineage bar for non-marital parents (GBS III & Eliza Clara)
+          svgBack.push(`<path d="M ${coupleX} ${yTop} L ${coupleX} ${yBot}" fill="none" stroke="${directColor}" stroke-width="1.8" stroke-dasharray="5 4" opacity="0.82" />`);
+        } else {
+          // Traditional gold DOUBLE marriage bar (=) + wedding knot dot
+          svgFront.push(`<path d="M ${coupleX - 2.2} ${yTop} L ${coupleX - 2.2} ${yBot}" fill="none" stroke="${goldColor}" stroke-width="1.6" />`);
+          svgFront.push(`<path d="M ${coupleX + 2.2} ${yTop} L ${coupleX + 2.2} ${yBot}" fill="none" stroke="${goldColor}" stroke-width="1.6" />`);
+        }
+        svgFront.push(`<circle cx="${coupleX}" cy="${yMid}" r="4.5" fill="#fff9eb" stroke="${goldColor}" stroke-width="2" />`);
+        trunkStartX = coupleX + dir * 4.5;
+        trunkStartY = yMid;
+      } else {
+        const pA = pPts[0].pt;
+        trunkStartX = dir > 0 ? pA.edgeR : pA.edgeL;
+        trunkStartY = pA.y;
+      }
+
+      // Compute orthogonal sibling comb spine cleanly in the gutter right beside the children
+      const childX = cPts[0].pt.x;
+      const maxChildHW = Math.max(...cPts.map(c => cardHalfWidth(c.id)));
+      const boxMargin = fam.showBox ? 16 : 0;
+      const gutterMid = (trunkStartX + (childX - dir * (maxChildHW + boxMargin))) / 2;
+      const idealSpineX = cPts.length > 1
+        ? (childX - dir * (maxChildHW + boxMargin + 26))
+        : gutterMid;
+
+      const allYs = [trunkStartY, ...cPts.map(c => c.pt.y)];
+      const yMin = Math.min(...allYs);
+      const yMax = Math.max(...allYs);
+      const gutterKey = `${Math.round(parentColX / 100)}_${Math.round(childX / 100)}`;
+      const spineX = claimSpineX(gutterKey, idealSpineX, yMin, yMax, dir);
+
+      // Draw sibling comb branches (collateral/sibling tines first in antique bronze)
+      cPts.forEach(({ id, pt }) => {
+        const isDirect = id === fam.directChild;
+        if (isDirect) return;
+        const targetEdgeX = dir > 0 ? pt.edgeL : pt.edgeR;
+        const d = orthoPath([
+          [trunkStartX, trunkStartY],
+          [spineX, trunkStartY],
+          [spineX, pt.y],
+          [targetEdgeX, pt.y]
+        ], 7);
+        svgBack.push(`<path d="${d}" fill="none" stroke="${sibColor}" stroke-width="1.6" opacity="0.72" />`);
+      });
+
+      // Draw the direct-line path on top in crisp rich Forest Green / Heritage Burgundy!
+      if (fam.directChild) {
+        const dc = cPts.find(c => c.id === fam.directChild);
+        if (dc) {
+          const targetEdgeX = dir > 0 ? dc.pt.edgeL : dc.pt.edgeR;
+          const d = orthoPath([
+            [trunkStartX, trunkStartY],
+            [spineX, trunkStartY],
+            [spineX, dc.pt.y],
+            [targetEdgeX, dc.pt.y]
+          ], 7);
+          svgFront.push(`<path d="${d}" fill="none" stroke="${directColor}" stroke-width="2.4" opacity="0.92" />`);
+        }
+      }
+    });
+
+    // 3. Draw 5 subtle non-parental collateral/companion connectors (e.g. Gwendoline Housekeeper)
+    EXTRA_LINKS.forEach(ex => {
+      const p1 = ptOf(ex.from), p2 = ptOf(ex.to);
+      if (!p1 || !p2) return;
+      const sameCol = Math.abs(p1.x - p2.x) < 40;
+      if (sameCol) {
+        // Gentle short vertical dotted bracket on outer side of same column
+        const sideDir = p1.x < CX ? -1 : 1;
+        const bx = p1.x + sideDir * (Math.max(cardHalfWidth(ex.from), cardHalfWidth(ex.to)) + 18);
+        const e1 = sideDir > 0 ? p1.edgeR : p1.edgeL;
+        const e2 = sideDir > 0 ? p2.edgeR : p2.edgeL;
+        const d = orthoPath([[e1, p1.y], [bx, p1.y], [bx, p2.y], [e2, p2.y]], 6);
+        svgBack.push(`<path d="${d}" fill="none" stroke="#8a6c45" stroke-width="1.4" stroke-dasharray="4 4" opacity="0.75" />`);
+        if (ex.label) {
+          const ly = (p1.y + p2.y) / 2;
+          svgFront.push(`<text x="${bx + sideDir * 6}" y="${ly + 3}" text-anchor="${sideDir > 0 ? 'start' : 'end'}" fill="#7a5e39" font-family="EB Garamond, serif" font-style="italic" font-size="11">${escapeHtml(ex.label)}</text>`);
+        }
+      } else {
+        const dir = p2.x > p1.x ? 1 : -1;
+        const e1 = dir > 0 ? p1.edgeR : p1.edgeL;
+        const e2 = dir > 0 ? p2.edgeL : p2.edgeR;
+        const mx = (e1 + e2) / 2;
+        const d = orthoPath([[e1, p1.y], [mx, p1.y], [mx, p2.y], [e2, p2.y]], 6);
+        svgBack.push(`<path d="${d}" fill="none" stroke="#8a6c45" stroke-width="1.4" stroke-dasharray="4 4" opacity="0.72" />`);
+      }
+    });
+
+    svgLines.innerHTML = svgBack.join('') + svgFront.join('');
+
+    // 4. Render Center Cartouche: Geoffrey & Tessa (noting Kristian & Philip)
     const center = document.createElement('div');
     center.className = 'center-cartouche';
     center.style.left = `${CX}px`;
@@ -155,7 +356,7 @@
       });
     });
 
-    // 3. Render every placed ancestor, spouse, sibling & 1500s-1600s node
+    // 5. Render every placed ancestor, spouse, sibling & 1500s-1600s node
     Object.entries(LAYOUT).forEach(([id, pos]) => {
       const p = peopleById[id];
       if (!p) return;
@@ -200,13 +401,32 @@
       nodesWrap.appendChild(el);
     });
 
-    // 4. Build Bottom Ancient & Medieval Tabs (anchored in Geoff & Tessa)
+    // 6. Build 3x-Larger Bottom Ancient & Medieval Chapters (4 Cards — Dickens–Calvert Removed!)
     const ancientList = [
-      { id: 'ancient_linnell', label: "Geoff's Linnell Roots (de Lunel, 1181–1654)" },
-      { id: 'ancient_calvert', label: "Tessa's Calvert Roots (1269–1813)" },
-      { id: 'ancient_sowerby_ogilvie_macklam', label: "Tessa's Ogilvie · Sowerby · Macklam Roots" },
-      { id: 'ancient_paternal_allied', label: "Geoff's Kay · Ó Donnabháin · Loughton Roots" },
-      { id: 'dickens_calvert_verdict', label: 'Dickens–Calvert Verdict' }
+      {
+        id: 'ancient_linnell',
+        kicker: 'Paternal · 1181–1654',
+        title: "Geoff's Linnell Roots",
+        sub: "Norman knights de Lunel of Northamptonshire & Tudor Daventry"
+      },
+      {
+        id: 'ancient_calvert',
+        kicker: 'Maternal · 1269–1813',
+        title: "Tessa's Calvert Roots",
+        sub: "Medieval Yorkshire origins to St Winnow, Cornwall"
+      },
+      {
+        id: 'ancient_sowerby_ogilvie_macklam',
+        kicker: 'Maternal · 1086–1777',
+        title: "Tessa's Ogilvie · Sowerby · Macklam Roots",
+        sub: "Tessa's Ogilvie middle name, Viking Sowerbys & Scottish Macklams"
+      },
+      {
+        id: 'ancient_paternal_allied',
+        kicker: 'Paternal · 980–1626',
+        title: "Geoff's Kay · Ó Donnabháin · Loughton Roots",
+        sub: "Lancashire Kays, Irish Kings of Munster & Fenland yeomen"
+      }
     ];
     const tabsWrap = document.getElementById('ancient-tabs');
     ancientList.forEach(item => {
@@ -214,7 +434,11 @@
       btn.type = 'button';
       btn.className = 'ancient-tab';
       btn.dataset.aid = item.id;
-      btn.textContent = item.label;
+      btn.innerHTML = `
+        <span class="at-kicker">${escapeHtml(item.kicker)}</span>
+        <span class="at-title">${escapeHtml(item.title)}</span>
+        <span class="at-sub">${escapeHtml(item.sub)}</span>
+      `;
       btn.addEventListener('click', () => toggleAncientTab(item.id));
       tabsWrap.appendChild(btn);
     });
@@ -247,8 +471,8 @@
 
   function getDefaultScale() {
     const r = viewport.getBoundingClientRect();
-    if (r.width < 720) return Math.max(0.38, Math.min(0.56, r.width / 1050));
-    return 0.72;
+    if (r.width < 720) return Math.max(0.32, Math.min(0.46, r.width / 1200));
+    return 0.56;
   }
 
   function clampScale(s) {
@@ -454,12 +678,33 @@
     zoomAroundPoint(mx, my, Math.exp(-e.deltaY * 0.0022));
   }, { passive: false });
 
-  document.getElementById('btn-zoom-center').addEventListener('click', () => centerDefault(true));
-  document.getElementById('btn-zoom-fit').addEventListener('click', () => fitAll(true));
+  function zoomAroundCenter(factor) {
+    const r = viewport.getBoundingClientRect();
+    const mx = r.width / 2, my = r.height / 2;
+    const prev = scale;
+    const next = clampScale(scale * factor);
+    if (next === prev) return;
+    const targetTx = mx - (mx - tx) * (next / prev);
+    const targetTy = my - (my - ty) * (next / prev);
+    animateTo(targetTx, targetTy, next, 200);
+  }
+
+  const btnZoomIn = document.getElementById('btn-zoom-in');
+  const btnZoomOut = document.getElementById('btn-zoom-out');
+  if (btnZoomIn) {
+    btnZoomIn.addEventListener('mousedown', e => e.stopPropagation());
+    btnZoomIn.addEventListener('touchstart', e => e.stopPropagation(), { passive: true });
+    btnZoomIn.addEventListener('click', (e) => { e.stopPropagation(); zoomAroundCenter(1.28); });
+  }
+  if (btnZoomOut) {
+    btnZoomOut.addEventListener('mousedown', e => e.stopPropagation());
+    btnZoomOut.addEventListener('touchstart', e => e.stopPropagation(), { passive: true });
+    btnZoomOut.addEventListener('click', (e) => { e.stopPropagation(); zoomAroundCenter(1 / 1.28); });
+  }
 
   viewport.addEventListener('click', (e) => {
     if (performance.now() < suppressClickUntil) return;
-    if (!e.target.closest('.tree-node, .center-spouse')) closeDrawer();
+    if (!e.target.closest('.tree-node, .center-spouse, .top-center-zoom')) closeDrawer();
   });
 
   // ================= SINGLE-PERSON HEIRLOOM DOSSIER & MINI-MAP =================

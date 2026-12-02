@@ -230,51 +230,6 @@ window.HERITAGE_PEOPLE = [
     "kinship": "Geoff's ancient allied clans"
   },
   {
-    "id": "dickens_calvert_verdict",
-    "name": "The Charles Dickens–Calvert Link: Capt. Brian James Calvert & Mary Danby",
-    "shortName": "Dickens–Calvert Link (Solved)",
-    "gen": 0,
-    "branch": "ancient",
-    "direct": false,
-    "dates": "1933 – 2005",
-    "roleShort": "Concorde Capt. · No Kinship",
-    "relation": "Audit of Charles Dickens's Family Tree",
-    "tagline": "Does Tessa's Calvert branch link to Charles Dickens's family tree? We tracked down the exact Calvert in Dickens's tree — British Airways Concorde Chief Pilot Capt. Brian James Calvert — and solved the puzzle.",
-    "photos": [
-      {
-        "src": "photos/historical/brian_james_calvert_grave_ashampstead.jpg",
-        "caption": "Grave of Concorde pioneer Capt. Brian James Calvert (1933–2005) at St Clement's, Ashampstead, Berkshire."
-      }
-    ],
-    "locations": [
-      "asia_hankow_wuhan"
-    ],
-    "bio": [
-      "Spotting a 'Calvert' inside Charles Dickens's family tree naturally raised an exciting question for Tessa's side of the family. Tracking down the exact marriage solved it completely: in the 20th century, Charles Dickens's great-great-granddaughter Mary Heather Danby married celebrated British Airways Concorde Chief Pilot Captain Brian James Calvert (1933–2005).",
-      "Checking Captain Brian Calvert's own origins proved there is no blood kinship with Tessa's St Winnow or Kentish Town Calverts: Brian was born in Hankow (Wuhan), China in 1933 to an unrelated British expatriate Calvert family. It remains a wonderful story — linking Britain's greatest Victorian novelist to the golden age of supersonic flight — while keeping Tessa's own Calvert tree 100% historically watertight."
-    ],
-    "sources": [
-      {
-        "label": "Royal Institute of Navigation Obituary (2006 PDF)",
-        "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/55E47999019163DE70257F774A149BF6/S0373463305003577a.pdf/obituary_brian_calvert_19332005.pdf"
-      },
-      {
-        "label": "Charles Dickens Family Tree PDF",
-        "url": "https://www.charlesdickenspage.com/dickens-family-tree.pdf"
-      },
-      {
-        "label": "Mary Danby / Mary Calvert Interview",
-        "url": "https://www.mojo-nation.com/from-horror-to-honeypots-prolific-game-inventor-and-author-mary-danby-on-why-shes-proud-to-be-an-i-d-i-o-t/"
-      },
-      {
-        "label": "Samuel Palmer, Dickens & Edward Calvert (1846)",
-        "url": "https://victorianweb.org/painting/palmer/allingham.html"
-      }
-    ],
-    "tier": "standard",
-    "kinship": "Dickens–Calvert enquiry"
-  },
-  {
     "id": "de_carle_brettingham",
     "name": "Lancelot Brettingham (c.1664–1727), Matthew Brettingham & the Norwich de Carles",
     "shortName": "Brettingham & de Carle",
