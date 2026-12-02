@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Linnell &amp; Calvert–Sowerby–Macklam Heritage Atlas</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23f3e7ce' stroke='%23b08332' stroke-width='4'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='Georgia,serif' font-weight='bold' font-size='22' fill='%237e2629'%3EL·C%3C/text%3E%3C/svg%3E" />
+  <meta name="description" content="Interactive parchment family tree and pinpoint global heritage atlas spanning eight centuries across six continents — Linnell, Whitmell, Watkins, Loughton, Kay, Donnaven, Calvert, Sowerby, Brettingham, Easley, Wallace, Bedford, Aris, Macklam &amp; Ogilvie." />
+
+  <!-- Heirloom Serif & Cartographic Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Leaflet Map -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="atlas-header">
+    <div class="header-top">
+      <div class="crest-title">
+        <div class="crest-emblem" aria-hidden="true">L·C</div>
+        <div>
+          <h1>The Linnell &amp; Calvert–Sowerby–Macklam Heritage Atlas</h1>
+          <p class="atlas-subtitle">Eight centuries of artisans, naturalists, soldiers, inventors, philatelists &amp; pioneers — across six continents</p>
+        </div>
+      </div>
+      <div class="header-stats">
+        <span class="stat-pill"><strong id="stat-people">0</strong> Individuals &amp; Origins</span>
+        <span class="stat-pill"><strong id="stat-places">0</strong> Pinpoint World Locations</span>
+        <span class="stat-pill"><strong id="stat-photos">55</strong> Family &amp; Historical Plates</span>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <div class="filter-group" role="tablist" aria-label="Lineage filter">
+        <button class="filter-btn active" data-filter="all">All Lineages</button>
+        <button class="filter-btn" data-filter="maternal">Maternal: Calvert · Sowerby · Macklam</button>
+        <button class="filter-btn" data-filter="paternal">Paternal: Linnell · Loughton · Kay · Donnaven</button>
+        <button class="filter-btn" data-filter="ancient">Ancient &amp; Medieval Roots</button>
+        <button class="filter-btn" data-filter="photos">Photo-Matched Relatives</button>
+        <button class="filter-btn" data-filter="war">WWI &amp; WWII Service</button>
+      </div>
+
+      <div class="toolbar-right">
+        <div class="search-wrap">
+          <input type="search" id="search-input" placeholder="Search person, place, battle, patent..." autocomplete="off" />
+          <button class="search-clear" id="search-clear" title="Clear search">&times;</button>
+        </div>
+        <button class="world-toggle-btn" id="world-all-btn" title="Toggle between single-person pinpoint dots and all verified world locations">
+          Explore All World Locations
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="atlas-workspace">
+    <!-- LEFT: GRAND INTERACTIVE PARCHMENT FAMILY TREE -->
+    <section class="tree-pane" id="tree-pane" aria-label="Grand Family Tree">
+      <div class="hover-hint-bar">
+        <div>
+          <strong>Glide</strong> over any person to reveal <em>their</em> story, photos &amp; map pins only &nbsp;&middot;&nbsp;
+          <span class="hint-key">Click</span> to lock &amp; click links &nbsp;&middot;&nbsp;
+          <span class="hint-key">Esc</span> to unlock
+        </div>
+        <div class="legend-dots">
+          <span class="legend-item"><span class="dot ancient"></span> Ancient</span>
+          <span class="legend-item"><span class="dot maternal"></span> Maternal</span>
+          <span class="legend-item"><span class="dot paternal"></span> Paternal</span>
+          <span class="legend-item"><span class="dot union"></span> Union</span>
+        </div>
+      </div>
+
+      <div class="tree-stage" id="tree-stage">
+        <svg id="tree-connectors" aria-hidden="true"></svg>
+        <div id="tree-bands"></div>
+      </div>
+    </section>
+
+    <!-- RIGHT: SINGLE-PERSON DOSSIER + SYNCHRONIZED WORLD MAP -->
+    <aside class="inspector-pane" aria-label="Selected Individual Dossier and World Map">
+      <article class="dossier-panel" id="dossier-panel">
+        <!-- Dynamically populated on hover/select for ONE person only -->
+      </article>
+
+      <section class="map-panel" id="map-panel" aria-label="Pinpoint World Heritage Map">
+        <div class="map-bar">
+          <div class="map-caption" id="map-caption">
+            <span>Map Focus</span>
+            <span class="map-count-badge" id="map-count">0 pins</span>
+          </div>
+          <div class="map-controls">
+            <button class="map-region-btn" data-region="world">World</button>
+            <button class="map-region-btn" data-region="uk">British Isles</button>
+            <button class="map-region-btn" data-region="london">London</button>
+            <button class="map-region-btn" data-region="midlands">Midlands</button>
+            <button class="map-region-btn" data-region="europe">France/Italy/Greece</button>
+            <button class="map-region-btn" data-region="africa">Africa</button>
+            <button class="map-region-btn" data-region="anz">Aus/NZ</button>
+            <button class="map-region-btn" id="map-expand-btn" title="Toggle fullscreen map">&#x26F6; Full Map</button>
+          </div>
+        </div>
+        <div id="heritage-map"></div>
+      </section>
+    </aside>
+  </main>
+
+  <!-- Photo Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Archival Photograph Viewer">
+    <div class="lightbox-inner">
+      <button class="lightbox-close" id="lightbox-close" aria-label="Close photograph">&times;</button>
+      <img id="lightbox-img" alt="" />
+      <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="data/locations.js"></script>
+  <script src="data/people.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
