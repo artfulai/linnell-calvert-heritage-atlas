@@ -27,7 +27,9 @@
     <nav class="mode-switch" aria-label="Primary Views">
       <button id="btn-view-tree" class="mode-btn active" type="button">Parchment Family Tree</button>
       <button id="btn-view-map" class="mode-btn" type="button">World Map (<span id="map-count-pill">332</span>&nbsp;Sites)</button>
-      <a class="mode-btn mode-link" href="map.html" title="Open the full standalone World Walking Map page">Walking Map Page ↗</a>
+      <button id="btn-view-ogilvy" class="mode-btn" type="button">Why Ogilvy?</button>
+      <button id="btn-view-heroes" class="mode-btn" type="button">Heroes of History</button>
+      <button id="btn-view-overlaps" class="mode-btn" type="button">Overlapping Families</button>
     </nav>
 
     <div class="top-controls" id="tree-controls">
@@ -160,6 +162,11 @@
     </div>
   </section>
 
+  <!-- VIEW 3: HEIRLOOM FEATURE CHAPTERS (WHY OGILVY? / HEROES OF HISTORY / OVERLAPPING FAMILIES) -->
+  <section id="story-section-view" class="story-section-view hidden" aria-live="polite">
+    <div id="story-article" class="story-article"></div>
+  </section>
+
   <!-- FULL-SCREEN PHOTO & CLIPPING LIGHTBOX -->
   <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true">
     <button id="btn-close-lightbox" class="lb-close" type="button" aria-label="Close">×</button>
@@ -174,6 +181,7 @@
   <script src="data/locations.js"></script>
   <script src="data/people.js"></script>
   <script src="data/tree-layout.js"></script>
+  <script src="data/stories.js"></script>
   <script src="world-map.js"></script>
   <script src="app.js"></script>
 </body>

@@ -1625,3 +1625,288 @@ body {
     max-height: 230px;
   }
 }
+
+
+/* ============================================================================
+   VIEW 3: HEIRLOOM FEATURE CHAPTERS (WHY OGILVY? / HEROES / OVERLAPS)
+   ============================================================================ */
+.story-section-view {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: 28px 20px 64px;
+  background-color: #d9c398;
+  background-image:
+    radial-gradient(ellipse at 50% 25%, rgba(255, 250, 236, 0.28) 0%, rgba(112, 74, 30, 0.24) 100%),
+    url('photos/parchment_bg.jpg');
+  background-size: cover, cover;
+  background-attachment: fixed;
+}
+
+.story-article {
+  max-width: 960px;
+  margin: 0 auto;
+  background: linear-gradient(180deg, rgba(255, 252, 243, 0.97) 0%, rgba(248, 239, 218, 0.96) 100%);
+  border: 1.8px solid var(--gold);
+  border-radius: 12px;
+  box-shadow: 0 14px 44px rgba(36, 25, 16, 0.24), inset 0 0 0 5px rgba(255, 251, 240, 0.65), inset 0 0 0 6px rgba(165, 122, 46, 0.25);
+  padding: 36px 44px 42px;
+}
+
+.story-hero {
+  text-align: center;
+  padding-bottom: 24px;
+  border-bottom: 1.5px solid var(--gold-soft);
+  margin-bottom: 28px;
+}
+
+.story-hero-kicker {
+  font-family: 'Cinzel', serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 8px;
+}
+
+.story-hero-title {
+  margin: 0 0 10px;
+  font-family: 'Cinzel', serif;
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--ink);
+  letter-spacing: 0.03em;
+}
+
+.story-hero-sub {
+  margin: 0 auto;
+  max-width: 760px;
+  font-size: 18px;
+  line-height: 1.55;
+  font-style: italic;
+  color: var(--ink-soft);
+}
+
+.story-quote {
+  margin: 22px auto 0;
+  max-width: 780px;
+  padding: 15px 22px;
+  background: rgba(238, 223, 189, 0.45);
+  border-left: 3.5px solid var(--gold);
+  border-radius: 0 8px 8px 0;
+  text-align: left;
+}
+.story-quote p {
+  margin: 0 0 6px;
+  font-size: 16.5px;
+  line-height: 1.52;
+  color: var(--ink);
+}
+.story-quote cite {
+  font-family: 'Cinzel', serif;
+  font-size: 10.5px;
+  font-style: normal;
+  letter-spacing: 0.06em;
+  color: var(--ink-muted);
+}
+
+/* Ogilvy Name Chain Stepper */
+.story-chain-section {
+  margin-bottom: 32px;
+}
+.story-sec-kicker {
+  font-family: 'Cinzel', serif;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--maternal);
+  margin-bottom: 14px;
+  text-align: center;
+}
+.story-chain-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+.chain-card {
+  background: #fffdf8;
+  border: 1px solid var(--gold-soft);
+  border-top: 3.5px solid var(--maternal);
+  border-radius: 8px;
+  padding: 14px 16px;
+  box-shadow: 0 3px 10px rgba(36, 25, 16, 0.08);
+}
+.chain-step {
+  font-family: 'Cinzel', serif;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.chain-person {
+  margin: 4px 0 2px;
+  font-family: 'Cinzel', serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.chain-role {
+  font-size: 13.5px;
+  font-style: italic;
+  color: var(--maternal);
+  margin-bottom: 8px;
+}
+.chain-text {
+  margin: 0;
+  font-size: 15.5px;
+  line-height: 1.52;
+  color: var(--ink-soft);
+}
+
+/* Feature Story Blocks */
+.story-blocks-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.story-block {
+  background: rgba(255, 253, 247, 0.88);
+  border: 1px solid rgba(165, 122, 46, 0.42);
+  border-left: 4.5px solid var(--gold);
+  border-radius: 9px;
+  padding: 22px 26px;
+  box-shadow: 0 3px 14px rgba(36, 25, 16, 0.08);
+}
+.story-block.sb-pat { border-left-color: var(--paternal); }
+.story-block.sb-mat { border-left-color: var(--maternal); }
+.story-block.sb-both { border-left-color: var(--gold); }
+
+.story-block-badge {
+  display: inline-block;
+  font-family: 'Cinzel', serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: rgba(165, 122, 46, 0.14);
+  color: var(--ancient);
+  margin-bottom: 8px;
+}
+.story-block.sb-pat .story-block-badge { background: rgba(30, 77, 59, 0.12); color: var(--paternal); }
+.story-block.sb-mat .story-block-badge { background: rgba(126, 38, 41, 0.12); color: var(--maternal); }
+
+.story-block-head {
+  margin: 0 0 12px;
+  font-family: 'Cinzel', serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.28;
+}
+
+.story-prose p {
+  margin: 0 0 12px;
+  font-size: 17.5px;
+  line-height: 1.62;
+  color: var(--ink);
+}
+.story-prose p:last-child { margin-bottom: 0; }
+
+.story-rel-link {
+  color: var(--paternal);
+  font-weight: 600;
+  border-bottom: 1.2px dotted var(--gold);
+  cursor: pointer;
+  transition: color 0.14s ease, background 0.14s ease;
+}
+.story-rel-link:hover {
+  color: var(--maternal);
+  background: rgba(165, 122, 46, 0.16);
+  border-radius: 3px;
+}
+
+.story-media-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin-top: 16px;
+}
+.story-media-grid.sm-one {
+  grid-template-columns: 1fr;
+}
+
+.story-figure {
+  margin: 0;
+  padding: 8px;
+  background: #fffdf8;
+  border: 1px solid var(--gold-soft);
+  border-radius: 7px;
+  cursor: zoom-in;
+  transition: transform 0.14s ease, box-shadow 0.14s ease;
+}
+.story-figure:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(36, 25, 16, 0.16);
+}
+.story-figure.sf-wide {
+  grid-column: 1 / -1;
+}
+.story-figure img {
+  width: 100%;
+  max-height: 310px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+  background: #f9f3e5;
+  border-radius: 4px;
+}
+.story-figure.sf-wide img {
+  max-height: 240px;
+  background: #ffffff;
+}
+.story-figure figcaption {
+  margin-top: 7px;
+  font-size: 13.5px;
+  line-height: 1.38;
+  font-style: italic;
+  color: var(--ink-soft);
+}
+
+.story-footer-cta {
+  margin-top: 32px;
+  text-align: center;
+}
+.story-back-btn {
+  border: 1.5px solid var(--gold);
+  background: var(--ink);
+  color: var(--parchment-light);
+  padding: 11px 24px;
+  border-radius: 999px;
+  font-family: 'Cinzel', serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(36, 25, 16, 0.22);
+}
+.story-back-btn:hover { background: #3b2817; }
+
+@media (max-width: 900px) {
+  .story-section-view { padding: 14px 10px 44px; }
+  .story-article { padding: 20px 16px 26px; }
+  .story-hero-title { font-size: 24px; }
+  .story-hero-sub { font-size: 15.5px; }
+  .story-chain-grid, .story-media-grid { grid-template-columns: 1fr; }
+  .story-block { padding: 16px 15px; }
+  .story-block-head { font-size: 17px; }
+  .story-prose p { font-size: 16px; }
+}

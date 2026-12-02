@@ -928,26 +928,43 @@
     if (!e.target.closest('.search-wrap')) searchDropdown.classList.add('hidden');
   });
 
-  // ================= VIEW SWITCHING (TREE <-> WORLD MAP TAB) & LIGHTBOX =================
+  // ================= VIEW SWITCHING (TREE / MAP / WHY OGILVY / HEROES / OVERLAPS) =================
   const btnTree = document.getElementById('btn-view-tree');
   const btnMap = document.getElementById('btn-view-map');
+  const btnOgilvy = document.getElementById('btn-view-ogilvy');
+  const btnHeroes = document.getElementById('btn-view-heroes');
+  const btnOverlaps = document.getElementById('btn-view-overlaps');
+  const allModeBtns = [btnTree, btnMap, btnOgilvy, btnHeroes, btnOverlaps].filter(Boolean);
+
   const treeView = document.getElementById('tree-view');
   const mapView = document.getElementById('world-map-view');
+  const storyView = document.getElementById('story-section-view');
+  const storyArticle = document.getElementById('story-article');
   const treeControls = document.getElementById('tree-controls');
 
+  function setActiveNav(btn) {
+    allModeBtns.forEach(b => b.classList.toggle('active', b === btn));
+  }
+
+  function formatStoryRich(htmlStr) {
+    return String(htmlStr || '').replace(/\[\[([a-z0-9_]+)\|([^\]]+)\]\]/gi, (_, pid, label) => {
+      return `<span class="rel-link story-rel-link" data-jump="${pid}" title="View on the Parchment Family Tree">${label}</span>`;
+    });
+  }
+
   function switchToTree() {
-    btnTree.classList.add('active');
-    btnMap.classList.remove('active');
+    setActiveNav(btnTree);
     treeView.classList.remove('hidden');
     treeControls.classList.remove('hidden');
     mapView.classList.add('hidden');
+    if (storyView) storyView.classList.add('hidden');
   }
 
   function switchToMap() {
-    btnMap.classList.add('active');
-    btnTree.classList.remove('active');
+    setActiveNav(btnMap);
     treeView.classList.add('hidden');
     treeControls.classList.add('hidden');
+    if (storyView) storyView.classList.add('hidden');
     mapView.classList.remove('hidden');
     if (!worldMapApi && typeof window.initHeritageWorldMap === 'function') {
       worldMapApi = window.initHeritageWorldMap({
@@ -967,8 +984,96 @@
     }
   }
 
+  function switchToStory(storyKey) {
+    const STORIES = window.HERITAGE_STORIES || {};
+    const st = STORIES[storyKey];
+    if (!st || !storyView || !storyArticle) return;
+
+    const btnMapByKey = { why_ogilvy: btnOgilvy, heroes: btnHeroes, overlaps: btnOverlaps };
+    setActiveNav(btnMapByKey[storyKey]);
+    treeView.classList.add('hidden');
+    mapView.classList.add('hidden');
+    treeControls.classList.add('hidden');
+    storyView.classList.remove('hidden');
+    storyView.scrollTop = 0;
+
+    let chainHtml = '';
+    if (st.chain && st.chain.length) {
+      chainHtml = `
+        <div class="story-chain-section">
+          <div class="story-sec-kicker">The Unbroken Name Chain — Generation by Generation</div>
+          <div class="story-chain-grid">
+            ${st.chain.map(c => `
+              <div class="chain-card">
+                <div class="chain-step">${escapeHtml(c.step)}</div>
+                <div class="chain-person">${formatStoryRich(c.person)}</div>
+                <div class="chain-role">${escapeHtml(c.role)}</div>
+                <p class="chain-text">${formatStoryRich(c.text)}</p>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    const blocksHtml = (st.blocks || []).map(b => {
+      const brCls = b.branch === 'paternal' ? 'sb-pat' : (b.branch === 'maternal' ? 'sb-mat' : 'sb-both');
+      const mediaHtml = (b.media && b.media.length) ? `
+        <div class="story-media-grid ${b.media.length === 1 ? 'sm-one' : ''}">
+          ${b.media.map(m => `
+            <figure class="story-figure ${m.wide ? 'sf-wide' : ''}" data-src="${escapeHtml(m.src)}" data-cap="${escapeHtml(m.caption || '')}">
+              <img src="${escapeHtml(m.src)}" alt="${escapeHtml(m.caption || b.heading)}" />
+              <figcaption>${escapeHtml(m.caption || '')}</figcaption>
+            </figure>
+          `).join('')}
+        </div>
+      ` : '';
+      return `
+        <article class="story-block ${brCls}">
+          ${b.badge ? `<div class="story-block-badge">${escapeHtml(b.badge)}</div>` : ''}
+          <h2 class="story-block-head">${escapeHtml(b.heading)}</h2>
+          <div class="story-prose">
+            ${(b.paragraphs || []).map(p => `<p>${formatStoryRich(p)}</p>`).join('')}
+          </div>
+          ${mediaHtml}
+        </article>
+      `;
+    }).join('');
+
+    storyArticle.innerHTML = `
+      <div class="story-hero">
+        <div class="story-hero-kicker">${escapeHtml(st.kicker)}</div>
+        <h1 class="story-hero-title">${escapeHtml(st.title)}</h1>
+        <p class="story-hero-sub">${escapeHtml(st.subtitle)}</p>
+        ${st.leadQuote ? `
+          <blockquote class="story-quote">
+            <p>${escapeHtml(st.leadQuote.text)}</p>
+            <cite>${escapeHtml(st.leadQuote.cite)}</cite>
+          </blockquote>
+        ` : ''}
+      </div>
+      ${chainHtml}
+      <div class="story-blocks-wrap">${blocksHtml}</div>
+      <div class="story-footer-cta">
+        <button type="button" class="story-back-btn" id="btn-story-back-tree">← Return to the Parchment Family Tree</button>
+      </div>
+    `;
+
+    storyArticle.querySelectorAll('.story-rel-link').forEach(el => {
+      el.addEventListener('click', () => jumpToPerson(el.dataset.jump));
+    });
+    storyArticle.querySelectorAll('.story-figure').forEach(fig => {
+      fig.addEventListener('click', () => openLightbox(fig.dataset.src, fig.dataset.cap));
+    });
+    const backBtn = document.getElementById('btn-story-back-tree');
+    if (backBtn) backBtn.addEventListener('click', switchToTree);
+  }
+
   btnTree.addEventListener('click', switchToTree);
   btnMap.addEventListener('click', switchToMap);
+  if (btnOgilvy) btnOgilvy.addEventListener('click', () => switchToStory('why_ogilvy'));
+  if (btnHeroes) btnHeroes.addEventListener('click', () => switchToStory('heroes'));
+  if (btnOverlaps) btnOverlaps.addEventListener('click', () => switchToStory('overlaps'));
 
   const lightbox = document.getElementById('lightbox');
   const lbImg = document.getElementById('lightbox-img');
@@ -998,6 +1103,9 @@
     if (window.location.hash.startsWith('#person=')) {
       const pid = decodeURIComponent(window.location.hash.slice(8));
       setTimeout(() => jumpToPerson(pid), 120);
+    } else if (window.location.hash.startsWith('#story=')) {
+      const sk = decodeURIComponent(window.location.hash.slice(7));
+      setTimeout(() => switchToStory(sk), 80);
     }
   }
   window.addEventListener('hashchange', handleHash);
