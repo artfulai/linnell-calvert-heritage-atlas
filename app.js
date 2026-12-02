@@ -84,6 +84,8 @@
     stella_bedford: "Tessa's great-grandmother",
     anthony_macklam: "Tessa's maternal great-grandfather",
     sarah_livingston_ogilvie: "Tessa's maternal great-grandmother",
+    david_aitken_ogilvie: "Tessa's maternal 2× great-grandparents",
+    john_caselaw_newburn: "Tessa's maternal 3× great-grandparents",
     jessie_sowerby_lacey: "Tessa's great-aunt & cousin",
     gb_sowerby_4: "Tessa's half-great-uncle",
     john_keith_sowerby_aif: "Tessa's 1st cousin once removed",
@@ -231,6 +233,8 @@
     stella_bedford:               { x: CX + 1150, y: CY - 35,  direct: true },
     anthony_macklam:              { x: CX + 1150, y: CY + 420, direct: true },
     sarah_livingston_ogilvie:     { x: CX + 1150, y: CY + 575, direct: true },
+    david_aitken_ogilvie:         { x: CX + 1440, y: CY + 575, direct: true },
+    john_caselaw_newburn:         { x: CX + 1730, y: CY + 575, direct: true },
 
     // Sowerby III modern descendants (Jessie/Lacey + Australian/PNG branch!)
     jessie_sowerby_lacey:         { x: CX + 1060, y: CY - 915, col: true },
@@ -386,7 +390,9 @@
     ['anthony_macklam', 'alfred_joseph_macklam', 'col'],
     ['anthony_macklam', 'edith_mary_eliza_macklam', 'col'],
     ['anthony_macklam', 'charles_norman_macklam', 'col'],
-    ['anthony_macklam', 'mary_macklam_sr', 'direct-m']
+    ['anthony_macklam', 'mary_macklam_sr', 'direct-m'],
+    ['sarah_livingston_ogilvie', 'david_aitken_ogilvie', 'direct-m'],
+    ['david_aitken_ogilvie', 'john_caselaw_newburn', 'direct-m']
   ];
 
   // State

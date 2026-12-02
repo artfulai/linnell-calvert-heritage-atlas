@@ -3024,5 +3024,123 @@ window.HERITAGE_LOCATIONS = [
     "confidence": "[CONFIRMED]",
     "verification_source": "OSM Nominatim + Findmypast UK Primary Record",
     "canonical_url": "https://www.findmypast.co.uk/image-viewer?issue=BL%2F0001231%2F19370611&page=2&article=141&stringtohighlight=schalleaux"
+  },
+  {
+    "id": "litchborough_northants",
+    "name": "St Martin's Church, Litchborough (Emma Piercy Baptism, 1761), Northamptonshire",
+    "region": "Midlands & East Anglia",
+    "lat": 52.18343,
+    "lon": -1.07548,
+    "people": [
+      "Emma Piercy / Linnell (1761–1848)",
+      "Thomas & Mary Pearcy (fl. 1761)"
+    ],
+    "summary": "Parish where Eme Pearcy (Emma Piercy) was baptized 16 Sep 1761 to Thomas & Mary Pearcy."
+  },
+  {
+    "id": "old_leake_lincs",
+    "name": "St Mary's Church, Old Leake (Cook Blythe Chapman Baptism, 1782), Lincolnshire",
+    "region": "Midlands & East Anglia",
+    "lat": 53.03118,
+    "lon": 0.09698,
+    "people": [
+      "Cook Blythe Chapman (bap. 1782)",
+      "Thomas & Jane Chapman (fl. 1782)"
+    ],
+    "summary": "Baptism parish of Cook Blythe Chapman (20 Mar 1782) — origin of the 'Blythe' name carried by Pte. Harry Blythe Loughton; Chapman registers run back to 1586."
+  },
+  {
+    "id": "benington_lincs",
+    "name": "Benington (Cook Blythe Chapman & Mary Mowbray Marriage, 1805), Lincolnshire",
+    "region": "Midlands & East Anglia",
+    "lat": 52.99794,
+    "lon": 0.07973,
+    "people": [
+      "Cook Blythe Chapman (bap. 1782)",
+      "Mary Mowbray"
+    ],
+    "summary": "Parish where Martha Mowbray Chapman's parents Cook Blythe Chapman and Mary Mowbray married by licence in 1805."
+  },
+  {
+    "id": "shenley_middlesex_colony",
+    "name": "Middlesex Colony (Deathplace of Jack Malcolm Calvert, 1934), Shenley, Hertfordshire",
+    "region": "Greater London & South East",
+    "lat": 51.69227,
+    "lon": -0.28127,
+    "people": [
+      "Jack Malcolm Calvert (1911–1934)"
+    ],
+    "summary": "Middlesex County Council's residential colony where 23-year-old Jack Malcolm Calvert died of Pulmonary Tuberculosis on 5 June 1934 (GRO Barnet 3a/538)."
+  },
+  {
+    "id": "daventry_orchard_st",
+    "name": "9 Orchard Street, Drayton (Deathplace of Elisha Linnell Jr., 1878), Daventry",
+    "region": "Midlands & East Anglia",
+    "lat": 52.25829,
+    "lon": -1.17291,
+    "people": [
+      "Elisha Linnell Jr. (1826–1878)",
+      "Edward George Linnell (b. 1854)"
+    ],
+    "summary": "Home where 53-year-old Painter & Glazier Elisha Linnell Jr. died of 'White softening of brain' on 18 Dec 1878 with son E. G. Linnell at his bedside."
+  },
+  {
+    "id": "scot_dundee_ogilvie",
+    "name": "Dundee, Forfarshire (Angus), Scotland",
+    "region": "Northern England, East Midlands & Scotland",
+    "lat": 56.46201,
+    "lon": -2.97072,
+    "people": [
+      "David Aitken Ogilvie (c.1811–1853)"
+    ],
+    "summary": "Birthplace of Tessa's 2x great-grandfather David Aitken Ogilvie (b. c.1811, Master Painter employing 5 men in Blairgowrie; 1851 Scotland Census 335/7/5)."
+  },
+  {
+    "id": "scot_coupar_angus",
+    "name": "Coupar Angus, Perthshire / Forfarshire, Scotland",
+    "region": "Northern England, East Midlands & Scotland",
+    "lat": 56.5446,
+    "lon": -3.2662,
+    "people": [
+      "Sarah Livingston Ogilvie (1848–1903)",
+      "Jessie Ogilvie (b. 1850)"
+    ],
+    "summary": "1861 Scotland Census (279/4/19) locates 12-year-old Sarah and 11-year-old Jessie Ogilvie here beside 50-year-old William Ogilvie after their father's 1853 death."
+  },
+  {
+    "id": "scot_sorn_ayrshire_macklam",
+    "name": "Sorn & Mauchline, Ayrshire, Scotland",
+    "region": "Northern England, East Midlands & Scotland",
+    "lat": 55.51305,
+    "lon": -4.29402,
+    "people": [
+      "Scottish Macklam / Mecklam Clan (1667–1898)"
+    ],
+    "summary": "Heartland of the rare Scottish Macklam/Mecklam surname (Duncan Macklam c.1777–1867 & William Mecklam m. 1807), linked to earlier 1667 Kilmarnock and 1607 Dumfries records."
+  },
+  {
+    "id": "nth_stella_ryton_caselaw",
+    "name": "Stella (St Thomas Aquinas RC), Ryton, Gateshead, Durham",
+    "region": "Northern England, East Midlands & Scotland",
+    "lat": 54.97182,
+    "lon": -1.7374,
+    "people": [
+      "John Caselaw (1793–1852)",
+      "Frances Newton / Caselaw",
+      "Mary Caselaw / Ogilvie (b. 1820)"
+    ],
+    "summary": "Home of Tessa's 3x great-grandfather John Caselaw, Merchant Tailor & Gentleman of Stella (1851 Census HO107/2403/446/20; Durham Will DPR/I/1/1852/C2)."
+  },
+  {
+    "id": "nth_newburn_caselaw",
+    "name": "Newburn, Northumberland, England",
+    "region": "Northern England, East Midlands & Scotland",
+    "lat": 54.98664,
+    "lon": -1.74432,
+    "people": [
+      "William & Elizabeth Caselaw",
+      "John Caselaw (bap. 31 Mar 1793)"
+    ],
+    "summary": "Baptismal parish of Tessa's 3x great-grandfather John Caselaw (31 March 1793), son of William & Elizabeth Caselaw (Tessa's 4x great-grandparents)."
   }
 ];

@@ -327,14 +327,14 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Captain Rowland Edward Calvert (buried at Lostwithiel on 17 March 1813, aged 50, residence St Winnow) commanded the Bideford Yeomanry and Devon Guides, hosted watercolour genius Thomas Girtin at Appledore in 1797, and married Catherine Rider (1774–1837, from a City of London sugar-refining dynasty — misread as 'Peiler' on the handwritten Bossey scroll).",
-      "Crucially, his Estate Duty Will at Kresen Kernow (SO/W/326) names him 'Rollings Edward Calvert alias Crouch of Lostwithiel, formerly of Winnow, esquire' — refuting aristocratic Baron Baltimore descent. Yet across all indexed Cornish parish registers (1780–1840), Rowland and Catherine are the ONLY Calvert family in St Winnow, where [[john_calvert|John Calvert]] was born c.1811–14. Their elder son was visionary artist [[edward_calvert_artist|Edward Calvert]]; whether John was Edward's younger brother or a local kinsman remains the single open Cornish mystery awaiting SO/W/326."
+      "Crucially, his Estate Duty Will at Kresen Kernow (SO/W/327) names him 'Rollings Edward Calvert alias Crouch of Lostwithiel, formerly of Winnow, esquire' — refuting aristocratic Baron Baltimore descent. Yet across all indexed Cornish parish registers (1780–1840), Rowland and Catherine are the ONLY Calvert family in St Winnow, where [[john_calvert|John Calvert]] was born c.1811–14. Their elder son was visionary artist [[edward_calvert_artist|Edward Calvert]]; whether John was Edward's younger brother or a local kinsman remains the single open Cornish mystery awaiting SO/W/327."
     ],
     "parents": [
       "ancient_calvert"
     ],
     "sources": [
       {
-        "label": "Kresen Kernow Will SO/W/326 (alias Crouch)",
+        "label": "Kresen Kernow Will SO/W/327 (alias Crouch)",
         "url": "https://kresenkernow.org/SOAP/detail/566d74f8-3416-472b-aa47-501e926ef535/"
       },
       {
@@ -575,6 +575,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/clogau_gold_mine_wales.jpg",
         "caption": "Clogau St David's Gold Mine near Dolgellau, North Wales — site of John Calvert's 1853–54 Welsh gold strike."
+      },
+      {
+        "src": "photos/clippings/gro_1897_john_calvert_death.jpg",
+        "caption": "PRIMARY GRO DEATH CERTIFICATE (5 Nov 1897, St Pancras 1b/105): 'John Frederick Calvert', 83, Mining Engineer, 72 Caversham Road — informant 'G Calvert, Son, Present at the death'."
       }
     ],
     "locations": [
@@ -589,7 +593,8 @@ window.HERITAGE_PEOPLE = [
     "bio": [
       "Born in St Winnow on Cornwall's River Fowey, John Calvert was half brilliant field mineralogist, half Dickensian rogue. After prospecting in Australia and Peru, he stunned the British geological establishment in 1853 by hammering native gold straight out of solid quartz at Clogau, Wales before Sir Roderick Murchison — igniting the Welsh gold rush whose mines still furnish Royal wedding rings.",
       "Just months later, in Wyld v. Calvert (April 1854), he was hauled into court when the 'Australian gold nuggets' he exhibited behind bars inside James Wyld's Great Globe in Leicester Square turned out to be gilded lead (Calvert gleefully testified Wyld had wanted a staged robbery to sell tickets!). In 1868 John Ruskin sued him over inflated agates, and British Museum bibliographer C. D. Sherborn infamously wrote that Calvert 'seduced two of the Sowerby girls.'",
-      "At 33 and 72 Caversham Road ('Museum House'), Kentish Town, he sheltered his son [[john_frederick_calvert|John Frederick Calvert]]'s wife [[grace_henrietta_easley|Grace]], her sisters [[eliza_clara_easley|Eliza]] and [[annie_easley_wallace|Annie]], and young [[george_calvert|George Calvert]] and [[albert_frederick_calvert|Albert Frederick Calvert]]. After his death in November 1897, General Pitt-Rivers bought 13 curiosities while 100,000 minerals, shells, and Buckland fossils lay locked in dust for 40 years until bought in 1938 and sent to the Smithsonian and Princeton — where dealer labels styling them the 'Lord Baltimore Collection' birthed our family's Lord Baltimore legend."
+      "At 33 and 72 Caversham Road ('Museum House'), Kentish Town, he sheltered his son [[john_frederick_calvert|John Frederick Calvert]]'s wife [[grace_henrietta_easley|Grace]], her sisters [[eliza_clara_easley|Eliza]] and [[annie_easley_wallace|Annie]], and young [[george_calvert|George Calvert]] and [[albert_frederick_calvert|Albert Frederick Calvert]]. After his death in November 1897, General Pitt-Rivers bought 13 curiosities while 100,000 minerals, shells, and Buckland fossils lay locked in dust for 40 years until bought in 1938 and sent to the Smithsonian and Princeton — where dealer labels styling them the 'Lord Baltimore Collection' birthed our family's Lord Baltimore legend.",
+      "GRO Digital Death Certificate (5 November 1897, St Pancras 1b/105) reveals two remarkable final secrets: the Museum House patriarch's full registered name at death was 'John Frederick Calvert, Mining Engineer, aged 83' (dying at 72 Caversham Road of senile decay, bronchial asthma, and heart failure), and standing present at his deathbed to register him was 'G Calvert, Son, 72 Caversham Road Pancras' — almost certainly 19-year-old George Calvert (born 1878, raised inside Museum House with Eliza Clara Easley, protecting the Victorian family circle under the Calvert name)."
     ],
     "parents": [
       "ancient_calvert"
@@ -828,6 +833,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/news_1892_grace_calvert_westcott.jpg",
         "caption": "PRIMARY CLIPPING · Holloway Press (22 Apr 1892): 'SAD DEATH IN UPPER TOLLINGTON ROAD' — full inquest chaired by Golden Dawn co-founder Dr. William Wynn Westcott, naming Frederick in South America and Annie Wallace's urgent typhoid telegram."
+      },
+      {
+        "src": "photos/clippings/gro_1892_grace_henrietta_calvert_death.jpg",
+        "caption": "PRIMARY GRO DEATH CERTIFICATE (13 Apr 1892, Islington 1b/247): Grace Henrietta Calvert, 41, 'Wife of John Calvert, Mining Engineer, 72 Caversham Road', inquest 18 April 1892."
       }
     ],
     "locations": [
@@ -838,7 +847,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Youngest sister of [[eliza_clara_easley|Eliza]] and [[annie_easley_wallace|Annie]], Grace Henrietta Easley formed a union with [[john_frederick_calvert|John Frederick Calvert]] (married 22 years per John Calvert's testimony, bearing five children of whom three survived in 1892: [[albert_frederick_calvert|Albert Frederick]], [[eudolphine_john_calvert|Eudolphine John]], and [[leonard_cecil_calvert|Leonard Cecil]], having lost Minnie Grace in 1874 and one other child).",
-      "While Frederick was away at the 'Los Angelos Gold Mines, South America' and sister [[annie_easley_wallace|Annie Wallace]] had been summoned away by urgent telegram to tend her only son [[john_alfred_wallace|John Wallace]] (critically ill with typhoid fever!), Grace died aged 41 on 13 April 1892 under chloroform during premature confinement at 34 Upper Tollington Road. Her inquest (Holloway Press, 22 April 1892) was chaired by Deputy Coroner Dr. William Wynn Westcott — who half a mile away on Camden Road was co-founding the Hermetic Order of the Golden Dawn! The two exonerated doctors across the road at 26 Caversham Road were Cornishman Dr. William Slyman and his son Dr. William Betenson (later a Gallipoli RNVR Surgeon Captain)."
+      "While Frederick was away at the 'Los Angelos Gold Mines, South America' and sister [[annie_easley_wallace|Annie Wallace]] had been summoned away by urgent telegram to tend her only son [[john_alfred_wallace|John Wallace]] (critically ill with typhoid fever!), Grace died aged 41 on 13 April 1892 under chloroform during premature confinement at 34 Upper Tollington Road. Her inquest (Holloway Press, 22 April 1892) was chaired by Deputy Coroner Dr. William Wynn Westcott — who half a mile away on Camden Road was co-founding the Hermetic Order of the Golden Dawn! The two exonerated doctors across the road at 26 Caversham Road were Cornishman Dr. William Slyman and his son Dr. William Betenson (later a Gallipoli RNVR Surgeon Captain).",
+      "GRO Digital Death Certificate (13 April 1892, Islington 1b/247) records Grace as 'Wife of John Calvert, Mining Engineer, 72 Caversham Road St Pancras' (confirming husband Frederick also used his first name John), dying of 'Syncope during an attempt to remove the after-birth after a premature labour, with a dead child. Natural [causes]' following the 18 April 1892 inquest certified by Coroner Geo. Danford Thomas (chaired on the day by Deputy Coroner Dr. William Wynn Westcott)."
     ],
     "parents": [
       "joseph_easley"
@@ -948,7 +958,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "For years the maiden identity of [[stella_bedford|Stella Bedford]] of 25 Camden Square baffled researchers. Findmypast's 1901 Census broke it wide open by finding Stella living with her sister Julia E. Aris and niece Celia D. Baker — tracing straight back to 52 Lyal Road, Mile End Old Town (Bow) in 1871–1881.",
-      "There lived Thomas Aris (b. c.1833, Sandwich, Kent), an official Customs Gauger measuring dutiable casks on the Thames docks, with Limehouse-born wife Sarah A. and daughters Sarah/[[stella_bedford|Alice Aris]] (1863), Celia (1865, m. Thomas Baker 1891), and Julia E. Aris (bapt. 1873 St Anne Limehouse). When Alice's daughter [[ideal_rose_bedford|Ideal Rose Bedford]] was registered in 1889, the clerk wrote her true maiden name 'ARIS' — which later clerks heard as 'Harris'!"
+      "There lived Thomas Aris (b. c.1833, Sandwich, Kent), an official Customs Gauger measuring dutiable casks on the Thames docks, with Limehouse-born wife Sarah A. and daughters Sarah/[[stella_bedford|Alice Aris]] (1863), Celia (1865, m. Thomas Baker 1891), and Julia E. Aris (bapt. 1873 St Anne Limehouse). When Alice's daughter [[ideal_rose_bedford|Ideal Rose Bedford]] was registered in 1889, the clerk wrote her true maiden name 'ARIS' — which later clerks heard as 'Harris'!",
+      "Findmypast Kent Parish Registers & the 1851 Census (HO107/1631/168/42) unlock a remarkable new generation behind Stella Bedford: Customs Gauger Thomas Aris (born 7 January 1832, baptized 7 January 1833 at St Clement's, Sandwich, ref U3/17/1/7) was the son of Emily Hall and Thomas Aris Sr. (born c.1804 in Clerkenwell, Middlesex, buried 1855; m. 2 July 1832 Sandwich) — who served as the Governor of Sandwich Gaol! (Hard brick wall at 1804 Clerkenwell due to absent London Aris baptisms 1729–1849.)"
     ],
     "parents": [
       "ancient_sowerby_ogilvie_macklam"
@@ -1085,39 +1096,53 @@ window.HERITAGE_PEOPLE = [
     "gen": 3,
     "branch": "maternal",
     "direct": true,
-    "dates": "c.1849 – 17 Mar 1903/04",
+    "dates": "11 Dec 1848 – 17 Mar 1903",
     "roleShort": "Blairgowrie Matriarch",
     "relation": "Great-Great-Grandmother (Source of 'Ogilvie' Name)",
-    "tagline": "The Perthshire Scotswoman who solved Tessa's 'obscure' middle name Ogilvie — and added a second real echo of the family's Livingstone legend.",
+    "tagline": "Born in Blairgowrie to Dundee master painter David Aitken Ogilvie & Esh Laude-born Mary Caselaw — returning home to her mother's Catholic chapel in County Durham!",
     "photos": [
       {
-        "src": "photos/historical/esh_laude_st_michael.jpg",
-        "caption": "St Michael's RC Churchyard, Esh Laude — burial ground of Sarah Livingston Ogilvie."
+        "src": "photos/clippings/scot_1850_blairgowrie_ogilvie_opr.jpg",
+        "caption": "PRIMARY RECORD · ScotlandsPeople Blairgowrie OPR (335 40/156, June 1850): Locking Sarah Livingston Ogilvie's birth (11 Dec 1848), sister Jessie (21 Apr 1850), and parents David Aitken Ogilvie & Mary Caselaw!"
+      },
+      {
+        "src": "photos/clippings/scot_1851_blairgowrie_ogilvie_census.jpg",
+        "caption": "PRIMARY RECORD · 1851 Scotland Census (335/7/5, 24 High Street, Blairgowrie): Father David A. Ogilvy (39, Painter employing 5 men, b. Dundee) & mother Mary (31, b. County Durham)."
+      },
+      {
+        "src": "photos/historical/blairgowrie_perthshire.jpg",
+        "caption": "Blairgowrie, Perthshire — riverside town ten miles from Glamis where Sarah Livingston Ogilvie was born in December 1848."
       }
     ],
     "locations": [
       "nth_blairgowrie",
+      "scot_coupar_angus",
       "nth_hill_top_esh",
-      "nth_esh_laude"
+      "nth_esh_laude_church",
+      "nth_glamis_ogilvy"
     ],
     "bio": [
-      "Born in Blairgowrie, Perthshire — barely ten miles from the ancient Angus Barony of Ogilvy — Sarah Livingston Ogilvie migrated south to County Durham alongside her dressmaker sister Jessie Ogilvie and married [[anthony_macklam|Anthony Macklam]] in Lanchester RD in late 1875.",
-      "Her maiden and middle names unlock two of our family's fondest puzzles in one stroke: she is the direct source of granddaughter [[tessa_mary_calvert|Tessa Mary Ogilvie Calvert-Linnell]]'s distinctive middle name (via uncle [[edwin_ogilvie_macklam|Edwin Ogilvie Macklam]]), AND her own middle name 'Livingston' sits beside [[gb_sowerby_2|G. B. Sowerby II]]'s Lake Nyasa shells as a genuine root of the 'David Livingstone' memory. Her funeral notice in the Durham Chronicle (20 March 1903) confirms her death at Hill Top, aged 54, buried at St Michael's, Esh Laude."
+      "ScotlandsPeople's original June 1850 Blairgowrie Old Parish Register (335 40/156) unlocked Sarah's exact birth date and parents on the very same page as sister Jessie: born 11 December 1848 and baptized 25 June 1850 to Dundee-born Master Painter [[david_aitken_ogilvie|David Aitken Ogilvie]] and his County Durham wife Mary Caselaw — who had herself been baptized as 'Maria Caselaw' at Esh Laude Roman Catholic Chapel on 4 February 1820!",
+      "That astonishing full-circle discovery explains why Blairgowrie-born Sarah ended up marrying Ushaw bootmaker [[anthony_macklam|Anthony Macklam]] at St Michael's, Esh Laude in 1875: after her father died suddenly in May 1853 and she spent 1861 in Coupar Angus beside sister Jessie, she came home to her own mother's native County Durham Catholic parish. Her name lives on in Tessa Mary Ogilvie Calvert-Linnell, and her passing on 17 March 1903 was mourned in the Durham Chronicle."
     ],
     "parents": [
-      "ancient_sowerby_ogilvie_macklam"
+      "david_aitken_ogilvie"
     ],
     "spouses": [
       "anthony_macklam"
     ],
     "sources": [
       {
-        "label": "BNA: Durham Chronicle Death Notice (20 Mar 1903)",
-        "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0001654%2F19030320&page=0012&article=218&stringtohighlight=macklam+ushaw"
+        "label": "ScotlandsPeople: 1850 Blairgowrie OPR (335 40/156)",
+        "url": "https://www.scotlandspeople.gov.uk/"
       },
       {
-        "label": "Findmypast: 1875 Lanchester Marriage",
-        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FM%2F1875%2F4%2FAZ%2F000211%2F140"
+        "label": "Findmypast: Esh Laude RC Baptism of Mother Mary Caselaw (1820)",
+        "url": "https://www.findmypast.co.uk/transcript?id=TNA%2FRG4%2FBAP%2F793212"
+      },
+      {
+        "label": "Durham Chronicle Death Notice (20 Mar 1903)",
+        "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0001654%2F19030320&page=0012&article=218&stringtohighlight=macklam+ushaw"
       }
     ]
   },
@@ -1881,9 +1906,9 @@ window.HERITAGE_PEOPLE = [
     "direct": true,
     "war": true,
     "dates": "27 Feb 1911 – 6 Mar 1963",
-    "roleShort": "Derry & Toms · Red Cross ARP",
+    "roleShort": "Derry & Toms · Kensington",
     "relation": "Maternal Grandmother",
-    "tagline": "Left County Durham at sixteen for Art Deco Kensington, served in British Red Cross A.R.P. Detachment 11/86 during the Blitz, and cherished Derrick's memory.",
+    "tagline": "Left County Durham at sixteen for Art Deco Kensington's Derry & Toms, lived through the Blitz in Earl's Court, and cherished Derrick's memory.",
     "photos": [
       {
         "src": "photos/historical/derry_and_toms_kensington.jpg",
@@ -1891,7 +1916,7 @@ window.HERITAGE_PEOPLE = [
       },
       {
         "src": "photos/clippings/reg1939_mary_macklam_eardley.jpg",
-        "caption": "PRIMARY RECORD · Original 1939 Register handwritten schedule for Mary Macklam at 67 Eardley Crescent, Kensington ('Shop Assistant (Stationery Dept.)', with wartime right-hand annotation dated 17-4-42)."
+        "caption": "PRIMARY RECORD · Original 1939 Register handwritten schedule for Mary Macklam at 67 Eardley Crescent, Kensington ('27th Feb. 14 | Shop Assistant (Stationery Dept.)', with wartime National Registration cross-reference 'See YAMA 1688111 17-4-42')."
       }
     ],
     "locations": [
@@ -1905,7 +1930,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Born at Hill Top, Esh on 27 February 1911 to [[james_macklam|James Macklam]] and Marie Tobin, spirited young Mary struck out alone for West London around age sixteen, working in the Stationery Department of Kensington High Street's dazzling Art Deco flagship Derry & Toms.",
-      "Findmypast's 1939 Register locates her at 67 Eardley Crescent, Earl's Court — and preserves a precious wartime ink annotation: '17-4-42 A.R.P. (B.R.C.S.) Detachment No. 11/86,' directly confirming her British Red Cross wartime service just 1.5 miles from St Mary's Hospital, Paddington during Sir Alexander Fleming's August 1942 penicillin breakthrough. She married [[derrick_george_calvert|Capt. Derrick George Calvert]] in Kensington (Q2 1943), gave birth to [[tessa_mary_calvert|Tessa]] in Berkhamsted (March 1944), and was widowed nine months later when Derrick fell in Athens.",
+      "Findmypast's original 1939 Register scan locates her at 67 Eardley Crescent, Earl's Court as a 'Shop Assistant (Stationery Dept.)' — charmingly shaving three years off her age ('27th Feb. 14') and carrying a wartime National Registration update stamped 'See YAMA 1688111 17-4-42' (just above her housemate's Brompton Hospital A.R.P. entry), living barely 1.5 miles from St Mary's Hospital, Paddington during Sir Alexander Fleming's August 1942 penicillin breakthrough. She married [[derrick_george_calvert|Capt. Derrick George Calvert]] in Kensington (Q2 1943), gave birth to [[tessa_mary_calvert|Tessa]] in Berkhamsted (March 1944), and was widowed nine months later when Derrick fell in Athens.",
       "She remarried Alan Baker in Q1 1947 (later divorcing, styled 'single woman' in probate) and made her home at 30 Bardwell Court, St Albans. Mary passed away on 6 March 1963, aged 52, at St Mary's Hospital, Paddington."
     ],
     "parents": [
@@ -2027,13 +2052,20 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Lost Brother of Derrick",
     "relation": "Maternal Great-Uncle (Missing 6th Child Solved)",
     "tagline": "The 'forgotten' sixth Calvert child — marked 'Not fit' at age 10 in 1921 and dying in Barnet RD in 1934 aged 23, ten years before Tessa was born.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/clippings/gro_1934_jack_malcolm_calvert_death.jpg",
+        "caption": "PRIMARY GRO DEATH CERTIFICATE (5 June 1934, Barnet 3a/538): Jack Malcolm Calvert, aged 23, of 8 White Hart Lane, Wood Green, died at Middlesex Colony, Shenley of Pulmonary Tuberculosis."
+      }
+    ],
     "locations": [
       "lon_8_white_hart_ln",
-      "lon_barnet"
+      "lon_barnet",
+      "shenley_middlesex_colony"
     ],
     "bio": [
-      "When [[tessa_mary_calvert|Tessa]] saw a sixth Calvert child on the 1921 Census, she had never heard of him. FreeBMD solved why: born in Edmonton RD (Q2 1911) to [[george_calvert|George]] and [[ideal_rose_bedford|Ideal Rose]] and annotated 'Not fit' at age 10 in 1921, Jack Malcolm Calvert died aged just 23 in Q2 1934 in Barnet RD — a full decade before Tessa's birth."
+      "When [[tessa_mary_calvert|Tessa]] saw a sixth Calvert child on the 1921 Census, she had never heard of him. FreeBMD solved why: born in Edmonton RD (Q2 1911) to [[george_calvert|George]] and [[ideal_rose_bedford|Ideal Rose]] and annotated 'Not fit' at age 10 in 1921, Jack Malcolm Calvert died aged just 23 in Q2 1934 in Barnet RD — a full decade before Tessa's birth.",
+      "GRO Digital Death Certificate (5 June 1934, Barnet 3a/538) finally resolves why Tessa never heard of her uncle Jack: home address 8 White Hart Lane, Wood Green ('of no occupation'), Jack died aged 23 at Middlesex Colony, Shenley, Hertfordshire (Middlesex County Council's residential mental-deficiency colony opened in 1931 — matching his 1921 Census annotation 'Not fit') of Pulmonary Tuberculosis ('many months'), registered by Acting Medical Superintendent Dr. E. D. Taylor."
     ],
     "parents": [
       "george_calvert",
@@ -2515,7 +2547,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Three years after Hellidon's 1774 Enclosure Act, the 1777 Militia List records Thomas Perkins, carpenter, right alongside John Willis and William Willis — linking seamlessly into Joseph Perkins (b. 1728, Hellidon) and earlier parish clergy Rev. Isaac Perkins of Catesby (1655) and Rev. Timothy Perkins of Canons Ashby (1657).",
-      "Beside them stood Hellidon's hereditary Watkins carpenters: Stephen Watkins (m. 1806, paid in 1831 for repairing the church bass viol/cello) and John Watkins (aged 60, carpenter in 1841 living immediately next door to 20-year-old [[charles_watkins|Charles Watkins]]). Their kinship web produced [[henry_linnell|Annie Perkins Watkins]] and heroic teenager [[levi_watkins|Levi Watkins]]."
+      "Beside them stood Hellidon's hereditary Watkins carpenters: Stephen Watkins (m. 1806, paid in 1831 for repairing the church bass viol/cello) and John Watkins (aged 60, carpenter in 1841 living immediately next door to 20-year-old [[charles_watkins|Charles Watkins]]). Their kinship web produced [[henry_linnell|Annie Perkins Watkins]] and heroic teenager [[levi_watkins|Levi Watkins]].",
+      "Findmypast's Hellidon parish index traces Perkins right back to Susanna Perkins (bap. 1626, St John the Baptist, Hellidon), Jacob (1660), and Isaac (bur. 1674), though a 1711–1769 Hellidon baptism register gap blocks linking Thomas Perkins (1739–1819) directly backward; meanwhile Watkins hits a clean parish brick wall in Hellidon at 1799 (Elizabeth Watkins m. Robert Bates, 16 Jan 1799)."
     ],
     "parents": [
       "ancient_paternal_allied"
@@ -2548,7 +2581,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Lancashire parish registers push the Heap/Heywood Kays back to 'Heape Mille' in 1703 and clothier Richard Kay (m. Ann Gaskell by licence at Bury, 1754), whose son James Kay was born 23 August 1758 in Heap. On 29 December 1783 at St Leonard's, Middleton, James married Mary Hilton by licence — uniting the Kay and Hilton surnames.",
-      "Evolving from fustian manufacturer (1784) to cotton manufacturer (1786) at Wrigley Brook — Heywood's very first cotton mill (opened 1777) — James Kay died aged 56 and was buried at St Luke's, Heywood on 2 May 1814, leaving his cotton enterprise to his son [[john_hilton_kay|John Hilton Kay]]."
+      "Evolving from fustian manufacturer (1784) to cotton manufacturer (1786) at Wrigley Brook — Heywood's very first cotton mill (opened 1777) — James Kay died aged 56 and was buried at St Luke's, Heywood on 2 May 1814, leaving his cotton enterprise to his son [[john_hilton_kay|John Hilton Kay]].",
+      "Cheshire Marriage Licence Bonds (17 December 1783, Middleton) confirm James Kay, aged 23 (b. c.1760), Manufacturer of Heap, Bury, married Mary Hilton, aged 24 (b. c.1759), Spinster of Middleton. While Bury James Kay entries extend back to 1598 and Middleton Hilton entries to 1578, multiple local namesakes create an evidentiary brick wall before c.1759–1760."
     ],
     "parents": [
       "ancient_paternal_allied"
@@ -2579,7 +2613,9 @@ window.HERITAGE_PEOPLE = [
     "locations": [
       "nth_gedney",
       "nth_gedney_dyke",
-      "nth_holbeach"
+      "nth_holbeach",
+      "old_leake_lincs",
+      "benington_lincs"
     ],
     "bio": [
       "What once seemed a puzzle of grand Loughton middle names — Adlard, Mowbray, and Blythe — snaps into crystal focus inside Lincolnshire's Wapentake of Elloe (Gedney, Gedney Dyke, Fleet, Holbeach, and Whaplode). From Adlard Welby (lord of Gedney 1564) and Adlard Stukeley of Holbeach (d. 1706) to yeoman Samuel Adlard (1681–91), 'Adlard' was Elloe's signature badge.",
@@ -2621,11 +2657,13 @@ window.HERITAGE_PEOPLE = [
       "mid_bugbrooke",
       "mid_greens_norton",
       "mid_eastcote_pattishall",
-      "mid_braunston"
+      "mid_braunston",
+      "litchborough_northants"
     ],
     "bio": [
       "Seven years before his May 1784 wedding, the 29 November 1777 Northamptonshire Militia List reveals 'Elisha Linnell, servant' in Daventry immediately beneath prominent draper Mr. Charles Watkins (while probable kinsmen [[abraham_older_elisha_linnell|Older Elisha]] farmed Maidford and Amos served in Bugbrooke). By 20 May 1784, working as a husbandman in Bugbrooke, Elisha married Emma Piercy by licence at St Bartholomew's, Greens Norton (witnessed by Moses Forster, m. Greens Norton 1764) — Emma almost certainly springing from the Pearcy/Piercy butchers and Highway Surveyors of nearby Eastcote, Pattishall (2.5 miles away).",
-      "Returning to Daventry at the peak of the coaching era (when 250+ coaches thundered through weekly to the Wheatsheaf and Saracen's Head), Elisha worked gruelling shifts as a horsekeeper changing teams day and night, baptizing eleven children at Holy Cross (1785–1806), including [[charles_linnell|Charles]], [[edward_linnell_1803|Edward]] (1803), John (m. Harriet Haddon), and Catherine (whose daughter Mary Ann Faulkner emigrated to Nelson, New Zealand in 1856!). Buried 23 Feb 1829 aged 70; widow Emma lived with son Edward on High Street until 1848 aged 88."
+      "Returning to Daventry at the peak of the coaching era (when 250+ coaches thundered through weekly to the Wheatsheaf and Saracen's Head), Elisha worked gruelling shifts as a horsekeeper changing teams day and night, baptizing eleven children at Holy Cross (1785–1806), including [[charles_linnell|Charles]], [[edward_linnell_1803|Edward]] (1803), John (m. Harriet Haddon), and Catherine (whose daughter Mary Ann Faulkner emigrated to Nelson, New Zealand in 1856!). Buried 23 Feb 1829 aged 70; widow Emma lived with son Edward on High Street until 1848 aged 88.",
+      "Findmypast Northamptonshire Parish Registers (1538–1784) unlock Emma Piercy's exact baptism and parents: 'Eme Pearcy', baptized 16 September 1761 at St Martin's, Litchborough (adjacent to Greens Norton), daughter of Thomas & Mary Pearcy. Elisha Linnell Sr. (b. c.1759, buried 23 Feb 1829 Daventry aged 70) married Emma by Licence on 20 May 1784 styled 'of Bugbrooke, Husbandman'. Because Bugbrooke and Stowe Nine Churches/Everdon baptisms skip 1748–1781 on Findmypast, his c.1759 baptism sits behind an archival register gap (earlier unlinked Northants namesakes include Elisha Linnel bap. 2 May 1736 at Stowe Nine Churches to Elisha & Dorothy, and Elisha bap. 13 May 1731 at Great Brington to Henry & Ann, with Northants Linnell wills reaching 1516)."
     ],
     "parents": [
       "ancient_linnell"
@@ -2656,6 +2694,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/daventry_market_square.jpg",
         "caption": "Daventry Market Square — Charles Linnell's workshop stood at No. 10 Market Place directly over the Cluniac Priory precinct."
+      },
+      {
+        "src": "photos/historical/daventry_cluniac_priory_print.jpg",
+        "caption": "Antique hand-tinted print: 'Remains of the Cluniac Priory at Daventry' — the medieval monastic precinct right beneath Charles Linnell's 10 Market Place lead-casting workshop."
       },
       {
         "src": "photos/clippings/gazette_charles_linnell_1828_debtor.jpg",
@@ -2724,7 +2766,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Born in Crick to the old yeoman [[edward_whitmell_1653|Whitmell]] clan (cousins to the Redgrave acting line), Ann married [[charles_linnell|Charles Linnell]] on 5 June 1823 (strictly distinct from Slynn Whitmell's daughter Ann who married Thomas Castell at Hillmorton 11 days earlier!).",
-      "Over twenty-six years (1824–1849) she bore fourteen children across Abbey End and 10 Market Place, Daventry, surviving Charles by eight years before dying aged 70 in Daventry in Q3 1871."
+      "Over twenty-six years (1824–1849) she bore fourteen children across Abbey End and 10 Market Place, Daventry, surviving Charles by eight years before dying aged 70 in Daventry in Q3 1871.",
+      "Findmypast's Crick Parish Register identifies Ann Whitmell's exact baptism and parents: baptized 16 October 1797 at St Margaret's, Crick, daughter of Thomas & Mary Whitmell. Upstream in Crick, Edward Whitmell (buried 22 September 1652, ref 92p/9) is the earliest recorded Whitmell in the parish, while unlinked Northamptonshire Wytmell/Whitell records extend back to 1571 (Wicken) and 1557 (Northants Probate)."
     ],
     "parents": [
       "edward_whitmell_1653"
@@ -2837,11 +2880,14 @@ window.HERITAGE_PEOPLE = [
       "nth_gedney_dyke",
       "nth_holbeach",
       "mid_80_dugdale_st",
-      "mid_all_saints_coton"
+      "mid_all_saints_coton",
+      "old_leake_lincs",
+      "benington_lincs"
     ],
     "bio": [
       "Born in Gedney, South Lincolnshire around 1819–20 amidst the [[fenland_adlard_chapman_1700|Adlard–Chapman–Mowbray]] fen-edge network, miller James Loughton married Martha Mowbray Chapman and raised five Holbeach-registered children (1838–1847): Martha, James Henry, [[james_adlard_loughton|James Adlard]], Cooke Blythe, and John Mowbray Loughton.",
-      "Before 1871 they migrated to booming Chilvers Coton, Nuneaton and converted 80 Dugdale Street into The Dugdale Arms — affectionately known for a century as 'The Dug' (demolished 1964). In 1881 they sheltered 8-year-old grandson Joseph Laughton; after James died, Martha kept pouring pints as widowed publican into her seventies, dying in early 1901 aged 81 and commemorated at All Saints, Chilvers Coton."
+      "Before 1871 they migrated to booming Chilvers Coton, Nuneaton and converted 80 Dugdale Street into The Dugdale Arms — affectionately known for a century as 'The Dug' (demolished 1964). In 1881 they sheltered 8-year-old grandson Joseph Laughton; after James died, Martha kept pouring pints as widowed publican into her seventies, dying in early 1901 aged 81 and commemorated at All Saints, Chilvers Coton.",
+      "Findmypast Lincolnshire Parish Registers push both halves of the Dugdale Arms founders back two more generations! James Lowton [Loughton] was baptized 28 August 1818 at Gedney, son of William Loughton & Ann Tomlisson (married 22 January 1816 at Gedney; earlier unlinked Gedney/Holbeach Loughton/Laighton entries reach 1633 and 1560). Wife Martha Mowbray Chapman was baptized 2 April 1819 at Gedney, daughter of Cook Blythe Chapman & Mary Mowbray (married by Licence in 1805 at Benington, Lincs) — solving the exact origin of grandson Pte. Harry Blythe Loughton's middle name! Cook Blythe Chapman was baptized 20 March 1782 at St Mary's, Old Leake, son of Thomas & Jane Chapman (where Old Leake Chapman registers run back to 1586)."
     ],
     "parents": [
       "fenland_adlard_chapman_1700"
@@ -2868,16 +2914,23 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Daventry & Rugby Painter/Glazier",
     "relation": "Great-Great-Grandparents (Paternal Linnell Line)",
     "tagline": "Followed the railway boom briefly to Rugby before returning to Daventry's Summer Gardens — dying at 53 after a lifetime breathing white-lead paint.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/clippings/gro_1878_elisha_linnell_jr_death.jpg",
+        "caption": "PRIMARY GRO DEATH CERTIFICATE (18 Dec 1878, Daventry 3b/82): Elisha Linnell, 53, Painter & Glazier, 9 Orchard St, Drayton, Daventry — 'White softening of brain 2 years'; informant son E. G. Linnell present at death."
+      }
+    ],
     "locations": [
       "mid_10_market_place",
       "mid_rugby",
       "mid_drayton_daventry",
-      "mid_2_summer_gardens"
+      "mid_2_summer_gardens",
+      "daventry_orchard_st"
     ],
     "bio": [
       "Apprenticed in his father [[charles_linnell|Charles]]'s Market Place workshop, Elisha Jr. married Eliza Wells (1827–1881, rooted in Daventry back to Sarah Wells's 1750 PCC will) in 1850. As the bypassed coaching town of Daventry shrank, Elisha chased construction work to railway boomtown Rugby (where son Edward George was born in 1854) before returning to Drayton (where [[henry_linnell|Henry]] was born in 1856) and 2 Summer Gardens off Oxford Street.",
-      "Tragedy struck rapidly: Elisha died in late 1878 aged 53, daughter Mary Elizabeth died at 13 in 1879, and widow Eliza died in early 1881 aged 54 — mere weeks after Henry's Hellidon wedding — leaving teenage wheelwright Charles to move in with newlywed Henry and Annie."
+      "Tragedy struck rapidly: Elisha died in late 1878 aged 53, daughter Mary Elizabeth died at 13 in 1879, and widow Eliza died in early 1881 aged 54 — mere weeks after Henry's Hellidon wedding — leaving teenage wheelwright Charles to move in with newlywed Henry and Annie.",
+      "GRO Digital Death Certificate (18 December 1878, Daventry 3b/82) confirms our medical hypothesis in black and white: working as a 'Painter and Glazier (Journeyman)' at 9 Orchard Street, Drayton, Daventry, 53-year-old Elisha died of 'White softening of brain 2 years' (certified by Thompson Forster M.R.C.S.) — classic Victorian terminology for chronic encephalomalacia / white-lead neurotoxicity (plumbism) after decades grinding lead paint. His eldest son Edward George Linnell (E. G. Linnell) was present at his bedside and registered the death that same day."
     ],
     "parents": [
       "charles_linnell",
@@ -4372,6 +4425,100 @@ window.HERITAGE_PEOPLE = [
       {
         "label": "Trove: SMH Death Notice (18 Apr 1951)",
         "url": "https://trove.nla.gov.au/newspaper/article/18208883"
+      }
+    ]
+  },
+  {
+    "id": "david_aitken_ogilvie",
+    "name": "David Aitken Ogilvie & Mary Caselaw",
+    "shortName": "David Aitken Ogilvie",
+    "gen": 2,
+    "branch": "maternal",
+    "direct": true,
+    "dates": "c.1811–1853 / 1820–?",
+    "roleShort": "Blairgowrie Master Painter · Esh Laude RC",
+    "relation": "Tessa's Maternal 2× Great-Grandparents (Ogilvie–Caselaw)",
+    "tagline": "ScotlandsPeople & Findmypast double breakthrough: Dundee master painter employing 5 men in Blairgowrie, married in Gateshead (1841) to Esh Laude-born Catholic bride Mary Caselaw!",
+    "photos": [
+      {
+        "src": "photos/clippings/scot_1851_blairgowrie_ogilvie_census.jpg",
+        "caption": "PRIMARY RECORD · 1851 Scotland Census (335/7/5, 24 High Street, Blairgowrie): David A. Ogilvy, 39, Painter (employing 5 men), b. Dundee & Mary, 31, b. County Durham."
+      },
+      {
+        "src": "photos/clippings/scot_1854_perth_ogilvie_will_sig.jpg",
+        "caption": "PRIMARY RECORD · 1854 Perth Sheriff Court Testament (SC49/31/57): Recording David Aitken Ogilvie's death on 24 May 1853 (£217 1s 1d estate) with widow Mary Ogilvie's original copperplate signature!"
+      }
+    ],
+    "locations": [
+      "scot_dundee_ogilvie",
+      "nth_blairgowrie",
+      "nth_esh_laude_church",
+      "nth_stella_ryton_caselaw"
+    ],
+    "bio": [
+      "Unlocked by ScotlandsPeople and Findmypast UK: born c.1811 in Dundee, Forfarshire, David Aitken Ogilvie married County Durham bride Mary Caselaw (b. 2 Feb / bap. 4 Feb 1820 at Esh Laude Roman Catholic Chapel, daughter of [[john_caselaw_newburn|John Caselaw & Frances Newton]]) in Gateshead in Q1 1841. After baptizing daughter Frances Christina in Newcastle upon Tyne (14 Sep 1845) alongside son George J., they moved up to 24 High Street, Blairgowrie, Perthshire — where the 1851 Census catches David as a thriving Master Painter employing 5 men and owning property on William Street and Bridge Lane.",
+      "David died intestate in Blairgowrie on 24 May 1853 leaving £217 1s 1d (Perth Sheriff Court SC49/31/57), with widow Mary signing the January 1854 inventory ('Mary Ogilvie') before daughters [[sarah_livingston_ogilvie|Sarah Livingston]] (b. 11 Dec 1848) and Jessie (b. 21 Apr 1850) eventually returned to Mary's native Esh Laude parish in County Durham."
+    ],
+    "parents": [
+      "john_caselaw_newburn",
+      "ancient_ogilvie_macklam"
+    ],
+    "sources": [
+      {
+        "label": "ScotlandsPeople: 1854 Perth Sheriff Court Will (SC49/31/57)",
+        "url": "https://www.scotlandspeople.gov.uk/"
+      },
+      {
+        "label": "Findmypast: Gateshead Marriage Index (Q1 1841)",
+        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FM%2F1841%2F1%2FAZ%2F000360%2F120"
+      },
+      {
+        "label": "Findmypast: Esh Laude RC Baptism of Mary Caselaw (4 Feb 1820)",
+        "url": "https://www.findmypast.co.uk/transcript?id=TNA%2FRG4%2FBAP%2F793212"
+      }
+    ]
+  },
+  {
+    "id": "john_caselaw_newburn",
+    "name": "John Caselaw & Frances Newton (1793–1852)",
+    "shortName": "John Caselaw",
+    "gen": 1,
+    "branch": "maternal",
+    "direct": true,
+    "dates": "1793–1852 / c.1789–?",
+    "roleShort": "Merchant Tailor · Stella, Durham",
+    "relation": "Tessa's Maternal 3× Great-Grandparents (Caselaw–Newton)",
+    "tagline": "Pushing Tessa's Esh Laude Catholic roots back to 1793 Newburn, Northumberland: Merchant Tailor & Gentleman of Stella (Durham Will DPR/I/1/1852/C2).",
+    "photos": [
+      {
+        "src": "photos/historical/esh_laude_st_michael.jpg",
+        "caption": "St Michael's Catholic Church, Esh Laude — where John Caselaw & Frances Newton baptized daughter Mary Caselaw in February 1820."
+      }
+    ],
+    "locations": [
+      "nth_newburn_caselaw",
+      "nth_stella_ryton_caselaw",
+      "nth_esh_laude_church"
+    ],
+    "bio": [
+      "Baptized on 31 March 1793 in Newburn, Northumberland to William and Elizabeth Caselaw (Tessa's 4× great-grandparents, anchored in Northumberland/Durham Caselaw records back to 1734/1752), John Caselaw married Tanfield-born Frances Newton at Esh, County Durham on 26 November 1812.",
+      "After baptizing daughter Mary Caselaw at Esh Laude RC Chapel in February 1820 (and younger children Frances and William at St Thomas Aquinas RC, Stella, Blaydon), John rose to become a prosperous Merchant Tailor and Gentleman at Stella, Ryton, Durham (1851 Census HO107/2403/446/20), leaving a formal Durham Will (DPR/I/1/1852/C2) in 1852."
+    ],
+    "parents": [
+      "ancient_ogilvie_macklam"
+    ],
+    "sources": [
+      {
+        "label": "Findmypast: Newburn Baptism (31 Mar 1793)",
+        "url": "https://www.findmypast.co.uk/transcript?id=R_961138759"
+      },
+      {
+        "label": "Findmypast: Esh Marriage (26 Nov 1812)",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBPRS%2FM%2F356232642%2F1"
+      },
+      {
+        "label": "Findmypast: Durham Probate Will (1852, DPR/I/1/1852/C2)",
+        "url": "https://www.findmypast.co.uk/transcript?id=XAUTO%2FFHS%2FPROBATE%2FIND%2F00206760"
       }
     ]
   }
