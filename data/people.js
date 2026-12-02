@@ -108,19 +108,28 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/holkham_hall_norfolk.jpg",
         "caption": "Holkham Hall, Norfolk — executive masterpiece of Matthew Brettingham, uncle of Anne Brettingham de Carle."
+      },
+      {
+        "src": "photos/clippings/scot_1851_sorn_macklam_drymen.jpg",
+        "caption": "PRIMARY RECORD · 1851 Sorn (Catrine) Census (613/13/13): Brothers William Macklam (80) & stone mason Duncan Macklam (70) both born 'Stirlingshire Drummond' (Drymen) — unlocking Macklam's 1748–1777 Stirlingshire homeland!"
       }
     ],
     "locations": [
       "nth_glamis_ogilvy",
       "nth_blairgowrie",
+      "scot_coupar_angus",
+      "scot_arbroath_abbey",
+      "scot_drymen_stirlingshire",
+      "scot_baldernock_stirlingshire",
+      "scot_sorn_ayrshire_macklam",
       "se_norwich",
       "se_holkham_hall",
       "nth_hill_top_esh"
     ],
     "bio": [
       "Your maternal tree gathers four remarkable ancient British and Continental currents. Sowerby is pure Viking Old Norse — Saurbýr ('marshy/sour-earth farmstead'), recorded in the 1086 Domesday Book across Yorkshire and at Temple Sowerby and Castle Sowerby in Cumbria before reaching London via [[john_sowerby_1718|John Sowerby]] and [[james_sowerby|James Sowerby]].",
-      "Ogilvie springs from the Pictish-Gaelic Mormaers of Angus: around 1172 Gilbert, younger son of Gillebride Earl of Angus, took the barony of Ogilvy near Glamis — barely ten miles from Blairgowrie, birthplace of [[sarah_livingston_ogilvie|Sarah Livingston Ogilvie]]. Centuries later, Sir George Ogilvy defended the Honours of Scotland (Crown, Sceptre, and Sword) at Dunnottar Castle against Cromwell's siege (1651–52).",
-      "Macklam (Machlin/Macklem) sits at the Scottish-Border crossroads between Ayrshire's Cistercian grange of Mauchline and northern Gaelic MacGlynn/MacLean before anchoring in County Durham's recusant Catholic hills under [[anthony_macklam|Anthony Macklam]]. Meanwhile, Robson belonged to Tynedale's famed 'Four Graynes' of Border Reivers; Tobin descends from Anglo-Norman knights de Saint Aubyn in Tipperary; Aris echoes medieval Arras cloth merchants; and the Norwich [[de_carle_brettingham|de Carles]] arrived among Elizabeth I's 1565 Huguenot/Walloon 'Strangers'."
+      "Ogilvie springs from the Pictish-Gaelic Mormaers of Angus: around 1172 Gilbert, younger son of Gillebride Earl of Angus, took the barony of Ogilvy near Glamis — barely ten miles from Blairgowrie and Coupar Angus, where our final ScotlandsPeople unlocks traced [[sarah_livingston_ogilvie|Sarah Livingston Ogilvie]] four extra generations back through [[george_ogilvie_1808|George Ogilvie & Christian Donaldson]] (m. 1808) and [[william_donaldson_1777|William Donaldson & Janet Bell]] (m. 1777) to Coupar Angus Wright [[john_bell_margaret_craig_1750|John Bell & Margaret Craig]] (1750 OPR, born c.1720). Centuries earlier, Sir George Ogilvy defended the Honours of Scotland (Crown, Sceptre, and Sword) at Dunnottar Castle against Cromwell's siege (1651–52).",
+      "Macklam (Machlin/Macklem) was finally cracked in Scotland via ScotlandsPeople: the 1851 Sorn (Catrine) Census (613/13/13) and 1867 Sorn Death Register (613/15, naming parents Duncan Macklam Sr. & ___ Mitchell) prove Ayrshire's Bridge Street Macklams — William (b. c.1771) and stone mason Duncan (b. c.1777, d. 1867 age 90) — were actually born in Drymen ('Drummond'), Stirlingshire, connecting straight into neighbouring Baldernock's 1747–1753 OPR cluster (John Macklam & Agnes Winning m. 1747; Peter Macklam & Margaret Bowie 1748–1753) before the clan's County Durham branch anchored under [[anthony_macklam|Anthony Macklam]]. Meanwhile, Robson belonged to Tynedale's famed 'Four Graynes' of Border Reivers; Tobin descends from Anglo-Norman knights de Saint Aubyn in Tipperary; Aris echoes medieval Arras cloth merchants; and the Norwich [[de_carle_brettingham|de Carles]] arrived among Elizabeth I's 1565 Huguenot/Walloon 'Strangers'."
     ],
     "sources": [
       {
@@ -1091,7 +1100,7 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "sarah_livingston_ogilvie",
-    "name": "Sarah Livingston Ogilvie / Macklam (c.1849–1903/04)",
+    "name": "Sarah Livingston Ogilvie / Macklam (1848–1903)",
     "shortName": "Sarah Livingston Ogilvie",
     "gen": 3,
     "branch": "maternal",
@@ -1099,15 +1108,19 @@ window.HERITAGE_PEOPLE = [
     "dates": "11 Dec 1848 – 17 Mar 1903",
     "roleShort": "Blairgowrie Matriarch",
     "relation": "Great-Great-Grandmother (Source of 'Ogilvie' Name)",
-    "tagline": "Born in Blairgowrie to Dundee master painter David Aitken Ogilvie & Esh Laude-born Mary Caselaw — returning home to her mother's Catholic chapel in County Durham!",
+    "tagline": "Born in Blairgowrie to Dundee master painter David Aitken Ogilvie & Esh Laude-born Mary Caselaw — named for her Dundee Aunt Sarah (1817) and sheltered in 1861 by Aunt Janet Hovell in Coupar Angus.",
     "photos": [
       {
         "src": "photos/clippings/scot_1850_blairgowrie_ogilvie_opr.jpg",
-        "caption": "PRIMARY RECORD · ScotlandsPeople Blairgowrie OPR (335 40/156, June 1850): Locking Sarah Livingston Ogilvie's birth (11 Dec 1848), sister Jessie (21 Apr 1850), and parents David Aitken Ogilvie & Mary Caselaw!"
+        "caption": "PRIMARY RECORD · ScotlandsPeople Blairgowrie OPR (335 40/156, June 1850): Locking Sarah Livingston Ogilvie's birth (11 Dec 1848), sister Jessie (21 Apr 1850), and parents David Aitken Ogilvie & Mary Caselaw."
       },
       {
-        "src": "photos/clippings/scot_1851_blairgowrie_ogilvie_census.jpg",
-        "caption": "PRIMARY RECORD · 1851 Scotland Census (335/7/5, 24 High Street, Blairgowrie): Father David A. Ogilvy (39, Painter employing 5 men, b. Dundee) & mother Mary (31, b. County Durham)."
+        "src": "photos/clippings/scot_1851_blairgowrie_ogilvy_children.jpg",
+        "caption": "PRIMARY RECORD · 1851 Blairgowrie Census p. 6 (335/7/6, 24 High St): Children George J. (7, b. Newcastle), Frances C. (5, b. St John's Newcastle), Sarah L. (2, b. Blairgowrie), and Jessie (11m, b. Blairgowrie)."
+      },
+      {
+        "src": "photos/clippings/scot_1861_coupar_angus_sarah_jessie.jpg",
+        "caption": "PRIMARY RECORD · 1861 Coupar Angus Census (279/4/19, Barlatch St, Schedule 135): Widowed proprietor Aunt Janet Hovell née Ogilvie (45, b. Dundee) sheltering orphaned nieces Sarah Ogilvie (12) and Jessie (11)!"
       },
       {
         "src": "photos/historical/blairgowrie_perthshire.jpg",
@@ -1118,12 +1131,13 @@ window.HERITAGE_PEOPLE = [
       "nth_blairgowrie",
       "scot_coupar_angus",
       "nth_hill_top_esh",
-      "nth_esh_laude_church",
+      "nth_esh_laude",
       "nth_glamis_ogilvy"
     ],
     "bio": [
-      "ScotlandsPeople's original June 1850 Blairgowrie Old Parish Register (335 40/156) unlocked Sarah's exact birth date and parents on the very same page as sister Jessie: born 11 December 1848 and baptized 25 June 1850 to Dundee-born Master Painter [[david_aitken_ogilvie|David Aitken Ogilvie]] and his County Durham wife Mary Caselaw — who had herself been baptized as 'Maria Caselaw' at Esh Laude Roman Catholic Chapel on 4 February 1820!",
-      "That astonishing full-circle discovery explains why Blairgowrie-born Sarah ended up marrying Ushaw bootmaker [[anthony_macklam|Anthony Macklam]] at St Michael's, Esh Laude in 1875: after her father died suddenly in May 1853 and she spent 1861 in Coupar Angus beside sister Jessie, she came home to her own mother's native County Durham Catholic parish. Her name lives on in Tessa Mary Ogilvie Calvert-Linnell, and her passing on 17 March 1903 was mourned in the Durham Chronicle."
+      "ScotlandsPeople's original June 1850 Blairgowrie Old Parish Register (335 40/156) unlocked Sarah's exact birth date and parents on the very same page as sister Jessie: born 11 December 1848 and baptized 25 June 1850 to Dundee-born Master Painter [[david_aitken_ogilvie|David Aitken Ogilvie]] and his County Durham wife Mary Caselaw — who had herself been baptized as 'Maria Caselaw' at Esh Laude Roman Catholic Chapel on 4 February 1820.",
+      "Spending the final ScotlandsPeople credits cracked the mystery of Sarah's middle name AND her childhood after her father's sudden death in May 1853: she was named directly after her father's younger sister Aunt Sarah Livingston Ogilvie (baptized 31 August 1817 in Dundee to [[george_ogilvie_1808|George Ogilvie & Christian Donaldson]]). And on the 1861 Census (279/4/19, Schedule 135), 12-year-old Sarah and 11-year-old Jessie appear as 'Nieces' living on Barlatch Street, Coupar Angus under the roof of their widowed aunt Janet Hovell née Ogilvie (45, Proprietor, b. Dundee) — the very street where their grandmother Christina Donaldson had died two years earlier!",
+      "That full-circle Anglo-Scottish story explains how Blairgowrie-born Sarah came to marry Ushaw bootmaker [[anthony_macklam|Anthony Macklam]] at St Michael's, Esh Laude in 1875: she came home to her own mother Mary Caselaw's native County Durham Catholic parish. Her name lives on in Tessa Mary Ogilvie Calvert-Linnell, and her passing on 17 March 1903 was mourned in the Durham Chronicle."
     ],
     "parents": [
       "david_aitken_ogilvie"
@@ -1134,6 +1148,10 @@ window.HERITAGE_PEOPLE = [
     "sources": [
       {
         "label": "ScotlandsPeople: 1850 Blairgowrie OPR (335 40/156)",
+        "url": "https://www.scotlandspeople.gov.uk/"
+      },
+      {
+        "label": "ScotlandsPeople: 1861 Coupar Angus Census (279/4/19, Aunt Janet Hovell)",
         "url": "https://www.scotlandspeople.gov.uk/"
       },
       {
@@ -4442,35 +4460,49 @@ window.HERITAGE_PEOPLE = [
     "photos": [
       {
         "src": "photos/clippings/scot_1851_blairgowrie_ogilvie_census.jpg",
-        "caption": "PRIMARY RECORD · 1851 Scotland Census (335/7/5, 24 High Street, Blairgowrie): David A. Ogilvy, 39, Painter (employing 5 men), b. Dundee & Mary, 31, b. County Durham."
+        "caption": "PRIMARY RECORD · 1851 Blairgowrie Census p. 5 (335/7/5, 24 High St): David A. Ogilvy, 39, Painter (employing 5 men), b. Dundee & Mary, 31, b. County Durham."
+      },
+      {
+        "src": "photos/clippings/scot_1851_blairgowrie_ogilvy_children.jpg",
+        "caption": "PRIMARY RECORD · 1851 Blairgowrie Census p. 6 (335/7/6): Elder children George J. (7, b. Newcastle) & Frances C. (5, b. St John's Newcastle) proving the couple's Tyneside years before Sarah (2) & Jessie (11m) in Blairgowrie."
       },
       {
         "src": "photos/clippings/scot_1854_perth_ogilvie_will_sig.jpg",
-        "caption": "PRIMARY RECORD · 1854 Perth Sheriff Court Testament (SC49/31/57): Recording David Aitken Ogilvie's death on 24 May 1853 (£217 1s 1d estate) with widow Mary Ogilvie's original copperplate signature!"
+        "caption": "PRIMARY RECORD · 1854 Perth Sheriff Court Testament (SC49/31/57): Recording David Aitken Ogilvie's death on 24 May 1853 (£217 1s 1d estate) with widow Mary Ogilvie's original copperplate signature."
+      },
+      {
+        "src": "photos/clippings/scot_1855_blairgowrie_vr_bridgelane.jpg",
+        "caption": "PRIMARY RECORD · 1855–56 Blairgowrie Valuation Roll (VR011300001/166, Folio 160, Entry 171): Widow 'Mrs David Ogilvie, innkeeper', Proprietor & Occupier of House Property, Bridge Lane (£8/yr), next door to grocer James Ogilvie."
       }
     ],
     "locations": [
       "scot_dundee_ogilvie",
+      "nth_newcastle_st_johns",
       "nth_blairgowrie",
-      "nth_esh_laude_church",
+      "nth_esh_laude",
       "nth_stella_ryton_caselaw"
     ],
     "bio": [
-      "Unlocked by ScotlandsPeople and Findmypast UK: born c.1811 in Dundee, Forfarshire, David Aitken Ogilvie married County Durham bride Mary Caselaw (b. 2 Feb / bap. 4 Feb 1820 at Esh Laude Roman Catholic Chapel, daughter of [[john_caselaw_newburn|John Caselaw & Frances Newton]]) in Gateshead in Q1 1841. After baptizing daughter Frances Christina in Newcastle upon Tyne (14 Sep 1845) alongside son George J., they moved up to 24 High Street, Blairgowrie, Perthshire — where the 1851 Census catches David as a thriving Master Painter employing 5 men and owning property on William Street and Bridge Lane.",
-      "David died intestate in Blairgowrie on 24 May 1853 leaving £217 1s 1d (Perth Sheriff Court SC49/31/57), with widow Mary signing the January 1854 inventory ('Mary Ogilvie') before daughters [[sarah_livingston_ogilvie|Sarah Livingston]] (b. 11 Dec 1848) and Jessie (b. 21 Apr 1850) eventually returned to Mary's native Esh Laude parish in County Durham."
+      "Unlocked by ScotlandsPeople and Findmypast UK: born c.1811–1812 in Dundee, Forfarshire to [[george_ogilvie_1808|George Ogilvie & Christian Donaldson]] (filling the exact gap between brother William born June 1810 in Falkirk and sister Janet born Nov 1813 in Dundee), David Aitken Ogilvie trained as a painter and crossed the border to Tyneside, marrying County Durham bride Mary Caselaw (b. 2 Feb / bap. 4 Feb 1820 at Esh Laude Roman Catholic Chapel, daughter of Stella Merchant Tailor [[john_caselaw_newburn|John Caselaw & Frances Newton]]) in Gateshead in Q3 1841.",
+      "The 1851 Blairgowrie Census pages 5–6 (335/7/5–6) trace the family's exact northern migration: their elder children George J. Ogilvie (7) and Frances Caselaw Ogilvie (5, baptized at St John's, Newcastle on 14 Sep 1845) were born in Newcastle upon Tyne before David returned to Perthshire by 1848 to build a thriving Master Painter workshop employing five men at 24 High Street, Blairgowrie, where [[sarah_livingston_ogilvie|Sarah Livingston Ogilvie]] (11 Dec 1848) and Jessie (21 Apr 1850) were born.",
+      "David died suddenly on 24 May 1853 aged about 41; his Perth Sheriff Court Testament Dative (SC49/31/57, confirmed 28 Mar 1854, bearing widow Mary Ogilvie's signed oath) valued his estate at £217 1s 1d. ScotlandsPeople's 1855–56 Perthshire Valuation Roll (VR011300001/166, Folio 160 Entry 171) reveals Mary's resilient next chapter: as 'Mrs David Ogilvie, innkeeper', she owned and occupied House Property on Bridge Lane, Blairgowrie (£8/yr) right beside grocer James Ogilvie (while Folio 170 cleanly rules out the separate William Street house as belonging to an unrelated Kirriemuir farmer named David Ogilvie)."
     ],
     "parents": [
-      "john_caselaw_newburn",
-      "ancient_ogilvie_macklam"
+      "george_ogilvie_1808",
+      "john_caselaw_newburn"
     ],
     "sources": [
       {
-        "label": "ScotlandsPeople: 1854 Perth Sheriff Court Will (SC49/31/57)",
+        "label": "ScotlandsPeople: 1851 Blairgowrie Census (335/7/5–6)",
         "url": "https://www.scotlandspeople.gov.uk/"
       },
       {
-        "label": "Findmypast: Gateshead Marriage Index (Q1 1841)",
-        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FM%2F1841%2F1%2FAZ%2F000360%2F120"
+        "label": "ScotlandsPeople: 1854 Perth Sheriff Court Testament (SC49/31/57)",
+        "url": "https://www.scotlandspeople.gov.uk/"
+      },
+      {
+        "label": "ScotlandsPeople: 1855–56 Valuation Roll (Bridge Lane, VR011300001/166)",
+        "url": "https://www.scotlandspeople.gov.uk/"
       },
       {
         "label": "Findmypast: Esh Laude RC Baptism of Mary Caselaw (4 Feb 1820)",
@@ -4498,14 +4530,14 @@ window.HERITAGE_PEOPLE = [
     "locations": [
       "nth_newburn_caselaw",
       "nth_stella_ryton_caselaw",
-      "nth_esh_laude_church"
+      "nth_esh_laude"
     ],
     "bio": [
       "Baptized on 31 March 1793 in Newburn, Northumberland to William and Elizabeth Caselaw (Tessa's 4× great-grandparents, anchored in Northumberland/Durham Caselaw records back to 1734/1752), John Caselaw married Tanfield-born Frances Newton at Esh, County Durham on 26 November 1812.",
       "After baptizing daughter Mary Caselaw at Esh Laude RC Chapel in February 1820 (and younger children Frances and William at St Thomas Aquinas RC, Stella, Blaydon), John rose to become a prosperous Merchant Tailor and Gentleman at Stella, Ryton, Durham (1851 Census HO107/2403/446/20), leaving a formal Durham Will (DPR/I/1/1852/C2) in 1852."
     ],
     "parents": [
-      "ancient_ogilvie_macklam"
+      "ancient_sowerby_ogilvie_macklam"
     ],
     "sources": [
       {
@@ -4519,6 +4551,145 @@ window.HERITAGE_PEOPLE = [
       {
         "label": "Findmypast: Durham Probate Will (1852, DPR/I/1/1852/C2)",
         "url": "https://www.findmypast.co.uk/transcript?id=XAUTO%2FFHS%2FPROBATE%2FIND%2F00206760"
+      }
+    ]
+  },
+  {
+    "id": "george_ogilvie_1808",
+    "name": "George Ogilvie & Christian Donaldson (1781–1859)",
+    "shortName": "George Ogilvie & Christian Donaldson",
+    "gen": 1,
+    "branch": "maternal",
+    "direct": true,
+    "dates": "m. 11 Jun 1808 · d. pre-1851 / 1781–1859",
+    "roleShort": "Stirlingshire Militia · Spirit Dealer & Innkeeper",
+    "relation": "Tessa's Maternal 3× Great-Grandparents (Ogilvie–Donaldson)",
+    "tagline": "Napoleonic-era Stirlingshire Militia soldier who wed Coupar Angus grocer's daughter Christian Donaldson in 1808, founding a dynasty of Dundee & Arbroath druggists, proprietors, and painters.",
+    "photos": [
+      {
+        "src": "photos/clippings/scot_1808_coupar_angus_ogilvie_marriage.jpg",
+        "caption": "PRIMARY RECORD · Coupar Angus OPR Marriages (279 30/162, 11 June 1808): 'George Ogilvie of the Stirling shire militia & Christian Donaldson in this Parish.'"
+      },
+      {
+        "src": "photos/clippings/scot_1859_christina_donaldson_death.jpg",
+        "caption": "PRIMARY RECORD · 1859 Coupar Angus Statutory Death (279/45): Christina Ogilvie, Widow of an Innkeeper, age 77, Barlatch Street — naming parents William Donaldson (Grocer) & Janet Bell, buried Abbey Churchyard, Arbroath."
+      },
+      {
+        "src": "photos/clippings/scot_1872_arbroath_janet_cartwright_death.jpg",
+        "caption": "PRIMARY RECORD · 1872 Arbroath Death (272/390): Daughter Janet Cartwright (1st John Hovell, 2nd Thomas Cartwright Chelsea Pensioner), naming George Ogilvie Spirit Dealer & Christina Donaldson, signed by brother Druggist Geo. P. Ogilvie."
+      }
+    ],
+    "locations": [
+      "scot_coupar_angus",
+      "scot_falkirk_stirlingshire",
+      "scot_dundee_ogilvie",
+      "scot_arbroath_abbey"
+    ],
+    "bio": [
+      "Unlocked by spending the final ScotlandsPeople credits: on 11 June 1808 in Coupar Angus, Perthshire (OPR 279 30/162), 'George Ogilvie of the Stirling shire militia' married 'Christian Donaldson in this Parish' — daughter of Coupar Angus grocer [[william_donaldson_1777|William Donaldson & Janet Bell]].",
+      "George's militia posting carried the young couple briefly to Falkirk, Stirlingshire (where eldest son William was born 17 June 1810) before they settled across Dundee and Arbroath, where George established himself as a Spirit Dealer and Innkeeper. Their eight reconstructed children (Tessa's 2× great-aunts and uncles) form a remarkably tight-knit Tay-side mercantile family: Margaret (b. 1808 Coupar Angus); William (1810–1874, Druggist at 43 Todburn Lane, Dundee & Arbroath); our [[david_aitken_ogilvie|David Aitken Ogilvie]] (c.1811–1853, Master Painter in Blairgowrie); Janet (1813–1872, m. 1st grocer John Hovell, 2nd Chelsea Pensioner Thomas Cartwright — who sheltered young [[sarah_livingston_ogilvie|Sarah]] & Jessie in 1861!); Elizabeth (1816–1899); Sarah Livingston Ogilvie (bap. 31 Aug 1817 Dundee — exact namesake of our 1848 Sarah!); George Peter Kellie Ogilvie (1819–1876, Druggist at 2 Millgate Loan, Arbroath); and Jane (c.1820–1901, m. shipwright Stewart Robertson).",
+      "George died before March 1851, when widowed Christina (67) kept house for druggist sons William & George and daughter Elizabeth at 43 Todburn Lane, Dundee (282/58/35). Christina returned to her birthplace on Barlatch Street, Coupar Angus, dying of paralysis aged 77 on 3 August 1859 (D1859 279/45, informant son William) and carried east to rest in Abbey Churchyard, Arbroath."
+    ],
+    "parents": [
+      "william_donaldson_1777",
+      "ancient_sowerby_ogilvie_macklam"
+    ],
+    "sources": [
+      {
+        "label": "ScotlandsPeople: 1808 Coupar Angus OPR Marriage (279 30/162)",
+        "url": "https://www.scotlandspeople.gov.uk/"
+      },
+      {
+        "label": "ScotlandsPeople: 1851 Dundee Census (282/58/35, 43 Todburn Lane)",
+        "url": "https://www.scotlandspeople.gov.uk/"
+      },
+      {
+        "label": "ScotlandsPeople: 1859 Coupar Angus Death (279/45, Christina Ogilvie)",
+        "url": "https://www.scotlandspeople.gov.uk/"
+      },
+      {
+        "label": "ScotlandsPeople: 1872 Arbroath Death (272/390, Janet Cartwright)",
+        "url": "https://www.scotlandspeople.gov.uk/"
+      }
+    ]
+  },
+  {
+    "id": "william_donaldson_1777",
+    "name": "William Donaldson & Janet Bell (1750–pre-1859)",
+    "shortName": "William Donaldson & Janet Bell",
+    "gen": 0,
+    "branch": "maternal",
+    "direct": true,
+    "dates": "m. 24 Dec 1777 · Janet bap. 5 Jan 1750",
+    "roleShort": "Coupar Angus Grocer · 11 Children",
+    "relation": "Tessa's Maternal 4× Great-Grandparents (Donaldson–Bell)",
+    "tagline": "Coupar Angus grocer and carpenter's daughter married on Christmas Eve 1777 — raising eleven Strathmore children across the reign of George III.",
+    "photos": [
+      {
+        "src": "photos/clippings/scot_1859_christina_donaldson_death.jpg",
+        "caption": "PRIMARY RECORD · 1859 Coupar Angus Death of Daughter Christina (279/45): Explicitly naming father 'William Donaldson, Grocer (Deceased)' and mother 'Janet Donaldson, Maiden Name Bell (Deceased)'."
+      },
+      {
+        "src": "photos/clippings/scot_1750_coupar_angus_janet_bell_opr.jpg",
+        "caption": "PRIMARY RECORD · Coupar Angus OPR Baptism (279 10/284, 5 Jan 1750): Baptism of Janet Bell, daughter of Wright John Bell & Margaret Craig."
+      }
+    ],
+    "locations": [
+      "scot_coupar_angus"
+    ],
+    "bio": [
+      "Named explicitly on daughter [[george_ogilvie_1808|Christina Ogilvie]]'s 1859 Scottish statutory death certificate (279/45) as 'William Donaldson, Grocer (Deceased)' and 'Janet Donaldson, Maiden Name Bell (Deceased)', William and Janet married in Coupar Angus on Christmas Eve — 24 December 1777 (OPR 279 30/95).",
+      "Janet had been baptized in the same kirk on 5 January 1750, daughter of Coupar Angus wright [[john_bell_margaret_craig_1750|John Bell & Margaret Craig]]. Between 1778 and 1794 William and Janet baptized eleven children in Coupar Angus — including Christian (1781/82), Sophia (c.1791), and Sarah (c.1799), the latter two unmarried sisters still living on Barlatch Street at Schedule 133 right beside their niece Aunt Janet Hovell and grand-nieces Sarah & Jessie Ogilvie on the 1861 Census!"
+    ],
+    "parents": [
+      "john_bell_margaret_craig_1750"
+    ],
+    "sources": [
+      {
+        "label": "ScotlandsPeople: 1777 Coupar Angus OPR Marriage (279 30/95)",
+        "url": "https://www.scotlandspeople.gov.uk/"
+      },
+      {
+        "label": "ScotlandsPeople: 1750 Coupar Angus OPR Baptism of Janet Bell (279 10/284)",
+        "url": "https://www.scotlandspeople.gov.uk/"
+      },
+      {
+        "label": "ScotlandsPeople: 1859 Death of Christina Ogilvie (279/45)",
+        "url": "https://www.scotlandspeople.gov.uk/"
+      }
+    ]
+  },
+  {
+    "id": "john_bell_margaret_craig_1750",
+    "name": "John Bell & Margaret Craig (b. c.1720–25 · fl. 1750–58)",
+    "shortName": "John Bell & Margaret Craig",
+    "gen": 0,
+    "branch": "maternal",
+    "direct": true,
+    "dates": "b. c.1720–25 · fl. 1750–1758",
+    "roleShort": "Wright (Carpenter) in Coupar Angus",
+    "relation": "Tessa's Maternal 5× Great-Grandparents (Bell–Craig)",
+    "tagline": "Deepest verified Scottish link on the entire maternal tree: Wright in Coupar Angus baptizing daughter Janet on 5 January 1750 — born c.1720 in early Hanoverian Scotland.",
+    "photos": [
+      {
+        "src": "photos/clippings/scot_1750_coupar_angus_janet_bell_opr.jpg",
+        "caption": "PRIMARY RECORD · Coupar Angus Old Parish Register (279 10/284, 5 January 1750): 'Janry 5. 1750 — John Bell Wright in Coupar wt his Wife Margt Craig had a Child baptised named Janet The Minr having lectured before the Action.'"
+      }
+    ],
+    "locations": [
+      "scot_coupar_angus"
+    ],
+    "bio": [
+      "The furthest primary-verified frontier of Tessa's maternal Scottish bloodline (Philip & Kristian's 6× great-grandparents!): preserved in exquisite 18th-century ink at the very top of page 127 of the Coupar Angus Old Parish Register (OPR 279 10/284) — 'Janry 5. 1750: John Bell Wright in Coupar wt his Wife Margt Craig had a Child baptised named Janet The Minr having lectured before the Action.'",
+      "Having married and established his carpentry trade ('Wright') in Strathmore's market town of Coupar Angus by 1750 — barely four years after the 1745–46 Jacobite Rising swept through Perthshire — John Bell and Margaret Craig were born c.1720–1725 and raised at least five children in Coupar Angus between 1750 and 1758, with daughter [[william_donaldson_1777|Janet Bell]] carrying the line forward into the Donaldsons, Ogilvies, Macklams, and Calverts. Remarkably, just two entries beneath Janet's baptism on the exact same 1750 parish page sits 'John Ogilvie in Arthurstane & Helen Brown' — placing Bell and Ogilvie neighbours side by side in Coupar Angus fifty-eight years before their descendants wed!"
+    ],
+    "parents": [
+      "ancient_sowerby_ogilvie_macklam"
+    ],
+    "sources": [
+      {
+        "label": "ScotlandsPeople: 1750 Coupar Angus OPR Baptism (279 10/284, p. 127)",
+        "url": "https://www.scotlandspeople.gov.uk/"
       }
     ]
   }

@@ -1827,7 +1827,7 @@ window.HERITAGE_LOCATIONS = [
       "Sarah Livingston Ogilvie / Macklam (c.1849–1904)",
       "Jessie Ogilvie (b. c.1850)"
     ],
-    "summary": "East Perthshire market town and confirmed birthplace of Mary Macklam's Scottish grandmother Sarah Livingston Ogilvie and her sister Jessie, unlocking the family origin of Tessa's middle name Ogilvie.",
+    "summary": "24 High Street & Bridge Lane, Blairgowrie — birthplace of Sarah Livingston Ogilvie (11 Dec 1848) & Jessie Ogilvie (21 Apr 1850); workshop of Master Painter David Aitken Ogilvie (employing 5 men, d. 24 May 1853, £217 1s 1d) and Bridge Lane house property (£8/yr) owned & run by widow 'Mrs David Ogilvie, innkeeper' (Mary Caselaw) on the 1855–56 Valuation Roll next door to grocer James Ogilvie.",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=56.59180,-3.33770",
     "precision": "city",
     "confidence": "[CONFIRMED]",
@@ -3091,9 +3091,13 @@ window.HERITAGE_LOCATIONS = [
     "lat": 56.46201,
     "lon": -2.97072,
     "people": [
-      "David Aitken Ogilvie (c.1811–1853)"
+      "David Aitken Ogilvie (c.1811–1853)",
+      "George Ogilvie & Christian Donaldson (1781–1859)",
+      "William Ogilvie (Druggist, 1810–1874) & George P. K. Ogilvie (Druggist, 1819–1876)",
+      "Sarah Livingston Ogilvie (Aunt, bap. 31 Aug 1817)",
+      "Janet Ogilvie / Hovell (1813–1872) & Jane Ogilvie / Robertson (1820–1901)"
     ],
-    "summary": "Birthplace of Tessa's 2x great-grandfather David Aitken Ogilvie (b. c.1811, Master Painter employing 5 men in Blairgowrie; 1851 Scotland Census 335/7/5)."
+    "summary": "Birthplace of David Aitken Ogilvie (c.1811), sister Janet (1813), sister Elizabeth (1816), and Aunt Sarah Livingston Ogilvie (bap. 31 Aug 1817 — exact namesake of our 1848 Sarah!). In 1851 (282/58/35), 43 Todburn Lane housed druggist brothers William & George Ogilvie, widowed mother Christina (67), sister Elizabeth, and married sister Jane Robertson next door."
   },
   {
     "id": "scot_coupar_angus",
@@ -3102,10 +3106,13 @@ window.HERITAGE_LOCATIONS = [
     "lat": 56.5446,
     "lon": -3.2662,
     "people": [
-      "Sarah Livingston Ogilvie (1848–1903)",
-      "Jessie Ogilvie (b. 1850)"
+      "John Bell (Wright, fl. 1750–1758) & Margaret Craig",
+      "William Donaldson (Grocer) & Janet Bell (bap. 5 Jan 1750)",
+      "George Ogilvie (Stirlingshire Militia) & Christian Donaldson (1781–1859)",
+      "Janet Hovell / Cartwright née Ogilvie (1813–1872)",
+      "Sarah Livingston Ogilvie (1848–1903) & Jessie Ogilvie (b. 1850)"
     ],
-    "summary": "1861 Scotland Census (279/4/19) locates 12-year-old Sarah and 11-year-old Jessie Ogilvie here beside 50-year-old William Ogilvie after their father's 1853 death."
+    "summary": "Four-generation ancestral cradle of Tessa's maternal Scottish bloodline (1750–1861): Coupar Angus OPR records the baptism of Janet Bell (5 Jan 1750, dau. of Wright John Bell & Margaret Craig), her marriage to Grocer William Donaldson (24 Dec 1777), their daughter Christian's marriage to Stirlingshire Militia soldier George Ogilvie (11 Jun 1808), Christina's death on Barlatch Street (3 Aug 1859), and 12-year-old Sarah & 11-year-old Jessie Ogilvie sheltered on Barlatch Street by Aunt Janet Hovell in 1861."
   },
   {
     "id": "scot_sorn_ayrshire_macklam",
@@ -3116,7 +3123,7 @@ window.HERITAGE_LOCATIONS = [
     "people": [
       "Scottish Macklam / Mecklam Clan (1667–1898)"
     ],
-    "summary": "Heartland of the rare Scottish Macklam/Mecklam surname (Duncan Macklam c.1777–1867 & William Mecklam m. 1807), linked to earlier 1667 Kilmarnock and 1607 Dumfries records."
+    "summary": "Catrine (Bridge Street), Sorn, Ayrshire — home of Stirlingshire-born brothers William Macklam (b. c.1771, Drymen) and stone mason Duncan Macklam (b. c.1777, Drymen; d. 27 Feb 1867 age 90, parents Duncan Macklam Sr. & ___ Mitchell) — linking Ayrshire's Mauchline/Sorn Macklams directly back to Stirlingshire."
   },
   {
     "id": "nth_stella_ryton_caselaw",
@@ -3142,5 +3149,72 @@ window.HERITAGE_LOCATIONS = [
       "John Caselaw (bap. 31 Mar 1793)"
     ],
     "summary": "Baptismal parish of Tessa's 3x great-grandfather John Caselaw (31 March 1793), son of William & Elizabeth Caselaw (Tessa's 4x great-grandparents)."
+  },
+  {
+    "id": "scot_arbroath_abbey",
+    "name": "Arbroath Abbey Churchyard & St Vigeans, Angus, Scotland",
+    "region": "Northern England, East Midlands & Scotland",
+    "lat": 56.5625,
+    "lon": -2.5825,
+    "people": [
+      "Christian / Christina Donaldson Ogilvie (1781–1859)",
+      "George Peter Kellie Ogilvie (Druggist, 1819–1876)",
+      "William Ogilvie (Druggist, 1810–1874)",
+      "Janet Ogilvie / Hovell / Cartwright (1813–1872)"
+    ],
+    "summary": "Burial ground of Tessa's maternal 3× great-grandmother Christina Ogilvie née Donaldson (buried Abbey Churchyard, Arbroath, Aug 1859, D1859 279/45), and home of her druggist sons George Peter Kellie Ogilvie (2 Millgate Loan) & William Ogilvie and daughter Janet Cartwright (24 Howard Street, St Vigeans, d. 21 Nov 1872).",
+    "branch": "maternal"
+  },
+  {
+    "id": "scot_falkirk_stirlingshire",
+    "name": "Falkirk, Stirlingshire, Scotland",
+    "region": "Northern England, East Midlands & Scotland",
+    "lat": 56.00111,
+    "lon": -3.78389,
+    "people": [
+      "George Ogilvie (Stirlingshire Militia, fl. 1808)",
+      "William Ogilvie (Druggist, b. 17 Jun 1810)"
+    ],
+    "summary": "Regimental posting of Tessa's 3× great-grandfather George Ogilvie of the Stirlingshire Militia during the Napoleonic Wars, where eldest son William Ogilvie (later Dundee & Arbroath Druggist) was born on 17 June 1810 (confirmed on 1851 Dundee Census 282/58/35).",
+    "branch": "maternal"
+  },
+  {
+    "id": "scot_drymen_stirlingshire",
+    "name": "Drymen ('Drummond'), Stirlingshire, Scotland",
+    "region": "Northern England, East Midlands & Scotland",
+    "lat": 56.065,
+    "lon": -4.45056,
+    "people": [
+      "Duncan Macklam Sr. & ___ Mitchell (fl. 1770s)",
+      "William Macklam (b. c.1771) & Duncan Macklam (Stone Mason, c.1777–1867)"
+    ],
+    "summary": "Verified 1770s birthplace ('Stirlingshire Drummond' on the 1851 Sorn Census, 613/13/13) of brothers William Macklam (80) and stone mason Duncan Macklam (70/90) — tracing Scottish Macklam origins out of Ayrshire back into western Stirlingshire.",
+    "branch": "maternal"
+  },
+  {
+    "id": "scot_baldernock_stirlingshire",
+    "name": "Baldernock Parish, Stirlingshire, Scotland",
+    "region": "Northern England, East Midlands & Scotland",
+    "lat": 55.96,
+    "lon": -4.2375,
+    "people": [
+      "John Macklam & Agnes Winning (m. 1747)",
+      "Peter Macklam & Margaret Bowie (fl. 1748–1753)"
+    ],
+    "summary": "Earliest Old Parish Register cluster of the Scottish Macklam surname (1747–1753: John Macklam & Agnes Winning; Peter Macklam & Margaret Bowie's children Agness 1748, Walter 1750, Robert 1753), ten miles southeast of Drymen.",
+    "branch": "maternal"
+  },
+  {
+    "id": "nth_newcastle_st_johns",
+    "name": "St John the Baptist, Newcastle upon Tyne, Northumberland",
+    "region": "Northern England, East Midlands & Scotland",
+    "lat": 54.97111,
+    "lon": -1.61556,
+    "people": [
+      "David Aitken Ogilvie (c.1811–1853) & Mary Caselaw (b. 1820)",
+      "George J. Ogilvie (b. c.1844) & Frances Caselaw Ogilvie (bap. 14 Sep 1845)"
+    ],
+    "summary": "Tyneside parish where Dundee painter David Aitken Ogilvie and Esh Laude bride Mary Caselaw lived after their 1841 Gateshead marriage: the 1851 Blairgowrie Census p. 6 (335/7/6) proves elder children George J. (7) and Frances C. (5, bap. 14 Sep 1845) were born in Newcastle (St John's) before the family's move to Perthshire.",
+    "branch": "maternal"
   }
 ];

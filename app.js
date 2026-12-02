@@ -86,6 +86,9 @@
     sarah_livingston_ogilvie: "Tessa's maternal great-grandmother",
     david_aitken_ogilvie: "Tessa's maternal 2× great-grandparents",
     john_caselaw_newburn: "Tessa's maternal 3× great-grandparents",
+    george_ogilvie_1808: "Tessa's maternal 3× great-grandparents",
+    william_donaldson_1777: "Tessa's maternal 4× great-grandparents",
+    john_bell_margaret_craig_1750: "Tessa's maternal 5× great-grandparents",
     jessie_sowerby_lacey: "Tessa's great-aunt & cousin",
     gb_sowerby_4: "Tessa's half-great-uncle",
     john_keith_sowerby_aif: "Tessa's 1st cousin once removed",
@@ -232,9 +235,12 @@
     walter_bedford:               { x: CX + 1150, y: CY - 155, direct: true },
     stella_bedford:               { x: CX + 1150, y: CY - 35,  direct: true },
     anthony_macklam:              { x: CX + 1150, y: CY + 420, direct: true },
-    sarah_livingston_ogilvie:     { x: CX + 1150, y: CY + 575, direct: true },
-    david_aitken_ogilvie:         { x: CX + 1440, y: CY + 575, direct: true },
-    john_caselaw_newburn:         { x: CX + 1730, y: CY + 575, direct: true },
+    sarah_livingston_ogilvie:     { x: CX + 1150, y: CY + 600, direct: true },
+    david_aitken_ogilvie:         { x: CX + 1440, y: CY + 600, direct: true },
+    john_caselaw_newburn:         { x: CX + 1730, y: CY + 545, direct: true },
+    george_ogilvie_1808:          { x: CX + 1730, y: CY + 715, direct: true },
+    william_donaldson_1777:       { x: CX + 2015, y: CY + 670, direct: true },
+    john_bell_margaret_craig_1750:{ x: CX + 2015, y: CY + 825, direct: true },
 
     // Sowerby III modern descendants (Jessie/Lacey + Australian/PNG branch!)
     jessie_sowerby_lacey:         { x: CX + 1060, y: CY - 915, col: true },
@@ -392,7 +398,10 @@
     ['anthony_macklam', 'charles_norman_macklam', 'col'],
     ['anthony_macklam', 'mary_macklam_sr', 'direct-m'],
     ['sarah_livingston_ogilvie', 'david_aitken_ogilvie', 'direct-m'],
-    ['david_aitken_ogilvie', 'john_caselaw_newburn', 'direct-m']
+    ['david_aitken_ogilvie', 'john_caselaw_newburn', 'direct-m'],
+    ['david_aitken_ogilvie', 'george_ogilvie_1808', 'direct-m'],
+    ['george_ogilvie_1808', 'william_donaldson_1777', 'direct-m'],
+    ['william_donaldson_1777', 'john_bell_margaret_craig_1750', 'direct-m']
   ];
 
   // State
@@ -1305,7 +1314,7 @@
     const blob = new Blob([kml], { type: 'application/vnd.google-earth.kml+xml' });
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
-    a.download = 'linnell_calvert_185_locations.kml';
+    a.download = 'linnell_calvert_190_locations.kml';
     a.click();
   }
 
