@@ -391,6 +391,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/james_sowerby_1816_portrait.jpg",
         "caption": "James Sowerby (1757–1822), oil portrait by Thomas Heaphy (1816), seated beside the Wold Cottage meteorite."
+      },
+      {
+        "src": "photos/historical/sowerby_1804_beaked_whale_plate.jpg",
+        "caption": "Natural-history figure of Sowerby's Beaked Whale (Mesoplodon bidens), first described to science by James Sowerby in 1804 from a Scottish stranding."
       }
     ],
     "locations": [
@@ -563,6 +567,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/bossey_handwritten_calvert_pedigree_george_ideal.jpg",
         "caption": "Handwritten 1970s Bossey family pedigree scroll tracing the Calvert–Easley–George Calvert line (with critical forensic corrections noted)."
+      },
+      {
+        "src": "photos/clippings/bna_1854_wyld_v_calvert_crop.jpg",
+        "caption": "PRIMARY CLIPPING · Sun (London, 25 April 1854): 'WYLD V. CALVERT' — Bail Court trial over gilded-lead Australian gold nugget models at the Great Globe ('Immense laughter')."
+      },
+      {
+        "src": "photos/historical/clogau_gold_mine_wales.jpg",
+        "caption": "Clogau St David's Gold Mine near Dolgellau, North Wales — site of John Calvert's 1853–54 Welsh gold strike."
       }
     ],
     "locations": [
@@ -681,6 +693,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/sowerby_grave_highgate.jpg",
         "caption": "Sowerby family monument at West Highgate Cemetery, where GBS I and GBS II rest."
+      },
+      {
+        "src": "photos/clippings/darwin_letter_gbsowerby2_5250.jpg",
+        "caption": "PRIMARY LETTER · Charles Darwin to George Brettingham Sowerby II from Down House (19 Oct 1866, DCP-LETT-5250): 'I like all the drawings very much, but 2 or 3 must be corrected...'"
       }
     ],
     "locations": [
@@ -808,6 +824,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/william_wynn_westcott_portrait.jpg",
         "caption": "Dr. William Wynn Westcott (1848–1925), Deputy Coroner who chaired Grace's 1892 inquest — and co-founder of the Hermetic Order of the Golden Dawn."
+      },
+      {
+        "src": "photos/clippings/news_1892_grace_calvert_westcott.jpg",
+        "caption": "PRIMARY CLIPPING · Holloway Press (22 Apr 1892): 'SAD DEATH IN UPPER TOLLINGTON ROAD' — full inquest chaired by Golden Dawn co-founder Dr. William Wynn Westcott, naming Frederick in South America and Annie Wallace's urgent typhoid telegram."
       }
     ],
     "locations": [
@@ -1116,6 +1136,22 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/bossey_handwritten_calvert_pedigree_george_ideal.jpg",
         "caption": "Bossey family scroll recording George Calvert's exact dates (28 June 1878 – 11 Feb 1959) and six children with Ideal Rose Bedford."
+      },
+      {
+        "src": "photos/clippings/rpsl_1919_george_calvert_crop.jpg",
+        "caption": "PRIMARY CLIPPING · The London Philatelist (May 1919, p. 139): 'Thirty-seven new Fellows have been elected, viz., H.R.H. the Prince of Wales, Messrs. Percival Boyd, M.A., Geo. Calvert...'"
+      },
+      {
+        "src": "photos/clippings/cook_1768_endeavour_letter_gms184.jpg",
+        "caption": "PRIMARY ARTIFACT · Capt. James Cook's original 30 Nov 1768 HMS Endeavour letter from Rio de Janeiro (Auckland Libraries GMS-184) — once owned by George Calvert FRPSL and sold at Hodgson's in May 1924."
+      },
+      {
+        "src": "photos/clippings/bonhams_2018_robley_calvert.jpg",
+        "caption": "PRIMARY ARTIFACT · Major-General Robley's Māori drawings inscribed by George Calvert ('Drawn and Painted especially for me by General Robley') — sold at Bonhams Knightsbridge (2018) for £2,250."
+      },
+      {
+        "src": "photos/clippings/news_1937_gwen_schalleaux_ludgershall.jpg",
+        "caption": "PRIMARY CLIPPING · Faringdon Advertiser (11 Jun 1937): '£50 THEFT CHARGE' — P.S. Hermon arresting housekeeper Gwen Schalleaux at 'the Ramblers, Ludgershall, Bucks.'"
       }
     ],
     "locations": [
@@ -1217,7 +1253,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Ludgershall Housekeeper",
     "relation": "George Calvert's Ludgershall Housekeeper (Mystery Solved)",
     "tagline": "Findmypast's 1939 Register and a 1937 Faringdon newspaper cracked the Ludgershall 'housekeeper' legend — revealing an unexpected plot twist.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/clippings/news_1937_gwen_schalleaux_ludgershall.jpg",
+        "caption": "PRIMARY CLIPPING · Faringdon Advertiser (11 Jun 1937): '£50 THEFT CHARGE — Leafield Housekeeper Remanded' — arrested by P.S. Hermon at George Calvert's cottage, The Ramblers, Ludgershall."
+      }
+    ],
     "locations": [
       "mid_leafield_oxon",
       "se_ludgershall"
@@ -1337,6 +1378,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/albert_frederick_calvert_1895_sketch_article_p1.jpg",
         "caption": "Page 1 of the 27 Feb 1895 Sketch interview where Albert promoted his Western Australian ventures and romanticized pedigree."
+      },
+      {
+        "src": "photos/clippings/news_1923_xenia_albert_calvert.jpg",
+        "caption": "PRIMARY CLIPPING · Yorkshire Post (18 Apr 1923): 'GRAND DUCHESS XENIA'S JEWELS · £10,000 DAMAGES' against Albert Frederick Calvert of Eton Avenue, Hampstead."
       }
     ],
     "locations": [
@@ -1452,7 +1497,16 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "'King of Stamp Wholesalers'",
     "relation": "First Cousin & Philatelic Mentor of George Calvert",
     "tagline": "Born on the Southern Ocean, opened Melbourne's first stamp shop at 562 Collins St, amassed ONE BILLION stamps, and fathered H. & A. Wallace (The Philatector).",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/clippings/wallace_1890s_melbourne_card_crop.jpg",
+        "caption": "PRIMARY ARTIFACT · 1890s trade card & perforation gauge of 'The Wallace Stamp Co., Melbourne — Discriminative Stamp Dealers' (APTA Philatelic Handbook)."
+      },
+      {
+        "src": "photos/clippings/wallace_562_collins_text_crop.jpg",
+        "caption": "PRIMARY SOURCE · APTA Handbook account of young John Wallace opening Melbourne's very first dedicated retail stamp shop at 562 Collins Street in 1890."
+      }
+    ],
     "locations": [
       "lon_33_caversham",
       "anz_562_collins_melb",
@@ -1691,6 +1745,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/esh_laude_st_michael.jpg",
         "caption": "Commemorated on the Esh Laude Calvary War Memorial (E73.01) beside his parents' grave."
+      },
+      {
+        "src": "photos/historical/tilloy_british_cemetery.jpg",
+        "caption": "Tilloy British Cemetery near Arras, France — where Pte. Alfred Joseph Macklam (10th DLI, KIA Day 1 of Arras, 9 April 1917) rests in Grave I.BB.3."
       }
     ],
     "locations": [
@@ -1745,6 +1803,22 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/phaleron_war_cemetery_athens.jpg",
         "caption": "Phaleron War Cemetery, Athens — where Capt. Derrick George Calvert rests in Plot 18, Row B, Grave 5."
+      },
+      {
+        "src": "photos/clippings/gazette_derrick_1939_commission.jpg",
+        "caption": "PRIMARY CLIPPING · The London Gazette (Issue 34657, 25 Aug 1939): 'Essex R.—Derrick George CALVERT to be 2nd Lt. 23rd Aug. 1939.'"
+      },
+      {
+        "src": "photos/clippings/montecassino_1944_route6_diary.jpg",
+        "caption": "PRIMARY WAR DIARY · 2nd Bn. Beds & Herts (TNA WO 170/1358, 18 May 1944): '0036 Patrol of 2 platoons under Lieut DG Calvert... 0124 Range five yards... 0200 Lieut Calvert with one OR armed with TSMG moves forward down Route 6 and brings in one enemy wounded and 3 PoWs.'"
+      },
+      {
+        "src": "photos/clippings/cwgc_derrick_calvert_crop.jpg",
+        "caption": "PRIMARY ARCHIVE · Original 1946 CWGC Schedule 'A' for Athens (Faliron) Military Cemetery, Grave 18.B.5 — Captain D. G. Calvert, with Mary's chosen epitaph: '\"We loved him so\" Mourned by wife Mary, Daughter Tessa Mary And all relatives'."
+      },
+      {
+        "src": "photos/clippings/news_1945_chelmsford_derrick_calvert.jpg",
+        "caption": "PRIMARY CLIPPING · Chelmsford Chronicle (31 Aug 1945): 'Essex Regt. Casualties · Died of wounds.—T/Capt. D. G. Calvert.'"
       }
     ],
     "locations": [
@@ -1762,7 +1836,7 @@ window.HERITAGE_PEOPLE = [
     "bio": [
       "Son of [[george_calvert|George Calvert]] and [[ideal_rose_bedford|Ideal Rose Bedford]], Derrick first sailed to West Africa aboard SS Adda in 1937 as a colonial manager in Sekondi-Takoradi, Gold Coast (Ghana), returning to 62 Hertford Road, East Finchley in 1938 before receiving his Essex Regiment commission on 23 August 1939 — eleven days before World War II broke out.",
       "In May 1940, commanding 2nd Battalion The Essex Regiment's 25mm Hotchkiss anti-tank platoon (25th Infantry Brigade) along the La Bassée Canal near Meurchin, his gun engaged the lead German armoured fighting vehicle on 26 May — which 'burst into flames after the third shot from the 25mm gun' — before he evacuated from Dunkirk. After marrying [[mary_macklam|Mary Macklam]] in Kensington (Q2 1943, 176 Finborough Road), he deployed overseas with 4th British Infantry Division / 2nd Bn. Bedfordshire & Hertfordshire Regiment: their secret December 1943 – February 1944 refit in Egypt (Operation Hercules, with Cairo/Mena Camp passes) explains your treasured Pyramids photograph!",
-      "Just 59 days after daughter [[tessa_mary_calvert|Tessa]] was born, War Diary WO 170/1358 catches Lt. Calvert on the night of 17/18 May 1944 at Monte Cassino leading a ferocious 5-yard ambush on Route 6 — striding forward into the dark with one soldier and a Thompson submachine gun to bring back three German POWs. Rushed to Greece on SS Banfora in December 1944 during the Dekemvriana, Temporary Captain Derrick Calvert was mortally wounded on 28 December 1944 fighting ELAS 1st Army Corps in Drougouti/Katsipodi, Athens. Buried at Phaleron War Cemetery (18.B.5), his headstone bears Mary's aching words: 'WE LOVED HIM SO — MOURNED BY WIFE MARY, DAUGHTER TESSA MARY AND ALL RELATIVES.'"
+      "Just 59 days after daughter [[tessa_mary_calvert|Tessa]] was born, War Diary WO 170/1358 catches Lt. Calvert on the night of 17/18 May 1944 at Monte Cassino leading a ferocious 5-yard ambush on Route 6 — striding forward into the dark with one soldier and a Thompson submachine gun to bring back one wounded enemy and three German POWs (War Diary timestamps 0036–0200 hrs). Rushed to Greece on SS Banfora in December 1944 during the Dekemvriana, Temporary Captain Derrick Calvert was mortally wounded on 28 December 1944 fighting ELAS 1st Army Corps in Drougouti/Katsipodi, Athens. Buried at Phaleron War Cemetery (18.B.5), his headstone bears Mary's aching words: 'WE LOVED HIM SO — MOURNED BY WIFE MARY, DAUGHTER TESSA MARY AND ALL RELATIVES.'"
     ],
     "parents": [
       "george_calvert",
@@ -1810,7 +1884,16 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Derry & Toms · Red Cross ARP",
     "relation": "Maternal Grandmother",
     "tagline": "Left County Durham at sixteen for Art Deco Kensington, served in British Red Cross A.R.P. Detachment 11/86 during the Blitz, and cherished Derrick's memory.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/derry_and_toms_kensington.jpg",
+        "caption": "Derry & Toms flagship Art Deco department store, 99–111 Kensington High Street — where spirited young Mary Macklam worked in the Stationery Department."
+      },
+      {
+        "src": "photos/clippings/reg1939_mary_macklam_eardley.jpg",
+        "caption": "PRIMARY RECORD · Original 1939 Register handwritten schedule for Mary Macklam at 67 Eardley Crescent, Kensington ('Shop Assistant (Stationery Dept.)', with wartime right-hand annotation dated 17-4-42)."
+      }
+    ],
     "locations": [
       "nth_hill_top_esh",
       "lon_67_eardley_crescent",
@@ -1857,7 +1940,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Scorton Chef → Meanwood, Leeds",
     "relation": "Maternal Great-Uncle (Brother of Mary Macklam)",
     "tagline": "Ushaw teenage prankster turned chef at Yorkshire's Catholic Hospital of St John of God, Scorton, before founding a Leeds Macklam family.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/clippings/news_1925_joseph_macklam_ushaw.jpg",
+        "caption": "PRIMARY CLIPPING · Consett Guardian (4 Sep 1925): 'MISCHIEVOUS LADS.' — 16-year-old Joseph Macklam of Hill Top, Esh charged with smashing the Bishop's door, taking six stones of coke, and stealing Ushaw College's cricket bat."
+      }
+    ],
     "locations": [
       "nth_hill_top_esh",
       "nth_scorton_hospital_yorks",
@@ -1893,6 +1981,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/alamein_memorial_egypt.jpg",
         "caption": "The Alamein Memorial, Egypt — Column 74 commemorates Rifleman Aubrey Cecil Calvert (CWGC 2217223)."
+      },
+      {
+        "src": "photos/clippings/cwgc_aubrey_calvert_crop.jpg",
+        "caption": "PRIMARY ARCHIVE · Original CWGC Typewritten Roll for the Alamein Memorial (Page 33): 'LONDON RIFLE BRIGADE · RIFLEMAN · Calvert A.C. · Col. 74'."
       }
     ],
     "locations": [
@@ -2073,6 +2165,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/cecil_calvert_1915_memoir_cover.jpg",
         "caption": "Front cover of Cecil F. H. Calvert: A Memoir (c.1915–16) with handwritten family notes."
+      },
+      {
+        "src": "photos/historical/albert_communal_cemetery_extension.jpg",
+        "caption": "Albert Communal Cemetery Extension, Somme, France — resting place of 2nd Lt. Cecil F. H. Calvert, R.E. (Grave I.A.3: 'HE GAVE HIS LIFE FOR A COMRADE')."
       }
     ],
     "locations": [
@@ -2118,7 +2214,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Military Cross · Westminster Four",
     "relation": "Second Cousins (Four Surviving Sons of Albert F. Calvert)",
     "tagline": "Westminster School archives unlocked all four younger brothers of fallen tunneller Cecil Calvert — spanning the Military Cross, the Bank of England, Cornish bulbs, and Admiralty WWII science.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/clippings/gazette_cyril_calvert_1919_mc.jpg",
+        "caption": "PRIMARY CLIPPING · The Edinburgh Gazette (Issue 13380, Jan 1919): Military Cross award for 'T./Capt. Albert Cyril Holcombe Calvert, 8th Bn., York & Lanc. R.'"
+      }
+    ],
     "locations": [
       "lon_eton_ave_royston"
     ],
@@ -2184,7 +2285,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "6th DLI · Normandy",
     "relation": "Durham Macklam Collateral (Hartlepool Branch)",
     "tagline": "Hartlepool Durham Light Infantry sergeant killed in Normandy's bocage on 18 July 1944 — buried in Jerusalem War Cemetery, Chouain, the smallest CWGC cemetery in Normandy.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/jerusalem_war_cemetery_chouain.jpg",
+        "caption": "Jerusalem War Cemetery, Chouain, Normandy (47 graves — smallest CWGC cemetery in Normandy) — resting place of Sgt. Charles Norman Macklam (6th DLI, KIA 18 July 1944)."
+      }
+    ],
     "locations": [
       "eur_jerusalem_war_cem_chouain"
     ],
@@ -2550,6 +2656,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/daventry_market_square.jpg",
         "caption": "Daventry Market Square — Charles Linnell's workshop stood at No. 10 Market Place directly over the Cluniac Priory precinct."
+      },
+      {
+        "src": "photos/clippings/gazette_charles_linnell_1828_debtor.jpg",
+        "caption": "PRIMARY CLIPPING · The London Gazette (1828, Issue 18486): Insolvent Debtors notice for 'Charles Linnell, late of Daventry, Northamptonshire, Plumber and Glazier.'"
+      },
+      {
+        "src": "photos/clippings/gazette_charles_linnell_1842_debtor.jpg",
+        "caption": "PRIMARY CLIPPING · The London Gazette (1842, Issue 20112): Second Insolvent Debtors Court notice for Charles Linnell of Daventry."
       }
     ],
     "locations": [
@@ -2670,7 +2784,16 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Cotton Master · Heywood Hall",
     "relation": "3× Great-Grandparents (Paternal Kay Line)",
     "tagline": "Proprietor of Wrigley Brook and Bridge Street Cotton Mills who occupied historic 1611 Heywood Hall — where the 1884 Heywood Advertiser reveals he tragically took his own life.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/heywood_hall_c1864.jpg",
+        "caption": "Heywood Hall, Lancashire, circa 1864 (contributed by Philip) — the historic 1611 mansion occupied by cotton master John Hilton Kay before his tragic death there in 1845."
+      },
+      {
+        "src": "photos/clippings/news_1884_john_hilton_kay_heywood.jpg",
+        "caption": "PRIMARY CLIPPING · Heywood Advertiser (26 Dec 1884, p. 9): 'Since the Starkeys left Heywood the hall has been occupied by Mr. John Hilton Kay, who committed suicide there...'"
+      }
+    ],
     "locations": [
       "nth_heywood_wrigley_brook"
     ],
@@ -2817,6 +2940,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/st_john_baptist_hellidon.jpg",
         "caption": "Levi's poignant stone stands against the west churchyard wall of St John the Baptist, Hellidon."
+      },
+      {
+        "src": "photos/clippings/news_1864_levi_watkins_well.jpg",
+        "caption": "PRIMARY CLIPPING · Bicester Herald (12 Aug 1864): 'DEATH IN A WELL AT CLAYDON' — verbatim account of 17-year-old Levi Watkins descending 45 feet with a rope to save unconscious cousin Luke Watkins."
       }
     ],
     "locations": [
@@ -2900,7 +3027,16 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Cotton Spinner & Rubber Pioneer",
     "relation": "Great-Great-Grandparents (Source of John Bright Letters)",
     "tagline": "Heywood cotton magnate who sat beside Jacob Bright Jr., appeared in the exact same 14 June 1850 Hansard debate as John Bright, and traded rubber with Silvertown's founder.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/clippings/hansard_1850_hilton_kay_bright.jpg",
+        "caption": "PRIMARY CLIPPING · Historic Hansard (14 June 1850, Factories Bill debate alongside John Bright): 'Heywood: John Wild, Hilton Kay, and 23 others, employing upwards of 10,000 hands.'"
+      },
+      {
+        "src": "photos/clippings/gazette_hilton_kay_1863_silver.jpg",
+        "caption": "PRIMARY CLIPPING · The London Gazette (Issue 22744, 1863): 'Hilton Kay, of Corporation-street, Manchester, India Rubber Dealer' & trustee Stephen William Silver (founder of Silvertown)."
+      }
+    ],
     "locations": [
       "nth_heywood_wrigley_brook",
       "nth_rochdale",
@@ -2946,7 +3082,16 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Roller-Skate Patentee & Sawmill Owner",
     "relation": "Great-Great-Grandparents (Paternal Donovan Line)",
     "tagline": "Dublin machinist who patented 'improvements in the construction of roller skates' during 1876's Rinkomania craze, ran a Manchester steam sawmill, kept 'The George' beerhouse, and invented The Simplex Bar Tap.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/clippings/gazette_donnaven_1876_patent1701.jpg",
+        "caption": "PRIMARY CLIPPING · The London Gazette (5 May 1876, Issue 24321): Patent 1701 to 'James Nicholas Donnaven, of Northumberland-square, Dublin, Machinist, for improvements in the construction of roller skates.'"
+      },
+      {
+        "src": "photos/clippings/news_1886_donnaven_simplex_tap.jpg",
+        "caption": "PRIMARY ADVERT · Empire News & The Umpire (30 May 1886): 'THE SIMPLEX TAP IS PERFECTION — Saves Its Own Cost in Six Months — J. N. DONNAVEN, 15, Wilkinson Street, Rochdale Road, Manchester.'"
+      }
+    ],
     "locations": [
       "ire_northumberland_sq",
       "nth_52_lever_st",
@@ -2990,7 +3135,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Master Builder · Nuneaton",
     "relation": "Paternal Great-Great-Grandparents",
     "tagline": "Left shrinking Daventry for booming Nuneaton's terracotta and coal economy — founding H. Linnell & Son Builders at 34 Stewart Street and leaving a remarkable £2,118 estate.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/clippings/news_1912_henry_linnell_builder_ad.jpg",
+        "caption": "PRIMARY ADVERT · Nuneaton Chronicle (16 Aug 1912): 'H. LINNELL, 34, Stewart St., Nuneaton — BUILDER AND CONTRACTOR. Good Reliable Work at Moderate Charges. WELL-BUILT PROPERTY FOR SALE CHEAP.'"
+      }
+    ],
     "locations": [
       "mid_drayton_daventry",
       "mid_10_church_walk",
@@ -3083,7 +3233,7 @@ window.HERITAGE_PEOPLE = [
     "photos": [
       {
         "src": "photos/sarah_ann_loughton_linnell_portrait.jpg",
-        "caption": "Studio portrait of Sarah Ann Linnell (née Loughton, 1886–1960)."
+        "caption": "Sarah Ann Linnell (née Loughton, 1886–1960). Dad's photo note: \"Dads dads mum ('educating them over their station'). Sarah Ann Loughton.\""
       }
     ],
     "locations": [
@@ -3098,7 +3248,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Born in Alcester RD (Q1 1886) to [[james_adlard_loughton|James Adlard Loughton]] and Mary Ann Bosworth, Sarah Ann married [[harry_charles_linnell|Harry Charles Linnell]] in 1904 (witnessed by 16-year-old sister Martha Mowbray Loughton). When her youngest brother [[harry_blythe_loughton|Pte. Harry Blythe Loughton]] enlisted in September 1914 and fell in France in February 1916, it was to 'Mrs. Linnell of 22 Bracebridge Street' that the War Office sent the tragic news.",
-      "After Harry Charles died in 1951, Sarah Ann lived at 143 Hinckley Road, Nuneaton — remarkably just five doors from a Hellidon-origin Watkins household at 'Helidon', 133 Hinckley Road — dying on 4 November 1960 (£440 estate) and resting beside Harry Charles at All Saints, Chilvers Coton."
+      "After Harry Charles died in 1951, Sarah Ann lived at 143 Hinckley Road, Nuneaton — remarkably just five doors from a Hellidon-origin Watkins household at 'Helidon', 133 Hinckley Road — dying on 4 November 1960 (£440 estate) and resting beside Harry Charles at All Saints, Chilvers Coton.",
+      "In Geoffrey's family photo notes, Sarah Ann Loughton is affectionately remembered for the dry phrase 'educating them over their station' — a vivid glimpse of her sharp wit and pride as the family rose from Nuneaton building trades toward university generations."
     ],
     "parents": [
       "james_adlard_loughton"
@@ -3129,7 +3280,16 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "8th KOSB · KIA Vermelles",
     "relation": "Paternal Great-Great-Uncle (Youngest Brother of Sarah Ann)",
     "tagline": "Omitted from Nuneaton's public stone war memorials — rediscovered in the Royal British Legion archive and Hinckley Echo as 'brother of Mrs. Linnell of 22 Bracebridge Street.'",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/vermelles_british_cemetery.jpg",
+        "caption": "Vermelles British Cemetery, Pas-de-Calais, France — where Pte. Harry Blythe Loughton (8th KOSB, KIA 21 Feb 1916 aged 22) rests."
+      },
+      {
+        "src": "photos/clippings/news_1916_harry_blythe_loughton_kia.jpg",
+        "caption": "PRIMARY CLIPPING · Hinckley Echo (22 Mar 1916): 'KILLED IN FRANCE — Another Local Soldier gives Life for Country: Pte. Harry B. Loughton, aged 22... lived with his sister, Mrs. Linnell, 22, Bracebridge-st., Nuneaton.'"
+      }
+    ],
     "locations": [
       "mid_53_aston_rd",
       "mid_22_bracebridge_st",
@@ -3176,6 +3336,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/attleborough_road_easter_1923_back_note.jpg",
         "caption": "Handwritten reverse caption naming the Easter 1923 Kay family circle at Attleborough Road."
+      },
+      {
+        "src": "photos/clippings/news_1924_alfred_hilton_kay.jpg",
+        "caption": "PRIMARY CLIPPING · Nuneaton Chronicle (11 Apr 1924): 'LOCAL MAN'S SUDDEN END' — inquest on Alfred Kay (60) of 20 Attleborough Rd dying suddenly at Attleborough Mills, with son Frank Kay testifying."
       }
     ],
     "locations": [
@@ -3355,7 +3519,7 @@ window.HERITAGE_PEOPLE = [
     "photos": [
       {
         "src": "photos/winifred_kay_1921_parasols.jpg",
-        "caption": "Young Winifred Kay with summer parasols, c.1921."
+        "caption": "1921 parasols outing — Dad's caption: \"Dads mum second left 1921, age 16 or so.\""
       },
       {
         "src": "photos/winifred_kay_1923_weddington_hall_tennis.jpg",
@@ -3367,11 +3531,11 @@ window.HERITAGE_PEOPLE = [
       },
       {
         "src": "photos/winifred_nell_don_geoffrey_beach.jpg",
-        "caption": "Seaside outing with Winifred, Aunt Nell, and family."
+        "caption": "Seaside outing — Dad's caption: \"My grandmum [Winifred] right, dad [Geoffrey], Don, aunt Nell.\""
       },
       {
         "src": "photos/kay_linnell_formal_dinner_group.jpg",
-        "caption": "Formal evening dinner with the extended Kay–Linnell family circle."
+        "caption": "Formal dinner group — Dad's face key: Uncle Frank (3rd left), Clifton (4th left), Aunt Nell (5th left), Queenie & Harry Wilfred (3rd right), Uncle Bob (2nd right)."
       },
       {
         "src": "photos/vintage_charabanc_outing.jpg",
@@ -3502,6 +3666,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/uncle_frank_wedding_group.jpg",
         "caption": "Kay family wedding group featuring Uncle Frank."
+      },
+      {
+        "src": "photos/kay_linnell_formal_dinner_group.jpg",
+        "caption": "Formal family dinner — Dad's face key identifies Uncle Frank (3rd left) alongside son Clifton (4th left), Aunt Nell (5th left), Queenie, Harry Wilfred, and Uncle Bob (2nd right)."
       }
     ],
     "locations": [
@@ -3598,7 +3766,7 @@ window.HERITAGE_PEOPLE = [
       },
       {
         "src": "photos/aunt_queen_oval_frame_altrincham.jpg",
-        "caption": "Oval-framed studio portrait of Aunt Queen in later Altrincham years."
+        "caption": "Aunt Queen (Mary Irene Wilkinson) in Altrincham. Dad's note: \"Dads mum on phone every day with Queenie, cottage in Altrincham (Ronnie Hill singer worked for them), Paddy Wilkinson Queenie husband.\""
       },
       {
         "src": "photos/queen_swiss_postcard_to_paddy_wilkinson.jpg",
@@ -3606,7 +3774,7 @@ window.HERITAGE_PEOPLE = [
       },
       {
         "src": "photos/queenie_colour_family_group.jpg",
-        "caption": "Vibrant colour family photograph featuring Aunt Queenie."
+        "caption": "Colour family gathering — Dad's face key identifies Aunt Queenie standing third from right."
       }
     ],
     "locations": [
@@ -3620,7 +3788,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Born in East Retford on 9 September 1901 and employed at Lister's Mills in 1921, Mary Irene ('Aunt Queen / Queenie') married Edward ('Paddy') Wilkinson (1891–1974) in Nuneaton in 1928, living at 47 Beacon Road, Coventry in 1939 before relocating into brother [[frank_kay_uncle_frank|Frank]]'s Altrincham circle at 'The Cottage, Rear of Townfield Hall.'",
-      "After co-administering sister [[marion_kay_perry|Marion]]'s estate in July 1960, Queenie jetted to Switzerland with [[maud_eleanor_kay|Aunt Nell]] and friend Nance (proven by the May 1960 Grossmünster stamp on her Interlaken/Grindelwald postcard to Paddy!). Paddy died on 4 January 1974 and Queenie on 1 April 1981 at 36 Willow Tree Road, Altrincham, leaving £46,673."
+      "After co-administering sister [[marion_kay_perry|Marion]]'s estate in July 1960, Queenie jetted to Switzerland with [[maud_eleanor_kay|Aunt Nell]] and friend Nance (proven by the May 1960 Grossmünster stamp on her Interlaken/Grindelwald postcard to Paddy!). Paddy died on 4 January 1974 and Queenie on 1 April 1981 at 36 Willow Tree Road, Altrincham, leaving £46,673.",
+      "Geoffrey's photo notes record how devoted Winifred and Queenie were — Winifred spoke on the telephone with Queenie in Altrincham every single day — and add the intriguing detail that singer Ronnie Hill worked for them at Altrincham (Ronnie Hill, 1911–1991, was a prominent BBC singer-composer who wrote the theme 'Here's Looking at You' for early BBC Television, alongside 1950s crooner Ronnie Hilton, born Adrian Hill)."
     ],
     "parents": [
       "alfred_hilton_kay",
@@ -3647,7 +3816,7 @@ window.HERITAGE_PEOPLE = [
     "photos": [
       {
         "src": "photos/aunt_nell_tinted_portrait.jpg",
-        "caption": "Hand-tinted portrait of Aunt Nell (Maud Eleanor Kay, 1899–1973)."
+        "caption": "Aunt Nell (Maud Eleanor Kay, 1899–1973). Dad's verbatim note beneath her portrait: \"Aunt Nell 'move me I'm burning'.\""
       }
     ],
     "locations": [
@@ -3659,7 +3828,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Born in East Retford on 5 February 1899 (GRO MMN Donnaven), Maud Eleanor ('Aunt Nell') worked at Lister & Co. Attleborough Mills in 1921 before becoming a dedicated Nuneaton Sickness Visitor — living right with [[harry_wilfred_linnell|Harry Wilfred]] and [[winifred_kay|Winifred]] at 242 Greenmoor Road in September 1939!",
-      "Remaining unmarried all her life, she joined [[mary_irene_kay|Aunt Queen]] on their 1960 Swiss holiday and resided at 87 Brookdale Road, Nuneaton until passing away on 3 March 1973 in Stockport RD aged 74, leaving £18,922."
+      "Remaining unmarried all her life, she joined [[mary_irene_kay|Aunt Queen]] on their 1960 Swiss holiday and resided at 87 Brookdale Road, Nuneaton until passing away on 3 March 1973 in Stockport RD aged 74, leaving £18,922.",
+      "Beneath her hand-tinted studio portrait in the family album, Geoffrey preserved her unforgettable family catchphrase: \"Aunt Nell 'move me I'm burning'.\""
     ],
     "parents": [
       "alfred_hilton_kay",
@@ -3683,7 +3853,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Colliery Miner · 91 Waverley Ave",
     "relation": "Paternal Great-Uncle (Brother of Winifred)",
     "tagline": "Carrying both his Donnaven and Hilton Kay grandfathers' names — worked as a Miner Getter at Stanley & Bros. Colliery and founded the Nuneaton Kay–Coton branch.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/kay_linnell_formal_dinner_group.jpg",
+        "caption": "Formal Kay–Linnell family dinner — Dad's face key explicitly identifies Uncle Bob Kay (Winifred's brother) standing second from right!"
+      }
+    ],
     "locations": [
       "mid_8_attleborough_rd",
       "mid_91_waverley_ave"
@@ -3748,7 +3923,7 @@ window.HERITAGE_PEOPLE = [
     "photos": [
       {
         "src": "photos/uncle_fred_son_wedding.jpg",
-        "caption": "Family wedding photograph inscribed for Uncle Fred's son."
+        "caption": "Wedding of Uncle Fred's son Bryan. Dad's note: \"Uncle Fred officially dads mums younger brother, but actually child of Marion, illegitimate, Fred children Bryan etc.\""
       }
     ],
     "locations": [
@@ -3757,7 +3932,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Family memory whispered that 'Uncle Fred' — witness at [[harry_wilfred_linnell|Harry]] and [[winifred_kay|Winifred]]'s 1935 wedding — was actually eldest sister [[marion_kay_perry|Marion]]'s son quietly raised as a younger brother. Findmypast's 1921 Census at 20 Attleborough Road delivered the smoking gun: living right inside [[alfred_hilton_kay|Alfred]] and [[eliza_ann_donnaven|Eliza Ann]]'s household was 'Frederick, age 11, born Birmingham, adopted son'!",
-      "Born c.1909–10 when Marion was nineteen (explaining why he was born away from Nuneaton in Birmingham and ruling out a 1916 Prestwich namesake), Fred grew up deeply loved as one of the Kay siblings."
+      "Born c.1909–10 when Marion was nineteen (explaining why he was born away from Nuneaton in Birmingham and ruling out a 1916 Prestwich namesake), Fred grew up deeply loved as one of the Kay siblings.",
+      "Geoffrey's notes beneath the Altrincham album confirm both the family oral history verified by our 1921 Census ('adopted son, b. Birmingham') and the name of Uncle Fred's son pictured at his wedding: Bryan."
     ],
     "parents": [
       "marion_kay_perry"
@@ -3852,6 +4028,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/pamela_and_ron_1946_navy_wedding.jpg",
         "caption": "1946 Royal Navy Leading Signalman wedding photo ('Pamela & Ron') from the wider Stockport/Altrincham album."
+      },
+      {
+        "src": "photos/kay_linnell_formal_dinner_group.jpg",
+        "caption": "Formal Kay–Linnell dinner group — Dad's face key identifies Frank C. ('Clifton') Kay standing fourth from left beside father Uncle Frank (3rd left)."
       }
     ],
     "locations": [
@@ -4133,7 +4313,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "94 Old Broad St · Philatector",
     "relation": "Second Cousins (Sons of Stamp King John Wallace)",
     "tagline": "Turned 94 Old Broad Street into a legendary City of London stamp emporium and made the Bakelite electric watermark detector 'The Philatector' (UK Patent GB522018A) famous worldwide.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/clippings/philatector_patent_gb522018a.jpg",
+        "caption": "PRIMARY PATENT · UK Patent GB522018A (1938/1940) — optical electric watermark detector commercialized by H. & A. Wallace as 'The Philatector'."
+      }
+    ],
     "locations": [
       "lon_94_old_broad_st",
       "lon_chancery_lane",
