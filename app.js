@@ -597,99 +597,360 @@
     });
   }
 
-  // ================= PAN & ZOOM =================
-  function applyTransform() {
-    stage.style.transform = `translate(${tx}px, ${ty}px) scale(${scale})`;
+  // ================= PAN, PINCH-ZOOM & MOBILE/LAPTOP NAVIGATION =================
+  const dragHintEl = document.getElementById('drag-hint');
+  const zoomPctEl = document.getElementById('zoom-pct');
+  const navPadEl = document.getElementById('nav-pad');
+  let hasDragged = false;
+  let suppressClickUntil = 0;
+  let lastTouchTime = 0;
+  let animFrame = null;
+  let velX = 0, velY = 0;
+  let lastMoveTime = 0, lastMoveX = 0, lastMoveY = 0;
+
+  function fadeHintOnce() {
+    if (dragHintEl && !dragHintEl.classList.contains('faded')) {
+      dragHintEl.classList.add('faded');
+    }
   }
 
-  function centerOn(wx, wy, targetScale = scale) {
+  function getFitScale() {
     const r = viewport.getBoundingClientRect();
-    scale = Math.max(0.28, Math.min(1.65, targetScale));
-    tx = r.width / 2 - wx * scale;
-    ty = r.height / 2 - wy * scale;
+    const padX = r.width < 700 ? 18 : 48;
+    const padY = r.height < 600 ? 28 : 68;
+    return Math.min((r.width - padX) / STAGE_W, (r.height - padY) / STAGE_H);
+  }
+
+  function getMinScale() {
+    return Math.max(0.08, Math.min(0.18, getFitScale() * 0.85));
+  }
+
+  function getDefaultScale() {
+    const r = viewport.getBoundingClientRect();
+    if (r.width < 720) {
+      return Math.max(0.36, Math.min(0.56, r.width / 1050));
+    }
+    return 0.72;
+  }
+
+  function clampScale(s) {
+    return Math.max(getMinScale(), Math.min(1.85, s));
+  }
+
+  function applyTransform() {
+    stage.style.transform = `translate(${tx}px, ${ty}px) scale(${scale})`;
+    if (zoomPctEl) zoomPctEl.textContent = `${Math.round(scale * 100)}%`;
+  }
+
+  function stopAnim() {
+    if (animFrame) {
+      cancelAnimationFrame(animFrame);
+      animFrame = null;
+    }
+  }
+
+  function animateTo(targetTx, targetTy, targetScale, duration = 260) {
+    stopAnim();
+    const s0 = scale, x0 = tx, y0 = ty;
+    const s1 = clampScale(targetScale);
+    const t0 = performance.now();
+    function step(now) {
+      const p = Math.min(1, (now - t0) / duration);
+      const ease = 1 - Math.pow(1 - p, 3);
+      scale = s0 + (s1 - s0) * ease;
+      tx = x0 + (targetTx - x0) * ease;
+      ty = y0 + (targetTy - y0) * ease;
+      applyTransform();
+      if (p < 1) animFrame = requestAnimationFrame(step);
+      else animFrame = null;
+    }
+    animFrame = requestAnimationFrame(step);
+  }
+
+  function startInertia() {
+    stopAnim();
+    if (Math.hypot(velX, velY) < 0.35) return;
+    function glide() {
+      velX *= 0.91;
+      velY *= 0.91;
+      tx += velX * 16;
+      ty += velY * 16;
+      applyTransform();
+      if (Math.hypot(velX, velY) > 0.12) {
+        animFrame = requestAnimationFrame(glide);
+      } else {
+        animFrame = null;
+      }
+    }
+    animFrame = requestAnimationFrame(glide);
+  }
+
+  function centerOn(wx, wy, targetScale = scale, smooth = false) {
+    const r = viewport.getBoundingClientRect();
+    const s = clampScale(targetScale);
+    const targetTx = r.width / 2 - wx * s;
+    const targetTy = r.height / 2 - wy * s;
+    if (smooth) {
+      animateTo(targetTx, targetTy, s);
+    } else {
+      stopAnim();
+      scale = s;
+      tx = targetTx;
+      ty = targetTy;
+      applyTransform();
+    }
+  }
+
+  function centerDefault(smooth = false) {
+    centerOn(CX, CY - 15, getDefaultScale(), smooth);
+  }
+
+  function fitAll(smooth = true) {
+    centerOn(CX, CY - 30, getFitScale(), smooth);
+  }
+
+  function zoomAroundPoint(mx, my, factor) {
+    stopAnim();
+    const prev = scale;
+    const next = clampScale(scale * factor);
+    if (next === prev) return;
+    scale = next;
+    tx = mx - (mx - tx) * (scale / prev);
+    ty = my - (my - ty) * (scale / prev);
     applyTransform();
   }
 
-  function fitAll() {
-    const r = viewport.getBoundingClientRect();
-    const s = Math.min((r.width - 40) / STAGE_W, (r.height - 60) / STAGE_H);
-    centerOn(CX, CY - 40, Math.max(0.28, s));
-  }
-
+  // --- Mouse Drag ANYWHERE (even starting on top of a person card!) ---
   viewport.addEventListener('mousedown', (e) => {
-    if (e.target.closest('.tree-node, .center-spouse')) return;
+    if (e.button !== 0) return;
+    if (e.target.closest('.nav-pad')) return;
+    stopAnim();
     isDragging = true;
-    viewport.classList.add('dragging');
+    hasDragged = false;
     dragStartX = e.clientX;
     dragStartY = e.clientY;
     startTx = tx;
     startTy = ty;
+    velX = 0; velY = 0;
+    lastMoveX = e.clientX; lastMoveY = e.clientY; lastMoveTime = performance.now();
   });
 
   window.addEventListener('mousemove', (e) => {
     if (!isDragging) return;
-    tx = startTx + (e.clientX - dragStartX);
-    ty = startTy + (e.clientY - dragStartY);
-    applyTransform();
-  });
-
-  window.addEventListener('mouseup', () => {
-    isDragging = false;
-    viewport.classList.remove('dragging');
-  });
-
-  viewport.addEventListener('wheel', (e) => {
-    e.preventDefault();
-    const r = viewport.getBoundingClientRect();
-    const mx = e.clientX - r.left;
-    const my = e.clientY - r.top;
-    const prev = scale;
-    const factor = e.deltaY < 0 ? 1.12 : 0.89;
-    scale = Math.max(0.28, Math.min(1.65, scale * factor));
-    tx = mx - (mx - tx) * (scale / prev);
-    ty = my - (my - ty) * (scale / prev);
-    applyTransform();
-  }, { passive: false });
-
-  document.getElementById('btn-zoom-in').addEventListener('click', () => {
-    const r = viewport.getBoundingClientRect();
-    const wx = (r.width / 2 - tx) / scale;
-    const wy = (r.height / 2 - ty) / scale;
-    centerOn(wx, wy, scale * 1.22);
-  });
-  document.getElementById('btn-zoom-out').addEventListener('click', () => {
-    const r = viewport.getBoundingClientRect();
-    const wx = (r.width / 2 - tx) / scale;
-    const wy = (r.height / 2 - ty) / scale;
-    centerOn(wx, wy, scale / 1.22);
-  });
-  document.getElementById('btn-zoom-center').addEventListener('click', () => centerOn(CX, CY, 0.82));
-  document.getElementById('btn-zoom-fit').addEventListener('click', fitAll);
-
-  // Clicking empty parchment unpins open card
-  viewport.addEventListener('click', (e) => {
-    if (!e.target.closest('.tree-node, .center-spouse')) {
-      closeDrawer();
-      closeAncient();
+    const dx = e.clientX - dragStartX;
+    const dy = e.clientY - dragStartY;
+    if (!hasDragged && Math.hypot(dx, dy) >= 6) {
+      hasDragged = true;
+      viewport.classList.add('dragging');
+      fadeHintOnce();
+      clearTimeout(hoverTimeout);
+    }
+    if (hasDragged) {
+      const now = performance.now();
+      const dt = Math.max(8, now - lastMoveTime);
+      velX = (e.clientX - lastMoveX) / dt;
+      velY = (e.clientY - lastMoveY) / dt;
+      lastMoveX = e.clientX; lastMoveY = e.clientY; lastMoveTime = now;
+      tx = startTx + dx;
+      ty = startTy + dy;
+      applyTransform();
     }
   });
 
-  // ================= HOVER / PIN SINGLE-PERSON DOSSIER =================
-  function onNodeHover(pid) {
-    clearTimeout(hoverTimeout);
-    if (isPinned && activePersonId !== pid) return;
-    openPerson(pid, false);
+  window.addEventListener('mouseup', () => {
+    if (!isDragging) return;
+    isDragging = false;
+    viewport.classList.remove('dragging');
+    if (hasDragged) {
+      suppressClickUntil = performance.now() + 260;
+      startInertia();
+    }
+    hasDragged = false;
+  });
+
+  // --- Native Touch: 1-Finger Pan ANYWHERE + 2-Finger Pinch-to-Zoom ---
+  let touchMode = 'none'; // 'pan' | 'pinch'
+  let pinchStartDist = 0, pinchStartScale = 1;
+  let pinchWorldX = 0, pinchWorldY = 0;
+
+  viewport.addEventListener('touchstart', (e) => {
+    if (e.target.closest('.nav-pad')) return;
+    lastTouchTime = performance.now();
+    stopAnim();
+    if (e.touches.length === 1) {
+      touchMode = 'pan';
+      hasDragged = false;
+      const t = e.touches[0];
+      dragStartX = t.clientX;
+      dragStartY = t.clientY;
+      startTx = tx;
+      startTy = ty;
+      velX = 0; velY = 0;
+      lastMoveX = t.clientX; lastMoveY = t.clientY; lastMoveTime = performance.now();
+    } else if (e.touches.length === 2) {
+      e.preventDefault();
+      touchMode = 'pinch';
+      hasDragged = true;
+      fadeHintOnce();
+      const [t1, t2] = [e.touches[0], e.touches[1]];
+      const r = viewport.getBoundingClientRect();
+      const midX = (t1.clientX + t2.clientX) / 2 - r.left;
+      const midY = (t1.clientY + t2.clientY) / 2 - r.top;
+      pinchStartDist = Math.max(10, Math.hypot(t2.clientX - t1.clientX, t2.clientY - t1.clientY));
+      pinchStartScale = scale;
+      pinchWorldX = (midX - tx) / scale;
+      pinchWorldY = (midY - ty) / scale;
+    }
+  }, { passive: false });
+
+  viewport.addEventListener('touchmove', (e) => {
+    if (e.target.closest('.nav-pad')) return;
+    lastTouchTime = performance.now();
+    if (touchMode === 'pan' && e.touches.length === 1) {
+      const t = e.touches[0];
+      const dx = t.clientX - dragStartX;
+      const dy = t.clientY - dragStartY;
+      if (!hasDragged && Math.hypot(dx, dy) >= 7) {
+        hasDragged = true;
+        fadeHintOnce();
+      }
+      if (hasDragged) {
+        e.preventDefault();
+        const now = performance.now();
+        const dt = Math.max(8, now - lastMoveTime);
+        velX = (t.clientX - lastMoveX) / dt;
+        velY = (t.clientY - lastMoveY) / dt;
+        lastMoveX = t.clientX; lastMoveY = t.clientY; lastMoveTime = now;
+        tx = startTx + dx;
+        ty = startTy + dy;
+        applyTransform();
+      }
+    } else if (touchMode === 'pinch' && e.touches.length === 2) {
+      e.preventDefault();
+      const [t1, t2] = [e.touches[0], e.touches[1]];
+      const r = viewport.getBoundingClientRect();
+      const midX = (t1.clientX + t2.clientX) / 2 - r.left;
+      const midY = (t1.clientY + t2.clientY) / 2 - r.top;
+      const dist = Math.max(10, Math.hypot(t2.clientX - t1.clientX, t2.clientY - t1.clientY));
+      scale = clampScale(pinchStartScale * (dist / pinchStartDist));
+      tx = midX - pinchWorldX * scale;
+      ty = midY - pinchWorldY * scale;
+      applyTransform();
+    }
+  }, { passive: false });
+
+  viewport.addEventListener('touchend', (e) => {
+    lastTouchTime = performance.now();
+    if (e.touches.length === 1 && touchMode === 'pinch') {
+      // Seamless handoff from 2-finger pinch back to 1-finger pan
+      touchMode = 'pan';
+      const t = e.touches[0];
+      dragStartX = t.clientX;
+      dragStartY = t.clientY;
+      startTx = tx;
+      startTy = ty;
+      hasDragged = true;
+      return;
+    }
+    if (e.touches.length === 0) {
+      if (hasDragged) {
+        suppressClickUntil = performance.now() + 300;
+        if (touchMode === 'pan') startInertia();
+      }
+      hasDragged = false;
+      touchMode = 'none';
+    }
+  });
+
+  // --- Mouse Wheel & Laptop Trackpad (Pinch-Zoom + Two-Finger Horizontal Swipe + Wheel Zoom) ---
+  viewport.addEventListener('wheel', (e) => {
+    e.preventDefault();
+    fadeHintOnce();
+    const r = viewport.getBoundingClientRect();
+    const mx = e.clientX - r.left;
+    const my = e.clientY - r.top;
+
+    if (e.ctrlKey) {
+      // Laptop trackpad pinch-to-zoom!
+      const factor = Math.exp(-e.deltaY * 0.01);
+      zoomAroundPoint(mx, my, factor);
+      return;
+    }
+
+    // Two-finger horizontal trackpad pan (e.g. swiping left/right across Linnell & Calvert branches!)
+    if (Math.abs(e.deltaX) > 1.5 || e.shiftKey) {
+      stopAnim();
+      const panDx = e.shiftKey && e.deltaX === 0 ? e.deltaY : e.deltaX;
+      const panDy = e.shiftKey && e.deltaX === 0 ? 0 : e.deltaY;
+      tx -= panDx;
+      ty -= panDy;
+      applyTransform();
+      return;
+    }
+
+    // Mouse wheel or vertical scroll -> smooth zoom anchored on cursor (all the way out to full tree!)
+    const factor = Math.exp(-e.deltaY * 0.0022);
+    zoomAroundPoint(mx, my, factor);
+  }, { passive: false });
+
+  // --- Top Bar & Floating Navigator Pad Controls ---
+  function zoomStep(mult) {
+    const r = viewport.getBoundingClientRect();
+    const wx = (r.width / 2 - tx) / scale;
+    const wy = (r.height / 2 - ty) / scale;
+    centerOn(wx, wy, scale * mult, true);
   }
 
-  function onNodeLeave() {
-    if (isPinned) return;
-    clearTimeout(hoverTimeout);
-    hoverTimeout = setTimeout(() => {
-      if (!isPinned && !drawer.matches(':hover')) {
-        closeDrawer();
-      }
-    }, 320);
+  document.getElementById('btn-zoom-in').addEventListener('click', () => zoomStep(1.28));
+  document.getElementById('btn-zoom-out').addEventListener('click', () => zoomStep(1 / 1.28));
+  document.getElementById('btn-zoom-center').addEventListener('click', () => centerDefault(true));
+  document.getElementById('btn-zoom-fit').addEventListener('click', () => fitAll(true));
+
+  if (navPadEl) {
+    document.getElementById('nav-btn-in').addEventListener('click', () => zoomStep(1.28));
+    document.getElementById('nav-btn-out').addEventListener('click', () => zoomStep(1 / 1.28));
+    document.getElementById('nav-btn-center').addEventListener('click', () => centerDefault(true));
+    document.getElementById('nav-btn-full').addEventListener('click', () => fitAll(true));
+    navPadEl.querySelectorAll('[data-pan]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        fadeHintOnce();
+        const [dx, dy] = btn.dataset.pan.split(',').map(Number);
+        animateTo(tx + dx, ty + dy, scale, 220);
+      });
+    });
   }
+
+  // Keyboard Arrow / WASD Pan + Zoom Shortcuts (when not typing in search)
+  window.addEventListener('keydown', (e) => {
+    if (document.activeElement && ['INPUT', 'SELECT', 'TEXTAREA'].includes(document.activeElement.tagName)) return;
+    if (treeView.classList.contains('hidden')) return;
+    if (e.key === 'ArrowLeft' || e.key === 'a') { e.preventDefault(); animateTo(tx + 320, ty, scale, 180); }
+    else if (e.key === 'ArrowRight' || e.key === 'd') { e.preventDefault(); animateTo(tx - 320, ty, scale, 180); }
+    else if (e.key === 'ArrowUp' || e.key === 'w') { e.preventDefault(); animateTo(tx, ty + 240, scale, 180); }
+    else if (e.key === 'ArrowDown' || e.key === 's') { e.preventDefault(); animateTo(tx, ty - 240, scale, 180); }
+    else if (e.key === '+' || e.key === '=') { zoomStep(1.25); }
+    else if (e.key === '-' || e.key === '_') { zoomStep(1 / 1.25); }
+    else if (e.key === '0') { centerDefault(true); }
+    else if (e.key === 'f' || e.key === 'F') { fitAll(true); }
+  });
+
+  // Suppress accidental clicks right after dragging across a card!
+  viewport.addEventListener('click', (e) => {
+    if (performance.now() < suppressClickUntil) {
+      e.stopPropagation();
+      e.preventDefault();
+      return;
+    }
+    if (!e.target.closest('.tree-node, .center-spouse, .nav-pad')) {
+      closeDrawer();
+      closeAncient();
+    }
+  }, true);
+
+  // ================= CLICK-TO-OPEN / SWITCH SINGLE-PERSON DOSSIER =================
+  // Clean click/tap interaction (no intrusive hover popups while dragging across parchment!)
+  function onNodeHover() {}
+  function onNodeLeave() {}
 
   drawer.addEventListener('mouseenter', () => clearTimeout(hoverTimeout));
   drawer.addEventListener('mouseleave', () => {
@@ -1044,7 +1305,7 @@
     const blob = new Blob([kml], { type: 'application/vnd.google-earth.kml+xml' });
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
-    a.download = 'linnell_calvert_175_locations.kml';
+    a.download = 'linnell_calvert_185_locations.kml';
     a.click();
   }
 
@@ -1098,5 +1359,5 @@
   // Boot!
   document.getElementById('map-count-pill').textContent = LOCATIONS.length;
   renderTree();
-  centerOn(CX, CY - 15, 0.74);
+  centerDefault(false);
 })();
