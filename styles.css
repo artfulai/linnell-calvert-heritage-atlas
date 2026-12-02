@@ -36,35 +36,46 @@ html, body {
   background: var(--parchment);
 }
 
+body {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  height: 100dvh;
+}
+
 .hidden { display: none !important; }
 
 /* ==========================================================================
    MINIMALIST TOP PARCHMENT RIBBON
    ========================================================================== */
 .top-bar {
-  position: fixed;
-  top: 0; left: 0; right: 0;
-  height: 54px;
+  position: relative;
+  flex-shrink: 0;
+  min-height: 54px;
+  height: auto;
   z-index: 500;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 14px;
-  padding: 0 18px;
-  background: linear-gradient(180deg, rgba(251, 244, 228, 0.96), rgba(242, 229, 200, 0.94));
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  padding: 6px 16px;
+  background: linear-gradient(180deg, rgba(251, 244, 228, 0.98), rgba(242, 229, 200, 0.96));
   border-bottom: 1.5px solid var(--gold-soft);
   box-shadow: 0 2px 12px rgba(36, 25, 16, 0.08);
   backdrop-filter: blur(6px);
 }
 
-.brand {
+.brand,
+.brand-block {
   display: flex;
   align-items: center;
   gap: 10px;
   min-width: 0;
 }
 
-.crest-seal {
+.crest-seal,
+.crest-badge {
   width: 34px;
   height: 34px;
   border-radius: 50%;
@@ -74,32 +85,37 @@ html, body {
   align-items: center;
   justify-content: center;
   font-family: 'Cinzel', serif;
-  font-size: 11px;
+  font-size: 10.5px;
   font-weight: 700;
   color: var(--ink);
   flex-shrink: 0;
 }
 
-.brand h1 {
+.brand h1,
+.site-title {
   margin: 0;
   font-family: 'Cinzel', serif;
-  font-size: 14.5px;
+  font-size: 14px;
   font-weight: 700;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.05em;
+  line-height: 1.2;
   color: var(--ink);
   white-space: nowrap;
 }
 
-.brand .subtitle {
-  margin: 0;
-  font-size: 11.5px;
+.brand .subtitle,
+.site-sub {
+  margin: 1px 0 0;
+  font-size: 11.2px;
   font-style: italic;
+  line-height: 1.2;
   color: var(--ink-muted);
   white-space: nowrap;
 }
 
 .mode-switch {
   display: flex;
+  align-items: center;
   background: rgba(165, 122, 46, 0.14);
   border: 1px solid var(--gold-soft);
   border-radius: 999px;
@@ -110,16 +126,19 @@ html, body {
 .mode-btn {
   border: none;
   background: transparent;
-  padding: 5px 14px;
+  padding: 5px 12px;
   border-radius: 999px;
   font-family: 'Cinzel', serif;
-  font-size: 11px;
+  font-size: 10.8px;
   font-weight: 600;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.03em;
   color: var(--ink-soft);
   cursor: pointer;
   transition: all 0.18s ease;
   white-space: nowrap;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
 }
 
 .mode-btn.active {
@@ -139,7 +158,7 @@ html, body {
 }
 
 .search-wrap input {
-  width: 175px;
+  width: 160px;
   padding: 5px 10px;
   border-radius: 999px;
   border: 1px solid var(--gold-soft);
@@ -185,34 +204,34 @@ html, body {
 .zoom-group {
   display: flex;
   align-items: center;
-  gap: 3px;
+  gap: 4px;
 }
 
 .icon-btn {
   border: 1px solid var(--gold-soft);
   background: rgba(255, 252, 244, 0.9);
   color: var(--ink);
-  border-radius: 4px;
+  border-radius: 5px;
   height: 28px;
   min-width: 28px;
-  padding: 0 7px;
+  padding: 0 8px;
   font-family: 'Cinzel', serif;
   font-size: 13px;
   font-weight: 600;
   cursor: pointer;
+  white-space: nowrap;
 }
-.icon-btn.text-btn { font-size: 10px; letter-spacing: 0.04em; }
+.icon-btn.text-btn { font-size: 10px; letter-spacing: 0.03em; }
 .icon-btn:hover { background: var(--parchment-deep); }
 
 /* ==========================================================================
    FULL-BLEED AGED PARCHMENT TREE VIEWPORT
    ========================================================================== */
 .tree-view {
-  position: fixed;
-  top: 54px;
-  left: 0;
-  right: 0;
-  bottom: 0;
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  width: 100%;
 }
 
 .parchment-viewport {
@@ -616,8 +635,8 @@ html, body {
    FLOATING SINGLE-PERSON HEIRLOOM DOSSIER CARD
    ========================================================================== */
 .person-drawer {
-  position: fixed;
-  top: 66px;
+  position: absolute;
+  top: 12px;
   right: 16px;
   bottom: 56px;
   width: 455px;
@@ -988,11 +1007,10 @@ html, body {
    VIEW 2: STANDALONE WORLD MAP EXPLORER
    ========================================================================== */
 .world-map-view {
-  position: fixed;
-  top: 54px;
-  left: 0;
-  right: 0;
-  bottom: 0;
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  width: 100%;
   display: flex;
   flex-direction: column;
   background: var(--parchment);
@@ -1173,16 +1191,18 @@ html, body {
 }
 
 @media (max-width: 900px) {
-  .brand .subtitle, .wing-label { display: none; }
-  .brand h1 { font-size: 12.5px; }
-  .top-bar { height: auto; min-height: 52px; flex-wrap: wrap; padding: 6px 10px; gap: 6px; }
-  .tree-view, .world-map-view { top: 88px; }
-  .top-controls { width: 100%; justify-content: space-between; }
-  .search-wrap { flex: 1; }
-  .search-wrap input { width: 100%; }
-  .zoom-group { display: none; }
+  .brand .subtitle, .site-sub, .wing-label { display: none; }
+  .brand h1, .site-title { font-size: 12.2px; white-space: normal; }
+  .crest-seal, .crest-badge { width: 28px; height: 28px; font-size: 9px; }
+  .top-bar { height: auto; min-height: 46px; flex-wrap: wrap; padding: 6px 10px; gap: 6px; }
+  .mode-switch { width: 100%; justify-content: flex-start; overflow-x: auto; }
+  .mode-btn { padding: 4px 7px; font-size: 8.8px; }
+  .top-controls { width: 100%; justify-content: space-between; gap: 6px; }
+  .search-wrap { flex: 1; min-width: 110px; }
+  .search-wrap input { width: 100%; font-size: 12.5px; }
+  .zoom-group { display: flex; gap: 4px; }
+  .icon-btn.text-btn { font-size: 9px; padding: 0 6px; height: 26px; }
   .drag-hint { display: none; }
-  .nav-pad { left: 10px; bottom: 10px; padding: 5px 7px; gap: 6px; }
   .person-drawer {
     width: calc(100vw - 16px) !important;
     left: 8px !important;
@@ -1194,6 +1214,267 @@ html, body {
   .ancient-tabs-bar { justify-content: flex-start; overflow-x: auto; -webkit-overflow-scrolling: touch; padding: 0 10px; }
   .ancient-tabs { justify-content: flex-start; flex-wrap: nowrap; }
   .ancient-drawer-body { grid-template-columns: 1fr; }
-  .map-split { grid-template-columns: 1fr; }
-  .map-directory { display: none; }
+  .map-split {
+    display: flex;
+    flex-direction: column;
+  }
+  .full-world-map {
+    flex: 1;
+    min-height: 46vh;
+  }
+  .map-directory {
+    display: flex;
+    width: 100%;
+    height: 32vh;
+    border-left: none;
+    border-top: 1px solid var(--gold-soft);
+  }
+}
+
+
+/* ============================================================================
+   3-TIER HEIRLOOM CARD HIERARCHY (FEATURED / STANDARD / COMPACT)
+   ============================================================================ */
+.tree-node.tier-featured {
+  width: 242px;
+  padding: 9px 11px;
+  background: linear-gradient(180deg, rgba(255, 252, 242, 0.99), rgba(246, 236, 211, 0.98));
+  border: 2px solid #9f7935;
+  box-shadow: 0 4px 16px rgba(42, 26, 12, 0.24), inset 0 0 0 2px rgba(255, 250, 236, 0.85), inset 0 0 0 3px rgba(169, 124, 46, 0.38);
+}
+.tree-node.tier-featured.branch-paternal { border-top: 4px solid #1e4d3b; }
+.tree-node.tier-featured.branch-maternal { border-top: 4px solid #7e2629; }
+.tree-node.tier-featured .node-name {
+  font-weight: 700;
+  font-size: 13.6px;
+  color: #1c1208;
+  letter-spacing: 0.01em;
+}
+.tree-node.tier-featured .node-avatar {
+  width: 42px;
+  height: 42px;
+  border: 2px solid #a97c2e;
+}
+.featured-star {
+  color: #a97c2e;
+  font-size: 11px;
+  margin-right: 3px;
+}
+
+.tree-node.tier-standard {
+  width: 224px;
+  padding: 7px 10px;
+}
+
+.tree-node.tier-compact {
+  width: 204px;
+  padding: 5px 8px;
+  background: rgba(253, 249, 239, 0.91);
+  border-color: rgba(150, 120, 74, 0.55);
+  box-shadow: 0 2px 7px rgba(42, 26, 12, 0.12);
+}
+.tree-node.tier-compact .node-avatar {
+  width: 28px;
+  height: 28px;
+  font-size: 10px;
+}
+.tree-node.tier-compact .node-name {
+  font-size: 11.8px;
+  font-weight: 600;
+}
+.tree-node.tier-compact .node-rel {
+  font-size: 10px;
+}
+.tree-node.tier-compact .node-meta {
+  font-size: 9.8px;
+}
+
+.mode-link {
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  color: #3e2d1a;
+}
+.mode-link:hover {
+  background: rgba(169, 124, 46, 0.16);
+}
+
+/* ============================================================================
+   SHARED WALKING WORLD MAP & STANDALONE map.html STYLES
+   ============================================================================ */
+.standalone-map-body {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+}
+.standalone-map-main {
+  position: relative !important;
+  inset: auto !important;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+.h-cluster-wrap { background: transparent !important; border: none !important; }
+.h-cluster {
+  width: 100%; height: 100%;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Inter', sans-serif; font-size: 12px; font-weight: 700;
+  color: #fffdf7;
+  border: 2.5px solid #fffdf7;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.35);
+}
+.h-cluster.cluster-pat { background: rgba(30, 77, 59, 0.92); }
+.h-cluster.cluster-mat { background: rgba(126, 38, 41, 0.92); }
+.h-pin-wrap { background: transparent !important; border: none !important; }
+.h-pin-dot {
+  width: 14px; height: 14px; border-radius: 50%;
+  border: 2px solid #fffdf7;
+  box-shadow: 0 1px 5px rgba(0,0,0,0.45);
+}
+
+.wm-popup {
+  font-family: 'EB Garamond', Georgia, serif;
+  color: #261b10;
+  max-width: 300px;
+}
+.wm-pop-title {
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 13px;
+  font-weight: 700;
+  color: #1f150b;
+  line-height: 1.25;
+}
+.wm-pop-meta {
+  font-size: 11.5px;
+  font-style: italic;
+  color: #7a6249;
+  margin: 2px 0 6px;
+}
+.wm-pop-people, .dir-item-people {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin: 5px 0 6px;
+}
+.wm-person-link {
+  display: inline-block;
+  font-family: 'EB Garamond', Georgia, serif;
+  font-size: 12px;
+  line-height: 1.2;
+  padding: 2px 7px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 600;
+  border: 1px solid rgba(169, 124, 46, 0.35);
+  transition: background 0.15s ease, transform 0.12s ease;
+}
+.wm-person-link:hover {
+  transform: translateY(-1px);
+  text-decoration: underline;
+}
+.wm-pl-pat { background: rgba(30, 77, 59, 0.1); color: #163d2e; border-color: rgba(30, 77, 59, 0.32); }
+.wm-pl-mat { background: rgba(126, 38, 41, 0.1); color: #6c1e21; border-color: rgba(126, 38, 41, 0.32); }
+.wm-pl-anc { background: rgba(169, 124, 46, 0.14); color: #5b4125; border-color: rgba(169, 124, 46, 0.42); }
+.wm-kin {
+  font-weight: 400;
+  font-style: italic;
+  opacity: 0.88;
+}
+.wm-pop-summary {
+  font-size: 12.5px;
+  line-height: 1.38;
+  margin: 5px 0 8px;
+  color: #36281a;
+}
+.wm-pop-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  border-top: 1px solid rgba(169, 124, 46, 0.28);
+  padding-top: 6px;
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+}
+.wm-pop-actions a {
+  color: #1e4d3b;
+  font-weight: 600;
+  text-decoration: none;
+}
+.wm-pop-actions a:hover { text-decoration: underline; }
+
+.dir-item-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+}
+.dir-branch-dot {
+  width: 9px; height: 9px; border-radius: 50%;
+  margin-top: 5px; flex-shrink: 0;
+}
+.dir-item-summary {
+  font-size: 12px;
+  color: #4f3d2b;
+  line-height: 1.32;
+  margin: 3px 0 5px;
+}
+.dir-coords {
+  font-size: 10px;
+  color: #7a6249;
+}
+.dir-links {
+  display: inline-flex;
+  gap: 8px;
+}
+.gpx-btn {
+  background: #7e2629 !important;
+  border-color: #621c1f !important;
+}
+.gpx-btn:hover { background: #621c1f !important; }
+.standalone-link-btn {
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  background: #5b4125 !important;
+}
+
+@media (max-width: 820px) {
+  .map-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 5px;
+    padding: 6px 10px;
+  }
+  .map-filters, .map-actions {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+  .map-filters input, .map-filters select {
+    flex: 1 1 140px;
+    font-size: 12px;
+    padding: 4px 8px;
+  }
+  .pill-btn {
+    padding: 3px 8px;
+    font-size: 9px;
+  }
+  .kml-btn {
+    padding: 4px 8px;
+    font-size: 9px;
+  }
+  .map-split {
+    display: flex;
+    flex-direction: column;
+  }
+  .full-world-map {
+    flex: 1;
+    min-height: 240px;
+  }
+  .map-directory {
+    width: 100% !important;
+    height: 28vh;
+    max-height: 230px;
+  }
 }
