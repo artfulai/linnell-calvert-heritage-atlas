@@ -5497,53 +5497,6 @@ window.HERITAGE_LOCATIONS = [
     "branch": "maternal"
   },
   {
-    "id": "lon_83_anerley_rd_penge",
-    "name": "83 Anerley Road, Penge, London SE20",
-    "region": "London & Greater London",
-    "lat": 51.41463,
-    "lon": -0.07014,
-    "people": [
-      "Eliza Clara Easley (Tessa's great-grandmother)",
-      "John Wallace ('Stamp King') (Tessa's 1st cousin 2× removed)",
-      "Grace & Evelyn Calvert (Tessa's 2nd cousins once removed)",
-      "H. & A. Wallace (Philatector) (Tessa's 2nd cousins once removed)"
-    ],
-    "summary": "1921–1939 home of 'King of the Stamp Wholesalers' John Alfred Grace Wallace (hosted Aunt Eliza Clara Calvert in 1921), just 350 metres from cousin Dolphe Calvert at 23/25 Cintra Park.",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.41262,-0.06729",
-    "precision": "street",
-    "confidence": "[CONFIRMED]",
-    "verification_source": "Postcodes.io SE20 8AN + 1921/1939 Census RG15/03520 & RG101/1270G",
-    "canonical_url": "https://www.findmypast.co.uk/",
-    "audit_note": "83 Anerley Road, Penge SE20 8AU (exact rooftop)",
-    "people_links": [
-      {
-        "id": "eliza_clara_easley",
-        "name": "Eliza Clara Easley",
-        "kinship": "Tessa's great-grandmother",
-        "branch": "maternal"
-      },
-      {
-        "id": "john_alfred_wallace",
-        "name": "John Wallace ('Stamp King')",
-        "kinship": "Tessa's 1st cousin 2× removed",
-        "branch": "maternal"
-      },
-      {
-        "id": "dolphe_daughters_calvert",
-        "name": "Grace & Evelyn Calvert",
-        "kinship": "Tessa's 2nd cousins once removed",
-        "branch": "maternal"
-      },
-      {
-        "id": "herbert_albert_wallace",
-        "name": "H. & A. Wallace (Philatector)",
-        "kinship": "Tessa's 2nd cousins once removed",
-        "branch": "maternal"
-      }
-    ],
-    "branch": "maternal"
-  },
-  {
     "id": "lon_80_grand_parade_harringay",
     "name": "80 Grand Parade, Green Lanes, Harringay, London N4",
     "region": "London & Greater London",
@@ -12037,6 +11990,127 @@ window.HERITAGE_LOCATIONS = [
         "id": "james_macklam_5_children",
         "name": "Janice, Sarah, Clive, Kathleen & Jacqueline",
         "kinship": "Philip & Kristian's maternal 2nd cousins (Tessa's 1C1R)",
+        "branch": "maternal"
+      }
+    ]
+  },
+  {
+    "id": "se_coverack_carnsulan",
+    "name": "Carnsulan Nurseries, Coverack, Lizard Peninsula, Cornwall",
+    "region": "South East & South West England",
+    "lat": 50.02585,
+    "lon": -5.09815,
+    "people": [
+      "Twins Roderick (Daffodils) & Paul Calvert (Tessa's 2nd cousins once removed)"
+    ],
+    "summary": "Cornish cliffside daffodil nursery run by Albert F. Calvert's twin son Roderick ('Rodrigo') Frank Calvert (1907–1953), breeding famed RHS cultivars 'Cornish Prince', 'Portallow', 'Abinadab', and 'Coverack Lad'.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.02585,-5.09815",
+    "precision": "village",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 7 Primary Archival & OSM Verified Coordinates",
+    "canonical_url": "https://kresenkernow.org/",
+    "audit_note": "Carnsulan Nurseries, Coverack, Lizard Peninsula, Cornwall (Phase 7 verified)",
+    "people_links": [
+      {
+        "id": "albert_calvert_younger_sons",
+        "name": "Twins Roderick (Daffodils) & Paul Calvert",
+        "kinship": "Tessa's 2nd cousins once removed",
+        "branch": "maternal"
+      }
+    ]
+  },
+  {
+    "id": "se_margate_weston_rd",
+    "name": "Weston Road, Margate, Kent",
+    "region": "South East & South West England",
+    "lat": 51.3849,
+    "lon": 1.3768,
+    "people": [
+      "Gordon Roland Calvert (Tessa's uncle)"
+    ],
+    "summary": "Kent coastal street where Tessa's uncle Gordon Roland Calvert (b. 1912) lived in 1959–60 after returning from his 1930s Australian tanning career (East Kent Times, Jan 1960).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.38490,1.37680",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 7 Primary Archival & OSM Verified Coordinates",
+    "canonical_url": "https://www.britishnewspaperarchive.com/",
+    "audit_note": "Weston Road, Margate, Kent (Phase 7 verified)",
+    "people_links": [
+      {
+        "id": "gordon_roland_calvert",
+        "name": "Gordon Roland Calvert",
+        "kinship": "Tessa's uncle",
+        "branch": "maternal"
+      }
+    ]
+  },
+  {
+    "id": "mid_braunston_cross_guns",
+    "name": "High Street (Site of Cross Guns Inn), Braunston, Northamptonshire",
+    "region": "Midlands (Northamptonshire & Warwickshire)",
+    "lat": 52.28862,
+    "lon": -1.20155,
+    "people": [
+      "Edward & Joseph John Linnell (Geoff's 2× great-uncles)",
+      "Anne, Rosa, Hannah, Lucy & Joseph (Geoff's 1st cousins 3× removed)"
+    ],
+    "summary": "Historic canal-junction village inn run by Daventry plumber Joseph John Linnell (1835–1875) and wife Phillippa Johnson (of Daventry's Swan Inn) with their five children.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.28862,-1.20155",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 7 Primary Archival & OSM Verified Coordinates",
+    "canonical_url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1871%2F0016875032",
+    "audit_note": "High Street (Site of Cross Guns Inn), Braunston, Northamptonshire (Phase 7 verified)",
+    "people_links": [
+      {
+        "id": "joseph_john_edward_linnell",
+        "name": "Edward & Joseph John Linnell",
+        "kinship": "Geoff's 2× great-uncles",
+        "branch": "paternal"
+      },
+      {
+        "id": "braunston_linnell_children",
+        "name": "Anne, Rosa, Hannah, Lucy & Joseph",
+        "kinship": "Geoff's 1st cousins 3× removed",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "lon_83_anerley_rd_penge",
+    "name": "83 Anerley Road ('St Normans'), Penge, London SE20",
+    "region": "London & Home Counties",
+    "lat": 51.41432,
+    "lon": -0.06418,
+    "people": [
+      "John Wallace ('Stamp King') (Tessa's 1st cousin 2× removed)",
+      "Mabel, Lilian & Myron Wallace (Tessa's 2nd cousins once removed)",
+      "H. & A. Wallace (Philatector) (Tessa's 2nd cousins once removed)"
+    ],
+    "summary": "Edwardian home of Stamp King John Alfred Grace Wallace, Clara Middleton & their seven children (1921 Census, hosting 71-year-old Eliza Clara Calvert) — and headquarters of 'Wallace's Daimler Hire Service' (1933–34).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.41432,-0.06418",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 7 Primary Archival & OSM Verified Coordinates",
+    "canonical_url": "https://www.findmypast.co.uk/",
+    "audit_note": "83 Anerley Road ('St Normans'), Penge, London SE20 (Phase 7 verified)",
+    "people_links": [
+      {
+        "id": "john_alfred_wallace",
+        "name": "John Wallace ('Stamp King')",
+        "kinship": "Tessa's 1st cousin 2× removed",
+        "branch": "maternal"
+      },
+      {
+        "id": "mabel_lilian_myron_wallace",
+        "name": "Mabel, Lilian & Myron Wallace",
+        "kinship": "Tessa's 2nd cousins once removed",
+        "branch": "maternal"
+      },
+      {
+        "id": "herbert_albert_wallace",
+        "name": "H. & A. Wallace (Philatector)",
+        "kinship": "Tessa's 2nd cousins once removed",
         "branch": "maternal"
       }
     ]

@@ -131,21 +131,21 @@ window.HERITAGE_LAYOUT = {
     },
     "elsie_ruth_linnell": {
       "x": 3000,
-      "y": 1770,
+      "y": 1760,
       "direct": false,
       "tier": "featured",
       "col": "P1"
     },
     "neville_charles_linnell": {
       "x": 3000,
-      "y": 1895,
+      "y": 1864,
       "direct": false,
       "tier": "compact",
       "col": "P1"
     },
     "harry_wilfred_linnell": {
       "x": 3000,
-      "y": 2040,
+      "y": 2058,
       "direct": true,
       "tier": "featured",
       "col": "P1"
@@ -761,14 +761,14 @@ window.HERITAGE_LAYOUT = {
     },
     "colin_graham_calvert_bossey": {
       "x": 4960,
-      "y": 1810,
+      "y": 1738,
       "direct": false,
       "tier": "standard",
       "col": "M0"
     },
     "elaina_bossey": {
       "x": 4960,
-      "y": 1945,
+      "y": 1925,
       "direct": false,
       "tier": "compact",
       "col": "M0"
@@ -789,28 +789,28 @@ window.HERITAGE_LAYOUT = {
     },
     "rosemary_anne_baker": {
       "x": 4960,
-      "y": 3360,
+      "y": 3667,
       "direct": false,
-      "tier": "compact",
+      "tier": "standard",
       "col": "M0"
     },
     "james_g_macklam_1935": {
       "x": 4960,
-      "y": 3610,
+      "y": 3570,
       "direct": false,
       "tier": "compact",
       "col": "M0"
     },
     "vincent_d_macklam_1941": {
       "x": 4960,
-      "y": 3715,
+      "y": 3764,
       "direct": false,
       "tier": "compact",
       "col": "M0"
     },
     "isobel_m_macklam_1949": {
       "x": 4960,
-      "y": 3820,
+      "y": 3854,
       "direct": false,
       "tier": "compact",
       "col": "M0"
@@ -950,28 +950,28 @@ window.HERITAGE_LAYOUT = {
     },
     "herbert_albert_wallace": {
       "x": 5400,
-      "y": 3060,
+      "y": 3052,
       "direct": false,
       "tier": "standard",
       "col": "M1"
     },
     "william_bernadine_wallace": {
       "x": 5400,
-      "y": 3170,
+      "y": 3149,
       "direct": false,
       "tier": "compact",
       "col": "M1"
     },
     "dolphe_daughters_calvert": {
       "x": 5400,
-      "y": 3295,
+      "y": 3329,
       "direct": false,
       "tier": "compact",
       "col": "M1"
     },
     "alfred_edward_victor_calvert": {
       "x": 5400,
-      "y": 3400,
+      "y": 3419,
       "direct": false,
       "tier": "compact",
       "col": "M1"
@@ -992,21 +992,21 @@ window.HERITAGE_LAYOUT = {
     },
     "joseph_macklam": {
       "x": 5400,
-      "y": 3860,
+      "y": 3812,
       "direct": false,
       "tier": "featured",
       "col": "M1"
     },
     "norah_hearne_macklam": {
       "x": 5400,
-      "y": 3980,
+      "y": 4006,
       "direct": false,
       "tier": "compact",
       "col": "M1"
     },
     "catherine_ogilvie_macklam_dack": {
       "x": 5400,
-      "y": 4125,
+      "y": 4193,
       "direct": false,
       "tier": "standard",
       "col": "M1"
@@ -1612,6 +1612,118 @@ window.HERITAGE_LAYOUT = {
       "direct": false,
       "tier": "standard",
       "col": "MM1"
+    },
+    "pamela_neil_calvert": {
+      "x": 4960,
+      "y": 1835,
+      "direct": false,
+      "tier": "compact",
+      "col": "M0"
+    },
+    "christopher_ann_calvert": {
+      "x": 4960,
+      "y": 2015,
+      "direct": false,
+      "tier": "compact",
+      "col": "M0"
+    },
+    "david_j_calvert_1941": {
+      "x": 4960,
+      "y": 2105,
+      "direct": false,
+      "tier": "compact",
+      "col": "M0"
+    },
+    "mabel_lilian_myron_wallace": {
+      "x": 5400,
+      "y": 3239,
+      "direct": false,
+      "tier": "compact",
+      "col": "M1"
+    },
+    "clive_jean_wallace": {
+      "x": 4960,
+      "y": 3060,
+      "direct": false,
+      "tier": "compact",
+      "col": "M0"
+    },
+    "ann_john_mepham": {
+      "x": 4960,
+      "y": 3170,
+      "direct": false,
+      "tier": "compact",
+      "col": "M0"
+    },
+    "ronald_ogilvie_macklam": {
+      "x": 5400,
+      "y": 3916,
+      "direct": false,
+      "tier": "compact",
+      "col": "M1"
+    },
+    "edwin_gordon_ogilvie_macklam": {
+      "x": 5400,
+      "y": 4096,
+      "direct": false,
+      "tier": "compact",
+      "col": "M1"
+    },
+    "braunston_linnell_children": {
+      "x": 2120,
+      "y": 785,
+      "direct": false,
+      "tier": "compact",
+      "col": "P3"
+    },
+    "edward_george_4_children": {
+      "x": 2560,
+      "y": 1020,
+      "direct": false,
+      "tier": "compact",
+      "col": "P2"
+    },
+    "charles_alice_linnell_3_sons": {
+      "x": 2560,
+      "y": 1120,
+      "direct": false,
+      "tier": "compact",
+      "col": "P2"
+    },
+    "harris_willars_linnell_cousins": {
+      "x": 3000,
+      "y": 1290,
+      "direct": false,
+      "tier": "standard",
+      "col": "P1"
+    },
+    "marilyn_coton_julie_deborah_kay": {
+      "x": 3860,
+      "y": 3210,
+      "direct": false,
+      "tier": "compact",
+      "col": "PM1"
+    },
+    "gillian_jeanette_cure_1944": {
+      "x": 3440,
+      "y": 3690,
+      "direct": false,
+      "tier": "compact",
+      "col": "P0"
+    },
+    "edna_vera_norma_loughton": {
+      "x": 3000,
+      "y": 1954,
+      "direct": false,
+      "tier": "compact",
+      "col": "P1"
+    },
+    "annie_kay_1879": {
+      "x": 2560,
+      "y": 3020,
+      "direct": false,
+      "tier": "compact",
+      "col": "P2"
     }
   },
   "FAMILIES": [
@@ -2429,7 +2541,8 @@ window.HERITAGE_LAYOUT = {
       ],
       "children": [
         "herbert_albert_wallace",
-        "william_bernadine_wallace"
+        "william_bernadine_wallace",
+        "mabel_lilian_myron_wallace"
       ],
       "branch": "maternal",
       "label": "Children of J. A. G. Wallace",
@@ -2885,6 +2998,174 @@ window.HERITAGE_LAYOUT = {
         "isobel_macklam_mitchell_children"
       ],
       "branch": "maternal",
+      "showBox": false
+    },
+    {
+      "id": "fam_mary_baker_rosemary",
+      "parents": [
+        "mary_macklam"
+      ],
+      "children": [
+        "rosemary_anne_baker"
+      ],
+      "branch": "maternal",
+      "showBox": false
+    },
+    {
+      "id": "fam_cyril_calvert_kids",
+      "parents": [
+        "albert_cyril_calvert"
+      ],
+      "children": [
+        "pamela_neil_calvert"
+      ],
+      "branch": "maternal",
+      "showBox": false
+    },
+    {
+      "id": "fam_leonard_calvert_kids",
+      "parents": [
+        "leonard_edward_lawrence_calvert"
+      ],
+      "children": [
+        "christopher_ann_calvert"
+      ],
+      "branch": "maternal",
+      "showBox": false
+    },
+    {
+      "id": "fam_paul_calvert_kids",
+      "parents": [
+        "albert_calvert_younger_sons"
+      ],
+      "children": [
+        "david_j_calvert_1941"
+      ],
+      "branch": "maternal",
+      "showBox": false
+    },
+    {
+      "id": "fam_herbert_albert_kids",
+      "parents": [
+        "herbert_albert_wallace"
+      ],
+      "children": [
+        "clive_jean_wallace"
+      ],
+      "branch": "maternal",
+      "showBox": false
+    },
+    {
+      "id": "fam_bernadine_mepham_kids",
+      "parents": [
+        "william_bernadine_wallace"
+      ],
+      "children": [
+        "ann_john_mepham"
+      ],
+      "branch": "maternal",
+      "showBox": false
+    },
+    {
+      "id": "fam_anthony_john_macklam_kids",
+      "parents": [
+        "anthony_john_macklam"
+      ],
+      "children": [
+        "ronald_ogilvie_macklam"
+      ],
+      "branch": "maternal",
+      "showBox": false
+    },
+    {
+      "id": "fam_edwin_ogilvie_macklam_sons",
+      "parents": [
+        "edwin_ogilvie_macklam"
+      ],
+      "children": [
+        "edwin_gordon_ogilvie_macklam"
+      ],
+      "branch": "maternal",
+      "showBox": false
+    },
+    {
+      "id": "fam_joseph_john_braunston_kids",
+      "parents": [
+        "joseph_john_edward_linnell"
+      ],
+      "children": [
+        "braunston_linnell_children"
+      ],
+      "branch": "paternal",
+      "showBox": false
+    },
+    {
+      "id": "fam_edward_charles_linnell_kids",
+      "parents": [
+        "edward_george_charles_linnell"
+      ],
+      "children": [
+        "edward_george_4_children",
+        "charles_alice_linnell_3_sons"
+      ],
+      "branch": "paternal",
+      "showBox": false
+    },
+    {
+      "id": "fam_harris_willars_kids",
+      "parents": [
+        "annie_e_linnell_harris",
+        "margaret_linnell_1887"
+      ],
+      "children": [
+        "harris_willars_linnell_cousins"
+      ],
+      "branch": "paternal",
+      "showBox": false
+    },
+    {
+      "id": "fam_bob_kay_grandkids",
+      "parents": [
+        "winifred_gladys_coton_kay",
+        "edward_hilton_kay"
+      ],
+      "children": [
+        "marilyn_coton_julie_deborah_kay"
+      ],
+      "branch": "paternal",
+      "showBox": false
+    },
+    {
+      "id": "fam_cure_twins_1944",
+      "parents": [
+        "beatrice_kay_cure"
+      ],
+      "children": [
+        "gillian_jeanette_cure_1944"
+      ],
+      "branch": "paternal",
+      "showBox": false
+    },
+    {
+      "id": "fam_thomas_martha_loughton_kids",
+      "parents": [
+        "frederick_martha_loughton"
+      ],
+      "children": [
+        "edna_vera_norma_loughton"
+      ],
+      "branch": "paternal",
+      "showBox": false
+    },
+    {
+      "id": "fam_robert_dawson_kay_kids",
+      "parents": [
+        "robert_dawson_kay"
+      ],
+      "children": [
+        "annie_kay_1879"
+      ],
+      "branch": "paternal",
       "showBox": false
     }
   ],

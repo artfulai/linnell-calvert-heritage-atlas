@@ -14,6 +14,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/daventry_market_square.jpg",
         "caption": "Daventry Market Square — heart of the ancient West Northamptonshire Linnell corridor."
+      },
+      {
+        "src": "photos/historical/bayeux_normandy_medieval.jpg",
+        "caption": "MEDIEVAL NORMANDY · Bayeux & the Bessin bailiwick (Calvados), where the 1198 Exchequer Roll records Rob. Lunel barely 10.5 miles from Ralph de Keynes's Cahagnes."
+      },
+      {
+        "src": "photos/historical/lunel_herault_france.jpg",
+        "caption": "SOUTHERN FRANCE · Lunel (Hérault, Languedoc) — famed medieval Pescalunes barony tested and distinguished from our Lower Normandy Bessin Lunels."
       }
     ],
     "locations": [
@@ -98,7 +106,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Anglo-Saxon Pastoral Roots",
     "relation": "Ancient Maternal Clan Origins (Yorkshire → Cornwall)",
     "tagline": "Tessa's maiden name Calvert — inherited from her father Capt. Derrick Calvert and grandfather George Calvert — springs from sturdy 13th-century Yorkshire 'calf-herdsmen' rather than any Flemish noble legend.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/appledore_devon_estuary.jpg",
+        "caption": "NORTH DEVON · Appledore on the River Torridge — maritime shipwright estuary linking Capt. Rowland Calvert's Devon-Cornwall world and Thomas Girtin's 1797 watercolour."
+      }
+    ],
     "locations": [
       "se_st_winnow",
       "se_lostwithiel",
@@ -153,6 +166,18 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/scot_1851_sorn_macklam_drymen.jpg",
         "caption": "PRIMARY RECORD · 1851 Sorn (Catrine) Census (613/13/13): Brothers William Macklam (80) & stone mason Duncan Macklam (70) both born 'Stirlingshire Drummond' (Drymen) — unlocking Macklam's 1748–1777 Stirlingshire homeland!"
+      },
+      {
+        "src": "photos/historical/arbroath_abbey_scotland.jpg",
+        "caption": "ANGUS, SCOTLAND · Arbroath Abbey — site of the 1446 Battle of Arbroath (Clan Ogilvy vs. Clan Lindsay) and the exact churchyard where Tessa's 3x great-grandmother Christina Ogilvie was buried in 1859."
+      },
+      {
+        "src": "photos/historical/acorn_bank_temple_sowerby.jpg",
+        "caption": "CUMBRIA · Acorn Bank, Temple Sowerby — medieval Knights Templar & Hospitaller preceptory in the Viking Sowerby heartland."
+      },
+      {
+        "src": "photos/historical/glamis_castle_angus.jpg",
+        "caption": "ANGUS, SCOTLAND · Glamis — historic neighbour to the medieval Barony of Ogilvy granted c.1172."
       }
     ],
     "locations": [
@@ -231,6 +256,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/st_margaret_crick.jpg",
         "caption": "St Margaret of Antioch, Crick — spiritual anchor of the yeoman Whitmells since the 16th century."
+      },
+      {
+        "src": "photos/historical/castle_donovan_cork.jpg",
+        "caption": "WEST CORK, IRELAND · Castle Donovan (1834 engraving) — 16th-century tower house of the Gaelic Ó Donnabháin chiefs descending from Donnubán mac Cathail (d. 980)."
       }
     ],
     "locations": [
@@ -666,6 +695,18 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/news_1897_colonies_india_john_calvert_obit.jpg",
         "caption": "The Colonies and India (20 November 1897): Obituary recalling John Calvert's 1847 Western Australia prospecting expedition of eight men — of whom he was the sole survivor."
+      },
+      {
+        "src": "photos/clippings/news_1897_john_calvert_daily_telegraph_full.jpg",
+        "caption": "PRIMARY PRESS · The Daily Telegraph (27 December 1897): Two-column retrospective obituary of John Calvert, detailing his 1851 return to Liverpool aboard the Falcon with 26,896 oz of Australian gold and his rivalry with Hargreaves."
+      },
+      {
+        "src": "photos/clippings/news_1897_john_calvert_colonies_and_india_full.jpg",
+        "caption": "PRIMARY PRESS · The Colonies and India (20 November 1897): DEATH OF MR. JOHN CALVERT — An Eminent Mineralogist and Geographer Who Discovered Gold in Australia."
+      },
+      {
+        "src": "photos/clippings/news_1897_john_calvert_british_australasian.jpg",
+        "caption": "PRIMARY PRESS · The British Australasian (11 November 1897): Obituary noting Cornwall-born John Calvert (1811) was sole survivor of an 1847 Western Australia expedition of eight men."
       }
     ],
     "locations": [
@@ -743,6 +784,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/hist_camera_square_chelsea.jpg",
         "caption": "Camera Square, Chelsea — where coachmaker Joseph Easley raised Annie, Alfred, Eliza Clara, and Grace."
+      },
+      {
+        "src": "photos/clippings/census_1851_joseph_easley_39_camera_square.jpg",
+        "caption": "PRIMARY RECORD · 1851 Census (39 Camera Square, Chelsea): Joseph Easley (Coach Master) with wife Maria Robson and children Anne, Alfred Robert, and infant Eliza Clara."
       }
     ],
     "locations": [
@@ -863,6 +908,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/sowerby_grave_highgate.jpg",
         "caption": "The Sowerby dynasty's scientific legacy ran across four generations from Lambeth to Kew and Richmond."
+      },
+      {
+        "src": "photos/clippings/census_1881_fontenay_lodge_gbs_sowerby_iii.jpg",
+        "caption": "PRIMARY RECORD · 1881 Census (Fontenay Lodge, Palmerston Road, Tottenham): George Brettingham Sowerby III (Naturalist) with legal wife Rosetta Wilkie and their three children Jessie (12), Edith (10), and George IV (6) — the same night his other son George (age 2) slept across town at 33 Caversham Road."
       }
     ],
     "locations": [
@@ -917,6 +966,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/hist_camera_square_chelsea.jpg",
         "caption": "Historic photograph of 39 Camera Square, Chelsea (demolished c.1919) — birthplace of Eliza Clara Easley on 16 June 1850."
+      },
+      {
+        "src": "photos/clippings/cert_1850_eliza_clara_easley_birth_camera_sq.jpg",
+        "caption": "PRIMARY RECORD · Birth Register Entry (16 June 1850, 39 Camera Square, Chelsea): Eliza Clara Easley, daughter of coach master Joseph Easley and Maria formerly Robson."
+      },
+      {
+        "src": "photos/clippings/census_1851_joseph_easley_39_camera_square.jpg",
+        "caption": "PRIMARY RECORD · 1851 Census (39 Camera Square, Chelsea): Coach master Joseph Easley, wife Maria (Robson), Anne (8), Alfred Robert (4), and baby Eliza Clara (10 months)."
       }
     ],
     "locations": [
@@ -1027,7 +1084,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "South American Mining Engineer",
     "relation": "Collateral Uncle (Son of John Calvert)",
     "tagline": "The peripatetic mining engineer of 'Los Angelos Gold Mines, South America' and the Amazon — absent overseas when his wife Grace died in 1892.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/clippings/news_1897_john_frederick_calvert_death_notice.jpg",
+        "caption": "PRIMARY PRESS · November 1897 Death Notice: 'On the 5th inst., at 72, Caversham-road, N.W., JOHN FREDERICK CALVERT, in his 83rd year' — proving John & John Frederick's blurred Victorian identity at 72 Caversham Road."
+      }
+    ],
     "locations": [
       "lon_33_caversham",
       "amr_los_angelos_siuna"
@@ -1062,7 +1124,16 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Naturalist & Matriarch",
     "relation": "Great-Great-Aunt (Mother of Stamp King John Wallace)",
     "tagline": "Twin sister who bore her son John on the Southern Ocean en route to Australia — and sheltered Eliza and young George Calvert from Kentish Town to Wood Green.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/clippings/census_1881_33_caversham_rd_wallace_calvert.jpg",
+        "caption": "PRIMARY RECORD · 1881 Census (33 Caversham Road, St Pancras): Widow Annie Wallis ('Naturalist'), Southern Ocean-born son John (9), daughter Ellen (7), and Calvert/Sowerby visitors."
+      },
+      {
+        "src": "photos/clippings/census_1901_15_harringay_gardens_wallace_calvert.jpg",
+        "caption": "PRIMARY RECORD · 1901 Census (15 Harringay Gardens, Tottenham): Annie Wallace, stamp wholesaler John Alfred Grace Wallace, Eliza Clara Calvert, and young George Calvert."
+      }
+    ],
     "locations": [
       "lon_camera_square",
       "lon_33_caversham",
@@ -1360,6 +1431,26 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/cert_1878_george_calvert_sowerby_birth.jpg",
         "caption": "28 June 1878 birth entry at 33 Caversham Road registering George Bretenham Sowerby, son of naturalist G. B. Sowerby III and Eliza Easley."
+      },
+      {
+        "src": "photos/clippings/census_1921_george_calvert_8_white_hart_lane.jpg",
+        "caption": "PRIMARY RECORD · 1921 Census Full Handwritten Schedule (8 White Hart Lane, Wood Green): Filled out in George Calvert's own hand — listing George (Bookseller at Home), Ideal Rose, Iris, Derrick, Jack ('Not fit'), Gordon, Marjorie, Aubrey, mother Eliza Clara (72), and servant Mary Hume."
+      },
+      {
+        "src": "photos/clippings/census_1921_calvert_cover_wood_green.jpg",
+        "caption": "PRIMARY RECORD · 1921 Census Official Cover Sheet addressed to 'Mr Calvert, 8 White Hart Lane, Wood Green N.22'."
+      },
+      {
+        "src": "photos/clippings/census_1901_15_harringay_gardens_wallace_calvert.jpg",
+        "caption": "PRIMARY RECORD · 1901 Census (15 Harringay Gardens, Tottenham): Young George Calvert (22, clerk) living with mother Eliza Clara, Aunt Annie Wallace, and stamp-dealer cousin John Alfred Grace Wallace."
+      },
+      {
+        "src": "photos/clippings/census_1891_72_caversham_rd_calvert_sowerby.jpg",
+        "caption": "PRIMARY RECORD · 1891 Census (72 Caversham Road, St Pancras): 12-year-old George still indexed as 'George Sowerby' alongside mother Eliza Sowerby, grandfather John Calvert (80), Aunt Grace (listed under 'Robson'), and cousin Leonard."
+      },
+      {
+        "src": "photos/clippings/census_1881_33_caversham_rd_wallace_calvert.jpg",
+        "caption": "PRIMARY RECORD · 1881 Census (33 Caversham Road, St Pancras): 2-year-old George's surname ditto deleted and overwritten 'Sowerby' in Aunt Annie Wallis's household alongside John, Grace, Albert, Dolphine, and Ellen Wallace."
       }
     ],
     "locations": [
@@ -1529,7 +1620,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Registered in late 1890 as Sweet Patience Bedford, she went simply by 'Patience' in adult life. Findmypast locates her in Surrey's leafy Oatlands (1921) and at 'Frankfield' on the prestigious St George's Hill estate, Weybridge/Walton-on-Thames (1939) — ruling her out as George Calvert's Ludgershall housekeeper.",
-      "Co-administering mother [[stella_bedford|Stella Bedford]]'s £3,814 estate in 1950, she even sailed from Southampton to Montreal, Canada in 1957 (TNA BT 27) before dying in Surrey North Western in 1973 aged 82."
+      "Co-administering mother [[stella_bedford|Stella Bedford]]'s £3,814 estate in 1950, she even sailed from Southampton to Montreal, Canada in 1957 (TNA BT 27) before dying in Surrey North Western in 1973 aged 82.",
+      "The *Stedman Family History* archive reveals Patience Bedford served for 31 years (1919–1950) as household maid to Lillian Stedman at *Bramcote* and *Oatlands*, Weybridge (*'a chauffeur, Wey, and a maid, Patience Bedford'*) before sailing to Montreal in 1957 and returning to Surrey (d. unmarried Q2 1973 aged 82)."
     ],
     "parents": [
       "walter_bedford",
@@ -1671,7 +1763,7 @@ window.HERITAGE_PEOPLE = [
     "gen": 4,
     "branch": "maternal",
     "direct": false,
-    "dates": "12 May 1875 – 15 Jul 1950",
+    "dates": "1875 – 15 Jul 1950 (25 Cintra Park)",
     "roleShort": "Confectioner & Boat/Billiard Builder",
     "relation": "First Cousin of George Calvert (Brother of Albert)",
     "tagline": "The mysterious 'Dolphine Calvet' of 1881 — revealed as a globetrotting confectioner, marine boat-builder, and billiard-table craftsman married to Australian Bernardine Haugh.",
@@ -1684,7 +1776,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Once an enigma on the 1881 Census ('Dolphine Calvet, age 5'), Eudolphine John ('Dolphe') Calvert lived an extraordinarily versatile life: The 1901 Census caught him at 80 Grand Parade, Green Lanes, Harringay working as a confectioner with Australian-born wife Bernardine Bridget (Haugh) — proving that Grace Bernardine Easley Calvert (d. 1932 at 3 West Kensington Mansions, £1,205) was his Australia-born DAUGHTER (aged 3 in 1901), not his sister! A second daughter, Evelyn M. Calvert (b. 1 Aug 1899), was listed in 1939 as 'Actress Retired.'",
-      "By 1932–1950 Dolphe worked as a billiard-table builder and marine boat-builder at 23/25 Cintra Park, Upper Norwood — just 350 metres from cousin [[john_alfred_wallace|John Wallace]] at 83 Anerley Road, who administered both Dolphe and Bernardine's estates in October 1950."
+      "By 1932–1950 Dolphe worked as a billiard-table builder and marine boat-builder at 23/25 Cintra Park, Upper Norwood — just 350 metres from cousin [[john_alfred_wallace|John Wallace]] at 83 Anerley Road, who administered both Dolphe and Bernardine's estates in October 1950.",
+      "London Gazette 39045/5224 (17 Oct 1950) reveals a poignant double tragedy: Dolphe (retired woodcutting machine salesman) died 15 July 1950 at 25 Cintra Park, Upper Norwood SE19, followed **38 days later** by widow Bernardine Bridget (22 Aug 1950), with cousin John Wallace sole executor of both! GRO also reveals a hidden son, **Alfred Edward Victor Calvert** (b. Q4 1900 Edmonton, MMN Haugh), while daughter Evelyn Mary Calvert (1899–prob. 1967) remained the last occupant of 25 Cintra Park before its 1960s demolition."
     ],
     "parents": [
       "john_frederick_calvert",
@@ -1756,6 +1849,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/wallace_562_collins_text_crop.jpg",
         "caption": "PRIMARY SOURCE · APTA Handbook account of young John Wallace opening Melbourne's very first dedicated retail stamp shop at 562 Collins Street in 1890."
+      },
+      {
+        "src": "photos/clippings/wallace_562_collins_st_melbourne.jpg",
+        "caption": "HISTORIC STOREFRONT · 562 Collins Street, Melbourne — Australia's very first dedicated postage stamp shop, opened by John Alfred Grace Wallace before returning to London."
+      },
+      {
+        "src": "photos/clippings/census_1901_15_harringay_gardens_wallace_calvert.jpg",
+        "caption": "PRIMARY RECORD · 1901 Census (15 Harringay Gardens, Tottenham): Stamp dealer John Alfred Grace Wallace mentoring cousin George Calvert under the same roof."
       }
     ],
     "locations": [
@@ -1769,7 +1870,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Born at sea on the Southern Ocean to [[annie_easley_wallace|Annie Easley]], John sailed back to Australia at age 18 with his Calvert mining uncle and opened Melbourne's very first dedicated retail stamp shop at 562 Collins Street (an 1890s storefront photograph still survives!).",
-      "Returning to London, he founded Wallace Bros., sparked a General Post Office uproar in 1897 with unauthorized Queen Victoria Diamond Jubilee 'Cinderella' labels, and earned the nickname 'King of the Stamp Wholesalers' — amassing an estimated 1 billion stamps stored in David Lloyd George's former Chancery Lane vaults (later bombed and flooded in the Blitz!). In 1901 he shared 15 Harringay Gardens with cousin [[george_calvert|George Calvert]], inspiring George's own FRPSL eminence. His sons Herbert and Albert ran famous City dealers H. & A. Wallace (94 Old Broad St), trademarking the iconic electric Bakelite watermark detector 'The Philatector' (UK Patent GB522018A). John died in Bournemouth in 1954 leaving £21,165."
+      "Returning to London, he founded Wallace Bros., sparked a General Post Office uproar in 1897 with unauthorized Queen Victoria Diamond Jubilee 'Cinderella' labels, and earned the nickname 'King of the Stamp Wholesalers' — amassing an estimated 1 billion stamps stored in David Lloyd George's former Chancery Lane vaults (later bombed and flooded in the Blitz!). In 1901 he shared 15 Harringay Gardens with cousin [[george_calvert|George Calvert]], inspiring George's own FRPSL eminence. His sons Herbert and Albert ran famous City dealers H. & A. Wallace (94 Old Broad St), trademarking the iconic electric Bakelite watermark detector 'The Philatector' (UK Patent GB522018A). John died in Bournemouth in 1954 leaving £21,165.",
+      "Complete 7-child empire unlocked with wife **Clara Middleton** (m. Q2 1898 Pancras; d. 6 Sep 1951 Bournemouth): [[mabel_lilian_myron_wallace|Mabel (1897), Lilian (1899), Myron Annie (1908–78)]], [[herbert_albert_wallace|Herbert John (1901–76) & Albert Alfred (1902–63)]], and [[william_bernadine_wallace|Bernadine Clara Mepham (1906) & William Hamilton (1910, who spotted the 1946 'berry' stamp error & exhibited £25,000 of stamps in Bournemouth)]]. In 1933–34 John also operated **'Wallace's Daimler Hire Service'** from 83 Anerley Road, Penge! (Note: Google Patents confirms `GB522018A` was invented by H. Levy and commercially produced/marketed worldwide by H. & A. Wallace as *The Philatector*.)"
     ],
     "parents": [
       "annie_easley_wallace"
@@ -1938,7 +2040,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Second son of [[anthony_macklam|Anthony Macklam]] and [[sarah_livingston_ogilvie|Sarah Ogilvie]], Anthony John worked as an Ushaw College bootmaker — yet Findmypast military files revealed a remarkable two-war soldier hidden in plain sight: he attested aged 22 for the Imperial Yeomanry during the Boer War in 1902 (TNA WO 128/148), then served in WWI as Ordinary/Able Seaman Z/8134 in the Royal Naval Volunteer Reserve / Royal Naval Division (ADM 339/1/23302).",
-      "In 1921 he lived beside brother [[edwin_ogilvie_macklam|Edwin]] at 2 Lambton Terrace, Penshaw, remaining at New Penshaw in 1939 and living to age 80 (d. Q1 1960, Durham North)."
+      "In 1921 he lived beside brother [[edwin_ogilvie_macklam|Edwin]] at 2 Lambton Terrace, Penshaw, remaining at New Penshaw in 1939 and living to age 80 (d. Q1 1960, Durham North).",
+      "Findmypast confirmed Anthony John married **Florence Kendall** (Q4 1919 Houghton-le-Spring) and fathered [[ronald_ogilvie_macklam|Ronald O. [Ogilvie] Macklam]] (Q1 1924) before dying aged 80 in Q1 1960."
     ],
     "parents": [
       "anthony_macklam",
@@ -1979,7 +2082,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Carrying his mother [[sarah_livingston_ogilvie|Sarah]]'s Scottish surname, Edwin Ogilvie Macklam served on the Western Front in WWI as Able Seaman R/5697, RNVR (63rd Royal Naval Division), appearing in War Office Weekly Casualty List No. 37 during the desperate March–April 1918 German Spring Offensive under the typo 'Lacklam (Penshaw).'",
-      "Surviving the war, he worked as a railway clerk at Penshaw, 49 Inverness Street in Sunderland (1939), and Seaham; his WWI medal group and four silver RAOB jewels later surfaced at Corbitts auctions in Newcastle. Tragically, his likely son Ronald Ogilvie Macklam died aged 20 in May 1944."
+      "Surviving the war, he worked as a railway clerk at Penshaw, 49 Inverness Street in Sunderland (1939), and Seaham; his WWI medal group and four silver RAOB jewels later surfaced at Corbitts auctions in Newcastle. Tragically, his likely son Ronald Ogilvie Macklam died aged 20 in May 1944.",
+      "BNA (*Sunderland Daily Echo*, 1931–34) & Findmypast show Edwin worked on the L.N.E.R. at Fence Houses (earning 4 St John Ambulance First Aid awards!), lived at 49 Inverness St, Fulwell, married **Gertrude Blanckley** (Q2 1913 Gateshead), and gave ALL THREE children — [[catherine_ogilvie_macklam_dack|Catherine Ogilvie (1913–58)]], [[edwin_gordon_ogilvie_macklam|Edwin O. (1917) & Gordon O. (1930)]] — his mother's Scottish middle name Ogilvie!"
     ],
     "parents": [
       "anthony_macklam",
@@ -2094,6 +2198,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/cert_1909_derrick_calvert_birth_42_packington.jpg",
         "caption": "25 August 1909 birth entry confirming Derrick George Calvert was born at 42 Packington Street, Islington (three days earlier than family memory had recalled)."
+      },
+      {
+        "src": "photos/clippings/cwgc_derrick_calvert_headstone.jpg",
+        "caption": "PRIMARY ARCHIVE · Official CWGC Headstone Schedule (Phaleron War Cemetery, Grave 18.B.5) bearing Mary Macklam's personal inscription: 'THE SWEETEST MEMORY OF MY LIFE — MARY & TESSA.'"
+      },
+      {
+        "src": "photos/clippings/census_1921_george_calvert_8_white_hart_lane.jpg",
+        "caption": "PRIMARY RECORD · 1921 Census (8 White Hart Lane, Wood Green): 11-year-old Derrick George Calvert listed in father George Calvert's own handwriting."
       }
     ],
     "locations": [
@@ -2282,6 +2394,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/cwgc_aubrey_calvert_crop.jpg",
         "caption": "PRIMARY ARCHIVE · Original CWGC Typewritten Roll for the Alamein Memorial (Page 33): 'LONDON RIFLE BRIGADE · RIFLEMAN · Calvert A.C. · Col. 74'."
+      },
+      {
+        "src": "photos/clippings/cwgc_aubrey_calvert_alamein.jpg",
+        "caption": "PRIMARY ARCHIVE · Official CWGC El Alamein Memorial Verification Schedule (Column 74) for Rifleman Aubrey Cecil Calvert, 1st Rifle Brigade (KIA 14 June 1942, Gazala)."
+      },
+      {
+        "src": "photos/clippings/census_1921_george_calvert_8_white_hart_lane.jpg",
+        "caption": "PRIMARY RECORD · 1921 Census (8 White Hart Lane, Wood Green): Two-year-old Aubrey Calvert listed in father George Calvert's own handwriting."
       }
     ],
     "locations": [
@@ -2362,7 +2482,7 @@ window.HERITAGE_PEOPLE = [
     "gen": 5,
     "branch": "maternal",
     "direct": false,
-    "dates": "Nov 1912 – (Australia)",
+    "dates": "Nov 1912 – post-Jan 1960 (Sydney → Margate)",
     "roleShort": "Emigrated to Australia",
     "relation": "Maternal Great-Uncle (Brother of Derrick)",
     "tagline": "Left Wood Green for Australia — strongly linked to a 21-year-old 'Gordon R. Calvert' earning Grade A in Tanning at Sydney Technical College in January 1934.",
@@ -2373,7 +2493,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Born November 1912 in Edmonton RD to [[george_calvert|George]] and [[ideal_rose_bedford|Ideal Rose]], Gordon Roland Calvert left zero UK marriage or death records after the 1921 Census — confirming family memory that he emigrated to Australia.",
-      "Trove surfaces a striking age-21 match in the Sydney Morning Herald (29 January 1934): 'Gordon R. Calvert' passing Stage III (Grade A) Tanning and Leather Dressing at Sydney Technical College / Waterloo Tanning School, alongside a possible 1954 dairy-farm notice at Blackbutt, Queensland."
+      "Trove surfaces a striking age-21 match in the Sydney Morning Herald (29 January 1934): 'Gordon R. Calvert' passing Stage III (Grade A) Tanning and Leather Dressing at Sydney Technical College / Waterloo Tanning School, alongside a possible 1954 dairy-farm notice at Blackbutt, Queensland.",
+      "MAJOR BREAKTHROUGH (BNA East Kent Times, 22 & 27 Jan 1960, p. 11): After passing Grade A Tanning at Sydney Technical College in 1934, **Gordon Roland Calvert** returned to England! The *East Kent Times* records **'Gordon Roland Calvert, of Weston-road, Margate'** fined £2 at Thanet Magistrates' Court (Broadstairs) for exceeding the speed limit in a goods van on Canterbury Road, Minster on 11 December 1959."
     ],
     "parents": [
       "george_calvert",
@@ -2537,7 +2658,7 @@ window.HERITAGE_PEOPLE = [
     "branch": "maternal",
     "direct": false,
     "war": true,
-    "dates": "1896 – 1965",
+    "dates": "24 Jun 1896 – 9 Oct 1965 (Stockport)",
     "roleShort": "Military Cross · Westminster Four",
     "relation": "Second Cousins (Four Surviving Sons of Albert F. Calvert)",
     "tagline": "Westminster School archives unlocked all four younger brothers of fallen tunneller Cecil Calvert — spanning the Military Cross, the Bank of England, Cornish bulbs, and Admiralty WWII science.",
@@ -2554,7 +2675,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "While eldest brother [[cecil_f_h_calvert|Cecil]] attended Harrow, all four younger sons of [[albert_frederick_calvert|Albert Frederick Calvert]] and Florence Holcombe attended Westminster School (Grant's House): Captain Albert Cyril Holcombe Calvert (1896–1965), Adjutant of 8th Bn. York & Lancaster Regt., fought in Egypt, Flanders, Italy, and Fiume, winning the Military Cross (Jan 1919) and Italian Croce di Guerra.",
-      "Leonard Edward Lawrence Calvert (b. 1899, named for his late uncle [[leonard_cecil_calvert|Leonard]]) became a Bank of England clerk; and identical-day twins born 31 August 1907 served Britain's WWII home front — Roderick Frank Calvert (1907–1953) as a Cornish bulb grower managing Ministry of Food factories, and Paul John Calvert (1907–1963) as an electrical engineer in the Admiralty Scientific Research Department."
+      "Leonard Edward Lawrence Calvert (b. 1899, named for his late uncle [[leonard_cecil_calvert|Leonard]]) became a Bank of England clerk; and identical-day twins born 31 August 1907 served Britain's WWII home front — Roderick Frank Calvert (1907–1953) as a Cornish bulb grower managing Ministry of Food factories, and Paul John Calvert (1907–1963) as an electrical engineer in the Admiralty Scientific Research Department.",
+      "Phase 7 archival research cracked Cyril's post-war life: he married Vera Stokes (Q4 1938 Basford), raised [[pamela_neil_calvert|Pamela V. (1940) & Neil H. Calvert (1947)]], and — in an uncanny overlap — died aged 69 on 9 October 1965 in **Stockport, Cheshire**, Geoffrey Frank Linnell's exact hometown!"
     ],
     "parents": [
       "albert_frederick_calvert"
@@ -2570,7 +2692,8 @@ window.HERITAGE_PEOPLE = [
       }
     ],
     "tier": "standard",
-    "kinship": "Tessa's 2nd cousin once removed"
+    "kinship": "Tessa's 2nd cousin once removed",
+    "highlight": true
   },
   {
     "id": "roy_austin_sowerby",
@@ -2980,6 +3103,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/cert_1784_elisha_sr_emma_piercy_marriage.jpg",
         "caption": "20 May 1784 marriage by licence at Greens Norton of husbandman Elisha Linnell of Bugbrooke and Emma Piercy."
+      },
+      {
+        "src": "photos/clippings/burials_1829_1848_elisha_sr_and_emma_daventry.jpg",
+        "caption": "PRIMARY RECORD · Holy Cross Daventry Parish Burials: Elisha Linnell (23 February 1829, aged 70) and widow Emma Linnell (8 February 1848, aged 88)."
+      },
+      {
+        "src": "photos/clippings/bap_1793_john_son_of_elisha_amy_linnell.jpg",
+        "caption": "PRIMARY RECORD · Holy Cross Daventry Parish Baptism (18 October 1793): John, son of Elisha & Amy Linnell."
       }
     ],
     "locations": [
@@ -3047,6 +3178,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/cert_1823_charles_linnell_ann_whitmell_marriage.jpg",
         "caption": "5 June 1823 marriage by Banns of Charles Linnell and Ann Whitmell at Daventry Parish Church."
+      },
+      {
+        "src": "photos/clippings/census_1851_charles_linnell_10_market_place.jpg",
+        "caption": "PRIMARY RECORD · 1851 Census (10 Market Place, Daventry): Plumber & Glazier Charles Linnell (53), Crick-born wife Ann Whitmell (47), copying clerk Edward (20), apprentice Joseph (15), and six daughters."
+      },
+      {
+        "src": "photos/clippings/burial_1863_charles_linnell_daventry.jpg",
+        "caption": "PRIMARY RECORD · Holy Cross Daventry Parish Burial (29 September 1863): Charles Linnell of Daventry, aged 64 years."
       }
     ],
     "locations": [
@@ -3282,6 +3421,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/cert_1850_elisha_jr_eliza_wells_marriage.jpg",
         "caption": "23 May 1850 marriage of plasterer & glazier Elisha Linnell Jr. and Eliza Wells at Holy Cross, Daventry."
+      },
+      {
+        "src": "photos/clippings/census_1871_elisha_jr_2_summer_garden_daventry.jpg",
+        "caption": "PRIMARY RECORD · 1871 Census (2 Summer Garden, Daventry): Painter Elisha Linnell Jr. (44), wife Eliza Wells (44), and all five children — Edward George, Henry, John, Charles, and young Mary Elizabeth."
+      },
+      {
+        "src": "photos/clippings/bap_1826_elisha_linnell_jr_daventry.jpg",
+        "caption": "PRIMARY RECORD · Holy Cross Daventry Parish Baptism (31 October 1826): Elisha, son of Charles & Anne Linnell, glazier."
       }
     ],
     "locations": [
@@ -3584,6 +3731,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/cert_1881_henry_annie_watkins_marriage.jpg",
         "caption": "20 January 1881 marriage of bricklayer Henry Linnell and Annie Perkins Watkins at Hellidon Parish Church, witnessed by Andrew Watkins & Sarah Willis."
+      },
+      {
+        "src": "photos/clippings/census_1901_henry_linnell_34_stewart_st.jpg",
+        "caption": "PRIMARY RECORD · 1901 Census (34 Stewart Street, Chilvers Coton, Nuneaton): Builder Henry Linnell, wife Annie Perkins Watkins, children Harry Charles, Annie & Margaret, and Welsh terracotta modeller boarder Lewellyn Davies."
       }
     ],
     "locations": [
@@ -3641,6 +3792,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/cert_1904_harry_charles_sarah_marriage.jpg",
         "caption": "15 September 1904 marriage of bricklayer Harry Charles Linnell (34 Stewart St) and Sarah Ann Loughton (53 Aston Rd) at St Mary's, Nuneaton."
+      },
+      {
+        "src": "photos/clippings/cert_1881_harry_charles_linnell_birth.jpg",
+        "caption": "PRIMARY RECORD · Certified GRO Birth Certificate (19 June 1881, 10 Church Walk, Daventry): Harry Charles Linnell, son of bricklayer Henry Linnell and Annie formerly Watkins."
+      },
+      {
+        "src": "photos/clippings/census_1901_henry_linnell_34_stewart_st.jpg",
+        "caption": "PRIMARY RECORD · 1901 Census (34 Stewart Street, Chilvers Coton): 19-year-old bricklayer Harry Charles Linnell with parents Henry & Annie, sisters Annie & Margaret, and Ruabon Welsh terracotta modeller Lewellyn Davies."
       }
     ],
     "locations": [
@@ -3906,7 +4065,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Younger brother of [[eliza_ann_donnaven|Eliza Ann]], Albert standardized the surname to DONOVAN and carried on his father [[james_nicholas_donnaven|James Nicholas Donnaven]]'s woodworking genius by founding Donovan (Shopfitters) Ltd. on Buckingham Avenue, Slough Trading Estate (profiled in the Slough Observer, 8 Feb 1929, 'Industries In Our Midst – No. 49'; TNA BT 31/30325/233742, profitably liquidated on Kensington High Street in Dec 1929). Dying in Slough on 15 March 1938 (£3,875) — the exact quarter [[winifred_kay|Winifred]] bore her eldest son — he was honoured immediately in [[harry_donovan_linnell|Harry Donovan Linnell]]'s name!",
-      "Meanwhile, sister Ada Maud Donnaven (b. 1873) married Ancoats restaurateur James Richard Gallagher — whose son James Albert ('Bert') Gallagher married in Kambia, Sierra Leone in 1928 and raised four sons in West Africa."
+      "Meanwhile, sister Ada Maud Donnaven (b. 1873) married Ancoats restaurateur James Richard Gallagher — whose son James Albert ('Bert') Gallagher married in Kambia, Sierra Leone in 1928 and raised four sons in West Africa.",
+      "Findmypast & BNA unlocked Albert's personal life and post-1929 career: he married **Christina Caren** in Q4 1902 in Liverpool (8B/206; probate 1938 Bucks to widow Christina, d. Q4 1949 Eton aged 71), and after winding up Donovan (Shopfitters) Ltd. on Kensington High Street in Dec 1929 became **Works Manager to Messrs. Barker at Slough** (*Uxbridge & W. Drayton Gazette*, 21 Sep 1934, when a thief stole his 17s. 6d. tortoiseshell sunglasses from his car at Slough Trading Estate!). Meanwhile LancsBMD unlocked both sisters' marriages: **Lily Smith Donovan** m. **Frank Clay** (Q4 1908 Prestwich) & **Florence Hill Donovan** m. **John William Parkinson** (Q1 1908 Salford)."
     ],
     "parents": [
       "james_nicholas_donnaven"
@@ -4088,7 +4248,8 @@ window.HERITAGE_PEOPLE = [
     "bio": [
       "Born in Nuneaton in late 1906 to [[harry_charles_linnell|Harry Charles]] and [[sarah_ann_loughton|Sarah Ann]], Elsie accompanied her family to Llanelli in 1911 and stayed with her aunt Annie Eliza (Linnell) Harris at 32 Stewart Street in 1921 while her parents worked in Ibstock.",
       "She married Ernest A. Clifford in Q3 1932 (Nuneaton), welcoming daughter Angela Ruth Clifford (b. Q4 1933, m. Dyason 1970 Chatham) and residing at 99 The Long Shoot, Nuneaton in 1939.",
-      "Newspaper research (*Nuneaton Chronicle*, 19 Aug 1932, p. 2) revealed Elsie Ruth's sparkling local fame: after eight years as a clerk at Courtaulds Nuneaton and serving as 1931 Nuneaton Carnival Maid of Honour, she married [[ernest_clifford|Ernest A. Clifford]] at Chilvers Coton Parish Church in August 1932, settling at 99 The Long Shoot and raising daughter [[angela_ruth_clifford_dyason|Angela Ruth Clifford / Dyason (b. 1933)]]."
+      "Newspaper research (*Nuneaton Chronicle*, 19 Aug 1932, p. 2) revealed Elsie Ruth's sparkling local fame: after eight years as a clerk at Courtaulds Nuneaton and serving as 1931 Nuneaton Carnival Maid of Honour, she married [[ernest_clifford|Ernest A. Clifford]] at Chilvers Coton Parish Church in August 1932, settling at 99 The Long Shoot and raising daughter [[angela_ruth_clifford_dyason|Angela Ruth Clifford / Dyason (b. 1933)]].",
+      "Daughter **Angela Ruth Clifford** (b. Q4 1933 Nuneaton) married **John F. Dyason** in Q3 1970, Chatham, Kent (zero Dyason/Clifford births registered)."
     ],
     "parents": [
       "harry_charles_linnell",
@@ -4698,7 +4859,16 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Copying Clerk & Glazier",
     "relation": "Great-Great-Uncles (Brothers of Elisha Linnell Jr.)",
     "tagline": "Charles and Ann's younger sons: Edward made a white-collar leap to copying clerk (dying tragically at 24 in 1854), while Joseph John carried on the plumbing trade until dying aged 39.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/clippings/bap_1835_joseph_john_linnell_daventry.jpg",
+        "caption": "PRIMARY RECORD · Holy Cross Daventry Parish Baptism (13 October 1835): Joseph John, son of Charles & Ann Linnell, glazier."
+      },
+      {
+        "src": "photos/clippings/census_1851_charles_linnell_10_market_place.jpg",
+        "caption": "PRIMARY RECORD · 1851 Census (10 Market Place, Daventry): Edward Linnell (20, Copying Clerk) and Joseph Linnell (15, Plumber & Glazier Apprentice)."
+      }
+    ],
     "locations": [
       "mid_10_market_place",
       "mid_abbey_end_daventry",
@@ -4706,7 +4876,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Among the fourteen children of [[charles_linnell|Charles Linnell]] and [[ann_whitmell|Ann Whitmell]], Edward (b. 1831) made a striking white-collar leap as a young 'copying clerk' in 1851 — before GRO deaths reveal he died aged just 24 in Q4 1854 (Daventry 3b/75).",
-      "Younger brother Joseph John Linnell (bapt. 13 Oct 1835) trained alongside his father as a plumber and glazier, married in Q3 1862, and died aged 39 in Q1 1875 — likely leaving widow Phillippa Linnell (b. Daventry), recorded as a widowed innkeeper on High Street, Braunston in 1881 with children Hannah (12) and Joseph (5)."
+      "Younger brother Joseph John Linnell (bapt. 13 Oct 1835) trained alongside his father as a plumber and glazier, married in Q3 1862, and died aged 39 in Q1 1875 — likely leaving widow Phillippa Linnell (b. Daventry), recorded as a widowed innkeeper on High Street, Braunston in 1881 with children Hannah (12) and Joseph (5).",
+      "BNA (*Northampton Mercury*, 27 Sep 1862) & Findmypast's 1871 Census solved Joseph John Linnell completely: on 22 September 1862 at Daventry, he married **Phillippa Johnson**, only daughter of Thomas Johnson of the *Swan Inn*, Daventry, and together they ran the **Cross Guns Inn, Braunston** while raising [[braunston_linnell_children|five children (Anne, Rosa, Hannah, Lucy & posthumous son Joseph)]]! Weeks before dying aged 39 in Q1 1875, Joseph testified in County Court about crafting a 19-foot box *'good enough for the Queen.'*"
     ],
     "parents": [
       "charles_linnell",
@@ -4732,7 +4903,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Daventry Painters & Wheelwright",
     "relation": "Great-Great-Uncles & Aunt (Siblings of Henry Linnell)",
     "tagline": "Orphaned within two years of each other (1878–1881): 13-year-old Mary died months after her father, while teenage wheelwright Charles moved in with newlywed Henry and Annie.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/clippings/census_1871_elisha_jr_2_summer_garden_daventry.jpg",
+        "caption": "PRIMARY RECORD · 1871 Census (2 Summer Garden, Daventry): Edward George (16), Henry (14), John (11), Charles (8), and Mary Elizabeth (5) with parents Elisha Jr. & Eliza."
+      }
+    ],
     "locations": [
       "mid_rugby",
       "mid_drayton_daventry",
@@ -4741,7 +4917,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Eldest brother of [[henry_linnell|Henry Linnell]], Edward George Linnell (b. Q2 1854, Rugby) became a painter/paperhanger at 9 Orchard Street, Drayton, marrying in Daventry in 1881; his likely son Edward G. Linnell later moved to Nuneaton (d. 1968 age 76).",
-      "Youngest sister Mary Elizabeth (b. Q4 1865) died aged just 13 in Q3 1879 — months after father [[elisha_linnell_jr|Elisha Jr.]] died. Teenage brother Charles (b. Q4 1863, wheelwright) lived with newlywed Henry & Annie at 10 Church Lane in 1881, married Alice Butlin (1888), and lived in Daventry until 1932."
+      "Youngest sister Mary Elizabeth (b. Q4 1865) died aged just 13 in Q3 1879 — months after father [[elisha_linnell_jr|Elisha Jr.]] died. Teenage brother Charles (b. Q4 1863, wheelwright) lived with newlywed Henry & Annie at 10 Church Lane in 1881, married Alice Butlin (1888), and lived in Daventry until 1932.",
+      "Findmypast tracked all three surviving brothers: eldest **Edward George** (m. Hannah Cox 1881) moved to Upper Park St, Attleborough, Nuneaton with [[edward_george_4_children|4 children]]; **John** (b. 1859) worked as a painter in Guildford, Surrey (1921); and **Charles** (1863/64) stayed at 20 Warwick St, Daventry as a wheelwright with wife Alice and [[charles_alice_linnell_3_sons|3 sons (Fred, Cecil & Harry)]]."
     ],
     "parents": [
       "elisha_linnell_jr"
@@ -4798,7 +4975,7 @@ window.HERITAGE_PEOPLE = [
     "gen": 4,
     "branch": "paternal",
     "direct": false,
-    "dates": "1858 – post-1901",
+    "dates": "Q3 1858 – Q3 1924 (Kensington, age 66)",
     "roleShort": "Alpha Rubber Works · Hyde",
     "relation": "Paternal Great-Great-Uncle (Elder Brother of Alfred Hilton Kay)",
     "tagline": "Co-executor of Hilton Kay's 1888 will who carried the family India-rubber craft forward as proprietor of Alpha Rubber Works at Gee Cross, Hyde.",
@@ -4810,7 +4987,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Son of [[hilton_kay|Hilton Kay]] and Mary Ann Burch — carrying his paternal grandmother Ann Dawson's surname — Robert Dawson Kay partnered with his brother [[alfred_hilton_kay|Alfred Hilton Kay]] as co-executor of their father's 1888 Chester will.",
-      "While Alfred managed rubber works in Retford, Robert ran the Alpha Rubber Works in Clayton and Gee Cross, Hyde (strictly separated from unrelated Accrington textile chemist Richard Dugdale Kay, 1824–73!). Their baby sister Emmeline (d. 1861 age 18m) was carried all the way back to St James, Heywood for burial."
+      "While Alfred managed rubber works in Retford, Robert ran the Alpha Rubber Works in Clayton and Gee Cross, Hyde (strictly separated from unrelated Accrington textile chemist Richard Dugdale Kay, 1824–73!). Their baby sister Emmeline (d. 1861 age 18m) was carried all the way back to St James, Heywood for burial.",
+      "HUGE BNA & PATENT BREAKTHROUGH: Married **Emily Coulter** (Q2 1878 Chorlton) → daughter [[annie_kay_1879|Annie Kay (1879)]]; held **FIVE patents** across Britain and Germany — 1884 Swansea waterproof garments, 1885 Swansea ventilation, **14 Aug 1887 German Imperial Patent (*Ventil an Rettungsapparaten*, life-saving respiratory valve, Warrington)**, 1896 Hyde inflatable articles (`14153`), and 1909 Manchester advertising (`14193`); weathered the **1901 Board of Trade Boiler Explosion (No. 1,265)** at Alpha Rubber Works, Hyde; stood trial in Nov 1906 at Birmingham Quarter Sessions (*'MANAGER GOT TIRED'*); and died in Kensington in Q3 1924 aged 66!"
     ],
     "parents": [
       "hilton_kay"
@@ -4822,7 +5000,8 @@ window.HERITAGE_PEOPLE = [
       }
     ],
     "tier": "standard",
-    "kinship": "Geoff's great-uncle"
+    "kinship": "Geoff's great-uncle",
+    "highlight": true
   },
   {
     "id": "edith_mary_eliza_macklam",
@@ -5233,31 +5412,6 @@ window.HERITAGE_PEOPLE = [
     "parents": [],
     "sources": [],
     "kinship": "Tessa's grandmother"
-  },
-  {
-    "id": "rosemary_anne_baker",
-    "name": "Rosemary Anne Baker (dec.)",
-    "shortName": "Rosemary Anne Baker",
-    "gen": 0,
-    "branch": "maternal",
-    "direct": false,
-    "tier": "compact",
-    "dates": "post-1947 – dec.",
-    "roleShort": "Tessa's Half-Sister",
-    "relation": "Tessa's maternal half-sister",
-    "tagline": "Tessa's younger half-sister from Mary Macklam's 1947 second marriage to Alan Baker; passed away leaving no children.",
-    "photos": [],
-    "locations": [
-      "se_30_bardwell_ct"
-    ],
-    "bio": [
-      "Born after [[mary_macklam|Mary Macklam]]'s 1947 remarriage to Alan Baker in Kensington, Rosemary Anne Baker was Tessa's half-sister and passed away with no children, as noted in Tessa's 2025 family memoir."
-    ],
-    "parents": [
-      "mary_macklam"
-    ],
-    "sources": [],
-    "kinship": "Tessa's half-sister"
   },
   {
     "id": "norah_hearne_macklam",
@@ -5871,7 +6025,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Sister of Stamp King John Wallace",
     "relation": "Tessa's 1st cousin 2× removed",
     "tagline": "St Pancras-born younger sister of Melbourne & London stamp magnate John Alfred Grace Wallace, living at 33 Caversham Road in 1881.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/clippings/census_1881_33_caversham_rd_wallace_calvert.jpg",
+        "caption": "PRIMARY RECORD · 1881 Census (33 Caversham Road, St Pancras): Ellen Wallis (aged 7, scholar, born St Pancras) living with widowed mother Annie and elder brother John."
+      }
+    ],
     "locations": [
       "lon_33_caversham"
     ],
@@ -5936,29 +6095,31 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "albert_calvert_younger_sons",
-    "name": "Roderick Frank (1907–53) & Paul John Calvert (1907–63)",
-    "shortName": "Twins Roderick & Paul Calvert",
+    "name": "Twins Roderick ('Rodrigo', Daffodil Breeder) & Paul John Calvert (1907–1963)",
+    "shortName": "Twins Roderick (Daffodils) & Paul Calvert",
     "gen": 0,
     "branch": "maternal",
     "direct": false,
     "tier": "compact",
-    "dates": "c.1898 – 20th c.",
+    "dates": "b. 31 Aug 1907 (Honiton) – 1953 / 1963",
     "roleShort": "Albert F. Calvert's Younger Sons",
     "relation": "Tessa's 2nd cousins once removed",
-    "tagline": "Identical-day Westminster School twins: Roderick ran Cornwall bulb farms & WWII Ministry of Food dehydration factories; engineer Paul (AMIEE) served in WWII Admiralty Scientific Research.",
+    "tagline": "Astonishing twins: Roderick ('Rodrigo') became a famous Cornish RHS daffodil hybridizer at Coverack (m. in Durham 1942!), while twin Paul served with WWII Admiralty Scientific Research in Slough (son David 1941)!",
     "photos": [],
     "locations": [
       "lon_47_broadhurst_gdns",
       "lon_56_eton_ave"
     ],
     "bio": [
-      "Completing the five-son Hampstead household of [[albert_frederick_calvert|Albert Frederick Calvert]] at 47 Broadhurst Gardens and 'Royston' (56 Eton Avenue), alongside eldest brothers [[cecil_f_h_calvert|2nd Lt. Cecil Calvert]] and [[albert_cyril_calvert|Capt. Cyril Calvert MC]]."
+      "Completing the five-son Hampstead household of [[albert_frederick_calvert|Albert Frederick Calvert]] at 47 Broadhurst Gardens and 'Royston' (56 Eton Avenue), alongside eldest brothers [[cecil_f_h_calvert|2nd Lt. Cecil Calvert]] and [[albert_cyril_calvert|Capt. Cyril Calvert MC]].",
+      "Phase 7 uncovered two dazzling lives for Albert Frederick Calvert's twin sons (born 31 Aug 1907, Honiton, Devon): **Roderick Frank Calvert** (registered 'Rodrigo'!) ran **Carnsulan Nurseries, Coverack, Cornwall**, breeding famous RHS daffodil cultivars (*'Cornish Prince'*, *'Portallow'*, *'Abinadab'*, *'Coverack Lad'*), pivoting after 1940 wartime bankruptcy to Ministry of Food dehydration factories and marrying Sarah Elizabeth Smith in **Durham Central** (1 Aug 1942 — Mary Macklam's home county!) before dying 18 Nov 1953; while twin **Paul John Calvert** (d. 18 Oct 1963 Brighton) became a Faraday House engineer (AMIEE) at the WWII **Admiralty Compass Observatory, Ditton Park, Slough** (right beside Uncle Albert Donovan!), fathering [[david_j_calvert_1941|David J. Calvert (Q1 1941 Eton)]]."
     ],
     "parents": [
       "albert_frederick_calvert"
     ],
     "sources": [],
-    "kinship": "Tessa's 2nd cousins once removed"
+    "kinship": "Tessa's 2nd cousins once removed",
+    "highlight": true
   },
   {
     "id": "dolphe_daughters_calvert",
@@ -6348,7 +6509,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Eldest Son of Charles & Ann",
     "relation": "Geoff's 2× great-uncle",
     "tagline": "Firstborn child of Daventry plumber Charles Linnell and Ann Whitmell, baptized at Holy Cross in October 1824.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/clippings/bap_1824_charles_linnell_jr_daventry.jpg",
+        "caption": "PRIMARY RECORD · Holy Cross Daventry Parish Baptism (21 October 1824): Charles, eldest son of Charles & Anne Linnell, glazier."
+      }
+    ],
     "locations": [
       "mid_holy_cross_daventry",
       "mid_10_market_place"
@@ -6402,7 +6568,20 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Younger Daughters of 10 Market Place",
     "relation": "Geoff's 2× great-aunts",
     "tagline": "Four youngest daughters of Charles Linnell & Ann Whitmell — including twins Selina and Harriet baptized together on 19 June 1844, and little Frances buried aged 9 in 1855.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/clippings/bap_1844_selina_linnell_twin_daventry.jpg",
+        "caption": "PRIMARY RECORD · Holy Cross Daventry Baptism (19 June 1844): Twin daughter Selina of Charles & Ann Linnell."
+      },
+      {
+        "src": "photos/clippings/bap_1844_harriet_linnell_twin_daventry.jpg",
+        "caption": "PRIMARY RECORD · Holy Cross Daventry Baptism (19 June 1844): Twin daughter Harriet of Charles & Ann Linnell."
+      },
+      {
+        "src": "photos/clippings/burial_1855_frances_linnell_age9_daventry.jpg",
+        "caption": "PRIMARY RECORD · Holy Cross Daventry Burial (14 July 1855): Frances Linnell of Daventry, aged 9 years."
+      }
+    ],
     "locations": [
       "mid_10_market_place",
       "mid_holy_cross_daventry"
@@ -6459,6 +6638,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/cert_1784_elisha_sr_emma_piercy_marriage.jpg",
         "caption": "20 May 1784 Greens Norton licence marriage of Elisha Linnell of Bugbrooke and Emma Piercy."
+      },
+      {
+        "src": "photos/clippings/burials_1829_1848_elisha_sr_and_emma_daventry.jpg",
+        "caption": "PRIMARY RECORD · Holy Cross Daventry Parish Burials: Elisha Linnell (23 February 1829, aged 70) and widow Emma Linnell (8 February 1848, aged 88)."
       }
     ],
     "locations": [
@@ -7492,7 +7675,8 @@ window.HERITAGE_PEOPLE = [
       "mid_dugdale_arms"
     ],
     "bio": [
-      "Descendant of the Nuneaton–Hinckley Loughton family living on Coton Road, Nuneaton, twenty-three-year-old Private Norman Thomas Loughton was reported captured during Mediterranean operations and held as a German Prisoner of War in November 1943 (*Leicester Evening Mail*, 10 Nov 1943; *Nuneaton Chronicle*, 12 Nov 1943) — standing alongside cousin [[charles_frank_hilton_cure|Pte. Charles Frank Hilton Cure]] in the family's WWII roll of endurance."
+      "Descendant of the Nuneaton–Hinckley Loughton family living on Coton Road, Nuneaton, twenty-three-year-old Private Norman Thomas Loughton was reported captured during Mediterranean operations and held as a German Prisoner of War in November 1943 (*Leicester Evening Mail*, 10 Nov 1943; *Nuneaton Chronicle*, 12 Nov 1943) — standing alongside cousin [[charles_frank_hilton_cure|Pte. Charles Frank Hilton Cure]] in the family's WWII roll of endurance.",
+      "LOCKED BY FINDMYPAST: Born Q4 1920 in Atherstone (`6D/1173`, MMN Shilton) — proving WWII POW **Pte. Norman Thomas Loughton** was the exact son of Sarah Ann Loughton's own brother **Thomas Henry Loughton** and Clara E. Shilton, alongside sisters [[edna_vera_norma_loughton|Edna, Vera & Norma]]!"
     ],
     "sources": [
       {
@@ -7774,7 +7958,7 @@ window.HERITAGE_PEOPLE = [
     "branch": "maternal",
     "direct": false,
     "tier": "compact",
-    "dates": "b. 27 Oct 1899 · m. 1930",
+    "dates": "27 Oct 1899 – Q2 1983 (Chelmsford)",
     "roleShort": "Westminster School · Bank of England Clerk",
     "relation": "Third son of Albert Frederick Calvert & Florence Holcombe",
     "kinship": "Tessa's 2nd cousin once removed",
@@ -7784,7 +7968,8 @@ window.HERITAGE_PEOPLE = [
       "lon_47_broadhurst_gdns"
     ],
     "bio": [
-      "Born 27 October 1899 to [[albert_frederick_calvert|Albert Frederick Calvert]] and Florence Holcombe — honouring Albert's young brother [[leonard_cecil_calvert|Leonard Cecil Calvert]] who died at Roebourne in 1896 — Leonard attended Grant's House, Westminster School (1913–17), served as a clerk at the Bank of England, and married Phyllis Mary Newnham on 26 July 1930."
+      "Born 27 October 1899 to [[albert_frederick_calvert|Albert Frederick Calvert]] and Florence Holcombe — honouring Albert's young brother [[leonard_cecil_calvert|Leonard Cecil Calvert]] who died at Roebourne in 1896 — Leonard attended Grant's House, Westminster School (1913–17), served as a clerk at the Bank of England, and married Phyllis Mary Newnham on 26 July 1930.",
+      "Worked as a Bank of England clerk, married Phyllis Mary Newnham (26 Jul 1930 Uxbridge), raised [[christopher_ann_calvert|Christopher M. (1933) & Ann V. Calvert (1938)]], and died in Chelmsford in Q2 1983 aged 83."
     ],
     "sources": [
       {
@@ -8047,7 +8232,7 @@ window.HERITAGE_PEOPLE = [
     "branch": "maternal",
     "direct": false,
     "tier": "compact",
-    "dates": "b. Q2 1890 (Edmonton)",
+    "dates": "22 May 1890 – Q3 1983 (aged 93)",
     "roleShort": "Elder Sister of Dr. Margaret Lacey",
     "relation": "Elder daughter of Jessie Sowerby & Harry Lacey",
     "kinship": "Tessa's half-1st cousin once removed",
@@ -8058,7 +8243,8 @@ window.HERITAGE_PEOPLE = [
       "lon_26_ennerdale_rd"
     ],
     "bio": [
-      "Born Q2 1890 in Edmonton (3a/288, MMN Sowerby) to [[jessie_sowerby_lacey|Jessie Sowerby]] and Harry Lacey; photographed in census records staying with grandfather [[gb_sowerby_3|G. B. Sowerby III]] in Richmond (1911) and living with sister [[dr_margaret_sowerby_lacey|Dr. Margaret Sowerby Lacey]] at 70 Bowes Road, Southgate (1921)."
+      "Born Q2 1890 in Edmonton (3a/288, MMN Sowerby) to [[jessie_sowerby_lacey|Jessie Sowerby]] and Harry Lacey; photographed in census records staying with grandfather [[gb_sowerby_3|G. B. Sowerby III]] in Richmond (1911) and living with sister [[dr_margaret_sowerby_lacey|Dr. Margaret Sowerby Lacey]] at 70 Bowes Road, Southgate (1921).",
+      "Married **Alfred J. Rose** (Q2 1922 Edmonton) and lived to **age 93** (d. Q3 1983, Hastings & Rother, East Sussex) — matching the extraordinary longevity of her renowned scientist sister Dr. Margaret Sowerby Lacey (d. aged 98)!"
     ],
     "sources": []
   },
@@ -8143,14 +8329,16 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Children of [[gb_sowerby_1|G. B. Sowerby I]] and younger siblings of Tessa's 2× great-grandfather [[gb_sowerby_2|G. B. Sowerby II]]: Henry Sowerby (1825–1891) curated the Linnean Society library, published *Popular Mineralogy* (1850), and emigrated to Melbourne in 1854 — becoming draughtsman at the University of Melbourne and spending his last twenty years gold mining in Victoria!",
-      "His sister Charlotte Caroline Sowerby (1820–1865) was a celebrated Victorian botanical artist whose vivid hand-coloured plates adorned *The Illustrated Bouquet* (1857–64); she lies with GBS I & II in Highgate Cemetery."
+      "His sister Charlotte Caroline Sowerby (1820–1865) was a celebrated Victorian botanical artist whose vivid hand-coloured plates adorned *The Illustrated Bouquet* (1857–64); she lies with GBS I & II in Highgate Cemetery.",
+      "STUNNING MELBOURNE ARCHIVE FIND (State Library Victoria `archival_objects/8367`): On **19 February 1860**, Henry Sowerby formally applied to join Australia's most famous doomed transcontinental exploration, the **Victorian Exploring Expedition (Burke & Wills)**! Had he won the artist post (which went to Ludwig Becker, who died on the Bulloo River in April 1861), Henry might never have lived to teach at Melbourne University until 1891. Pre-emigration London son: **Henry Hugh Sowerby** (b. Q1 1850 St Pancras, m. 1875 St Giles)."
     ],
     "sources": [
       {
         "label": "Wikipedia — Sowerby Family",
         "url": "https://en.wikipedia.org/wiki/Sowerby_family"
       }
-    ]
+    ],
+    "highlight": true
   },
   {
     "id": "william_sowerby_jellyfish",
@@ -8564,6 +8752,480 @@ window.HERITAGE_PEOPLE = [
       {
         "label": "Findmypast Marriage — Isobel M. Macklam & Robert Mitchell (1969)",
         "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FM%2F1969%2F4%2FAZ%2F000938%2F014"
+      }
+    ]
+  },
+  {
+    "id": "rosemary_anne_baker",
+    "name": "Rosemary Anne Baker (1947–2001)",
+    "shortName": "Rosemary Anne Baker",
+    "gen": 0,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "standard",
+    "dates": "23 Aug 1947 – Jul 2001",
+    "roleShort": "Tessa's Half-Sister (dau. of Mary Macklam & Alan Baker)",
+    "relation": "Daughter of Mary Macklam (Calvert/Baker) & Alan Baker",
+    "kinship": "Tessa's maternal half-sister (Philip & Kristian's aunt)",
+    "tagline": "Tessa's half-sister from Mary Macklam's 1947 remarriage to Alan Baker in Kensington; born 23 August 1947, died in Hammersmith & Fulham in July 2001 aged 53 (no children).",
+    "photos": [],
+    "locations": [
+      "lon_kensington_derry_toms",
+      "se_st_albans_bardwell"
+    ],
+    "bio": [
+      "Born on **23 August 1947** following [[mary_macklam|Mary Macklam]]'s Q1 1947 Kensington marriage to Alan Baker (Vol 5C, p. 2190), Rosemary Anne Baker was [[tessa_mary_calvert|Tessa Mary Ogilvie Calvert]]'s only sibling — her maternal half-sister.",
+      "Remembered in Tessa's own family notes as having no children, Findmypast's UK Death Index confirms Rosemary Anne Baker passed away in **July 2001** in Hammersmith & Fulham, London, aged 53 (Dist 2601C, Reg HF1C, Entry 136)."
+    ],
+    "sources": [
+      {
+        "label": "Findmypast Deaths — Rosemary Anne Baker (2001)",
+        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FD%2F2001%2F7%2F84084118"
+      }
+    ]
+  },
+  {
+    "id": "pamela_neil_calvert",
+    "name": "Pamela V. (b. 1940) & Neil H. Calvert (b. 1947)",
+    "shortName": "Pamela & Neil Calvert",
+    "gen": 0,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "b. 1940 (Notts) & 1947 (Cheshire)",
+    "roleShort": "Children of Capt. Albert Cyril Calvert MC",
+    "relation": "Children of Capt. Albert Cyril Holcombe Calvert MC & Vera Stokes",
+    "kinship": "Tessa's maternal 2nd cousins (Philip & Kristian's 2C1R)",
+    "tagline": "Children of WWI Military Cross recipient Capt. Cyril Calvert (who remarkably died in Geoff's hometown of Stockport in 1965!) and Vera Stokes.",
+    "photos": [],
+    "locations": [
+      "nw_stockport_alford"
+    ],
+    "bio": [
+      "Verified via England & Wales civil birth indexes (MMN Stokes): Pamela V. Calvert (Q1 1940, Nottingham 7b/802) and Neil H. Calvert (Q2 1947, North-East Cheshire 10a/742) — children of [[albert_cyril_calvert|Capt. Albert Cyril Holcombe Calvert, M.C.]] (1896–1965) and Vera Stokes (m. Q4 1938 Basford). In a remarkable geographic overlap, Cyril spent his final years in Cheshire and died in **Stockport** on 9 October 1965 — Geoffrey Frank Linnell's exact birthplace!"
+    ],
+    "sources": [
+      {
+        "label": "FreeBMD Births 1940 & 1947 (MMN Stokes)",
+        "url": "https://www.freebmd.org.uk/"
+      }
+    ]
+  },
+  {
+    "id": "christopher_ann_calvert",
+    "name": "Christopher M. (b. 1933) & Ann V. Calvert (b. 1938)",
+    "shortName": "Christopher & Ann Calvert",
+    "gen": 0,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "b. 1933 (Hendon) & 1938 (Uxbridge)",
+    "roleShort": "Children of Leonard E. L. Calvert (Bank of England)",
+    "relation": "Children of Leonard Edward Lawrence Calvert & Phyllis Mary Newnham",
+    "kinship": "Tessa's maternal 2nd cousins",
+    "tagline": "Children of Bank of England clerk Leonard E. L. Calvert (1899–1983, son of Albert Frederick Calvert) and Phyllis Mary Newnham (m. 1930 Uxbridge).",
+    "photos": [],
+    "locations": [
+      "lon_broadhurst_gardens"
+    ],
+    "bio": [
+      "Verified via FreeBMD (MMN Newnham): Christopher M. Calvert (1933, Hendon) and Ann V. Calvert (1938, Uxbridge) — children of [[leonard_edward_lawrence_calvert|Leonard Edward Lawrence Calvert]] (1899–1983, Bank of England) and Phyllis Mary Newnham (m. 26 Jul 1930 Uxbridge)."
+    ],
+    "sources": [
+      {
+        "label": "FreeBMD Births 1933 & 1938 (MMN Newnham)",
+        "url": "https://www.freebmd.org.uk/"
+      }
+    ]
+  },
+  {
+    "id": "david_j_calvert_1941",
+    "name": "David J. Calvert (b. 1941, Eton/Slough)",
+    "shortName": "David J. Calvert",
+    "gen": 0,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "b. Q1 1941 (Eton, Bucks)",
+    "roleShort": "Son of Admiralty Engineer Paul John Calvert",
+    "relation": "Son of twin Paul John Calvert & Winifred Jessie Somerville",
+    "kinship": "Tessa's maternal 2nd cousin",
+    "tagline": "Born in Eton/Slough while father Paul John Calvert served with the WWII Admiralty Scientific Research Dept. at Ditton Park, Slough — right beside Geoff's great-uncle Albert Donovan!",
+    "photos": [],
+    "locations": [
+      "se_slough_trading_estate"
+    ],
+    "bio": [
+      "Born in Q1 1941 in Eton RD (3a/2535, MMN Somerville) to Faraday House electrical engineer [[albert_calvert_younger_sons|Paul John Calvert]] (1907–1963, twin brother of Cornish daffodil hybridizer Roderick 'Rodrigo' Calvert) and Winifred Jessie Somerville (m. 7 Aug 1937 Marylebone), right while Paul worked for the WWII Admiralty Scientific Research Department at Ditton Park, Slough."
+    ],
+    "sources": [
+      {
+        "label": "FreeBMD Births Q1 1941 Eton (3a/2535)",
+        "url": "https://www.freebmd.org.uk/"
+      }
+    ]
+  },
+  {
+    "id": "mabel_lilian_myron_wallace",
+    "name": "Mabel (1897), Lilian (1899) & Myron Annie Wallace (1908–78)",
+    "shortName": "Mabel, Lilian & Myron Wallace",
+    "gen": 1,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "1897 – 1978 (London & Penge)",
+    "roleShort": "Three Older/Younger Daughters of Stamp King John Wallace",
+    "relation": "Daughters of John Alfred Grace Wallace & Clara Middleton",
+    "kinship": "Tessa's 2nd cousins once removed",
+    "tagline": "Three of Stamp King John Alfred Grace Wallace's seven children with wife Clara Middleton (m. 1898 Pancras), raised at 83 Anerley Road, Penge.",
+    "photos": [],
+    "locations": [
+      "lon_penge_cintra_park"
+    ],
+    "bio": [
+      "Findmypast's GRO birth indexes (MMN Middleton) and the 1921 Census at 83 Anerley Road, Penge complete the seven-child household of [[john_alfred_wallace|John Alfred Grace Wallace]] and Clara Middleton: Mabel Gertrude (1897 Pancras), Lilian Edith (1899 Islington), [[herbert_albert_wallace|Herbert John (1901) & Albert Alfred (1902)]], [[william_bernadine_wallace|Bernadine Clara (1906) & William Hamilton (1910)]], and Myron Annie Wallace (1908 Islington – 1978)."
+    ],
+    "sources": [
+      {
+        "label": "1921 Census — 83 Anerley Road, Penge (RG15/03520)",
+        "url": "https://www.findmypast.co.uk/"
+      }
+    ]
+  },
+  {
+    "id": "clive_jean_wallace",
+    "name": "Clive T. (b. 1932) & Jean P. Wallace (b. 1931)",
+    "shortName": "Clive & Jean Wallace",
+    "gen": 0,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "b. 1931 (Brentford) & 1932 (Epsom)",
+    "roleShort": "Children of H. & A. Wallace Partners Herbert & Albert",
+    "relation": "Son of Herbert & Doris Wallace; daughter of Albert & Harriet Wallace",
+    "kinship": "Tessa's 2nd cousins",
+    "tagline": "Next generation of London's H. & A. Wallace (94 Old Broad Street) philatelic house — Clive T. Wallace (Epsom, 1932) and Jean P. Wallace (Twickenham/Brentford, 1931).",
+    "photos": [],
+    "locations": [
+      "lon_old_broad_st_wallace"
+    ],
+    "bio": [
+      "Unlocked via Findmypast's 1939 Register and GRO indexes: [[herbert_albert_wallace|Herbert John Wallace]] (1901–1976) married Doris M. Brown (1927 Camberwell) and raised Clive T. Wallace (1932 Epsom) in Sutton & Cheam; brother Albert Alfred Wallace (1902–1963) married Harriet I. Turner (1927 Willesden) and raised Jean P. Wallace (1931 Brentford) at 30 Cambridge Park Court, Twickenham while serving in the WWII ARP Ambulance Service."
+    ],
+    "sources": [
+      {
+        "label": "1939 Register — 30 Cambridge Park Ct Twickenham",
+        "url": "https://www.findmypast.co.uk/transcript?id=TNA%2FR39%2F0929%2F0929C%2F013%2F24"
+      }
+    ]
+  },
+  {
+    "id": "ann_john_mepham",
+    "name": "Ann C. (b. 1932) & John R. Mepham (b. 1936)",
+    "shortName": "Ann & John Mepham",
+    "gen": 0,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "b. 1932 (Croydon) & 1936 (Surrey)",
+    "roleShort": "Children of Bernadine Clara Wallace & Robert Mepham",
+    "relation": "Children of Bernadine Clara (Wallace) Mepham & Robert C. Mepham",
+    "kinship": "Tessa's 2nd cousins",
+    "tagline": "Grandchildren of Stamp King John Alfred Grace Wallace through daughter & co-executor Bernadine Clara Mepham (m. 1926 Croydon).",
+    "photos": [],
+    "locations": [
+      "lon_penge_cintra_park"
+    ],
+    "bio": [
+      "Verified via FreeBMD (MMN Wallace): Ann C. Mepham (Q2 1932, Croydon 2a/465) and John R. Mepham (Q2 1936, Surrey Mid-Eastern 2a/342) — children of [[william_bernadine_wallace|Bernadine Clara Wallace]] (b. 1906, named for cousin Dolphe's wife Bernardine and great-aunt Eliza Clara) and Robert C. Mepham (m. Q3 1926 Croydon)."
+    ],
+    "sources": [
+      {
+        "label": "FreeBMD Births 1932 & 1936 (MMN Wallace)",
+        "url": "https://www.freebmd.org.uk/"
+      }
+    ]
+  },
+  {
+    "id": "ronald_ogilvie_macklam",
+    "name": "Ronald O. [Ogilvie] Macklam (b. 1924)",
+    "shortName": "Ronald Ogilvie Macklam",
+    "gen": 1,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "b. Q1 1924 (Houghton-le-Spring)",
+    "roleShort": "Son of Boer War & WWI Vet Anthony John Macklam",
+    "relation": "Son of Anthony John Macklam & Florence Kendall",
+    "kinship": "Tessa's maternal 1st cousin once removed",
+    "tagline": "Another Durham Macklam cousin given the middle name Ogilvie — born Q1 1924 to Anthony John Macklam (1879–1960) and Florence Kendall (m. 1919).",
+    "photos": [],
+    "locations": [
+      "ne_esh_laude_hill_top"
+    ],
+    "bio": [
+      "Born Q1 1924 in Houghton-le-Spring, County Durham (10A/1012, MMN Kendall) to two-war veteran [[anthony_john_macklam|Anthony John Macklam]] and Florence Kendall (m. Q4 1919). Carrying his grandmother Sarah Livingston Ogilvie's middle initial 'O.', Ronald joins cousins Catherine, Edwin, Gordon, and Tessa in preserving the proud Scottish Ogilvie name across the Macklam clan."
+    ],
+    "sources": [
+      {
+        "label": "Findmypast Births — Ronald O. Macklam (1924)",
+        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1924%2F1%2FAZ%2F000856%2F008"
+      }
+    ]
+  },
+  {
+    "id": "edwin_gordon_ogilvie_macklam",
+    "name": "Edwin O. (b. 1917) & Gordon O. Macklam (b. 1930)",
+    "shortName": "Edwin & Gordon Ogilvie Macklam",
+    "gen": 1,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "b. 1917 & 1930 (Houghton-le-Spring)",
+    "roleShort": "Sons of Edwin Ogilvie Macklam & Gertrude Blanckley",
+    "relation": "Sons of AB Edwin Ogilvie Macklam & Gertrude Blanckley",
+    "kinship": "Tessa's maternal 1st cousins once removed",
+    "tagline": "Both sons of LNER first-aider Edwin Ogilvie Macklam carried the Ogilvie middle name — proving the entire Durham branch honoured grandmother Sarah Livingston Ogilvie!",
+    "photos": [],
+    "locations": [
+      "ne_sunderland_fulwell"
+    ],
+    "bio": [
+      "Verified via Findmypast GRO births (Houghton-le-Spring, MMN Blanckley): Edwin O. Macklam (Q4 1917, 10A/827; married Margaret Mackey Q3 1948 Durham Eastern) and Gordon O. Macklam (Q4 1930, 10A/807) — younger brothers of [[catherine_ogilvie_macklam_dack|Catherine Ogilvie (Macklam) Dack]] (1913–1958). All three children of [[edwin_ogilvie_macklam|Edwin Ogilvie Macklam]] and Gertrude Blanckley (m. Q2 1913 Gateshead) carried the Ogilvie middle name!"
+    ],
+    "sources": [
+      {
+        "label": "Findmypast Births — Edwin O. (1917)",
+        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1917%2F4%2FAZ%2F000733%2F111"
+      },
+      {
+        "label": "Findmypast Births — Gordon O. (1930)",
+        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1930%2F4%2FAZ%2F000752%2F005"
+      }
+    ]
+  },
+  {
+    "id": "braunston_linnell_children",
+    "name": "Anne (1864), Rosa, Hannah, Lucy & Joseph Linnell (Braunston)",
+    "shortName": "Anne, Rosa, Hannah, Lucy & Joseph",
+    "gen": 3,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "1864 – 1881+ (Cross Guns Inn, Braunston)",
+    "roleShort": "5 Children of Joseph John Linnell & Phillippa Johnson",
+    "relation": "Children of Joseph John Linnell (1835–75) & Phillippa Johnson",
+    "kinship": "Geoff's 1st cousins 3× removed",
+    "tagline": "Five children raised inside Braunston's Cross Guns Inn by plumber-landlord Joseph John Linnell and Swan Inn daughter Phillippa Johnson — including posthumous son Joseph (b. 1875/76).",
+    "photos": [],
+    "locations": [
+      "mid_daventry_10_market"
+    ],
+    "bio": [
+      "Findmypast's 1871 & 1881 Censuses (`RG10/1492/91/8` & `RG11/1559/90/12`) plus the *Northampton Mercury* (27 Sep 1862) lock the complete Braunston pub household of [[joseph_john_edward_linnell|Joseph John Linnell]] and wife **Phillippa Johnson** (only daughter of Thomas Johnson of the *Swan Inn*, Daventry): Anne (b. c.1864), Rosa (1864), Hannah (c.1868), Lucy (1867/69), and posthumous son Joseph (b. c.1875/76 after his father died aged 39 in Q1 1875)."
+    ],
+    "sources": [
+      {
+        "label": "1871 Census — Cross Guns, Braunston",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1871%2F0016875032"
+      }
+    ]
+  },
+  {
+    "id": "edward_george_4_children",
+    "name": "Louisa (1889), Edward G. (1892–1968), Ethel & Hannah Linnell",
+    "shortName": "Louisa, Edward G., Ethel & Hannah",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "1889 – 1968 (Daventry → Nuneaton)",
+    "roleShort": "4 Children of Edward George Linnell & Hannah Cox",
+    "relation": "Children of Edward George Linnell (b. 1854) & Hannah Cox",
+    "kinship": "Geoff's 1st cousins 2× removed",
+    "tagline": "Elisha Jr.'s eldest son Edward George (who signed his 1878 death cert) ALSO moved from Daventry to Attleborough, Nuneaton with wife Hannah Cox and these four children!",
+    "photos": [],
+    "locations": [
+      "mid_34_stewart_st"
+    ],
+    "bio": [
+      "Findmypast's 1901 Census (`GBC/1901/0018107552`, Upper Park Street, Attleborough, Nuneaton) proves that [[henry_linnell|Henry Linnell]] was NOT the only son of Elisha Jr. to move north to Nuneaton: elder brother [[edward_george_charles_linnell|Edward George Linnell]] (b. 1854 Rugby, m. Hannah Cox Q3 1881 Daventry) also brought his painting trade to Attleborough with four Daventry-born children — Louisa O. (c.1889), Edward G. (c.1892–1968 Nuneaton), Ethel (c.1895), and Hannah E. Linnell (c.1897)."
+    ],
+    "sources": [
+      {
+        "label": "1901 Census — Upper Park St, Attleborough, Nuneaton",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1901%2F0018107552"
+      }
+    ]
+  },
+  {
+    "id": "charles_alice_linnell_3_sons",
+    "name": "Fred (1892), Cecil (1894) & Harry Linnell (1897, Daventry)",
+    "shortName": "Fred, Cecil & Harry Linnell",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "1892 – 1921+ (20 Warwick St, Daventry)",
+    "roleShort": "3 Sons of Wheelwright Charles Linnell & Alice",
+    "relation": "Sons of Charles Linnell (b. 1863/64) & Alice",
+    "kinship": "Geoff's 1st cousins 2× removed",
+    "tagline": "Daventry sons of Henry Linnell's younger wheelwright brother Charles (20 Warwick Street, 1921 Census): roadman Fred, gun-fitter Cecil, and timber worker Harry.",
+    "photos": [],
+    "locations": [
+      "mid_daventry_10_market"
+    ],
+    "bio": [
+      "Captured in Findmypast's 1921 Census (`RG15/07683/0591/01`, 20 Warwick Street, Daventry) with father [[edward_george_charles_linnell|Charles Linnell]] (57, Wheelwright for Goodwin & Sons Coach Builders) and mother Alice: sons Fred (29, Roadman), Cecil (27, Gun Fitter Lab), and Harry (24, Wood Labourer) — keeping the Linnell name rooted in Daventry long after Henry moved to Nuneaton."
+    ],
+    "sources": [
+      {
+        "label": "1921 Census — 20 Warwick St, Daventry",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1921%2FRG15%2F07683%2F0591%2F01"
+      }
+    ]
+  },
+  {
+    "id": "harris_willars_linnell_cousins",
+    "name": "Dorothy (1904), Sidney (1905) & Marjorie Harris (1913) + Thomas & Dennis Willars",
+    "shortName": "Harris & Willars Cousins (Nuneaton)",
+    "gen": 1,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "standard",
+    "dates": "1904 – 1921+ (Stewart St, Nuneaton)",
+    "roleShort": "5 Grandchildren of Henry Linnell via Sisters Annie & Margaret",
+    "relation": "Children of Annie Eliza Harris (3) & Margaret A. Willars (2)",
+    "kinship": "Geoff's paternal 1st cousins once removed",
+    "tagline": "Five Nuneaton cousins born right beside the Linnells on Stewart Street: Annie Eliza & Charles Harris's three children plus Margaret A. & Thomas Willars's two sons.",
+    "photos": [],
+    "locations": [
+      "mid_34_stewart_st"
+    ],
+    "bio": [
+      "Verified via Findmypast's 1921 Census (`RG15/14456/0413/02`, 32 Stewart Street — right next door to Henry Linnell at No. 34!) and GRO birth indexes (MMN Linnell): [[annie_e_linnell_harris|Annie Eliza Linnell]] & bricklayer Charles Harris raised **Dorothy May** (Q2 1904), **Sidney Charles** (Q3 1905), and **Marjorie R. Harris** (Q2 1913); while younger sister [[margaret_linnell_1887|Margaret A. Linnell]] married **Thomas Willars** (Q3 1911 Nuneaton) and raised **Thomas G.** (Q1 1912) and **Dennis H. Willars** (Q1 1921)."
+    ],
+    "sources": [
+      {
+        "label": "1921 Census — 32 Stewart St, Chilvers Coton",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1921%2FRG15%2F14456%2F0413%2F02"
+      }
+    ]
+  },
+  {
+    "id": "marilyn_coton_julie_deborah_kay",
+    "name": "Marilyn Coton (1955), Julie M. (1960) & Deborah J. Kay (1961)",
+    "shortName": "Marilyn Coton, Julie & Deborah Kay",
+    "gen": -1,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "b. 1955 – 1961 (Nuneaton & Birmingham)",
+    "roleShort": "3 Granddaughters of Uncle Bob Kay",
+    "relation": "Daughter of Winifred G. Coton; daughters of Edward Hilton & Doreen Kay",
+    "kinship": "Philip & Kristian's paternal 2nd cousins",
+    "tagline": "Three granddaughters of Nuneaton miner Uncle Bob Kay: Marilyn Coton (1955 Nuneaton) plus Julie M. (1960 Birmingham) & Deborah J. Kay (1961 Sutton Coldfield).",
+    "photos": [],
+    "locations": [
+      "mid_attleborough_rd"
+    ],
+    "bio": [
+      "Verified via Findmypast GRO marriages & births: [[winifred_gladys_coton_kay|Winifred Gladys Kay]] married Norman Coton (Q1 1940 Nuneaton) and bore **Marilyn Coton** (Q1 1955 Nuneaton, m. 1975); brother [[edward_hilton_kay|Edward Hilton Kay]] married Doreen O. Hood (Q3 1955 Birmingham) and fathered **Julie M. Kay** (Q1 1960 Birmingham) and **Deborah J. Kay** (Q4 1961 Sutton Coldfield)."
+    ],
+    "sources": [
+      {
+        "label": "Findmypast Births — Marilyn Coton (1955)",
+        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1955%2F1%2FAZ%2F000266%2F062"
+      },
+      {
+        "label": "Findmypast Births — Julie M. Kay (1960)",
+        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1960%2F1%2FAZ%2F000854%2F055"
+      }
+    ]
+  },
+  {
+    "id": "gillian_jeanette_cure_1944",
+    "name": "Gillian & Jeanette Cure (Twins, b. Q2 1944)",
+    "shortName": "Gillian & Jeanette Cure (Twins)",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "b. Q2 1944 (Nuneaton, MMN Kay)",
+    "roleShort": "Wartime Cure–Kay Twin Daughters",
+    "relation": "Twin Cure births (MMN Kay, Nuneaton Q2 1944)",
+    "kinship": "Geoff's paternal-maternal Kay/Cure cousins",
+    "tagline": "Twin daughters registered Q2 1944 in Nuneaton (MMN Kay — literally the exact same wartime quarter Geoff & Tessa were born!), connected to Aunt Beatrice & Charles Cure's unique Cure–Kay line.",
+    "photos": [],
+    "locations": [
+      "mid_81_greenmoor_rd"
+    ],
+    "bio": [
+      "Findmypast's GRO index records twin daughters **Gillian Cure** (6D/1414/117, m. 1961 Warwickshire) and **Jeanette Cure** (6D/1414/118) in Q2 1944 Nuneaton with MMN `Kay` — matching the sole England & Wales Cure–Kay union ([[beatrice_kay_cure|Beatrice Kay & Charles Cure]], 1919 Nuneaton) alongside elder brothers [[charles_frank_hilton_cure|Charles Frank Hilton Cure (1919)]] and [[robert_william_cure|Robert W. Cure (1923–1979)]]."
+    ],
+    "sources": [
+      {
+        "label": "Findmypast Births — Gillian Cure (Q2 1944)",
+        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1944%2F2%2FAZ%2F000318%2F117"
+      }
+    ]
+  },
+  {
+    "id": "edna_vera_norma_loughton",
+    "name": "Edna (1914), Vera (1915) & Norma Loughton (1922) + Phyllis Powell (1909)",
+    "shortName": "Edna, Vera & Norma Loughton + Phyllis",
+    "gen": 1,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "1909 – 1922+ (Atherstone & Hinckley)",
+    "roleShort": "Sisters of WWII POW Norman T. Loughton & Martha's Daughter",
+    "relation": "Daughters of Thomas Henry Loughton & Clara Shilton; dau. of Martha Mowbray Powell",
+    "kinship": "Geoff's paternal 1st cousins once removed",
+    "tagline": "Thomas Henry Loughton's three daughters (confirming WWII POW Pte. Norman T. Loughton, b. Q4 1920, was Sarah Ann's own nephew!) plus widowed Aunt Martha Mowbray's baby Phyllis May Powell (1909).",
+    "photos": [],
+    "locations": [
+      "mid_53_aston_rd"
+    ],
+    "bio": [
+      "Findmypast & FreeBMD solved James Adlard Loughton's entire next generation: son [[frederick_martha_loughton|Thomas Henry Loughton]] (1884–1964) married Clara E. Shilton (Q4 1913 Atherstone) and raised **Edna C.** (1914), **Vera O.** (1915), **[[norman_thomas_loughton_pow|Pte. Norman T. Loughton]]** (Q4 1920 — proving the 1943 WWII POW was Sarah Ann Linnell's exact nephew!), and **Norma J. Loughton** (1922).",
+      "Meanwhile sister **Martha Mowbray Loughton** (b. 1888) married Philip Henry Powell in Hinckley (Q1 1909), bore **Phyllis May Powell** (Q3 1909), and was already widowed at age 22 by April 1911 — lovingly sheltered at 17 John Street, Hinckley by eldest half-brother [[thomas_loughton_hinckley|Joseph Loughton]]!"
+    ],
+    "sources": [
+      {
+        "label": "1911 Census — 17 John St Hinckley (Joseph, Martha & Phyllis)",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1911%2FRG14%2F19013%2F0335%2F1"
+      },
+      {
+        "label": "Findmypast Births — Norman T. Loughton (1920)",
+        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1920%2F4%2FAZ%2F000917%2F085"
+      }
+    ]
+  },
+  {
+    "id": "annie_kay_1879",
+    "name": "Annie Kay (b. 1879, Chorlton)",
+    "shortName": "Annie Kay (dau. of Robert Dawson)",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "b. 1879 (Chorlton-on-Medlock)",
+    "roleShort": "Daughter of Inventor Robert Dawson Kay & Emily Coulter",
+    "relation": "Daughter of Robert Dawson Kay (1858–1924) & Emily Coulter",
+    "kinship": "Geoff's paternal 1st cousin 2× removed",
+    "tagline": "Confirmed via LancashireBMD as daughter of Alfred Hilton Kay's inventive rubber-manufacturer brother Robert Dawson Kay (5 patents!) and wife Emily Coulter (m. 1878).",
+    "photos": [],
+    "locations": [
+      "nw_hyde_alpha_rubber"
+    ],
+    "bio": [
+      "Born in 1879 in Chorlton-on-Medlock (`LancsBMD CHO/120/66`, MMN Coulter) to [[robert_dawson_kay|Robert Dawson Kay]] (1858–1924, rubber inventor of Alpha Rubber Works, Hyde) and Emily Coulter (m. Q2 1878 Chorlton)."
+    ],
+    "sources": [
+      {
+        "label": "LancashireBMD Birth CHO/120/66 (1879)",
+        "url": "https://www.lancashirebmd.org.uk/"
       }
     ]
   }

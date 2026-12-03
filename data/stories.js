@@ -1,7 +1,7 @@
 window.HERITAGE_STORIES = {
   why_ogilvy: {
     kicker: "Tessa's Central Question · Answered Across Seven Generations",
-    title: "Why “Ogilvy”?",
+    title: "Why “Ogilvie”?",
     subtitle: "How Tessa Mary Ogilvie Calvert received her Scottish middle name directly through her mother Mary Macklam from Mary Macklam’s own grandmother — and the six unbroken Scottish generations standing behind it.",
     leadQuote: {
       text: "When Mary Macklam gave birth to her daughter in Berkhamsted on 20 March 1944 — literally one day after Geoffrey Frank Linnell was born in Stockport, and while Captain Derrick Calvert was sailing toward Monte Cassino — she honoured her own Scottish grandmother by naming the baby Tessa Mary Ogilvie Calvert.",
@@ -18,7 +18,7 @@ window.HERITAGE_STORIES = {
         step: "2 · 1911–1963 (Hill Top, Esh → Kensington → St Albans)",
         person: "[[mary_macklam|Mary Macklam (Tessa's mother)]]",
         role: "Granddaughter of Sarah Livingston Ogilvie",
-        text: "Mary Macklam was born in February 1911 at Hill Top, Esh, County Durham — eight years after her paternal grandmother Sarah Livingston Ogilvie passed away in that very same village. Mary grew up surrounded by her widowed grandfather [[anthony_macklam|Anthony Macklam]], her father [[james_macklam|James Macklam]], and her uncle [[edwin_ogilvie_macklam|Edwin Ogilvie Macklam]] (born 1885), who had already carried his mother’s proud Scottish maiden name as his own middle name. Passing ‘Ogilvie’ to Tessa kept Mary’s grandmother’s name alive into the next generation."
+        text: "Mary Macklam was born in February 1911 at Hill Top, Esh, County Durham — eight years after her paternal grandmother Sarah Livingston Ogilvie passed away in that very same village. Mary grew up surrounded by her widowed grandfather [[anthony_macklam|Anthony Macklam]], her father [[james_macklam|James Macklam]], and her uncle [[edwin_ogilvie_macklam|Edwin Ogilvie Macklam]] (born 1885), who carried his mother’s proud Scottish maiden name — and passed ‘Ogilvie’ to ALL THREE of his own children ([[catherine_ogilvie_macklam_dack|Catherine Ogilvie]], [[edwin_gordon_ogilvie_macklam|Edwin O. & Gordon O. Macklam]]), just as brother [[anthony_john_macklam|Anthony John]] named his son [[ronald_ogilvie_macklam|Ronald Ogilvie Macklam]] (1924). Passing ‘Ogilvie’ to Tessa kept Mary’s grandmother’s name alive across an entire generation."
       },
       {
         step: "3 · 1848–1903 (Blairgowrie → Coupar Angus → Esh Laude)",
@@ -47,7 +47,7 @@ window.HERITAGE_STORIES = {
     ],
     blocks: [
       {
-        heading: "Why Two Spellings — “Ogilvy” and “Ogilvie”?",
+        heading: "Why Two Spellings — “Ogilvie” and “Ogilvy”?",
         branch: "maternal",
         paragraphs: [
           "Both spellings belong to the exact same Perthshire and Angus family — and even within Tessa’s own direct line, Scottish clerks switched freely between them. On the 1850 Blairgowrie baptism register, Tessa’s great-grandmother is written as [[sarah_livingston_ogilvie|Sarah Livingston Ogilvie]], yet on the very next year’s 1851 Blairgowrie census her father is written as [[david_aitken_ogilvie|David A. Ogilvy]], Painter employing five men.",
@@ -80,7 +80,7 @@ window.HERITAGE_STORIES = {
     subtitle: "From a seventeen-year-old Northamptonshire carpenter giving his lifeline in a poisoned well to soldiers, tunnellers, and Crown-Jewel defenders across three centuries — the bravest men and women of the Linnell and Calvert families.",
     leadQuote: {
       text: "Again and again across both sides of the tree, when another human life hung in the balance — whether forty-five feet down an Oxfordshire well, beneath the chalk craters of the Somme, or in the dark along Route 6 at Monte Cassino — our forebears stepped forward without hesitation.",
-      cite: "Uniting the Paternal (Linnell · Watkins · Loughton) and Maternal (Calvert · Macklam · Ogilvy) Honour Rolls"
+      cite: "Uniting the Paternal (Linnell · Watkins · Loughton) and Maternal (Calvert · Macklam · Ogilvie) Honour Rolls"
     },
     blocks: [
       {
@@ -244,6 +244,15 @@ window.HERITAGE_STORIES = {
         paragraphs: [
           "Both families show a poetic habit of circling home and rising back after adversity. On Geoff’s side, [[charles_linnell|Charles Linnell]] (1828 & 1842), [[hilton_kay|Hilton Kay]] (1851 & 1863), and [[james_adlard_loughton|James Adlard Loughton]] (1878) all faced Victorian insolvency courts — yet their children and grandchildren built prosperous businesses, civic leadership ([[frank_kay_uncle_frank|Uncle Frank]] polling 14,266 votes in 1950), and enduring homes from Nuneaton to Stockport and Altrincham.",
           "On Tessa’s side, bankrupt Chelsea coachmaker [[joseph_easley|Joseph Easley]]’s daughters reinvented themselves as London naturalists, [[sarah_livingston_ogilvie|Sarah Livingston Ogilvie]] returned from Perthshire to marry in her mother [[mary_caselaw|Mary Caselaw]]’s exact County Durham chapel at Esh Laude — and two centuries after [[john_calvert|John Calvert]] was born in St Winnow, Cornwall, Tessa’s cousin <strong>[[adrian_bossey|Prof. Adrian Bossey]]</strong> returned the Calvert line right back to Cornwall as Head of Subject at Falmouth University, twenty-five miles from St Winnow."
+        ]
+      },
+      {
+        heading: "8. Uncanny Home-Town Crossings — Stockport, Slough, Durham & Bournemouth",
+        badge: "1920s–1960s · Four Shared British Towns",
+        branch: "both",
+        paragraphs: [
+          "Even our newest 20th-century collateral sweep uncovered startling geographic crossings between the two sides before Geoff and Tessa ever met. <strong>[[albert_cyril_calvert|Capt. Albert Cyril Holcombe Calvert, M.C.]]</strong> (Tessa’s decorated WWI second cousin) spent his final years in Cheshire and died in <strong>Stockport</strong> on 9 October 1965 — Geoff’s exact birthplace!",
+          "Meanwhile Cyril’s twin brother <strong>[[albert_calvert_younger_sons|Paul John Calvert]]</strong> worked for the WWII Admiralty Scientific Research Dept. at Ditton Park, <strong>Slough</strong> (right beside Geoff’s great-uncle <strong>[[albert_nicholas_donovan|Albert Nicholas Donovan]]</strong>, works manager at Slough Trading Estate!), twin brother <strong>Roderick (‘Rodrigo’) Calvert</strong> married in <strong>Durham</strong> (Mary Macklam’s home county) in 1942, and Mary Macklam’s nephew <strong>[[james_g_macklam_1935|James G. Macklam]]</strong> raised five children in <strong>Christchurch &amp; Bournemouth</strong> — the exact coastal town where Tessa’s philatelic cousin <strong>[[john_alfred_wallace|John Alfred Grace Wallace]]</strong> retired and passed away in 1954."
         ]
       }
     ]
