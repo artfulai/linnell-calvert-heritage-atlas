@@ -1570,6 +1570,48 @@ window.HERITAGE_LAYOUT = {
       "direct": true,
       "tier": "standard",
       "col": "M7"
+    },
+    "matthew_rebecca_linnell": {
+      "x": 3860,
+      "y": 2150,
+      "direct": false,
+      "tier": "standard",
+      "col": "PM1"
+    },
+    "suzanne_christine_linnell": {
+      "x": 3440,
+      "y": 1900,
+      "direct": false,
+      "tier": "standard",
+      "col": "P0"
+    },
+    "anne_mary_louise_kay": {
+      "x": 3860,
+      "y": 2990,
+      "direct": false,
+      "tier": "standard",
+      "col": "PM1"
+    },
+    "charley_dan_fred_watkins": {
+      "x": 2560,
+      "y": 2905,
+      "direct": false,
+      "tier": "compact",
+      "col": "P2"
+    },
+    "james_macklam_5_children": {
+      "x": 4540,
+      "y": 3610,
+      "direct": false,
+      "tier": "standard",
+      "col": "MM1"
+    },
+    "isobel_macklam_mitchell_children": {
+      "x": 4540,
+      "y": 3840,
+      "direct": false,
+      "tier": "standard",
+      "col": "MM1"
     }
   },
   "FAMILIES": [
@@ -1800,7 +1842,8 @@ window.HERITAGE_LAYOUT = {
         "levi_charles_watkins",
         "charles_harry_watkins",
         "lily_nina_vivienne_watkins",
-        "amy_annie_may_watkins"
+        "amy_annie_may_watkins",
+        "charley_dan_fred_watkins"
       ],
       "branch": "paternal",
       "label": "Children of Andrew Watkins & Esther Goode",
@@ -2786,6 +2829,61 @@ window.HERITAGE_LAYOUT = {
         "janet_bell_1750"
       ],
       "directChild": "janet_bell_1750",
+      "branch": "maternal",
+      "showBox": false
+    },
+    {
+      "id": "fam_don_linnell_kids",
+      "parents": [
+        "harry_donovan_linnell"
+      ],
+      "children": [
+        "matthew_rebecca_linnell"
+      ],
+      "branch": "paternal",
+      "showBox": false
+    },
+    {
+      "id": "fam_neville_linnell_kids",
+      "parents": [
+        "neville_charles_linnell"
+      ],
+      "children": [
+        "suzanne_christine_linnell"
+      ],
+      "branch": "paternal",
+      "showBox": false
+    },
+    {
+      "id": "fam_garth_kay_kids",
+      "parents": [
+        "garth_kay"
+      ],
+      "children": [
+        "anne_mary_louise_kay"
+      ],
+      "branch": "paternal",
+      "showBox": false
+    },
+    {
+      "id": "fam_james_g_macklam_kids",
+      "parents": [
+        "james_g_macklam_1935"
+      ],
+      "children": [
+        "james_macklam_5_children"
+      ],
+      "branch": "maternal",
+      "showBox": false
+    },
+    {
+      "id": "fam_isobel_mitchell_kids",
+      "parents": [
+        "isobel_m_macklam_1949"
+      ],
+      "children": [
+        "isobel_macklam_mitchell_children"
+      ],
       "branch": "maternal",
       "showBox": false
     }

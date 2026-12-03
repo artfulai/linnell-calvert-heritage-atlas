@@ -1185,7 +1185,7 @@ window.HERITAGE_LOCATIONS = [
       "Mary Macklam (Tessa's mother)",
       "Tessa Calvert-Linnell (Tessa (mother of Philip & Kristian))"
     ],
-    "summary": "Hertfordshire market town and wartime registration district where Tessa Mary Ogilvie Calvert was born in March 1944, two months before her father Derrick fought at Monte Cassino.",
+    "summary": "Hertfordshire market town and wartime registration district where Tessa Mary Ogilvie Calvert was born on 20 March 1944 — one day after Geoffrey Frank Linnell was born in Stockport, and 59 days before her father Derrick's Monte Cassino ambush.",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.76073,-0.56526",
     "precision": "city",
     "confidence": "[CONFIRMED]",
@@ -11942,6 +11942,102 @@ window.HERITAGE_LOCATIONS = [
         "name": "Annie Russ & J. F. Murcott (NZ)",
         "kinship": "Geoff's 3rd cousins 2× removed",
         "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "nw_st_thomas_mellor",
+    "name": "St Thomas's Church, Mellor, Stockport, Cheshire",
+    "region": "North West (Lancashire & Cheshire)",
+    "lat": 53.39412,
+    "lon": -2.03725,
+    "people": [
+      "Harry Donovan ('Don') Linnell (Geoff's brother)",
+      "Matthew & Rebecca Linnell (Philip & Kristian's paternal 1st cousins)"
+    ],
+    "summary": "Hilltop Cheshire churchyard beside Marple where Geoffrey's elder brother Harry Donovan ('Don') Linnell (31 Dec 1937 – 2 Aug 2012) rests.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.39412,-2.03725",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6B Findmypast & OSM Verified Coordinates",
+    "canonical_url": "https://www.findmypast.co.uk/transcript?id=US%2FBMD%2FBILLION%2F5%2F000028400004",
+    "audit_note": "St Thomas's Church, Mellor, Stockport, Cheshire (Phase 6B verified)",
+    "people_links": [
+      {
+        "id": "harry_donovan_linnell",
+        "name": "Harry Donovan ('Don') Linnell",
+        "kinship": "Geoff's brother",
+        "branch": "paternal"
+      },
+      {
+        "id": "matthew_rebecca_linnell",
+        "name": "Matthew & Rebecca Linnell",
+        "kinship": "Philip & Kristian's paternal 1st cousins",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "se_bracknell_berks",
+    "name": "Bracknell, Berkshire",
+    "region": "South East & South West England",
+    "lat": 51.41538,
+    "lon": -0.75365,
+    "people": [
+      "Garth Kay (Geoff's first cousins)",
+      "Anne & Mary Louise Kay (Philip & Kristian's maternal-paternal 2nd cousins (Geoff's 1C1R))"
+    ],
+    "summary": "Berkshire town where Uncle Frank Kay's younger son Garth Kay and his wife (née Coole) welcomed daughters Anne Stephanie (1974) and Mary Louise Kay (1976).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.41538,-0.75365",
+    "precision": "city",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6B Findmypast & OSM Verified Coordinates",
+    "canonical_url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1974%2F2%2FAZ%2F000807%2F073",
+    "audit_note": "Bracknell, Berkshire (Phase 6B verified)",
+    "people_links": [
+      {
+        "id": "garth_kay",
+        "name": "Garth Kay",
+        "kinship": "Geoff's first cousins",
+        "branch": "paternal"
+      },
+      {
+        "id": "anne_mary_louise_kay",
+        "name": "Anne & Mary Louise Kay",
+        "kinship": "Philip & Kristian's maternal-paternal 2nd cousins (Geoff's 1C1R)",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "se_christchurch_new_forest",
+    "name": "Christchurch & New Forest, Hampshire / Dorset",
+    "region": "South East & South West England",
+    "lat": 50.73578,
+    "lon": -1.78127,
+    "people": [
+      "James G. Macklam (Tessa's first cousin)",
+      "Janice, Sarah, Clive, Kathleen & Jacqueline (Philip & Kristian's maternal 2nd cousins (Tessa's 1C1R))"
+    ],
+    "summary": "South Coast harbour town where Tessa's first cousin James G. Macklam (b. 1935 Leeds) married Gladys I. Adams (1955) and raised five children across Christchurch, New Forest, and Bournemouth.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.73578,-1.78127",
+    "precision": "city",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6B Findmypast & OSM Verified Coordinates",
+    "canonical_url": "https://www.findmypast.co.uk/transcript?id=BMD%2FM%2F1955%2F4%2FAZ%2F000765%2F104",
+    "audit_note": "Christchurch & New Forest, Hampshire / Dorset (Phase 6B verified)",
+    "people_links": [
+      {
+        "id": "james_g_macklam_1935",
+        "name": "James G. Macklam",
+        "kinship": "Tessa's first cousin",
+        "branch": "maternal"
+      },
+      {
+        "id": "james_macklam_5_children",
+        "name": "Janice, Sarah, Clive, Kathleen & Jacqueline",
+        "kinship": "Philip & Kristian's maternal 2nd cousins (Tessa's 1C1R)",
+        "branch": "maternal"
       }
     ]
   }

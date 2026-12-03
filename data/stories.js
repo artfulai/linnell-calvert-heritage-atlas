@@ -4,15 +4,15 @@ window.HERITAGE_STORIES = {
     title: "Why “Ogilvy”?",
     subtitle: "How Tessa Mary Ogilvie Calvert received her Scottish middle name directly through her mother Mary Macklam from Mary Macklam’s own grandmother — and the six unbroken Scottish generations standing behind it.",
     leadQuote: {
-      text: "When Mary Macklam gave birth to her daughter in Berkhamsted in March 1944 — while Captain Derrick Calvert was sailing toward Monte Cassino — she honoured her own Scottish grandmother by naming the baby Tessa Mary Ogilvie Calvert.",
-      cite: "Direct Maternal Chain: Sarah Livingston Ogilvie (1848–1903) → James Macklam (1878–1951) → Mary Macklam (1911–1963) → Tessa Mary Ogilvie Calvert (b. 1944)"
+      text: "When Mary Macklam gave birth to her daughter in Berkhamsted on 20 March 1944 — literally one day after Geoffrey Frank Linnell was born in Stockport, and while Captain Derrick Calvert was sailing toward Monte Cassino — she honoured her own Scottish grandmother by naming the baby Tessa Mary Ogilvie Calvert.",
+      cite: "Direct Maternal Chain: Sarah Livingston Ogilvie (1848–1903) → James Macklam (1878–1951) → Mary Macklam (1911–1963) → Tessa Mary Ogilvie Calvert (b. 20 March 1944)"
     },
     chain: [
       {
-        step: "1 · March 1944 (Berkhamsted)",
+        step: "1 · 20 March 1944 (Berkhamsted)",
         person: "[[tessa_mary_calvert|Tessa Mary Ogilvie Calvert]]",
         role: "Tessa — bearer of the Ogilvie middle name",
-        text: "Born in March 1944 during the height of the Second World War, Tessa received her middle name Ogilvie directly from her mother [[mary_macklam|Mary Macklam]]."
+        text: "Born on 20 March 1944 during the height of the Second World War (just twenty-four hours after Geoff was born in Stockport), Tessa received her middle name Ogilvie directly from her mother [[mary_macklam|Mary Macklam]]."
       },
       {
         step: "2 · 1911–1963 (Hill Top, Esh → Kensington → St Albans)",
@@ -182,12 +182,12 @@ window.HERITAGE_STORIES = {
         ]
       },
       {
-        heading: "2. Born Days Apart in Wartime March 1944",
-        badge: "March 1944 · Stockport & Berkhamsted",
+        heading: "2. Born Literally One Day Apart — 19 & 20 March 1944",
+        badge: "19 & 20 March 1944 · Stockport & Berkhamsted",
         branch: "both",
         paragraphs: [
           "[[geoffrey_frank_linnell|Geoffrey Frank Linnell]] was born on <strong>19 March 1944</strong> at 4 Alford Road, Heaton Chapel, Stockport — where his parents [[harry_wilfred_linnell|Harry Wilfred]] and [[winifred_kay|Winifred Linnell]] had moved shortly before the June 1941 Nuneaton Blitz.",
-          "In that exact same month — <strong>March 1944</strong> — [[tessa_mary_calvert|Tessa Mary Ogilvie Calvert]] was born in Berkhamsted, Hertfordshire to [[mary_macklam|Mary Macklam]], at the very moment her father [[derrick_george_calvert|Capt. Derrick Calvert]] was sailing from Egypt to Italy for the Battle of Monte Cassino. Two wartime babies arrived within days of one another, unknowingly destined to unite both volumes of this history."
+          "The <strong>very next day — 20 March 1944</strong> — [[tessa_mary_calvert|Tessa Mary Ogilvie Calvert]] was born in Berkhamsted, Hertfordshire to [[mary_macklam|Mary Macklam]], while her father [[derrick_george_calvert|Capt. Derrick Calvert]] was arriving in Italy for the Battle of Monte Cassino. Two wartime babies arrived just twenty-four hours apart, unknowingly destined to unite both volumes of this history."
         ]
       },
       {

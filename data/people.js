@@ -2197,7 +2197,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Born at Hill Top, Esh on 27 February 1911 to [[james_macklam|James Macklam]] and Marie Tobin, spirited young Mary struck out alone for West London around age sixteen, working in the Stationery Department of Kensington High Street's dazzling Art Deco flagship Derry & Toms.",
-      "The original 1939 Register scan locates her at 67 Eardley Crescent, Earl's Court as a 'Shop Assistant (Stationery Dept.)' — charmingly shaving three years off her age ('27th Feb. 14') and carrying a wartime National Registration update stamped 'See YAMA 1688111 17-4-42' (just above her housemate's Brompton Hospital A.R.P. entry), living barely 1.5 miles from St Mary's Hospital, Paddington during Sir Alexander Fleming's August 1942 penicillin breakthrough. She married [[derrick_george_calvert|Capt. Derrick George Calvert]] in Kensington (Q2 1943), gave birth to [[tessa_mary_calvert|Tessa]] in Berkhamsted (March 1944), and was widowed nine months later when Derrick fell in Athens.",
+      "The original 1939 Register scan locates her at 67 Eardley Crescent, Earl's Court as a 'Shop Assistant (Stationery Dept.)' — charmingly shaving three years off her age ('27th Feb. 14') and carrying a wartime National Registration update stamped 'See YAMA 1688111 17-4-42' (just above her housemate's Brompton Hospital A.R.P. entry), living barely 1.5 miles from St Mary's Hospital, Paddington during Sir Alexander Fleming's August 1942 penicillin breakthrough. She married [[derrick_george_calvert|Capt. Derrick George Calvert]] in Kensington (Q2 1943), gave birth to [[tessa_mary_calvert|Tessa]] in Berkhamsted (20 March 1944), and was widowed nine months later when Derrick fell in Athens.",
       "She remarried Alan Baker in Q1 1947 (later divorcing, styled 'single woman' in probate) and made her home at 30 Bardwell Court, St Albans. Mary passed away on 6 March 1963, aged 52, at St Mary's Hospital, Paddington."
     ],
     "parents": [
@@ -2647,13 +2647,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "tessa_mary_calvert",
-    "name": "Tessa Mary Ogilvie Calvert-Linnell (b. 1944)",
+    "name": "Tessa Mary Ogilvie Calvert-Linnell (b. 20 March 1944)",
     "shortName": "Tessa Calvert-Linnell",
     "gen": 6,
     "branch": "union",
     "direct": true,
     "excludePhoto": true,
-    "dates": "b. Mar 1944",
+    "dates": "b. 20 Mar 1944",
     "roleShort": "Mother (Maternal–Paternal Union)",
     "relation": "Mother of Philip & Kristian",
     "tagline": "Carrying the Scottish Ogilvie name and the courage of Captain Derrick Calvert and Mary Macklam into the modern Calvert–Linnell union.",
@@ -2664,7 +2664,7 @@ window.HERITAGE_PEOPLE = [
       "se_aylesbury"
     ],
     "bio": [
-      "Born in Berkhamsted, Hertfordshire in March 1944 — just 59 days before her father [[derrick_george_calvert|Capt. Derrick George Calvert]] led his Monte Cassino Route 6 night ambush, and nine months before he fell in Athens — Tessa carries her great-great-grandmother [[sarah_livingston_ogilvie|Sarah Livingston Ogilvie]]'s Scottish surname alongside her mother [[mary_macklam|Mary Macklam]]'s name.",
+      "Born in Berkhamsted, Hertfordshire on 20 March 1944 — literally one day after Geoffrey Frank Linnell was born in Stockport, just 59 days before her father [[derrick_george_calvert|Capt. Derrick George Calvert]] led his Monte Cassino Route 6 night ambush, and nine months before he fell in Athens — Tessa carries her great-great-grandmother [[sarah_livingston_ogilvie|Sarah Livingston Ogilvie]]'s Scottish surname alongside her mother [[mary_macklam|Mary Macklam]]'s name.",
       "Her marriage to [[geoffrey_frank_linnell|Geoffrey Frank Linnell]] united eight centuries of Northamptonshire artisans, Lancashire millowners, and Irish inventors with London naturalists, Cornish gold hunters, philatelists, and County Durham Catholics."
     ],
     "parents": [
@@ -2997,7 +2997,8 @@ window.HERITAGE_PEOPLE = [
       "Seven years before his May 1784 wedding, the 29 November 1777 Northamptonshire Militia List reveals 'Elisha Linnell, servant' in Daventry immediately beneath prominent draper Mr. Charles Watkins (while probable kinsmen [[abraham_older_elisha_linnell|Older Elisha]] farmed Maidford and Amos served in Bugbrooke). By 20 May 1784, working as a husbandman in Bugbrooke, Elisha married Emma Piercy by licence at St Bartholomew's, Greens Norton (witnessed by Moses Forster, m. Greens Norton 1764) — Emma almost certainly springing from the Pearcy/Piercy butchers and Highway Surveyors of nearby Eastcote, Pattishall (2.5 miles away).",
       "Returning to Daventry at the peak of the coaching era (when 250+ coaches thundered through weekly to the Wheatsheaf and Saracen's Head), Elisha worked gruelling shifts as a horsekeeper changing teams day and night, baptizing eleven children at Holy Cross (1785–1806), including [[charles_linnell|Charles]], [[edward_linnell_1803|Edward]] (1803), John (m. Harriet Haddon), and Catherine (whose daughter Mary Ann Faulkner emigrated to Nelson, New Zealand in 1856!). Buried 23 Feb 1829 aged 70; widow Emma lived with son Edward on High Street until 1848 aged 88.",
       "Findmypast Northamptonshire Parish Registers (1538–1784) unlock Emma Piercy's exact baptism and parents: 'Eme Pearcy', baptized 16 September 1761 at St Martin's, Litchborough (adjacent to Greens Norton), daughter of Thomas & Mary Pearcy. Elisha Linnell Sr. (b. c.1759, buried 23 Feb 1829 Daventry aged 70) married Emma by Licence on 20 May 1784 styled 'of Bugbrooke, Husbandman'. Because Bugbrooke and Stowe Nine Churches/Everdon baptisms skip 1748–1781 in the census, his c.1759 baptism sits behind an archival register gap (earlier unlinked Northants namesakes include Elisha Linnel bap. 2 May 1736 at Stowe Nine Churches to Elisha & Dorothy, and Elisha bap. 13 May 1731 at Great Brington to Henry & Ann, with Northants Linnell wills reaching 1516).",
-      "Can we push behind Elisha Linnell Sr. (b. c.1758/59)? Our exhaustive audit of all 25 Linnells on the 1777 Northamptonshire Militia Lists plus TNA Discovery and London Archives Stowe deeds (A/CSC/1931–1939) uncovered two striking new leads — a second young Daventry Linnell under 'Clerks and Apprentices' (p. 44) and 'George Linnell, labourer' living two lines from 'Arthur Percey, butcher' in Litchborough (p. 48) — while proving that Stowe, Braunston, Aston-le-Walls, Pattishall (framework-knitter Abraham Linnell, d. pre-1780), and Maidford formed one tight yeoman kin-network. Honestly, however, proving Elisha Sr.'s exact father hits a genuine open-online archival wall because 1750–65 baptisms (Braunston/Maidford/Bugbrooke/Stowe/Everdon), the May 1784 Peterborough Marriage Licence Bond, and Archdeaconry of Northampton wills remain offline in manuscript at Northamptonshire Archives."
+      "Can we push behind Elisha Linnell Sr. (b. c.1758/59)? Our exhaustive audit of all 25 Linnells on the 1777 Northamptonshire Militia Lists plus TNA Discovery and London Archives Stowe deeds (A/CSC/1931–1939) uncovered two striking new leads — a second young Daventry Linnell under 'Clerks and Apprentices' (p. 44) and 'George Linnell, labourer' living two lines from 'Arthur Percey, butcher' in Litchborough (p. 48) — while proving that Stowe, Braunston, Aston-le-Walls, Pattishall (framework-knitter Abraham Linnell, d. pre-1780), and Maidford formed one tight yeoman kin-network. Honestly, however, proving Elisha Sr.'s exact father hits a genuine open-online archival wall because 1750–65 baptisms (Braunston/Maidford/Bugbrooke/Stowe/Everdon), the May 1784 Peterborough Marriage Licence Bond, and Archdeaconry of Northampton wills remain offline in manuscript at Northamptonshire Archives.",
+      "A direct Findmypast sweep of all 316,691 Northamptonshire Baptisms confirmed ZERO Elisha/Elias/Elijah Linnell baptisms exist anywhere in the county between 1748 and 1766 (only 1731 Great Brington, 1736 Stowe Nine Churches, and 1747 Everdon) — proving the mid-1700s baptismal gap is real. However, Findmypast's Northamptonshire & Rutland Probate Index just uncovered the EXACT silver-bullet Archdeaconry wills waiting at Northamptonshire Archives: **Amos Linnell, husbandman of Bugbrooke (Will proved 14 August 1773)** — prime father candidate matching Elisha Sr.'s own 'husbandman of Bugbrooke' status! — alongside **Elisha Linnell of Bugbrooke (yeoman, Will+Codicil 12 Aug 1809)**, **Elisha Linnell of Stowe Nine Churches (yeoman, Will 18 Sep 1756)**, **Abraham Linnell of Pattishall (framework knitter, Will 13 Apr 1776)**, and **Elisha Linnell of Daventry (grocer, Will 31 Oct 1829)**."
     ],
     "parents": [
       "ancient_linnell"
@@ -4121,7 +4122,8 @@ window.HERITAGE_PEOPLE = [
     "bio": [
       "Registered in Q1 1923 (as 'Neville O. Linnell', MMN Loughton; exact DOB 23 Dec 1922 from the 1939 Register at 75 Greenmoor Road!), Neville was born almost eighteen years after elder brother [[harry_wilfred_linnell|Harry Wilfred]].",
       "He married Barbara L. Green in Derby (1950) — fathering daughters Suzanne F. (1952) and Christine L. Linnell (1956) in Nuneaton — later remarrying Cissie M. Berry (1962) before dying in Coventry in early 1975.",
-      "Direct GRO Historic Birth Index verification (1923 M Nuneaton 06D/1096, MMN Loughton) confirms his exact full name as Neville Charles Linnell (correcting FreeBMD's 'Neville O' OCR slip). Living with his parents at 75 Greenmoor Road in 1939 (born 23 Dec 1922), he married (1) Barbara L. Green in Derby (Dec 1950) and (2) Cissie M. Berry in Nuneaton (Sept 1962), passing away in Coventry in Q1 1975."
+      "Direct GRO Historic Birth Index verification (1923 M Nuneaton 06D/1096, MMN Loughton) confirms his exact full name as Neville Charles Linnell (correcting FreeBMD's 'Neville O' OCR slip). Living with his parents at 75 Greenmoor Road in 1939 (born 23 Dec 1922), he married (1) Barbara L. Green in Derby (Dec 1950) and (2) Cissie M. Berry in Nuneaton (Sept 1962), passing away in Coventry in Q1 1975.",
+      "With first wife Barbara L. Green (m. Q4 1950 Derby), Neville fathered two Derby-born daughters: [[suzanne_christine_linnell|Suzanne F. Linnell (Q2 1952) and Christine L. Linnell (Q4 1956)]]. No children appear with second wife Cissie M. Berry (m. Q3 1962 Nuneaton)."
     ],
     "parents": [
       "harry_charles_linnell",
@@ -4500,15 +4502,15 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "harry_donovan_linnell",
-    "name": "Harry Donovan ('Don') Linnell (b. 1938)",
+    "name": "Harry Donovan ('Don') Linnell (1937–2012)",
     "shortName": "Harry Donovan ('Don') Linnell",
     "gen": 6,
     "branch": "paternal",
     "direct": false,
-    "dates": "b. Q1 1938, Nuneaton",
+    "dates": "31 Dec 1937 – 2 Aug 2012",
     "roleShort": "Elder Brother of Geoffrey",
     "relation": "Paternal Uncle",
-    "tagline": "Named in honour of Slough shopfitter great-uncle Albert Nicholas Donovan — photographed beside cousin Garth and their gleaming 1959 Blackpool-registered Dormobile campervan.",
+    "tagline": "Geoffrey's elder brother (born 31 Dec 1937, reg. Q1 1938 Nuneaton; d. 2 Aug 2012, buried St Thomas's, Mellor); married Patricia A. Chamberlain (1971), father of Matthew & Rebecca.",
     "photos": [
       {
         "src": "photos/don_and_garth_car.jpg",
@@ -4523,11 +4525,13 @@ window.HERITAGE_PEOPLE = [
       "mid_81_greenmoor_rd",
       "nth_4_alford_rd",
       "mid_242_greenmoor_rd",
-      "nth_marple_bridge"
+      "nth_marple_bridge",
+      "nw_st_thomas_mellor"
     ],
     "bio": [
       "Born in Nuneaton in Q1 1938 — the very quarter Great-Uncle [[albert_nicholas_donovan|Albert Nicholas Donovan]] passed away in Slough — Don moved north with parents [[harry_wilfred_linnell|Harry Wilfred]] and [[winifred_kay|Winifred]] to 4 Alford Road, Heaton Chapel before the Nuneaton Blitz.",
-      "A cherished family snapshot captures Don alongside cousin [[garth_kay|Garth Kay]] beside a Ford Thames 400E Dormobile campervan whose Blackpool 'RFR' registration plate dates the outing precisely to 1959–1963."
+      "A cherished family snapshot captures Don alongside cousin [[garth_kay|Garth Kay]] beside a Ford Thames 400E Dormobile campervan whose Blackpool 'RFR' registration plate dates the outing precisely to 1959–1963.",
+      "Findmypast civil and burial records confirm Harry Donovan ('Don') Linnell was born 31 December 1937 (registered Q1 1938 Nuneaton, MMN Kay), married Patricia A. Chamberlain in Aled, Denbighshire in Q2 1971 (8A/778), raised children [[matthew_rebecca_linnell|Matthew Peter D. Linnell (1973) and Rebecca Elizabeth Linnell (1975)]] in Manchester/Cheshire, and passed away on 2 August 2012, resting at St Thomas's Church Cemetery, Mellor (Probate Cardiff 25 June 2013, Will #4100806)."
     ],
     "parents": [
       "harry_wilfred_linnell",
@@ -4569,7 +4573,8 @@ window.HERITAGE_PEOPLE = [
     "bio": [
       "Two teasing album clues — 'Don & Garth' and 'Clifton' — fell neatly into place via FreeBMD and Findmypast: both were sons of [[frank_kay_uncle_frank|Uncle Frank Kay]] and first wife Elsie Gregory in Stockport!",
       "Elder brother Frank C. ('Clifton') Kay (born 8 December 1934, at 5 Milwain Drive in 1939) married in Fylde/Blackpool in Q2 1959 (Pavey — right beside Uncle Frank's Blackpool hotels!), while younger brother Garth Kay (born Q4 1939 Stockport — sole Garth Kay birth in all England 1918–1950!) married in Chatham in 1969 (Coole).",
-      "Lancashire parish registers finally solved the Blackpool ('RFR') registration plate on Garth & Don's campervan photo: elder brother [[frank_clifton_kay|Clifton Kay]] lived at Poulton-le-Fylde just three miles from Blackpool! Garth married Coole in Chatham, Kent in December 1969 (5f/417) — nine months before paternal cousin [[angela_ruth_clifford_dyason|Angela Ruth Clifford]] married in the exact same Kent district."
+      "Lancashire parish registers finally solved the Blackpool ('RFR') registration plate on Garth & Don's campervan photo: elder brother [[frank_clifton_kay|Clifton Kay]] lived at Poulton-le-Fylde just three miles from Blackpool! Garth married Coole in Chatham, Kent in December 1969 (5f/417) — nine months before paternal cousin [[angela_ruth_clifford_dyason|Angela Ruth Clifford]] married in the exact same Kent district.",
+      "With his wife (née Coole, m. Q4 1969 Chatham), Garth raised two Berkshire-born daughters: [[anne_mary_louise_kay|Anne Stephanie Kay (Q2 1974, Bracknell) and Mary Louise Kay (Q2 1976, Bracknell)]]."
     ],
     "parents": [
       "frank_kay_uncle_frank"
@@ -5294,7 +5299,8 @@ window.HERITAGE_PEOPLE = [
       "nth_57_farm_hill_leeds"
     ],
     "bio": [
-      "Eldest child of [[joseph_macklam|Joseph Macklam]] and [[norah_hearne_macklam|Norah Hearne]], raised at 57 Farm Hill, Meanwood, Leeds."
+      "Eldest child of [[joseph_macklam|Joseph Macklam]] and [[norah_hearne_macklam|Norah Hearne]], raised at 57 Farm Hill, Meanwood, Leeds.",
+      "Married Gladys I. Adams in Christchurch, Hampshire (Q4 1955), fathering five South Coast children: [[james_macklam_5_children|Janice A. (1956), Sarah (1957), Clive L. (1959), Kathleen (1961), and Jacqueline T. Macklam (1964)]]."
     ],
     "parents": [
       "joseph_macklam"
@@ -5319,7 +5325,8 @@ window.HERITAGE_PEOPLE = [
       "nth_57_farm_hill_leeds"
     ],
     "bio": [
-      "Second child of [[joseph_macklam|Joseph Macklam]] and [[norah_hearne_macklam|Norah Hearne]], raised at 57 Farm Hill, Meanwood, Leeds."
+      "Second child of [[joseph_macklam|Joseph Macklam]] and [[norah_hearne_macklam|Norah Hearne]], raised at 57 Farm Hill, Meanwood, Leeds.",
+      "Returned to the Northeast to marry Dorothy Dove in Gateshead, County Durham (Q2 1964, 1A/1243)."
     ],
     "parents": [
       "joseph_macklam"
@@ -5344,7 +5351,8 @@ window.HERITAGE_PEOPLE = [
       "nth_57_farm_hill_leeds"
     ],
     "bio": [
-      "Youngest of [[joseph_macklam|Joseph Macklam]] and [[norah_hearne_macklam|Norah Hearne]]'s three children in Leeds — noted in Tessa's 2025 family notes as living in her seventies and in occasional touch with Tessa."
+      "Youngest of [[joseph_macklam|Joseph Macklam]] and [[norah_hearne_macklam|Norah Hearne]]'s three children in Leeds — noted in Tessa's 2025 family notes as living in her seventies and in occasional touch with Tessa.",
+      "Married Robert Mitchell in Gateshead, County Durham (Q4 1969, 1A/1570), raising three children: [[isobel_macklam_mitchell_children|Christopher Marc (1971, Newcastle), Peter Daniel (1973, Kent), and Stephanie Laura M. Mitchell (1976, Northumberland)]]."
     ],
     "parents": [
       "joseph_macklam"
@@ -6561,7 +6569,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Surviving brothers of [[levi_watkins|Levi Watkins]] and [[annie_perkins_watkins|Annie Perkins Watkins]]: Charles Jr. (b. 1851) and Andrew (b. 1853), who followed his father into carpentry at 33 Warwick Street, Daventry and signed as witness when Annie married [[henry_linnell|Henry Linnell]] at Hellidon in 1881.",
-      "Tracing Andrew Watkins (builder of 70 Riversley Road & 162 Edward Street, Nuneaton, died 15 Dec 1930 aged 77 leaving £1,414 14s.; *Nuneaton Chronicle*, 19 Dec 1930) and wife Esther Goode unlocked an extraordinary family: eldest son [[levi_charles_watkins|Levi Charles Watkins (c.1873–1950)]] (named after 1864 hero uncle Levi, Chief Goods Foreman at Nuneaton Trent Valley Station); son [[charles_harry_watkins|Charles Harry ('Harry') Watkins]] (WWI Civil Engineer in France & founding Chairman of Nuneaton Borough F.C.); and daughter [[lily_nina_vivienne_watkins|Lily Nina Vivienne Watkins ('Nina Vivienne', b. 1898)]] — musical comedy star with Sir Seymour Hicks who emigrated to Canada in 1924!"
+      "Tracing Andrew Watkins (builder of 70 Riversley Road & 162 Edward Street, Nuneaton, died 15 Dec 1930 aged 77 leaving £1,414 14s.; *Nuneaton Chronicle*, 19 Dec 1930) and wife Esther Goode unlocked an extraordinary family: eldest son [[levi_charles_watkins|Levi Charles Watkins (c.1873–1950)]] (named after 1864 hero uncle Levi, Chief Goods Foreman at Nuneaton Trent Valley Station); son [[charles_harry_watkins|Charles Harry ('Harry') Watkins]] (WWI Civil Engineer in France & founding Chairman of Nuneaton Borough F.C.); and daughter [[lily_nina_vivienne_watkins|Lily Nina Vivienne Watkins ('Nina Vivienne', b. 1898)]] — musical comedy star with Sir Seymour Hicks who emigrated to Canada in 1924!",
+      "Findmypast's 1851–1921 censuses also answer what happened to elder brother Charles Watkins Jr. (bap. 13 July 1851 Hellidon): he died in early childhood and was buried at Daventry on 27 October 1854 aged three! Meanwhile Andrew and Flecknoe-born wife Esther Goode (1853–1918) had **fifteen children born alive (11 living in 1911)** across Daventry and 70 Riversley Road, Nuneaton."
     ],
     "parents": [
       "charles_watkins",
@@ -6910,13 +6919,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "charles_harry_watkins",
-    "name": "Charles Harry ('Harry') Watkins (c.1882–c.1962)",
+    "name": "Harry Watkins (b. c.1886/87 – pre-1963)",
     "shortName": "Harry Watkins (Nuneaton FC)",
     "gen": 2,
     "branch": "paternal",
     "direct": false,
     "tier": "featured",
-    "dates": "c.1882 – pre-June 1963",
+    "dates": "b. c.1886/87 (Hellidon) – pre-June 1963",
     "roleShort": "WWI Civil Engineer & Chairman of Nuneaton Borough F.C.",
     "relation": "Son of Andrew Watkins & Esther Goode",
     "kinship": "Geoff's 1st cousin 2× removed",
@@ -6927,7 +6936,7 @@ window.HERITAGE_PEOPLE = [
       "mid_nuneaton_trent_valley"
     ],
     "bio": [
-      "Born in Hellidon near Daventry and brought to Nuneaton aged eight by his builder father [[andrew_charles_watkins|Andrew Watkins]], Charles Harry ('Harry') Watkins started in his father's building yard before serving during the First World War as a civil engineer in France (*Midland Counties Tribune*, 13 March 1953).",
+      "Born in Hellidon c.1886–87 (distinct from older brother Charley Harry b. 1875, per the 1891 & 1901 censuses where 14-year-old 'Harrie' worked as a 'Builders clarke'!) and brought to Nuneaton aged eight by his builder father [[andrew_charles_watkins|Andrew Watkins]], Harry Watkins served during WWI as a civil engineer in France (*Midland Counties Tribune*, 13 March 1953).",
       "Returning to Warwickshire, he built Harry Watkins Ltd. (Builders & Contractors, Lutterworth Road) and became a pillar of Nuneaton sport as Chairman of Nuneaton Borough F.C. directors — spearheading the club's 1950 Third Division Football League application (*Evening Despatch*, 23 Jan 1950) and celebrating their 1955 championship before his estate property at 62 High Street was auctioned in June 1963."
     ],
     "sources": [
@@ -8377,6 +8386,184 @@ window.HERITAGE_PEOPLE = [
       {
         "label": "Canadian Virtual War Memorial",
         "url": "https://www.veterans.gc.ca/en/remembrance/memorials/canadian-virtual-war-memorial/detail/1079209"
+      }
+    ]
+  },
+  {
+    "id": "matthew_rebecca_linnell",
+    "name": "Matthew Peter D. (b. 1973) & Rebecca Elizabeth Linnell (b. 1975)",
+    "shortName": "Matthew & Rebecca Linnell",
+    "gen": -1,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "standard",
+    "dates": "b. 1973 & 1975 (Manchester)",
+    "roleShort": "Children of Uncle Don & Patricia Linnell",
+    "relation": "Children of Harry Donovan ('Don') Linnell & Patricia A. Chamberlain",
+    "kinship": "Philip & Kristian's paternal 1st cousins",
+    "tagline": "Manchester-born children of Geoff's elder brother Harry Donovan ('Don') Linnell (1937–2012) and Patricia A. Chamberlain (m. 1971).",
+    "photos": [],
+    "locations": [
+      "nw_st_thomas_mellor"
+    ],
+    "bio": [
+      "Verified via England & Wales civil birth registrations (MMN Chamberlain): Matthew Peter D. Linnell (Q2 1973, Manchester 10e/3451/S) and Rebecca Elizabeth Linnell (Q3 1975, Manchester 38/1200) — children of [[harry_donovan_linnell|Harry Donovan ('Don') Linnell]] and Patricia A. Chamberlain (married Q2 1971, Aled, Denbighshire), and Philip & Kristian's paternal first cousins."
+    ],
+    "sources": [
+      {
+        "label": "Findmypast Births — Matthew (1973)",
+        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1973%2F2%2FAZ%2F000904%2F036"
+      },
+      {
+        "label": "Findmypast Births — Rebecca (1975)",
+        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1975%2F3%2FAZ%2F000866%2F107"
+      }
+    ]
+  },
+  {
+    "id": "suzanne_christine_linnell",
+    "name": "Suzanne F. (b. 1952) & Christine L. Linnell (b. 1956)",
+    "shortName": "Suzanne & Christine Linnell",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "standard",
+    "dates": "b. 1952 & 1956 (Derby)",
+    "roleShort": "Daughters of Uncle Neville Charles Linnell",
+    "relation": "Daughters of Neville Charles Linnell & Barbara L. Green",
+    "kinship": "Geoff's paternal 1st cousins",
+    "tagline": "Derby-born daughters of Geoff's uncle Neville Charles Linnell (1922–1975) and Barbara L. Green (m. Q4 1950 Derby).",
+    "photos": [],
+    "locations": [
+      "mid_75_greenmoor_rd"
+    ],
+    "bio": [
+      "Verified via England & Wales civil birth indexes (MMN Green): Suzanne F. Linnell (Q2 1952, Derby 3A/463) and Christine L. Linnell (Q4 1956, Derby 3A/316; married 1978 Derbyshire) — the two daughters of [[neville_charles_linnell|Neville Charles Linnell]] and first wife Barbara L. Green."
+    ],
+    "sources": [
+      {
+        "label": "Findmypast Births — Suzanne (1952)",
+        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1952%2F2%2FAZ%2F000793%2F015"
+      },
+      {
+        "label": "Findmypast Births — Christine (1956)",
+        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1956%2F4%2FAZ%2F000786%2F082"
+      }
+    ]
+  },
+  {
+    "id": "anne_mary_louise_kay",
+    "name": "Anne Stephanie (b. 1974) & Mary Louise Kay (b. 1976)",
+    "shortName": "Anne & Mary Louise Kay",
+    "gen": -1,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "standard",
+    "dates": "b. 1974 & 1976 (Bracknell)",
+    "roleShort": "Daughters of Garth Kay",
+    "relation": "Daughters of Garth Kay & Coole",
+    "kinship": "Philip & Kristian's maternal-paternal 2nd cousins (Geoff's 1C1R)",
+    "tagline": "Bracknell, Berkshire-born daughters of Geoff's first cousin Garth Kay (m. Coole Q4 1969 Chatham) — Uncle Frank Kay's granddaughters.",
+    "photos": [],
+    "locations": [
+      "se_bracknell_berks"
+    ],
+    "bio": [
+      "Verified via England & Wales civil birth indexes (MMN Coole): Anne Stephanie Kay (Q2 1974, Bracknell 19/0060) and Mary Louise Kay (Q2 1976, Bracknell 19/86) — daughters of [[garth_kay|Garth Kay]] (Uncle Frank's younger son), extending the Kay lineage into Philip and Kristian's generation."
+    ],
+    "sources": [
+      {
+        "label": "Findmypast Births — Anne Stephanie (1974)",
+        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1974%2F2%2FAZ%2F000807%2F073"
+      },
+      {
+        "label": "Findmypast Births — Mary Louise (1976)",
+        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1976%2F2%2FAZ%2F000758%2F058"
+      }
+    ]
+  },
+  {
+    "id": "charley_dan_fred_watkins",
+    "name": "Charley Harry (1875), Dan, Fred, Esther, Thomas & Frank Watkins",
+    "shortName": "Charley, Dan, Fred & Frank Watkins",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "1875 – 1920s (Hellidon → Nuneaton)",
+    "roleShort": "Andrew Watkins's 15-Child Household",
+    "relation": "Children of Andrew Watkins & Esther Goode (1881–1911 Censuses)",
+    "kinship": "Geoff's 1st cousins 2× removed",
+    "tagline": "1911 Census reveals Andrew Watkins & Esther Goode had 15 children born alive (11 surviving) — shoe rivetters, tailors, and bricklayers alongside Levi Charles, Harry Watkins & 'Nina Vivienne'.",
+    "photos": [],
+    "locations": [
+      "mid_hellidon"
+    ],
+    "bio": [
+      "Findmypast's complete 1881–1911 census sequence (33 Warwick St & 8 Brook St, Daventry → Edward St & 70 Riversley Rd, Nuneaton) revealed that [[andrew_charles_watkins|Andrew Watkins]] and Flecknoe-born Esther Goode (1853–1918) had **fifteen children born alive (11 living in 1911)**! Alongside [[levi_charles_watkins|Levi Charles (1873)]], [[charles_harry_watkins|Harry Watkins (b. c.1886/87, builders' clerk → Nuneaton Borough F.C. Chairman)]], and [[lily_nina_vivienne_watkins|'Nina Vivienne' (1898)]], the household included Charley Harry (b. 1875, shoe rivetter), Dan Richard (1878), Frederick (1880), Esther Elizabeth (1881), Thomas G. (1885, tailor), and Frank Watkins (1889, bricklayer)."
+    ],
+    "sources": [
+      {
+        "label": "1891 Census — 8 Brook St Daventry (10 children)",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1891%2F0009062993"
+      },
+      {
+        "label": "1911 Census — 70 Riversley Rd Nuneaton (15 born alive)",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1911%2FRG14%2F18453%2F0001%2F1"
+      }
+    ]
+  },
+  {
+    "id": "james_macklam_5_children",
+    "name": "Janice, Sarah, Clive, Kathleen & Jacqueline Macklam",
+    "shortName": "Janice, Sarah, Clive, Kathleen & Jacqueline",
+    "gen": -1,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "standard",
+    "dates": "b. 1956 – 1964 (Christchurch & Bournemouth)",
+    "roleShort": "5 Children of James G. Macklam & Gladys Adams",
+    "relation": "Children of James G. Macklam (b. 1935 Leeds) & Gladys I. Adams",
+    "kinship": "Philip & Kristian's maternal 2nd cousins (Tessa's 1C1R)",
+    "tagline": "Five South Coast grandchildren of Tessa's uncle Joseph Macklam born across Christchurch, New Forest & Bournemouth (1956–1964) — right beside the Bournemouth Wallace stamp cousins!",
+    "photos": [],
+    "locations": [
+      "se_christchurch_new_forest"
+    ],
+    "bio": [
+      "Verified via England & Wales civil indexes: Tessa's first cousin [[james_g_macklam_1935|James G. Macklam]] (b. Q4 1935 Leeds) married Gladys I. Adams in Christchurch, Hampshire in Q4 1955 (6B/450), welcoming five children: Janice A. (Q2 1956, Christchurch), Sarah (Q4 1957, Christchurch), Clive L. (Q2 1959, Christchurch), Kathleen (Q4 1961, New Forest), and Jacqueline T. Macklam (Q3 1964, Bournemouth) — Philip & Kristian's maternal second cousins."
+    ],
+    "sources": [
+      {
+        "label": "Findmypast Marriage — James G. Macklam & Gladys Adams (1955)",
+        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FM%2F1955%2F4%2FAZ%2F000765%2F104"
+      }
+    ]
+  },
+  {
+    "id": "isobel_macklam_mitchell_children",
+    "name": "Christopher (1971), Peter (1973) & Stephanie Mitchell (1976)",
+    "shortName": "Christopher, Peter & Stephanie Mitchell",
+    "gen": -1,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "standard",
+    "dates": "b. 1971 – 1976 (Newcastle & Kent)",
+    "roleShort": "3 Children of Isobel Macklam & Robert Mitchell",
+    "relation": "Children of Isobel M. Macklam (b. 1949 Leeds) & Robert Mitchell",
+    "kinship": "Philip & Kristian's maternal 2nd cousins (Tessa's 1C1R)",
+    "tagline": "Three children of Tessa's first cousin Isobel M. Macklam and Robert Mitchell (m. Q4 1969 Gateshead), linking Tyneside, Northumberland, and Kent.",
+    "photos": [],
+    "locations": [
+      "ne_esh_laude_hill_top"
+    ],
+    "bio": [
+      "Verified via England & Wales civil indexes: Tessa's first cousin [[isobel_m_macklam_1949|Isobel M. Macklam]] (b. Q1 1949 Leeds) returned north to marry Robert Mitchell in Gateshead, Durham in Q4 1969 (1A/1570), raising Christopher Marc Mitchell (Q2 1971, Newcastle upon Tyne), Peter Daniel Mitchell (Q2 1973, Sittingbourne, Kent), and Stephanie Laura M. Mitchell (Q4 1976, Northumberland Central) — Philip & Kristian's maternal second cousins."
+    ],
+    "sources": [
+      {
+        "label": "Findmypast Marriage — Isobel M. Macklam & Robert Mitchell (1969)",
+        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FM%2F1969%2F4%2FAZ%2F000938%2F014"
       }
     ]
   }
