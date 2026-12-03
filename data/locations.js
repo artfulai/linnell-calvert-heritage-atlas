@@ -10738,27 +10738,5 @@ window.HERITAGE_LOCATIONS = [
       }
     ],
     "branch": "maternal"
-  },
-  {
-    "id": "asia_hankow_wuhan",
-    "name": "Hankow (Wuhan), China (Concorde Capt. Brian James Calvert)",
-    "region": "Asia & Pacific",
-    "lat": 30.57436,
-    "lon": 114.27713,
-    "people": [
-      "Dickens–Calvert Link (Solved) (Dickens–Calvert enquiry)"
-    ],
-    "summary": "Birthplace in 1933 of British Airways Concorde Chief Pilot Capt. Brian James Calvert — who married Charles Dickens's great-great-granddaughter Mary Danby (confirming no kinship to St Winnow).",
-    "precision": "Town / Parish",
-    "verified_by": "ArcGIS Locality (score 100) -> Hankou, Wuhan, Hubei",
-    "people_links": [
-      {
-        "id": "dickens_calvert_verdict",
-        "name": "Dickens–Calvert Link (Solved)",
-        "kinship": "Dickens–Calvert enquiry",
-        "branch": "ancient"
-      }
-    ],
-    "branch": "maternal"
   }
 ];

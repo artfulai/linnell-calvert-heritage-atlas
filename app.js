@@ -4,7 +4,7 @@
    - 164 Individually Placed Nodes (1520–Present, incl. Marie Tobin & 100+ siblings)
    - 3 Visual Tiers: Featured (double gilded border), Standard, Compact
    - Elderly-Parent-Friendly Navigation: Drag anywhere + gentle zoom (zero clutter!)
-   - Shared Walking World Map Tab (332 verified pins + clickable relative links)
+   - Shared Walking World Map Tab (331 verified pins + clickable relative links)
    ============================================================================ */
 (function () {
   const PEOPLE = window.HERITAGE_PEOPLE || [];
@@ -401,7 +401,7 @@
       nodesWrap.appendChild(el);
     });
 
-    // 6. Build 3x-Larger Bottom Ancient & Medieval Chapters (4 Cards — Dickens–Calvert Removed!)
+    // 6. Build 3x-Larger Bottom Ancient & Medieval Chapters (4 Cards)
     const ancientList = [
       {
         id: 'ancient_linnell',
