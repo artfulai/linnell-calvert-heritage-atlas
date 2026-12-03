@@ -1,10 +1,10 @@
 /* ============================================================================
    THE LINNELL & CALVERT GRAND FAMILY TREE (TRADITIONAL PARCHMENT EDITION)
    - Center: Geoffrey Frank Linnell & Tessa Mary Ogilvie Calvert (Kristian & Philip)
-   - 164 Individually Placed Nodes (1520–Present, incl. Marie Tobin & 100+ siblings)
+   - 221 Individually Placed Nodes (1520–Present, incl. Marie Tobin & 100+ siblings)
    - 3 Visual Tiers: Featured (double gilded border), Standard, Compact
    - Elderly-Parent-Friendly Navigation: Drag anywhere + gentle zoom (zero clutter!)
-   - Shared Walking World Map Tab (331 verified pins + clickable relative links)
+   - Shared Walking World Map Tab (370 verified pins + clickable relative links)
    ============================================================================ */
 (function () {
   const PEOPLE = window.HERITAGE_PEOPLE || [];
@@ -407,25 +407,25 @@
         id: 'ancient_linnell',
         kicker: 'Paternal · 1181–1654',
         title: "Geoff's Linnell Roots",
-        sub: "Norman knights de Lunel of Northamptonshire & Tudor Daventry"
+        sub: "1198 Normandy Bessin vs. Lunel, France & Tudor Northants"
       },
       {
         id: 'ancient_calvert',
         kicker: 'Maternal · 1269–1813',
         title: "Tessa's Calvert Roots",
-        sub: "Medieval Yorkshire origins to St Winnow, Cornwall"
+        sub: "Yorkshire calf-herdsmen to Thomas Girtin's Devon & St Winnow"
       },
       {
         id: 'ancient_sowerby_ogilvie_macklam',
         kicker: 'Maternal · 1086–1777',
         title: "Tessa's Ogilvie · Sowerby · Macklam Roots",
-        sub: "Tessa's Ogilvie middle name, Viking Sowerbys & Scottish Macklams"
+        sub: "Temple Sowerby Templars, Battle of Arbroath (1446) & Killaghy Castle"
       },
       {
         id: 'ancient_paternal_allied',
-        kicker: 'Paternal · 980–1626',
+        kicker: 'Paternal · 968–1626',
         title: "Geoff's Kay · Ó Donnabháin · Loughton Roots",
-        sub: "Lancashire Kays, Irish Kings of Munster & Fenland yeomen"
+        sub: "Castle Donovan, House of Mowbray, Bury Kays & Redgrave Whitmells"
       }
     ];
     const tabsWrap = document.getElementById('ancient-tabs');

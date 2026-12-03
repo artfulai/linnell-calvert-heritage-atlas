@@ -9,7 +9,7 @@ window.HERITAGE_PEOPLE = [
     "dates": "1181 – 1600",
     "roleShort": "Anglo-Norman Knights & Yeomen",
     "relation": "Ancient Paternal Clan Origins (Northamptonshire)",
-    "tagline": "Geoff's surname Linnell began eight centuries ago with Anglo-Norman knights called de Lunel in West Northamptonshire — bearing three golden crescents before branching into Daventry's craftsmen and 1638 New England.",
+    "tagline": "Geoff's surname Linnell began with Anglo-Norman knights called Lunel — newly traced to 1198 Lower Normandy just 10.5 miles from their feudal overlord's barony of Cahagnes, and distinct from Occitan Lunel in southern France.",
     "photos": [
       {
         "src": "photos/historical/daventry_market_square.jpg",
@@ -32,12 +32,19 @@ window.HERITAGE_PEOPLE = [
       "lon_33_ludgate_st",
       "se_christ_church_oxford",
       "mid_stowe_nine_churches",
-      "mid_everdon"
+      "mid_everdon",
+      "eu_lunel_france",
+      "eu_cahagnes_normandy",
+      "eu_bayeux_semilly_normandy",
+      "eu_ivry_la_bataille_normandy",
+      "mid_dodford_northants",
+      "mid_titchmarsh_northants",
+      "mid_upper_shuckburgh"
     ],
     "bio": [
-      "Geoffrey Frank Linnell's surname comes straight from a tight six-mile ring of West Northamptonshire villages — Farthingstone, Kislingbury, Whilton, Weedon Bec, Maidford, Bugbrooke, and Daventry — where the Anglo-Norman knightly house of de Lunel (later Luvel and Lynnell) held land from at least 1181.",
-      "Walter Lunel sat on the Northamptonshire Grand Assize in 1197; his young heir Hugh Lunel became the ward of Lord Chancellor Silvester de Everdon (buried in London's Temple Church in 1254); and Richard Lunel served eighteen years as Coroner of Northamptonshire (1314–1332), uniting Lunell Manor in 1329. Their arms — three golden crescents across a blue shield — were carried by lawyer Philip Lunel in the 1350s.",
-      "As cadet branches settled into yeoman farming, clergy, and market trades, Geoff's Tudor and Stuart forebears remained anchored in those exact parishes: John Lynnell of Daventry (will 1520–26), Rev. John Linnell (King's College, Cambridge, Rector of Bugbrooke 1531), Whilton Manor buyers Nathaniel and Richard Lynnell (1625), and London deacon Robert Linnell who sailed in 1638 to help found Barnstable, Massachusetts — before Geoff's direct Daventry line emerges clearly through [[elisha_linnell_sr|Elisha Linnell Sr.]] and plumber-glazier [[charles_linnell|Charles Linnell]]."
+      "Geoffrey Frank Linnell's surname rises from a tight six-mile ring of West Northamptonshire villages — Farthingstone, Kislingbury, Whilton, Maidford, Bugbrooke, Litchborough, and Daventry — where Pipe Roll 28 Henry II (1181–82, p. 134) records bare 'Walterus Lunel' suing over three-quarters of a knight's fee under Ralph de Keynes (de Cahaignes) of Dodford. What about Lunel in southern France (Hérault, Languedoc)? That celebrated medieval Occitan barony (home to the 12th-century Tibbonid Jewish Academy and Pescalunes moon-fishers legend) bore strikingly parallel blue-and-crescent arms, and later sent post-1685 Huguenot Lunell bankers to Dublin and Bristol (ancestors of novelist Joyce Cary) — yet primary Norman rolls reveal a sharper origin for Geoff's 1181 knights.",
+      "In Thomas Stapleton's 1198 Great Roll of the Exchequer of Normandy (Vol. 2, p. 378), 'Rob[ertus] Lunel' appears with zero territorial 'de' prefix in Lower Normandy's Bessin bailiwick (Bayeux / Saint-Pierre-de-Semilly) — barely 17 km (10.5 miles) from Cahagnes (Calvados), ancestral Norman homeland of Walter Lunel's exact 1181 overlord Ralph de Keynes! Meanwhile English court clerks struggled with identical 12th-century pen strokes ('minims' for u/v/n), writing Lunel, Luvel, and Nuel interchangeably — until TNA Chancery suit C 3/217/85 (1579–87, Maidford) catches the vowel shift live as 'Henry Lunell (otherwise Henry Lynnell)'!",
+      "Walter's heir Hugh Lunel — who witnessed medieval charters in Emma Piercy's later village of Litchborough (TNA E 326/1931) — grew up as ward of Lord Chancellor Silvester de Everdon (buried in Temple Church, 1254). Coroner Richard Lunel (1314–32) united Lunell Manor (1329), lawyer Philip Lunel bore three golden crescents on blue, and heiress Katherine Lunel's 1380 Farthingstone murder petitions (SC 8/212/10591) reached King Richard II. Cadet yeomen flourished in Daventry (1520 will), Bugbrooke (Rev. John 1531), Whilton Manor (1625), and Barnstable, Massachusetts (1638), bridging straight to [[elisha_linnell_sr|Elisha Linnell Sr.]] and [[charles_linnell|Charles Linnell]]."
     ],
     "sources": [
       {
@@ -59,6 +66,22 @@ window.HERITAGE_PEOPLE = [
       {
         "label": "Baker's History of Northamptonshire",
         "url": "https://archive.org/details/HistoryAndAntiquitiesOfTheCountyOfNorthamptonBakerVol1/page/n1"
+      },
+      {
+        "label": "1198 Great Roll of Normandy (Stapleton Vol. 2, p. 378 — Rob. Lunel)",
+        "url": "https://archive.org/details/MagniRotuliScaccariiNormanniaeSubRegibusAngliae.Volume2.1844"
+      },
+      {
+        "label": "1181–82 Pipe Roll (PRS Vol. 31, p. 134 — Walterus Lunel)",
+        "url": "https://archive.org/details/piperollsociety31pipeuoft/page/134"
+      },
+      {
+        "label": "TNA C 3/217/85 — Henry Lunell otherwise Lynnell (Maidford 1579)",
+        "url": "https://discovery.nationalarchives.gov.uk/details/r/C3791747"
+      },
+      {
+        "label": "TNA E 326/1931 — Hugh Lunel Litchborough Charter",
+        "url": "https://discovery.nationalarchives.gov.uk/details/r/C4527793"
       }
     ],
     "tier": "standard",
@@ -80,12 +103,15 @@ window.HERITAGE_PEOPLE = [
       "se_st_winnow",
       "se_lostwithiel",
       "se_fowey_cornwall",
-      "amr_annapolis_md"
+      "amr_annapolis_md",
+      "ne_kiplin_danby_wiske",
+      "se_appledore_devon"
     ],
     "bio": [
       "Tessa Mary Ogilvie Calvert's maiden surname has carried a glamorous family rumour for generations — that her Calverts descended from the Lords Baltimore of Maryland or from Flemish Crusaders called 'Van Cal Vert.' In reality, the truth is far older and deeply English: Calvert is an Old English occupational name, calf-hierde ('calf-herdsman'), taxed in Yorkshire as Warin le Calfhirde in 1269 and William Calvehird in 1297, more than sixty years before Flemish weavers ever came to England.",
       "The Lord Baltimore link was an accidental Victorian-to-20th-century echo: the barony became extinct in 1771, the claimed Maryland bridge ancestor Edward Henry Calvert died childless in Annapolis in 1730, and the 'Lord Baltimore Collection' myth arose after American dealers bought 200 crates of fossils left behind by [[john_calvert|John Calvert]] of Museum House in 1938.",
-      "Tessa's actual Calvert circle takes shape in picturesque Cornwall around [[rowland_edward_calvert|Capt. Rowland Edward Calvert alias Crouch]] of St Winnow and Lostwithiel (d. 1813) and visionary Blakean artist [[edward_calvert_artist|Edward Calvert]], before Kentish Town geologist [[john_calvert|John Calvert]] and the Easley sisters drew Tessa's grandfather [[george_calvert|George Calvert]] into the Calvert name."
+      "Tessa's actual Calvert circle takes shape in picturesque Cornwall around [[rowland_edward_calvert|Capt. Rowland Edward Calvert alias Crouch]] of St Winnow and Lostwithiel (d. 1813) and visionary Blakean artist [[edward_calvert_artist|Edward Calvert]], before Kentish Town geologist [[john_calvert|John Calvert]] and the Easley sisters drew Tessa's grandfather [[george_calvert|George Calvert]] into the Calvert name.",
+      "In North Devon and Cornwall, our research uncovered a dazzling art-history gem around [[rowland_edward_calvert|Capt. Rowland Edward Calvert alias Crouch]] (the sole St Winnow Calvert household, d. Lostwithiel 1813, Kresen Kernow will SO/W/327): while commanding the Bideford Yeomanry at Appledore, he was host, patron, and intimate friend of pioneering watercolour master Thomas Girtin — who painted 'Appledore, from Instow Sands' (1797) for him and named his own son Thomas Calvert Girtin after him!"
     ],
     "sources": [
       {
@@ -147,12 +173,27 @@ window.HERITAGE_PEOPLE = [
       "se_norwich_walloon_church",
       "se_holkham_hall",
       "ire_tipperary_tobin",
-      "scot_stirling_castle"
+      "scot_stirling_castle",
+      "nw_acorn_bank_temple_sowerby",
+      "ne_sowerby_thirsk_1086",
+      "sco_glamis_ogilvy",
+      "sco_cortachy_castle",
+      "sco_battle_of_harlaw",
+      "sco_mauchline_castle",
+      "eu_tournai_walloon",
+      "eu_valenciennes_ghent",
+      "se_bury_st_edmunds_de_carle",
+      "lon_norfolk_house_st_james",
+      "ne_falstone_tarset_bellingham",
+      "eu_saint_aubin_normandy",
+      "irl_killaghy_castle_tipperary"
     ],
     "bio": [
       "Tessa's middle name Ogilvie comes straight from her mother [[mary_macklam|Mary Macklam]] (1911–1963), who chose it in March 1944 to honour Mary Macklam's own paternal grandmother, [[sarah_livingston_ogilvie|Sarah Livingston Ogilvie]] (born 11 December 1848 in Blairgowrie, Perthshire; died 17 March 1903 at Hill Top, Esh). Mary grew up at Hill Top beside her grandfather [[anthony_macklam|Anthony Macklam]], her father [[james_macklam|James Macklam]], and her uncle [[edwin_ogilvie_macklam|Edwin Ogilvie Macklam]] — who already bore his mother's Scottish maiden name as his own middle name. Behind Sarah Livingston Ogilvie stand six unbroken Scottish generations through [[david_aitken_ogilvie|David Aitken Ogilvie]] (Master Painter of Dundee & Blairgowrie, who named Sarah after his sister [[aunt_sarah_livingston_1817|Aunt Sarah Livingston Ogilvie]]), Stirlingshire Militia soldier [[george_ogilvie_1808|George Ogilvie & Christian Donaldson]], and Coupar Angus grocer [[william_donaldson_1777|William Donaldson & Janet Bell]] back to Coupar Angus carpenter [[john_bell_margaret_craig_1750|John Bell & Margaret Craig]] (born c.1720). The ancient Clan Ogilvy descends from Gilbert, son of Gillebride, Mormaer of Angus around 1172 at Glamis — ten miles from Blairgowrie — and in 1651–52 Sir George Ogilvy famously held Dunnottar Castle against Cromwell so Scotland's Crown Jewels could be smuggled safely beneath the flagstones of Kinneff Kirk.",
       "Tessa's biological paternal line through [[george_calvert|George Calvert]] carries two equally storied currents: Sowerby is pure Viking Old Norse (Saurbýr, 'marshy farmstead', recorded in the 1086 Domesday Book and preserved at Castle Sowerby and Temple Sowerby in Cumbria) before producing five generations of Charles Darwin's illustrators via [[james_sowerby|James Sowerby]]. Meanwhile his wife [[anne_brettingham_de_carle|Anne Brettingham de Carle]] linked Tessa directly to [[de_carle_brettingham|Matthew Brettingham]], Palladian architect of Holkham Hall, and to Norwich's 1565 Huguenot Walloon 'Strangers.'",
-      "On Tessa's mother [[mary_macklam|Mary Macklam]]'s side, the rare Macklam surname winds back out of County Durham's Catholic hills into Scotland: Ayrshire's Bridge Street Macklams in Catrine, Sorn (stone mason Duncan Macklam, c.1777–1867, and brother William, b. c.1771) were both born in Drymen, Stirlingshire — ten miles from Baldernock's 1747–1753 Macklam parish cluster and earlier western Scottish bearers back to 1667 Kilmarnock and 1607 Dumfries. Rounding out Tessa's mosaic are the Border Reiver Robsons of Tynedale (through [[maria_robson_easley|Maria Robson]]) and Anglo-Norman Tipperary knights de Saint Aubyn (through grandmother [[marie_tobin|Marie Tobin]])."
+      "On Tessa's mother [[mary_macklam|Mary Macklam]]'s side, the rare Macklam surname winds back out of County Durham's Catholic hills into Scotland: Ayrshire's Bridge Street Macklams in Catrine, Sorn (stone mason Duncan Macklam, c.1777–1867, and brother William, b. c.1771) were both born in Drymen, Stirlingshire — ten miles from Baldernock's 1747–1753 Macklam parish cluster and earlier western Scottish bearers back to 1667 Kilmarnock and 1607 Dumfries. Rounding out Tessa's mosaic are the Border Reiver Robsons of Tynedale (through [[maria_robson_easley|Maria Robson]]) and Anglo-Norman Tipperary knights de Saint Aubyn (through grandmother [[marie_tobin|Marie Tobin]]).",
+      "New medieval archival layers deepen every branch of Tessa's ancient roots: Sowerby (1086 Domesday 'Sorebi' in Yorkshire) reached Temple Sowerby (Acorn Bank, Westmorland), granted c.1228 to the Knights Templar until Sheriff Thomas de Hellebek arrested them in Dec 1307 (passing in 1323 to the Knights Hospitaller). Meanwhile Clan Ogilvy (Glamis c.1172; Bannockburn 1314; Red Harlaw 1411; Airlie & Cortachy Castles) fought the bloody Battle of Arbroath (23 Jan 1446) right outside Arbroath Abbey — the exact Abbey churchyard where Tessa's 3× great-grandmother [[christian_donaldson|Christian Donaldson Ogilvie]] was buried four centuries later in 1859!",
+      "Across the North Sea, Anne Brettingham de Carle's Walloon/Flemish 'Strangers' fled Tournai, Valenciennes, Lille, and Ghent under Queen Elizabeth I's 1565 Norwich patent (worshipping at St Mary the Less Walloon Church, producing Coade-stone sculptors, Bury St Edmunds master masons collaborating with Sir John Soane, and Matthew Brettingham's Norfolk House in St James's Square). Maria Robson's North Tynedale clan were one of the notorious 'Four Graynes' of Border Reivers (Falstone, Tarset & Bellingham — cursed by Bishop Fox in 1498 and riding in the 1597 Raid of Liddesdale), while Marie Tobin's Anglo-Norman ancestors 'de Saint Aubyn' crossed from Saint-Aubin, Normandy c.1170 to hold Killaghy Castle and Compsey, Co. Tipperary for over 450 years!"
     ],
     "sources": [
       {
@@ -201,12 +242,21 @@ window.HERITAGE_PEOPLE = [
       "old_leake_lincs",
       "mid_crick_st_margarets",
       "mid_17_main_rd_crick",
-      "mid_hellidon"
+      "mid_hellidon",
+      "irl_castle_donovan_cork",
+      "irl_croom_sulcoit",
+      "ne_woodsome_hall_kay",
+      "mid_epworth_mowbray_axholme",
+      "mid_belvoir_castle",
+      "mid_lutton_luctone_1086",
+      "eu_montbray_normandy"
     ],
     "bio": [
       "Geoffrey Frank Linnell's mother [[winifred_kay|Winifred Kay]] carried two proud northern and Irish lines into Stockport. Her father's surname Kay had deep roots around Bury and Heap in Lancashire by 1346 (Cobhouse) and stayed anchored there through [[james_kay_heap|James Kay]] (1783) and Heywood mill-owner [[john_hilton_kay|John Hilton Kay]]. Her mother [[eliza_ann_donnaven|Eliza Ann Donnaven]] — daughter of Dublin roller-skate inventor [[james_nicholas_donnaven|James Nicholas Donnaven]] — carried the Gaelic Irish surname Ó Donnabháin, descending from Donnubán mac Cathail, King of Uí Fidgente in County Limerick (d. 980 in the Annals of Inisfallen).",
       "On Geoff's father [[harry_wilfred_linnell|Harry Wilfred Linnell]]'s side, grandmother [[sarah_ann_loughton|Sarah Ann Loughton]] brought the deep South Lincolnshire fenland heritage of Gedney, Holbeach, Fleet, Old Leake, and Benington — where Loughtons, Adlards, Mowbrays, and Chapmans farmed the fertile Elloe marshes from the 1500s before founding Nuneaton's Dugdale Arms.",
-      "And through [[ann_whitmell|Ann Whitmell]] and [[annie_perkins_watkins|Annie Perkins Watkins]], Geoff also inherits sturdy West Northamptonshire yeoman stock: the Whitmells of Maidford and Crick (from 1531, erecting 1692 Grade II 'The Malting' and connecting collaterally to the famous Redgrave acting dynasty) and the Perkinses of Hellidon (from 1626)."
+      "And through [[ann_whitmell|Ann Whitmell]] and [[annie_perkins_watkins|Annie Perkins Watkins]], Geoff also inherits sturdy West Northamptonshire yeoman stock: the Whitmells of Maidford and Crick (from 1531, erecting 1692 Grade II 'The Malting' and connecting collaterally to the famous Redgrave acting dynasty) and the Perkinses of Hellidon (from 1626).",
+      "Deeper medieval mapping brings Geoff's allied clans vividly to life: Donnubán mac Cathail's Uí Fidgente capital stretched across Bruree and Croom, Co. Limerick (allied with Norse Limerick at the 968 Battle of Sulcoit before his death in 980 in the Annals of Inisfallen), and his descendants built 60-foot Castle Donovan near Drimoleague, West Cork around 1560 under clan chief 'Donal of the Hides'.",
+      "In Lincolnshire, the 1086 Domesday Book logs Lutton as 'Luctone' (with a fenland fishery beside Gedney, Old Leake, and Benington), while the prized middle name 'Mowbray' echoes the Norman Barons de Mowbray of Montbray (Normandy), Epworth (Isle of Axholme), and Belvoir Castle (including 1215 Magna Carta surety William de Mowbray). In Lancashire, the 1346 De Banco Roll anchors Bury's Kays at Cobhouse & medieval Heywood Hall (distinct from Yorkshire's Kaye Baronets of Woodsome Hall), while Crick's Whitmells link directly through [[mary_whitmell_redgrave|Mary Whitmell (1793–1870)]] to [[redgrave_acting_dynasty|Sir Michael & Vanessa Redgrave]]."
     ],
     "sources": [
       {
@@ -334,7 +384,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Captain Rowland Edward Calvert (buried at Lostwithiel on 17 March 1813, aged 50, residence St Winnow) commanded the Bideford Yeomanry and Devon Guides, hosted watercolour genius Thomas Girtin at Appledore in 1797, and married Catherine Rider (1774–1837, from a City of London sugar-refining dynasty — misread as 'Peiler' on the handwritten Bossey scroll).",
-      "Crucially, his Estate Duty Will at Kresen Kernow (SO/W/327) names him 'Rollings Edward Calvert alias Crouch of Lostwithiel, formerly of Winnow, esquire' — refuting aristocratic Baron Baltimore descent. Yet across all indexed Cornish parish registers (1780–1840), Rowland and Catherine are the ONLY Calvert family in St Winnow, where [[john_calvert|John Calvert]] was born c.1811–14. Their elder son was visionary artist [[edward_calvert_artist|Edward Calvert]]; whether John was Edward's younger brother or a local kinsman remains the single open Cornish mystery awaiting SO/W/327."
+      "Crucially, his Estate Duty Will at Kresen Kernow (SO/W/327) names him 'Rollings Edward Calvert alias Crouch of Lostwithiel, formerly of Winnow, esquire' — refuting aristocratic Baron Baltimore descent. Yet across all indexed Cornish parish registers (1780–1840), Rowland and Catherine are the ONLY Calvert family in St Winnow, where [[john_calvert|John Calvert]] was born c.1811–14. Their elder son was visionary artist [[edward_calvert_artist|Edward Calvert]]; whether John was Edward's younger brother or a local kinsman remains the single open Cornish mystery awaiting SO/W/327.",
+      "Newly discovered art-history correspondence shows that while commanding the Bideford Yeomanry at Appledore, North Devon, Capt. Rowland Edward Calvert hosted and patronized pioneer watercolour master Thomas Girtin in November 1797 (commissioning 'Appledore, from Instow Sands', TG1737), and Girtin honoured him by naming his own son Thomas Calvert Girtin (1801–1874)!"
     ],
     "parents": [
       "ancient_calvert"
@@ -1764,7 +1815,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "The 1921 Census at 70 Bowes Road, Southgate (N13) seals the proof: [[gb_sowerby_3|G. B. Sowerby III]]'s eldest daughter Jessie Sowerby (b. 1868, Bloomsbury) married Portfolio Manufacturer & Fine Art Dealer Harry Lacey (b. 1862, Shoreditch) in 1889, raising daughters Edith S. Lacey (b. 1890) and Dr. Margaret Sowerby Lacey (b. 1893, Wood Green — listed in 1921 as 'Scientific Research Student, Board of Agriculture').",
-      "Dr. Margaret Sowerby Lacey (1893–1992, Imperial College London) carried Sowerby science into modern microbiology — discovering the leafy-gall bacterium Rhodococcus fascians and co-authoring pioneering 1946–47 Nature and British Journal of Experimental Pathology papers on fungal antibiotics from Fusarium javanicum."
+      "Dr. Margaret Sowerby Lacey (1893–1992, Imperial College London) carried Sowerby science into modern microbiology — discovering the leafy-gall bacterium Rhodococcus fascians and co-authoring pioneering 1946–47 Nature and British Journal of Experimental Pathology papers on fungal antibiotics from Fusarium javanicum.",
+      "GRO marriages (Q3 1889 Edmonton 3a/533) and Rosetta Sowerby's February 1925 probate confirm Jessie Sowerby (NOT sister Edith) married fine-art publisher Harry Lacey — mothering [[edith_sowerby_lacey|Edith Sowerby Lacey (b. 1890)]] and Imperial College bacteriologist [[dr_margaret_sowerby_lacey|Dr. Margaret Sowerby Lacey (1893–1992, 1946 Nature antibiotic javanicin)]]."
     ],
     "parents": [
       "gb_sowerby_3"
@@ -2365,7 +2417,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Eldest child of [[george_calvert|George]] and [[ideal_rose_bedford|Ideal Rose]], Iris Clara married Charles George Bossey in Surrey N.E. (Q3 1939). Charles served in the RAF, received the Freedom of the City of London (1952), and led family wholesale catering produce house C. J. Bossey & Sons Ltd. (founded by grandfather Charles Joshua Bossey at Smithfield) from 7–9 Fashion Street, Spitalfields to Arch 66, New Covent Garden Market.",
-      "Their children — Colin Graham Calvert Bossey (b. 1940, Freeman of London 1973, m. Tessa Elizabeth Bailey, daughter of Fleet Street solicitor Arthur Sidney Bailey) and Elaina C. Bossey (b. 1947, m. Mears 1968) — lead directly to living 2nd cousin [[adrian_bossey|Adrian Bossey]]."
+      "Their children — Colin Graham Calvert Bossey (b. 1940, Freeman of London 1973, m. Tessa Elizabeth Bailey, daughter of Fleet Street solicitor Arthur Sidney Bailey) and Elaina C. Bossey (b. 1947, m. Mears 1968) — lead directly to living 2nd cousin [[adrian_bossey|Adrian Bossey]].",
+      "Verified marriage records confirm Iris Clara Calvert (George & Ideal Rose's eldest daughter, b. 12 June 1908) married [[charles_george_bossey|Charles George Bossey]] on 12 August 1939 at Malden, Surrey — mothering [[colin_graham_calvert_bossey|Colin Graham Calvert Bossey (b. 1940)]] (father of [[adrian_bossey|Prof. Adrian Bossey]]) and [[elaina_bossey|Elaina C. (Bossey) Mears (b. 1947)]]."
     ],
     "parents": [
       "george_calvert",
@@ -2629,13 +2682,13 @@ window.HERITAGE_PEOPLE = [
     "id": "adrian_bossey",
     "name": "Adrian Bossey (b. 1965) — Living Maternal 2nd Cousin",
     "shortName": "Adrian Bossey (Cornwall)",
-    "gen": 6,
+    "gen": -1,
     "branch": "maternal",
     "direct": false,
     "dates": "b. 1965",
     "roleShort": "Music Manager & Academic",
-    "relation": "Living Maternal 2nd Cousin (Grandson of Iris Calvert)",
-    "tagline": "Answering the Bossey scroll's 1980s pencil note 'Theatrical work etc?' — indie music manager for Carter USM & Chumbawamba and Head of Subject at Falmouth University, bringing the Calverts home to Cornwall.",
+    "relation": "Son of Colin Graham Calvert Bossey (grandson of Iris Clara Calvert)",
+    "tagline": "Independently acclaimed UK indie-rock manager (15 UK Top 40 albums & Glastonbury headliners) turned Falmouth University Head of Subject, AEME Chair & haptic-dancefloor pioneer — bringing the Calvert line back to Cornwall!",
     "photos": [],
     "locations": [
       "se_falmouth_cornwall",
@@ -2655,19 +2708,19 @@ window.HERITAGE_PEOPLE = [
       }
     ],
     "tier": "standard",
-    "kinship": "Tessa's 1st cousin once removed (Prof. Adrian Bossey)"
+    "kinship": "Philip & Kristian's 2nd cousin (Tessa's 1C1R)"
   },
   {
     "id": "brett_sowerby_jr",
     "name": "Brett Sowerby Jr. (c.1939–2024) — Australian Sowerby Branch",
     "shortName": "Brett Sowerby Jr. (Sydney)",
-    "gen": 6,
+    "gen": 0,
     "branch": "maternal",
     "direct": false,
     "dates": "c.1939 – 28 Oct 2024",
     "roleShort": "Chemist & Buckle Coupe Racer",
-    "relation": "Australian Sowerby Cousin (Grandson of GBS IV)",
-    "tagline": "Original owner-racer of Warwick Green Buckle Coupe #93-888, inventive wax chemist, and Commonwealth Volunteer of the Year — survived by partner Jackie and daughters Kate and Cassie.",
+    "relation": "Son of NSW Surveyor Brett Sowerby Sr. (GBS V)",
+    "tagline": "Armidale School alumnus (1951–57), industrial chemist who invented Australian fruit-box wax coatings, and original owner-racer of Warwick Green Buckle Coupe #93-888 at Oran Park's 1962 opening.",
     "photos": [],
     "locations": [
       "anz_armidale_nsw",
@@ -2675,7 +2728,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Grandson of Sydney dentist [[gb_sowerby_4|G. B. Sowerby IV]] (via NSW Licensed Surveyor George Brettingham Sowerby V), Brett Sowerby Jr. educated at The Armidale School raced his fibreglass Australian Buckle Coupe (#93-888) at Oran Park's inaugural February 1962 meeting — a car later bought back by Bill Buckle himself.",
-      "Over fifty years as a Western Sydney industrial chemist, he invented the wax coating used on Australian cardboard fruit cartons, led Springwood District Athletics Club, co-founded the Nepean/Blue Mountains Prostate Cancer Support Group (2013 Commonwealth Volunteer of the Year), and even spoke on Himalayan flora — echoing [[james_sowerby|James Sowerby]] two centuries on! He passed away peacefully on 28 October 2024, survived by partner Jackie and daughters Kate and Cassie."
+      "Over fifty years as a Western Sydney industrial chemist, he invented the wax coating used on Australian cardboard fruit cartons, led Springwood District Athletics Club, co-founded the Nepean/Blue Mountains Prostate Cancer Support Group (2013 Commonwealth Volunteer of the Year), and even spoke on Himalayan flora — echoing [[james_sowerby|James Sowerby]] two centuries on! He passed away peacefully on 28 October 2024, survived by partner Jackie and daughters Kate and Cassie.",
+      "Son of NSW Licensed Surveyor [[brett_sowerby_sr_gbs5|Brett Sowerby Sr. (G. B. Sowerby V)]], Brett Jr. worked 50+ years in Western Sydney wax-packaging chemistry (inventing the wax coating for Australian fruit cartons), raced rare Warwick Green fibreglass Buckle Coupe #93-888 at Warwick Farm, Catalina Park, and Oran Park's inaugural 1962 race meeting, and passed away peacefully on 28 October 2024 leaving partner Jackie and daughters [[kate_cassie_sowerby_au|Kate & Cassie Sowerby]]."
     ],
     "parents": [
       "gb_sowerby_4"
@@ -2691,7 +2745,7 @@ window.HERITAGE_PEOPLE = [
       }
     ],
     "tier": "standard",
-    "kinship": "Tessa's 2nd cousin"
+    "kinship": "Tessa's half-2nd cousin"
   },
   {
     "id": "edward_whitmell_1653",
@@ -2942,7 +2996,8 @@ window.HERITAGE_PEOPLE = [
     "bio": [
       "Seven years before his May 1784 wedding, the 29 November 1777 Northamptonshire Militia List reveals 'Elisha Linnell, servant' in Daventry immediately beneath prominent draper Mr. Charles Watkins (while probable kinsmen [[abraham_older_elisha_linnell|Older Elisha]] farmed Maidford and Amos served in Bugbrooke). By 20 May 1784, working as a husbandman in Bugbrooke, Elisha married Emma Piercy by licence at St Bartholomew's, Greens Norton (witnessed by Moses Forster, m. Greens Norton 1764) — Emma almost certainly springing from the Pearcy/Piercy butchers and Highway Surveyors of nearby Eastcote, Pattishall (2.5 miles away).",
       "Returning to Daventry at the peak of the coaching era (when 250+ coaches thundered through weekly to the Wheatsheaf and Saracen's Head), Elisha worked gruelling shifts as a horsekeeper changing teams day and night, baptizing eleven children at Holy Cross (1785–1806), including [[charles_linnell|Charles]], [[edward_linnell_1803|Edward]] (1803), John (m. Harriet Haddon), and Catherine (whose daughter Mary Ann Faulkner emigrated to Nelson, New Zealand in 1856!). Buried 23 Feb 1829 aged 70; widow Emma lived with son Edward on High Street until 1848 aged 88.",
-      "Findmypast Northamptonshire Parish Registers (1538–1784) unlock Emma Piercy's exact baptism and parents: 'Eme Pearcy', baptized 16 September 1761 at St Martin's, Litchborough (adjacent to Greens Norton), daughter of Thomas & Mary Pearcy. Elisha Linnell Sr. (b. c.1759, buried 23 Feb 1829 Daventry aged 70) married Emma by Licence on 20 May 1784 styled 'of Bugbrooke, Husbandman'. Because Bugbrooke and Stowe Nine Churches/Everdon baptisms skip 1748–1781 in the census, his c.1759 baptism sits behind an archival register gap (earlier unlinked Northants namesakes include Elisha Linnel bap. 2 May 1736 at Stowe Nine Churches to Elisha & Dorothy, and Elisha bap. 13 May 1731 at Great Brington to Henry & Ann, with Northants Linnell wills reaching 1516)."
+      "Findmypast Northamptonshire Parish Registers (1538–1784) unlock Emma Piercy's exact baptism and parents: 'Eme Pearcy', baptized 16 September 1761 at St Martin's, Litchborough (adjacent to Greens Norton), daughter of Thomas & Mary Pearcy. Elisha Linnell Sr. (b. c.1759, buried 23 Feb 1829 Daventry aged 70) married Emma by Licence on 20 May 1784 styled 'of Bugbrooke, Husbandman'. Because Bugbrooke and Stowe Nine Churches/Everdon baptisms skip 1748–1781 in the census, his c.1759 baptism sits behind an archival register gap (earlier unlinked Northants namesakes include Elisha Linnel bap. 2 May 1736 at Stowe Nine Churches to Elisha & Dorothy, and Elisha bap. 13 May 1731 at Great Brington to Henry & Ann, with Northants Linnell wills reaching 1516).",
+      "Can we push behind Elisha Linnell Sr. (b. c.1758/59)? Our exhaustive audit of all 25 Linnells on the 1777 Northamptonshire Militia Lists plus TNA Discovery and London Archives Stowe deeds (A/CSC/1931–1939) uncovered two striking new leads — a second young Daventry Linnell under 'Clerks and Apprentices' (p. 44) and 'George Linnell, labourer' living two lines from 'Arthur Percey, butcher' in Litchborough (p. 48) — while proving that Stowe, Braunston, Aston-le-Walls, Pattishall (framework-knitter Abraham Linnell, d. pre-1780), and Maidford formed one tight yeoman kin-network. Honestly, however, proving Elisha Sr.'s exact father hits a genuine open-online archival wall because 1750–65 baptisms (Braunston/Maidford/Bugbrooke/Stowe/Everdon), the May 1784 Peterborough Marriage Licence Bond, and Archdeaconry of Northampton wills remain offline in manuscript at Northamptonshire Archives."
     ],
     "parents": [
       "ancient_linnell"
@@ -4022,7 +4077,7 @@ window.HERITAGE_PEOPLE = [
     "dates": "Q4 1906 – ?",
     "roleShort": "99 The Long Shoot, Nuneaton",
     "relation": "Paternal Great-Aunt (Sister of Harry Wilfred)",
-    "tagline": "Harry Wilfred's previously unnamed sister — staying with Aunt Annie Harris at 32 Stewart Street in 1921 before marrying Ernest A. Clifford in 1932.",
+    "tagline": "1931 Nuneaton Carnival Maid of Honour and eight-year Courtaulds clerk; married Ernest A. Clifford at Coton Parish Church (1932), mother of Angela Ruth Dyason.",
     "photos": [],
     "locations": [
       "se_12_havelock_llanelli",
@@ -4031,7 +4086,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Born in Nuneaton in late 1906 to [[harry_charles_linnell|Harry Charles]] and [[sarah_ann_loughton|Sarah Ann]], Elsie accompanied her family to Llanelli in 1911 and stayed with her aunt Annie Eliza (Linnell) Harris at 32 Stewart Street in 1921 while her parents worked in Ibstock.",
-      "She married Ernest A. Clifford in Q3 1932 (Nuneaton), welcoming daughter Angela Ruth Clifford (b. Q4 1933, m. Dyason 1970 Chatham) and residing at 99 The Long Shoot, Nuneaton in 1939."
+      "She married Ernest A. Clifford in Q3 1932 (Nuneaton), welcoming daughter Angela Ruth Clifford (b. Q4 1933, m. Dyason 1970 Chatham) and residing at 99 The Long Shoot, Nuneaton in 1939.",
+      "Newspaper research (*Nuneaton Chronicle*, 19 Aug 1932, p. 2) revealed Elsie Ruth's sparkling local fame: after eight years as a clerk at Courtaulds Nuneaton and serving as 1931 Nuneaton Carnival Maid of Honour, she married [[ernest_clifford|Ernest A. Clifford]] at Chilvers Coton Parish Church in August 1932, settling at 99 The Long Shoot and raising daughter [[angela_ruth_clifford_dyason|Angela Ruth Clifford / Dyason (b. 1933)]]."
     ],
     "parents": [
       "harry_charles_linnell",
@@ -4043,7 +4099,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.freebmd.org.uk/"
       }
     ],
-    "tier": "compact",
+    "tier": "featured",
     "kinship": "Geoff's aunt"
   },
   {
@@ -4056,7 +4112,7 @@ window.HERITAGE_PEOPLE = [
     "dates": "23 Dec 1922 – Q1 1975",
     "roleShort": "Younger Brother (18 Yrs Younger)",
     "relation": "Paternal Great-Uncle (Youngest Brother of Harry Wilfred)",
-    "tagline": "Born nearly eighteen years after Harry Wilfred — residing with his parents on Greenmoor Road in 1939 and founding a Nuneaton branch with daughters Suzanne and Christine.",
+    "tagline": "Harry Wilfred's youngest brother (GRO confirms 'Neville Charles', Nuneaton Q1 1923); lived at 75 Greenmoor Road (1939), married Barbara L. Green (1950) & Cissie M. Berry (1962).",
     "photos": [],
     "locations": [
       "mid_81_greenmoor_rd",
@@ -4064,7 +4120,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Registered in Q1 1923 (as 'Neville O. Linnell', MMN Loughton; exact DOB 23 Dec 1922 from the 1939 Register at 75 Greenmoor Road!), Neville was born almost eighteen years after elder brother [[harry_wilfred_linnell|Harry Wilfred]].",
-      "He married Barbara L. Green in Derby (1950) — fathering daughters Suzanne F. (1952) and Christine L. Linnell (1956) in Nuneaton — later remarrying Cissie M. Berry (1962) before dying in Coventry in early 1975."
+      "He married Barbara L. Green in Derby (1950) — fathering daughters Suzanne F. (1952) and Christine L. Linnell (1956) in Nuneaton — later remarrying Cissie M. Berry (1962) before dying in Coventry in early 1975.",
+      "Direct GRO Historic Birth Index verification (1923 M Nuneaton 06D/1096, MMN Loughton) confirms his exact full name as Neville Charles Linnell (correcting FreeBMD's 'Neville O' OCR slip). Living with his parents at 75 Greenmoor Road in 1939 (born 23 Dec 1922), he married (1) Barbara L. Green in Derby (Dec 1950) and (2) Cissie M. Berry in Nuneaton (Sept 1962), passing away in Coventry in Q1 1975."
     ],
     "parents": [
       "harry_charles_linnell",
@@ -4482,8 +4539,8 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "garth_kay",
-    "name": "Garth Kay (b. 1939) & Frank C. ('Clifton') Kay (b. 1934)",
-    "shortName": "Garth & Clifton Kay",
+    "name": "Garth Kay (b. 1939)",
+    "shortName": "Garth Kay",
     "gen": 6,
     "branch": "paternal",
     "direct": false,
@@ -4511,7 +4568,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Two teasing album clues — 'Don & Garth' and 'Clifton' — fell neatly into place via FreeBMD and Findmypast: both were sons of [[frank_kay_uncle_frank|Uncle Frank Kay]] and first wife Elsie Gregory in Stockport!",
-      "Elder brother Frank C. ('Clifton') Kay (born 8 December 1934, at 5 Milwain Drive in 1939) married in Fylde/Blackpool in Q2 1959 (Pavey — right beside Uncle Frank's Blackpool hotels!), while younger brother Garth Kay (born Q4 1939 Stockport — sole Garth Kay birth in all England 1918–1950!) married in Chatham in 1969 (Coole)."
+      "Elder brother Frank C. ('Clifton') Kay (born 8 December 1934, at 5 Milwain Drive in 1939) married in Fylde/Blackpool in Q2 1959 (Pavey — right beside Uncle Frank's Blackpool hotels!), while younger brother Garth Kay (born Q4 1939 Stockport — sole Garth Kay birth in all England 1918–1950!) married in Chatham in 1969 (Coole).",
+      "Lancashire parish registers finally solved the Blackpool ('RFR') registration plate on Garth & Don's campervan photo: elder brother [[frank_clifton_kay|Clifton Kay]] lived at Poulton-le-Fylde just three miles from Blackpool! Garth married Coole in Chatham, Kent in December 1969 (5f/417) — nine months before paternal cousin [[angela_ruth_clifford_dyason|Angela Ruth Clifford]] married in the exact same Kent district."
     ],
     "parents": [
       "frank_kay_uncle_frank"
@@ -5870,8 +5928,8 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "albert_calvert_younger_sons",
-    "name": "Leonard, Roderick & Paul Calvert",
-    "shortName": "Leonard, Roderick & Paul",
+    "name": "Roderick Frank (1907–53) & Paul John Calvert (1907–63)",
+    "shortName": "Twins Roderick & Paul Calvert",
     "gen": 0,
     "branch": "maternal",
     "direct": false,
@@ -5879,7 +5937,7 @@ window.HERITAGE_PEOPLE = [
     "dates": "c.1898 – 20th c.",
     "roleShort": "Albert F. Calvert's Younger Sons",
     "relation": "Tessa's 2nd cousins once removed",
-    "tagline": "The three younger sons of author-explorer Albert Frederick Calvert — including twins Roderick and Paul — younger brothers to WWI heroes Cecil and Cyril MC.",
+    "tagline": "Identical-day Westminster School twins: Roderick ran Cornwall bulb farms & WWII Ministry of Food dehydration factories; engineer Paul (AMIEE) served in WWII Admiralty Scientific Research.",
     "photos": [],
     "locations": [
       "lon_47_broadhurst_gdns",
@@ -6491,18 +6549,19 @@ window.HERITAGE_PEOPLE = [
     "gen": 0,
     "branch": "paternal",
     "direct": false,
-    "tier": "compact",
+    "tier": "featured",
     "dates": "b. 1851 & 1853",
     "roleShort": "Brothers of Annie & Levi Watkins",
     "relation": "Geoff's 2× great-uncles",
-    "tagline": "Hellidon-born brothers of Annie Perkins Watkins and hero Levi Watkins; Andrew became a carpenter at 33 Warwick Street, Daventry and witnessed Annie's 1881 wedding.",
+    "tagline": "Hellidon builder who moved to Nuneaton (d. Dec 1930, £1,414) — father of Nuneaton Borough F.C. Chairman Harry Watkins, Sir Seymour Hicks stage star 'Nina Vivienne', and Chief Goods Foreman Levi Charles Watkins!",
     "photos": [],
     "locations": [
       "mid_hellidon",
       "mid_33_warwick_st_daventry"
     ],
     "bio": [
-      "Surviving brothers of [[levi_watkins|Levi Watkins]] and [[annie_perkins_watkins|Annie Perkins Watkins]]: Charles Jr. (b. 1851) and Andrew (b. 1853), who followed his father into carpentry at 33 Warwick Street, Daventry and signed as witness when Annie married [[henry_linnell|Henry Linnell]] at Hellidon in 1881."
+      "Surviving brothers of [[levi_watkins|Levi Watkins]] and [[annie_perkins_watkins|Annie Perkins Watkins]]: Charles Jr. (b. 1851) and Andrew (b. 1853), who followed his father into carpentry at 33 Warwick Street, Daventry and signed as witness when Annie married [[henry_linnell|Henry Linnell]] at Hellidon in 1881.",
+      "Tracing Andrew Watkins (builder of 70 Riversley Road & 162 Edward Street, Nuneaton, died 15 Dec 1930 aged 77 leaving £1,414 14s.; *Nuneaton Chronicle*, 19 Dec 1930) and wife Esther Goode unlocked an extraordinary family: eldest son [[levi_charles_watkins|Levi Charles Watkins (c.1873–1950)]] (named after 1864 hero uncle Levi, Chief Goods Foreman at Nuneaton Trent Valley Station); son [[charles_harry_watkins|Charles Harry ('Harry') Watkins]] (WWI Civil Engineer in France & founding Chairman of Nuneaton Borough F.C.); and daughter [[lily_nina_vivienne_watkins|Lily Nina Vivienne Watkins ('Nina Vivienne', b. 1898)]] — musical comedy star with Sir Seymour Hicks who emigrated to Canada in 1924!"
     ],
     "parents": [
       "charles_watkins",
@@ -6815,5 +6874,1510 @@ window.HERITAGE_PEOPLE = [
     "parents": [],
     "sources": [],
     "kinship": "Geoff's 1500s–1600s Bury forebears"
+  },
+  {
+    "id": "levi_charles_watkins",
+    "name": "Levi Charles Watkins (c.1873–1950)",
+    "shortName": "Levi Charles Watkins",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "featured",
+    "dates": "c.1873 – Sept 1950",
+    "roleShort": "Chief Goods Foreman, Nuneaton Trent Valley",
+    "relation": "Son of Andrew Watkins & Esther Goode",
+    "kinship": "Geoff's 1st cousin 2× removed",
+    "tagline": "Named directly after his heroic 17-year-old uncle Levi Watkins (1864 Claydon well rescue); rose to Chief Goods Foreman at Nuneaton Trent Valley Station.",
+    "photos": [],
+    "locations": [
+      "mid_hellidon",
+      "mid_nuneaton_trent_valley"
+    ],
+    "bio": [
+      "Eldest son of Hellidon-born builder [[andrew_charles_watkins|Andrew Watkins]] and Esther Goode, Levi Charles Watkins carried his heroic uncle [[levi_watkins|Levi Watkins]]'s exact name into the next generation — ensuring the seventeen-year-old carpenter's 1864 Claydon well rescue would never be forgotten.",
+      "Settling at 133 Hinckley Road, Nuneaton, Levi Charles built a distinguished railway career as Chief Goods Foreman at Nuneaton Trent Valley Station (retiring c.1933). His September 1950 funeral (*Midland Counties Tribune*, 15 Sept 1950) named widow Mrs. A. Watkins, son R. E. Watkins, daughter Mrs. Barrs, sister Mrs. Amy Moore, and brother [[charles_harry_watkins|Harry Watkins]]."
+    ],
+    "sources": [
+      {
+        "label": "Midland Counties Tribune (15 Sep 1950, p. 6)",
+        "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0003335%2F19500915&page=0006&article=096"
+      },
+      {
+        "label": "Hinckley Echo (15 Sep 1950, p. 6)",
+        "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0004239%2F19500915&page=0006&article=006"
+      }
+    ]
+  },
+  {
+    "id": "charles_harry_watkins",
+    "name": "Charles Harry ('Harry') Watkins (c.1882–c.1962)",
+    "shortName": "Harry Watkins (Nuneaton FC)",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "featured",
+    "dates": "c.1882 – pre-June 1963",
+    "roleShort": "WWI Civil Engineer & Chairman of Nuneaton Borough F.C.",
+    "relation": "Son of Andrew Watkins & Esther Goode",
+    "kinship": "Geoff's 1st cousin 2× removed",
+    "tagline": "Born in Hellidon, WWI civil engineer in France, Nuneaton master contractor (Harry Watkins Ltd.), and founding Chairman of Nuneaton Borough F.C. who led their 1950 Football League bid.",
+    "photos": [],
+    "locations": [
+      "mid_hellidon",
+      "mid_nuneaton_trent_valley"
+    ],
+    "bio": [
+      "Born in Hellidon near Daventry and brought to Nuneaton aged eight by his builder father [[andrew_charles_watkins|Andrew Watkins]], Charles Harry ('Harry') Watkins started in his father's building yard before serving during the First World War as a civil engineer in France (*Midland Counties Tribune*, 13 March 1953).",
+      "Returning to Warwickshire, he built Harry Watkins Ltd. (Builders & Contractors, Lutterworth Road) and became a pillar of Nuneaton sport as Chairman of Nuneaton Borough F.C. directors — spearheading the club's 1950 Third Division Football League application (*Evening Despatch*, 23 Jan 1950) and celebrating their 1955 championship before his estate property at 62 High Street was auctioned in June 1963."
+    ],
+    "sources": [
+      {
+        "label": "Midland Counties Tribune Profile (13 Mar 1953, p. 1)",
+        "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0003335%2F19530313&page=0001&article=018"
+      },
+      {
+        "label": "Evening Despatch — Football League Bid (23 Jan 1950)",
+        "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000671%2F19500123&page=0006&article=128"
+      }
+    ]
+  },
+  {
+    "id": "lily_nina_vivienne_watkins",
+    "name": "Lily Nina Vivienne Watkins — 'Nina Vivienne' (b. 1898)",
+    "shortName": "'Nina Vivienne' (Stage Star)",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "featured",
+    "dates": "b. Q4 1898 – after 1952",
+    "roleShort": "Musical Comedy Star (Sir Seymour Hicks) → Canada",
+    "relation": "Daughter of Andrew Watkins & Esther Goode",
+    "kinship": "Geoff's 1st cousin 2× removed",
+    "tagline": "Nuneaton musical comedy actress billed as 'Nina Vivienne' in many of Sir Seymour Hicks' theatrical productions before settling in Canada in 1924.",
+    "photos": [],
+    "locations": [
+      "mid_nuneaton_trent_valley"
+    ],
+    "bio": [
+      "Registered in Nuneaton in late 1898 (GRO MMN Goode) as the daughter of [[andrew_charles_watkins|Andrew Watkins]] and Esther Goode — and younger sister of Nuneaton Borough F.C. chairman [[charles_harry_watkins|Harry Watkins]] and railwayman [[levi_charles_watkins|Levi Charles Watkins]] — Lily Nina Vivienne Watkins stepped onto the British stage under the glittering name 'Nina Vivienne'.",
+      "Performing in many of actor-manager Sir Seymour Hicks' celebrated musical comedy shows, she emigrated to Canada in 1924. When she returned home twenty-one years later in May 1952 to stay with sister Amy Moore on Higham Lane, the *Coventry Evening Telegraph* (28 May 1952, p. 3) celebrated her visit under the headline 'Visit from Canada by Nuneaton Stage Star'."
+    ],
+    "sources": [
+      {
+        "label": "Coventry Evening Telegraph (28 May 1952, p. 3)",
+        "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000769%2F19520528&page=0003&article=040"
+      }
+    ]
+  },
+  {
+    "id": "amy_annie_may_watkins",
+    "name": "Amy Moore, Annie Adeline, May & William Watkins",
+    "shortName": "Amy, Annie, May & Wm. Watkins",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "1880s – 1950s",
+    "roleShort": "Hellidon & Nuneaton Watkins Siblings",
+    "relation": "Children of Andrew Watkins & Esther Goode",
+    "kinship": "Geoff's 1st cousins 2× removed",
+    "tagline": "Younger siblings of Levi Charles, Harry Watkins & 'Nina Vivienne' bridging Hellidon, Daventry (William, b. 1890) and Nuneaton (May, b. 1895; Mrs. Amy Moore of 190 Higham Lane).",
+    "photos": [],
+    "locations": [
+      "mid_hellidon"
+    ],
+    "bio": [
+      "Rounding out [[andrew_charles_watkins|Andrew Watkins]] and Esther Goode's lively Warwickshire–Northamptonshire household were William Watkins (b. Q4 1890 Daventry, MMN Goode), May Watkins (b. Q1 1895 Nuneaton, MMN Goode), Annie Adeline Watkins, and sister Amy (Watkins) Moore of 190 Higham Lane, Nuneaton — who hosted stage-star sister [[lily_nina_vivienne_watkins|'Nina Vivienne']] on her 1952 homecoming from Canada."
+    ],
+    "sources": [
+      {
+        "label": "Coventry Evening Telegraph (28 May 1952)",
+        "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000769%2F19520528&page=0003&article=040"
+      }
+    ]
+  },
+  {
+    "id": "charles_cure_sr",
+    "name": "Charles Cure (c.1895–1954)",
+    "shortName": "Charles Cure (Oddfellows PGM)",
+    "gen": 1,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "standard",
+    "dates": "c.1895 – 8 April 1954",
+    "roleShort": "Provincial Grand Master, Oddfellows",
+    "relation": "Husband of Beatrice Kay (Geoff's aunt)",
+    "kinship": "Geoff's maternal uncle (by marriage)",
+    "tagline": "Husband of Aunt Beatrice Kay at 81 Greenmoor Road, Nuneaton (three doors from Geoff's Linnell grandparents) and Provincial Grand Master of the Hinckley & Atherstone District Oddfellows.",
+    "photos": [],
+    "locations": [
+      "mid_81_greenmoor_rd"
+    ],
+    "bio": [
+      "Married [[beatrice_kay_cure|Beatrice Kay]] and anchored the Cure family at 81 Greenmoor Road, Stockingford, Nuneaton — just three doors away from [[harry_charles_linnell|Harry Charles & Sarah Ann Linnell]] at No. 75!",
+      "A devoted community leader, Charles was elected Provincial Grand Master of the Hinckley & Atherstone District Oddfellows in February 1953 and served as joint secretary of Loyal Howard and Tradesmen's Hope Lodges until his death on 8 April 1954 (estate £1,061), mourned by sons [[charles_frank_hilton_cure|Charles Frank Hilton Cure]], [[robert_william_cure|Robert William Cure]], brothers-in-law Frank & Bob Kay, and Marion Perry (*Nuneaton Chronicle*, 16 Apr 1954)."
+    ],
+    "sources": [
+      {
+        "label": "Nuneaton Chronicle Obituary (16 Apr 1954, p. 1)",
+        "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0004594%2F19540416&page=0001&article=020"
+      }
+    ]
+  },
+  {
+    "id": "charles_frank_hilton_cure",
+    "name": "Pte. Charles Frank Hilton Cure (b. 1919)",
+    "shortName": "Pte. Charles F. H. Cure (POW)",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "featured",
+    "dates": "b. Q4 1919 – after 1954",
+    "roleShort": "WWII German Stalag Prisoner of War (1940)",
+    "relation": "Elder son of Beatrice Kay & Charles Cure",
+    "kinship": "Geoff's maternal 1st cousin",
+    "tagline": "Captured during the 1940 campaign and held as a WWII Prisoner of War in a German Stalag; returned home to marry Josephine Hart in Nuneaton in June 1945.",
+    "photos": [],
+    "locations": [
+      "mid_81_greenmoor_rd"
+    ],
+    "bio": [
+      "Born in Nuneaton in late 1919 (GRO 6d/1298, MMN Kay) to [[beatrice_kay_cure|Beatrice Kay]] and [[charles_cure_sr|Charles Cure]], twenty-year-old Private Charles Frank Hilton Cure of 81 Greenmoor Road was captured during the dramatic 1940 campaign and held as a Prisoner of War inside a German Stalag (*Nuneaton Chronicle*, 19 July 1940; *Midland Counties Tribune*, 26 July 1940).",
+      "Surviving nearly five years of wartime captivity, he returned to Nuneaton and married Josephine A. Hart in June 1945 — immediately after VE Day — welcoming sons [[rodney_patrick_cure|Rodney H. Cure (1946) and Patrick C. Cure (1950)]]."
+    ],
+    "sources": [
+      {
+        "label": "Nuneaton Chronicle — Stalag POW (19 Jul 1940, p. 5)",
+        "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0004594%2F19400719&page=0005&article=089"
+      },
+      {
+        "label": "Midland Counties Tribune (26 Jul 1940, p. 3)",
+        "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0003335%2F19400726&page=0003&article=060"
+      }
+    ]
+  },
+  {
+    "id": "robert_william_cure",
+    "name": "Robert William Cure (1923–1979)",
+    "shortName": "Robert William Cure",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "standard",
+    "dates": "31 July 1923 – Q2 1979",
+    "roleShort": "Nuneaton Kay–Cure Cousin",
+    "relation": "Younger son of Beatrice Kay & Charles Cure",
+    "kinship": "Geoff's maternal 1st cousin",
+    "tagline": "Younger brother of Stalag POW Charles Frank Hilton Cure; married Jean Campbell in Nuneaton (1948) and raised daughters Stephanie and Jennifer.",
+    "photos": [],
+    "locations": [
+      "mid_81_greenmoor_rd"
+    ],
+    "bio": [
+      "Born 31 July 1923 in Nuneaton (GRO 6d/1063, MMN Kay) to [[beatrice_kay_cure|Beatrice Kay]] and [[charles_cure_sr|Charles Cure]], Robert William Cure married Jean Campbell in Nuneaton in late 1948 (9c/1803), raising daughters [[stephanie_jennifer_cure|Stephanie J. Cure (1950) and Jennifer E. Cure (1954)]] in Warwickshire until his death in 1979."
+    ],
+    "sources": []
+  },
+  {
+    "id": "rodney_patrick_cure",
+    "name": "Rodney H. (b. 1946) & Patrick C. Cure (b. 1950)",
+    "shortName": "Rodney & Patrick Cure",
+    "gen": -1,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "b. 1946 & 1950",
+    "roleShort": "Sons of Pte. Charles F. H. Cure",
+    "relation": "Children of Charles Frank Hilton Cure & Josephine Hart",
+    "kinship": "Philip & Kristian's 2nd cousins (Geoff's 1C1R)",
+    "tagline": "Post-war Nuneaton sons of WWII Stalag survivor Charles Frank Hilton Cure and Josephine Hart.",
+    "photos": [],
+    "locations": [
+      "mid_81_greenmoor_rd"
+    ],
+    "bio": [
+      "Born in Nuneaton in Q1 1946 (Rodney H. Cure, 6d/1246) and Q1 1950 (Patrick C. Cure, 9c/1410) to returning POW [[charles_frank_hilton_cure|Charles Frank Hilton Cure]] and Josephine A. Hart — continuing the Nuneaton Kay–Cure lineage into Philip and Kristian's own generation."
+    ],
+    "sources": []
+  },
+  {
+    "id": "stephanie_jennifer_cure",
+    "name": "Stephanie J. (b. 1950) & Jennifer E. Cure (b. 1954)",
+    "shortName": "Stephanie & Jennifer Cure",
+    "gen": -1,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "b. 1950 & 1954",
+    "roleShort": "Daughters of Robert William Cure",
+    "relation": "Children of Robert William Cure & Jean Campbell",
+    "kinship": "Philip & Kristian's 2nd cousins (Geoff's 1C1R)",
+    "tagline": "Nuneaton daughters of Robert William Cure and Jean Campbell.",
+    "photos": [],
+    "locations": [
+      "mid_81_greenmoor_rd"
+    ],
+    "bio": [
+      "Born in Nuneaton in Q1 1950 (Stephanie J. Cure, 9c/1414) and Q2 1954 (Jennifer E. Cure, 9c/1343) to [[robert_william_cure|Robert William Cure]] and Jean Campbell — Philip and Kristian's Warwickshire second cousins."
+    ],
+    "sources": []
+  },
+  {
+    "id": "elsie_gregory_kay",
+    "name": "Elsie Gregory (1902–1945)",
+    "shortName": "Elsie Gregory Kay",
+    "gen": 1,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "c.1902 – 5 Dec 1945",
+    "roleShort": "First Wife of Uncle Frank Kay",
+    "relation": "Wife of Frank Kay; mother of Clifton & Garth",
+    "kinship": "Geoff's maternal aunt (by marriage)",
+    "tagline": "Warwickshire-born wife of Uncle Frank Kay ('OUR FRANK') from Exhall; mother of Frank Clifton and Garth Kay, passing away aged 43 in Stockport.",
+    "photos": [],
+    "locations": [
+      "nw_305_buxton_rd_stockport"
+    ],
+    "bio": [
+      "Originally from Exhall near Nuneaton, Elsie Gregory married [[frank_kay_uncle_frank|Uncle Frank Kay]] in 1925 and moved north to Stockport, raising sons [[frank_clifton_kay|Frank Clifton ('Clifton') Kay]] (1934) and [[garth_kay|Garth Kay]] (1939) before her untimely death at Stockport on 5 December 1945 aged forty-three."
+    ],
+    "sources": [
+      {
+        "label": "Manchester Evening News Death Notice (5 Dec 1945)",
+        "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000272%2F19451205&page=0007&article=088"
+      }
+    ]
+  },
+  {
+    "id": "frank_clifton_kay",
+    "name": "Frank Clifton ('Clifton') Kay (b. 1934)",
+    "shortName": "Clifton Kay (Poulton & IoM)",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "featured",
+    "dates": "b. c.1934 – after 1980",
+    "roleShort": "Chartered Auctioneer · Poulton-le-Fylde & Isle of Man",
+    "relation": "Elder son of Uncle Frank Kay & Elsie Gregory",
+    "kinship": "Geoff's maternal 1st cousin",
+    "tagline": "Chartered Auctioneer & Estate Agent at Poulton-le-Fylde (solving the Blackpool 'RFR' campervan plate!) who later settled on the Isle of Man at Port St. Mary and Laxey.",
+    "photos": [],
+    "locations": [
+      "nw_poulton_le_fylde",
+      "nw_laxey_iom"
+    ],
+    "bio": [
+      "Captured beside his father in Geoff's formal-dinner key ('cousin Clifton, 4th from left'), Frank Clifton Kay was unlocked by Lancashire parish registers at St Chad, Poulton-le-Fylde: on 6 June 1959, aged twenty-four and working as a Chartered Auctioneer & Estate Agent of 'Fairholme', 110 Moorland Road, Poulton-le-Fylde (barely three miles from Blackpool — explaining the 'RFR' Blackpool Dormobile plate in [[garth_kay|Garth]] & Don's photo!), he married Annette Pavey with father [[frank_kay_uncle_frank|'Frank Kay, Company Director']] signing as witness.",
+      "Clifton and Annette baptised son [[ian_michael_kay|Ian Michael Kay]] at St Anne, Singleton in August 1962, and later moved to the Isle of Man — living at Glen Chass, Port St. Mary and selling 'Pine Lodge', Laxey for £12,300 in January 1980 (*Isle of Man Times*, 29 Jan 1980)."
+    ],
+    "sources": [
+      {
+        "label": "LAN-OPC St Chad Poulton-le-Fylde Marriage (6 Jun 1959)",
+        "url": "https://www.lan-opc.org.uk/Poulton-le-Fylde/stchad_marriagesnot1957-1963.html"
+      },
+      {
+        "label": "Isle of Man Times (29 Jan 1980, p. 1)",
+        "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000169%2F19800129&page=0001&article=006"
+      }
+    ]
+  },
+  {
+    "id": "ian_michael_kay",
+    "name": "Ian Michael Kay (bap. 1962)",
+    "shortName": "Ian Michael Kay",
+    "gen": -1,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "bap. 12 Aug 1962",
+    "roleShort": "Son of Clifton & Annette Kay",
+    "relation": "Son of Frank Clifton Kay & Annette Pavey",
+    "kinship": "Philip & Kristian's 2nd cousin (Geoff's 1C1R)",
+    "tagline": "Baptised at St Anne's, Singleton, Lancashire in August 1962 — Uncle Frank Kay's grandson and Philip & Kristian's Lancashire-born second cousin.",
+    "photos": [],
+    "locations": [
+      "nw_poulton_le_fylde"
+    ],
+    "bio": [
+      "Baptised on 12 August 1962 at St Anne, Singleton, Lancashire (Entry 1250) as the son of Chartered Auctioneer [[frank_clifton_kay|Frank Clifton Kay]] and Annette Pavey — extending Uncle Frank Kay's line cleanly into Philip and Kristian's generation."
+    ],
+    "sources": [
+      {
+        "label": "LAN-OPC St Anne Singleton Baptisms (12 Aug 1962)",
+        "url": "https://www.lan-opc.org.uk/Singleton/stanne_baptisms1841-1985.html"
+      }
+    ]
+  },
+  {
+    "id": "winifred_gladys_coton_kay",
+    "name": "Winifred Gladys (Kay) Coton",
+    "shortName": "Winifred Gladys Coton",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "20th century (Nuneaton)",
+    "roleShort": "Daughter of Uncle Bob Kay",
+    "relation": "Daughter of Robert Nicholas Hilton Kay & Sarah Helen Holland",
+    "kinship": "Geoff's maternal 1st cousin",
+    "tagline": "Nuneaton daughter of Stanley's Colliery miner Uncle Bob Kay and Sarah Helen Holland (91 Waverley Avenue).",
+    "photos": [],
+    "locations": [
+      "mid_91_waverley_ave"
+    ],
+    "bio": [
+      "Raised at 91 Waverley Avenue, Nuneaton by [[robert_kay_uncle_bob|Uncle Bob Kay]] (Miner Getter at Stanley & Bros. Colliery) and Sarah Helen Holland alongside brother [[edward_hilton_kay|Edward Hilton Kay]]; named in Warwickshire probate and civil records as Winifred Gladys Coton."
+    ],
+    "sources": []
+  },
+  {
+    "id": "edward_hilton_kay",
+    "name": "Edward Hilton Kay",
+    "shortName": "Edward Hilton Kay",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "20th century (Nuneaton)",
+    "roleShort": "Son of Uncle Bob Kay",
+    "relation": "Son of Robert Nicholas Hilton Kay & Sarah Helen Holland",
+    "kinship": "Geoff's maternal 1st cousin",
+    "tagline": "Nuneaton son of Uncle Bob Kay, carrying forward the cherished Hilton Kay Lancashire middle name in Warwickshire.",
+    "photos": [],
+    "locations": [
+      "mid_91_waverley_ave"
+    ],
+    "bio": [
+      "Son of [[robert_kay_uncle_bob|Uncle Bob Kay]] and Sarah Helen Holland of 91 Waverley Avenue, Nuneaton — preserving the family's 'Hilton Kay' naming thread straight from 18th-century Bury into modern Warwickshire."
+    ],
+    "sources": []
+  },
+  {
+    "id": "ernest_clifford",
+    "name": "Ernest A. Clifford",
+    "shortName": "Ernest A. Clifford",
+    "gen": 1,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "m. Aug 1932 – after 1951",
+    "roleShort": "Husband of Aunt Elsie Ruth Linnell",
+    "relation": "Husband of Elsie Ruth Linnell (Geoff's aunt)",
+    "kinship": "Geoff's paternal uncle (by marriage)",
+    "tagline": "Of 46 Prince's Street and 99 The Long Shoot, Nuneaton; married 1931 Nuneaton Carnival Maid of Honour Elsie Ruth Linnell at Coton Parish Church in August 1932.",
+    "photos": [],
+    "locations": [
+      "mid_99_long_shoot_nuneaton"
+    ],
+    "bio": [
+      "Of 46 Prince's Street, Nuneaton, Ernest A. Clifford married [[elsie_ruth_linnell|Elsie Ruth Linnell]] at Chilvers Coton Parish Church in August 1932 (*Nuneaton Chronicle*, 19 Aug 1932). By 1939 they resided at 99 The Long Shoot, Nuneaton with daughter [[angela_ruth_clifford_dyason|Angela Ruth]], and Ernest stood as chief mourner at father-in-law [[harry_charles_linnell|Harry Charles Linnell]]'s October 1951 funeral."
+    ],
+    "sources": [
+      {
+        "label": "Nuneaton Chronicle Wedding (19 Aug 1932, p. 2)",
+        "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0004593%2F19320819&page=0002&article=034"
+      }
+    ]
+  },
+  {
+    "id": "angela_ruth_clifford_dyason",
+    "name": "Angela Ruth (Clifford) Dyason (b. 1933)",
+    "shortName": "Angela Ruth Dyason",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "standard",
+    "dates": "b. Q4 1933 (Nuneaton)",
+    "roleShort": "Daughter of Elsie Ruth & Ernest Clifford",
+    "relation": "Daughter of Elsie Ruth Linnell & Ernest Clifford",
+    "kinship": "Geoff's paternal 1st cousin",
+    "tagline": "Born in Nuneaton in late 1933; married Dyason in Chatham, Kent in September 1970 — the exact same Kent district where maternal cousin Garth Kay wed nine months earlier!",
+    "photos": [],
+    "locations": [
+      "mid_99_long_shoot_nuneaton"
+    ],
+    "bio": [
+      "Born in Nuneaton in Q4 1933 (GRO 6d/810, MMN Linnell) to [[elsie_ruth_linnell|Elsie Ruth Linnell]] and [[ernest_clifford|Ernest A. Clifford]] of 99 The Long Shoot, Angela Ruth Clifford married in Chatham, Kent in September 1970 (5f/577) — remarkably the very same registration district where Geoff's maternal cousin [[garth_kay|Garth Kay]] married in December 1969."
+    ],
+    "sources": []
+  },
+  {
+    "id": "ada_maud_donnaven_gallagher",
+    "name": "Ada Maud Donnaven (b. 1873) & James Richard Gallagher",
+    "shortName": "Ada Maud Donnaven Gallagher",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "standard",
+    "dates": "b. 1873 (Ancoats) · m. Dec 1893",
+    "roleShort": "Eliza Ann Donnaven's Sister · Ancoats",
+    "relation": "Daughter of James Nicholas Donnaven & Elizabeth Smith",
+    "kinship": "Geoff's maternal great-aunt",
+    "tagline": "Younger sister of Geoff's grandmother Eliza Ann Donnaven; married Ancoats calico-printer salesman and restaurateur James Richard Gallagher, founding the Sierra Leone Gallagher line.",
+    "photos": [],
+    "locations": [
+      "nw_ancoats_george_leigh"
+    ],
+    "bio": [
+      "Born in Ancoats, Manchester in 1873 to Dublin roller-skate inventor [[james_nicholas_donnaven|James Nicholas Donnaven]] and [[elizabeth_smith_donnaven|Elizabeth Smith]], Ada Maud married James Richard Gallagher in December 1893. Recorded at 432 Oldham Street, Ancoats in 1901 (Calico Printer Salesman, later restaurateur), they raised daughter Winifred ('Wyn', 1896–1982) and son [[james_albert_bert_gallagher|James Albert ('Bert') Gallagher]], who carried the family to West Africa."
+    ],
+    "sources": [
+      {
+        "label": "Keith-Kaye Lancashire Genealogy Archive",
+        "url": "https://www.genealogy.com/ftm/k/a/y/Keith-Kaye-Lancashire/WEBSITE-0001/UHP-0385.html"
+      }
+    ]
+  },
+  {
+    "id": "james_albert_bert_gallagher",
+    "name": "James Albert ('Bert') Gallagher & Pat Dill (Sierra Leone)",
+    "shortName": "Bert Gallagher (Sierra Leone)",
+    "gen": 1,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "standard",
+    "dates": "m. 11 Apr 1928 (Kambia, Sierra Leone)",
+    "roleShort": "17 Years in Freetown, Sierra Leone (1928–45)",
+    "relation": "Son of Ada Maud Donnaven & James Richard Gallagher",
+    "kinship": "Geoff's maternal 1st cousin once removed",
+    "tagline": "Married Winifred Mary ('Pat') Dill in Kambia, Sierra Leone in April 1928 and spent 17 years in West Africa through the Depression and WWII convoy years, raising four sons.",
+    "photos": [],
+    "locations": [
+      "afr_freetown_kambia_sierra_leone"
+    ],
+    "bio": [
+      "Son of [[ada_maud_donnaven_gallagher|Ada Maud Donnaven & James Richard Gallagher]] (and brother of Winifred 'Wyn' Gallagher, 1896–1982), James Albert ('Bert') Gallagher sailed to West Africa and married Cheshire-born Winifred Mary ('Pat') Dill (1905–1994) on 11 April 1928 at Kambia, Freetown, Sierra Leone.",
+      "They lived in Freetown right through the Great Depression and the Second World War — when Freetown served as the Royal Navy's crucial South Atlantic convoy base — raising four sons ([[anthony_brian_peter_gallagher|Anthony, Brian, Peter]] and [[arthur_robin_gallagher|Dr. Arthur Robin Gallagher]]) before returning to northern England in July 1945."
+    ],
+    "sources": [
+      {
+        "label": "Sierra Leone Gallagher Family Record",
+        "url": "https://www.genealogy.com/ftm/k/a/y/Keith-Kaye-Lancashire/WEBSITE-0001/UHP-0440.html"
+      }
+    ]
+  },
+  {
+    "id": "anthony_brian_peter_gallagher",
+    "name": "Anthony (1929–2001), Brian & Peter C. J. Gallagher",
+    "shortName": "Anthony, Brian & Peter Gallagher",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "1929 – 2001+",
+    "roleShort": "Three Elder Sierra Leone Gallagher Sons",
+    "relation": "Sons of Bert Gallagher & Pat Dill",
+    "kinship": "Geoff's maternal 2nd cousins",
+    "tagline": "Three elder sons of Bert and Pat Gallagher born during their 1928–1945 Sierra Leone chapter before returning to Lancashire and Yorkshire.",
+    "photos": [],
+    "locations": [
+      "afr_freetown_kambia_sierra_leone"
+    ],
+    "bio": [
+      "Elder brothers of novelist [[arthur_robin_gallagher|Dr. Arthur Robin Gallagher]]: Anthony Gallagher (26 July 1929 – 25 November 2001, Lancashire), Brian Gallagher, and Peter Christopher John Gallagher — raised between Freetown, Sierra Leone and northern England."
+    ],
+    "sources": []
+  },
+  {
+    "id": "arthur_robin_gallagher",
+    "name": "Dr. Arthur Robin Gallagher (2026 PhD, York St John)",
+    "shortName": "Dr. Arthur Robin Gallagher",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "featured",
+    "dates": "PhD 2026 (York St John Univ.)",
+    "roleShort": "Author & 2026 Creative-Critical PhD",
+    "relation": "Youngest son of Bert Gallagher & Pat Dill",
+    "kinship": "Geoff's maternal 2nd cousin",
+    "tagline": "Youngest of the four Sierra Leone-rooted Donnaven–Gallagher sons; completed a 2026 creative-critical PhD at York St John University exploring family history, diaries, and inheritance.",
+    "photos": [],
+    "locations": [
+      "afr_freetown_kambia_sierra_leone"
+    ],
+    "bio": [
+      "Youngest son of [[james_albert_bert_gallagher|James Albert ('Bert') Gallagher & Pat Dill]] — and great-grandson of Dublin roller-skate inventor [[james_nicholas_donnaven|James Nicholas Donnaven]] — Arthur Robin ('Robin') Gallagher embarked on doctoral research at York St John University in 2020.",
+      "In 2026 he completed his creative-critical PhD thesis, *A Secret Shy and Cold: A Novel and a Reflection on Family Injustice and Inheritance* (York St John Research Repository, Eprint 15486), pairing an original novel with scholarly reflections on family archives and inheritance — a striking literary mirror to Philip's own heritage quest."
+    ],
+    "sources": [
+      {
+        "label": "York St John University PhD Thesis (RaY Eprint 15486, 2026)",
+        "url": "https://ray.yorksj.ac.uk/id/eprint/15486/"
+      }
+    ]
+  },
+  {
+    "id": "james_william_loughton_1882",
+    "name": "James (d. 1882) & William Adlard Loughton (1879–1882)",
+    "shortName": "James & Wm. Loughton (1882)",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "d. July & Dec 1882 (Oversley Mill)",
+    "roleShort": "Twin Oversley Mill Tragedies",
+    "relation": "Young sons of James Adlard Loughton",
+    "kinship": "Geoff's paternal great-uncles",
+    "tagline": "Lost six months apart at Oversley Mill, Alcester in 1882: seven-year-old James drowned in the River Arrow in July, and three-year-old William Adlard died in December.",
+    "photos": [],
+    "locations": [
+      "mid_oversley_mill_alcester"
+    ],
+    "bio": [
+      "Victorian newspapers uncovered a double bereavement endured by [[james_adlard_loughton|James Adlard Loughton]] while running Oversley Mill near Alcester, Warwickshire: in June/July 1882 his seven-year-old son James drowned in the River Arrow yards from the mill (*Leamington Spa Courier*, 1 July 1882), and just six months later, on 27 December 1882, three-year-old William Adlard Loughton (b. Q4 1879 Leicester, MMN Bosworth) also passed away at Oversley Mill (*Alcester Chronicle*, 30 Dec 1882)."
+    ],
+    "sources": [
+      {
+        "label": "Leamington Spa Courier (1 Jul 1882, p. 8)",
+        "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000319%2F18820701&page=0008&article=043"
+      },
+      {
+        "label": "Alcester Chronicle (30 Dec 1882, p. 8)",
+        "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0002055%2F18821230&page=0008&article=071"
+      }
+    ]
+  },
+  {
+    "id": "thomas_loughton_hinckley",
+    "name": "Thomas Loughton jun. & Joseph Laughton (b. 1872)",
+    "shortName": "Thomas & Joseph Loughton",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "1872 – 1900s",
+    "roleShort": "Hinckley Bakery & First-Marriage Line",
+    "relation": "Elder sons of James Adlard Loughton",
+    "kinship": "Geoff's paternal great-uncles",
+    "tagline": "Joseph Laughton (b. c.1872 Cheshire to first wife Mary Conder, raised at The Dugdale Arms) and Thomas Loughton jun. of 11 Ashby Road, Hinckley bakery.",
+    "photos": [],
+    "locations": [
+      "mid_dugdale_arms"
+    ],
+    "bio": [
+      "Joseph Laughton (b. c.1872 Cheshire), born to [[james_adlard_loughton|James Adlard Loughton]] and first wife Mary Conder (d. Oct 1878 at Swan's Mill, Leicester), was raised by his grandparents at Nuneaton's Dugdale Arms. Half-brother Thomas Loughton jun. worked at his father's bakery at 11 Ashby Road, Hinckley and was exonerated by a Warwickshire coroner's jury after an unavoidable 1900 Attleborough horse-trap accident (*Midland Counties Tribune*, 21 Sept 1900)."
+    ],
+    "sources": [
+      {
+        "label": "Midland Counties Tribune (21 Sep 1900, p. 3)",
+        "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0003334%2F19000921&page=0003&article=051"
+      }
+    ]
+  },
+  {
+    "id": "norman_thomas_loughton_pow",
+    "name": "Pte. Norman Thomas Loughton (b. c.1920 — WWII POW)",
+    "shortName": "Pte. Norman Loughton (POW)",
+    "gen": 1,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "standard",
+    "dates": "b. c.1920 · POW Nov 1943",
+    "roleShort": "WWII Mediterranean Prisoner of War",
+    "relation": "Nuneaton Loughton Collateral (Coton Road)",
+    "kinship": "Geoff's paternal 1st cousin once removed",
+    "tagline": "Twenty-three-year-old Nuneaton soldier of Coton Road captured in the Mediterranean theatre in 1943 and held as a WWII German Prisoner of War.",
+    "photos": [],
+    "locations": [
+      "mid_dugdale_arms"
+    ],
+    "bio": [
+      "Descendant of the Nuneaton–Hinckley Loughton family living on Coton Road, Nuneaton, twenty-three-year-old Private Norman Thomas Loughton was reported captured during Mediterranean operations and held as a German Prisoner of War in November 1943 (*Leicester Evening Mail*, 10 Nov 1943; *Nuneaton Chronicle*, 12 Nov 1943) — standing alongside cousin [[charles_frank_hilton_cure|Pte. Charles Frank Hilton Cure]] in the family's WWII roll of endurance."
+    ],
+    "sources": [
+      {
+        "label": "Leicester Evening Mail (10 Nov 1943, p. 4)",
+        "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0003330%2F19431110&page=0004&article=041"
+      }
+    ]
+  },
+  {
+    "id": "catherine_linnell_faulkner",
+    "name": "Catherine (Linnell) Faulkner (b. 1795)",
+    "shortName": "Catherine Linnell Faulkner",
+    "gen": 5,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "b. 18 Oct 1795 (Daventry)",
+    "roleShort": "Daughter of Elisha Linnell Sr. & Emma Piercy",
+    "relation": "Elder sister of Charles Linnell",
+    "kinship": "Geoff's paternal 4× great-aunt",
+    "tagline": "Baptised at Holy Cross, Daventry in Feb 1796; married William Faulkner, founding the pioneering New Zealand Linnell–Faulkner–Murcott branch.",
+    "photos": [],
+    "locations": [
+      "mid_holy_cross_daventry"
+    ],
+    "bio": [
+      "Born 18 October 1795 and baptised 1 February 1796 at Holy Cross, Daventry as the daughter of [[elisha_linnell_sr|Elisha Linnell Sr.]] and [[emma_piercy_linnell|Emma Piercy]], Catherine married William Faulkner — mothering [[mary_ann_faulkner_murcott|Mary Ann Faulkner (1827–c.1866)]], who carried this Daventry bloodline all the way to Nelson, New Zealand."
+    ],
+    "sources": []
+  },
+  {
+    "id": "mary_ann_faulkner_murcott",
+    "name": "Mary Ann Faulkner (1827–c.1866) & George Murcott (NZ 1856)",
+    "shortName": "Mary Ann Faulkner (NZ 1856)",
+    "gen": 4,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "standard",
+    "dates": "1827 – c.1866 (Brightwater, NZ)",
+    "roleShort": "Emma Colvin (1856) Nelson Pioneers",
+    "relation": "Daughter of Catherine Linnell & William Faulkner",
+    "kinship": "Geoff's 1st cousin 4× removed",
+    "tagline": "Sailed from London aboard the immigrant ship Emma Colvin in March 1856 with 40+ Northamptonshire neighbours to pioneer Brightwater and Aniseed Valley, Nelson, New Zealand.",
+    "photos": [],
+    "locations": [
+      "anz_brightwater_wakefield_nz"
+    ],
+    "bio": [
+      "Born 1 January 1827 in Daventry / Preston Capes, Mary Ann Faulkner married Everdon carrier George Murcott (1824–1899) at Preston Capes on 15 January 1849. On 9 March 1856 they sailed aboard the immigrant ship *Emma Colvin* with over forty Northamptonshire neighbours, landing at Nelson, New Zealand on 23 June 1856.",
+      "Settling in Waimea East, Aniseed Valley, and Brightwater, Mary Ann died young c.1865–67, leaving four children ([[thomas_lucy_murcott_nz|Thomas, William, Mary Ann Stratford & Lucy Anna]]) who founded a thriving South Island pioneer dynasty."
+    ],
+    "sources": [
+      {
+        "label": "Preston Capes Genealogy — Murcott & Faulkner",
+        "url": "https://www.prestoncapes-genealogy.org/assets/ABC-PDFs/M.pdf"
+      }
+    ]
+  },
+  {
+    "id": "thomas_lucy_murcott_nz",
+    "name": "Thomas (1851–85), William, Mary Ann & Lucy Anna Murcott",
+    "shortName": "Murcott Children (Nelson, NZ)",
+    "gen": 3,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "1851 – 1935 (Nelson, NZ)",
+    "roleShort": "Second-Generation NZ Pioneers",
+    "relation": "Children of Mary Ann Faulkner & George Murcott",
+    "kinship": "Geoff's 2nd cousins 3× removed",
+    "tagline": "Thomas (who died in an 1885 Aniseed Valley cholera outbreak leaving five orphans including James Faulkner Murcott), William, Mary Ann Stratford (1857–1925), and Lucy Anna (1861–1935).",
+    "photos": [],
+    "locations": [
+      "anz_brightwater_wakefield_nz"
+    ],
+    "bio": [
+      "All four children of [[mary_ann_faulkner_murcott|Mary Ann Faulkner & George Murcott]]: Thomas (1851–1885, lost with wife Hannah Busch in an 1885 Aniseed Valley cholera outbreak, leaving William Hans, Sarah Hannah, Charles Thomas, and James Faulkner Murcott), William (b. 1853), Mary Ann (1857–1925, m. Frederick Stratford), and Lucy Anna (1861–1935), mother of one-armed pioneer [[henry_murcott_nz|Henry Murcott]] and [[annie_murcott_russ_nz|Annie Russ]]."
+    ],
+    "sources": []
+  },
+  {
+    "id": "henry_murcott_nz",
+    "name": "Henry Murcott (1888–1951 — The Prow Pioneer Hero)",
+    "shortName": "Henry Murcott (NZ Hero)",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "featured",
+    "dates": "Nov 1888 – 25 Aug 1951 (Nelson, NZ)",
+    "roleShort": "One-Armed Nelson Farmer & Civic Leader",
+    "relation": "Son of Lucy Anna Murcott (Aniseed Valley, NZ)",
+    "kinship": "Geoff's 3rd cousin 2× removed",
+    "tagline": "Profiled by Nelson Provincial Museum's The Prow: survived a 1901 pocket-knife and shoelace-tourniquet field amputation aged 13, yet farmed one-handed, drove cars, and served on school boards.",
+    "photos": [],
+    "locations": [
+      "anz_brightwater_wakefield_nz"
+    ],
+    "bio": [
+      "Grandson of 1856 *Emma Colvin* pioneers [[mary_ann_faulkner_murcott|Mary Ann Faulkner & George Murcott]], Henry Murcott suffered a catastrophic muzzle-loading shotgun accident on his way to school in September 1901. Hearing his screams across the river, a neighbour amputated the shattered arm on the spot with a pocket knife, tied a shoelace tourniquet, and raced him by horse and cart to Nelson Hospital.",
+      "Undeterred for life, Henry farmed one-handed at Mount Heslington and Garden/Teapot Valley, drove motor cars, served on local education boards, married Eliza Jane Harman at St John's, Wakefield (July 1913), and raised daughters Violet and Gwen — celebrated today on Nelson Provincial Museum's *The Prow*."
+    ],
+    "sources": [
+      {
+        "label": "The Prow (Nelson Provincial Museum) — Henry & Eliza Murcott",
+        "url": "https://www.theprow.org.nz/people/henry-and-eliza-murcott-nee-harman/"
+      }
+    ]
+  },
+  {
+    "id": "annie_murcott_russ_nz",
+    "name": "Annie (Murcott) Russ (1886–1967) & James Faulkner Murcott",
+    "shortName": "Annie Russ & J. F. Murcott (NZ)",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "1881 – 1967 (Nelson, NZ)",
+    "roleShort": "Nelson–Tasman Cousins (Incl. Verdun Russ)",
+    "relation": "Grandchildren of Mary Ann Faulkner & George Murcott",
+    "kinship": "Geoff's 3rd cousins 2× removed",
+    "tagline": "Annie Murcott married Frederick Russ (1905), raising seven Nelson children including WWI-named Verdun Charles Russ; cousin James Faulkner Murcott (1881–1954) carried the Faulkner surname forward.",
+    "photos": [],
+    "locations": [
+      "anz_brightwater_wakefield_nz"
+    ],
+    "bio": [
+      "Alongside brother [[henry_murcott_nz|Henry Murcott]], Annie Murcott (1886–1967) married Frederick Colin Russ in Brightwater in 1905, founding a wide Nelson–Tasman family of seven children (Violet, Pearl, Milton, Nolan, Elva, Verdun Charles — named for the 1916 Battle of Verdun — and Phillip Russ), while cousin James Faulkner Murcott (1881–1954) preserved his Northamptonshire grandmother's Faulkner maiden name."
+    ],
+    "sources": []
+  },
+  {
+    "id": "mary_whitmell_redgrave",
+    "name": "Mary (Whitmell) Redgrave (1793–1870)",
+    "shortName": "Mary Whitmell Redgrave",
+    "gen": 5,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "standard",
+    "dates": "1 Apr 1793 – 1870 (Crick)",
+    "roleShort": "Matriarch of the Redgrave Acting Dynasty",
+    "relation": "Crick Whitmell Sister/Cousin of Ann Whitmell",
+    "kinship": "Geoff's 3× great-aunt / Crick kinswoman",
+    "tagline": "Daughter of Crick yeoman Thomas Whitmell; married Thomas Redgrave at St Margaret's, Crick in June 1809, launching Britain's greatest theatrical dynasty.",
+    "photos": [],
+    "locations": [
+      "mid_crick_st_margaret"
+    ],
+    "bio": [
+      "Born 1 April 1793 in Crick, Northamptonshire to Thomas Whitmell and Mary Smith — the exact small Crick yeoman clan that produced Geoff's 3× great-grandmother [[ann_whitmell|Ann Whitmell]] (making Mary almost certainly Ann's elder sister or first cousin) — Mary Whitmell married Thomas Redgrave at St Margaret's, Crick on 22 June 1809, becoming the direct ancestor of [[redgrave_acting_dynasty|Sir Michael, Vanessa, Corin & Lynn Redgrave]]."
+    ],
+    "sources": [
+      {
+        "label": "WikiTree — Mary Whitmell (1793–1870)",
+        "url": "https://www.wikitree.com/wiki/Whitmell-26"
+      }
+    ]
+  },
+  {
+    "id": "redgrave_acting_dynasty",
+    "name": "Sir Michael (1908–85), Vanessa, Corin & Lynn Redgrave",
+    "shortName": "The Redgrave Acting Dynasty",
+    "gen": 4,
+    "branch": "paternal",
+    "direct": false,
+    "tier": "featured",
+    "dates": "1824 – Present",
+    "roleShort": "Britain's Foremost Theatrical Dynasty",
+    "relation": "Descendants of Mary Whitmell & Thomas Redgrave",
+    "kinship": "Geoff's Crick Whitmell collateral cousins",
+    "tagline": "From Crick-born Cornelius Redgrave (1824) through silent-film actor Roy Redgrave to Sir Michael Redgrave, Oscar-winner Vanessa Redgrave, Corin, Lynn, Natasha & Joely Richardson.",
+    "photos": [],
+    "locations": [
+      "mid_crick_st_margaret"
+    ],
+    "bio": [
+      "Tracing cleanly in seven verified generations from [[mary_whitmell_redgrave|Mary Whitmell (1793–1870)]] of Crick, Northamptonshire: son Cornelius Redgrave (b. 1824 Crick, theatre ticket agent) → George Augustus Redgrave (1851–81) → silent-film pioneer Roy Redgrave (1873–1922) → Sir Michael Redgrave (1908–1985) → Academy Award-winner Vanessa Redgrave (b. 1937), Corin Redgrave (1939–2010), Lynn Redgrave (1943–2010), and actresses Natasha Richardson, Joely Richardson, and Jemma Redgrave."
+    ],
+    "sources": [
+      {
+        "label": "Historic England — The Malting, Crick (1692 T.W.P.)",
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1343018"
+      }
+    ]
+  },
+  {
+    "id": "charles_george_bossey",
+    "name": "Charles George Bossey (b. 1909)",
+    "shortName": "Charles George Bossey",
+    "gen": 1,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "b. Q3 1909 · m. 12 Aug 1939",
+    "roleShort": "RAF WWII · Director C. J. Bossey & Sons Ltd.",
+    "relation": "Husband of Iris Clara Calvert (Tessa's aunt)",
+    "kinship": "Tessa's paternal uncle (by marriage)",
+    "tagline": "Married George Calvert's eldest daughter Iris Clara Calvert in Aug 1939; WWII RAF veteran, Freeman of the City of London (1952), and director of Spitalfields produce house C. J. Bossey & Sons Ltd.",
+    "photos": [],
+    "locations": [
+      "lon_8_white_hart_ln"
+    ],
+    "bio": [
+      "Born in Hackney in 1909, Charles George Bossey married [[iris_clara_calvert|Iris Clara Calvert]] at Malden, Surrey on 12 August 1939. After WWII RAF service he received the Freedom of the City of London (1952) and directed his family's historic Spitalfields produce firm, C. J. Bossey & Sons Ltd. (7–9 Fashion Street, E1), raising [[colin_graham_calvert_bossey|Colin Graham Calvert Bossey]] and [[elaina_bossey|Elaina C. Bossey]]."
+    ],
+    "sources": [
+      {
+        "label": "London Picture Archive — C. J. Bossey & Sons (1972)",
+        "url": "https://www.londonpicturearchive.org.uk/view-item?i=120832"
+      }
+    ]
+  },
+  {
+    "id": "colin_graham_calvert_bossey",
+    "name": "Colin Graham Calvert Bossey (b. 1940)",
+    "shortName": "Colin Graham Calvert Bossey",
+    "gen": 0,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "standard",
+    "dates": "b. Q2 1940 (Surrey)",
+    "roleShort": "City Freeman (1973) · New Covent Garden Director",
+    "relation": "Son of Iris Clara Calvert & Charles George Bossey",
+    "kinship": "Tessa's paternal 1st cousin (Father of Prof. Adrian Bossey)",
+    "tagline": "Director of C. J. Bossey & Sons Ltd. at New Covent Garden Market, Freeman of the City of London (1973), and father of Falmouth University academic Prof. Adrian Bossey.",
+    "photos": [],
+    "locations": [
+      "lon_8_white_hart_ln"
+    ],
+    "bio": [
+      "Born in Surrey in Q2 1940 (2a/57) to [[iris_clara_calvert|Iris Clara Calvert]] and [[charles_george_bossey|Charles George Bossey]] — carrying his mother's Calvert surname forward — Colin was educated at Ewell Castle School, directed C. J. Bossey & Sons Ltd. after its move to Arch 66, New Covent Garden Market, received the Freedom of the City of London in 1973, and is father of [[adrian_bossey|Prof. Adrian Bossey]]."
+    ],
+    "sources": []
+  },
+  {
+    "id": "neil_adele_mears",
+    "name": "Neil H. J. (b. 1969) & Adele G. C. Mears (b. 1974)",
+    "shortName": "Neil & Adele Mears",
+    "gen": -1,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "b. 1969 & 1974 (Surrey)",
+    "roleShort": "Children of Elaina (Bossey) Mears",
+    "relation": "Children of Elaina C. Bossey & Mears",
+    "kinship": "Philip & Kristian's 2nd cousins (Tessa's 1C1R)",
+    "tagline": "Grandchildren of Tessa's Aunt Iris Clara Calvert through daughter Elaina C. (Bossey) Mears.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Neil Howard J. Mears (b. Q3 1969) and Adele Georgina C. Mears (b. Q1 1974), children of [[elaina_bossey|Elaina C. (Bossey) Mears]] and grandchildren of [[iris_clara_calvert|Iris Clara Calvert]] — Philip and Kristian's maternal second cousins."
+    ],
+    "sources": []
+  },
+  {
+    "id": "wendy_thompson_mulley",
+    "name": "Wendy J. (Thompson) Mulley (b. 1950)",
+    "shortName": "Wendy Thompson Mulley",
+    "gen": 0,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "b. Q3 1950 · m. 1985 (Croydon)",
+    "roleShort": "Daughter of Aunt Marjorie Joan Calvert",
+    "relation": "Daughter of Marjorie Joan Calvert & Thompson",
+    "kinship": "Tessa's paternal 1st cousin",
+    "tagline": "Born in Croydon in 1950 to Tessa's aunt Marjorie Joan (Calvert) Thompson; married Mulley in Croydon in 1985.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Born in Q3 1950 in Croydon (5g/133) to [[marjorie_joan_calvert|Marjorie Joan Calvert]] and Mr. Thompson (alongside sister [[rosemary_thompson|Rosemary Thompson]]), Wendy J. Thompson married Mulley in Croydon in Q1 1985 (11/1566)."
+    ],
+    "sources": []
+  },
+  {
+    "id": "leonard_edward_lawrence_calvert",
+    "name": "Leonard Edward Lawrence Calvert (b. 1899)",
+    "shortName": "Leonard E. L. Calvert",
+    "gen": 1,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "b. 27 Oct 1899 · m. 1930",
+    "roleShort": "Westminster School · Bank of England Clerk",
+    "relation": "Third son of Albert Frederick Calvert & Florence Holcombe",
+    "kinship": "Tessa's 2nd cousin once removed",
+    "tagline": "Named after Albert's 14-year-old brother Leonard (d. Roebourne 1896); educated at Westminster School, Bank of England clerk, married Phyllis Mary Newnham in 1930.",
+    "photos": [],
+    "locations": [
+      "lon_47_broadhurst_gdns"
+    ],
+    "bio": [
+      "Born 27 October 1899 to [[albert_frederick_calvert|Albert Frederick Calvert]] and Florence Holcombe — honouring Albert's young brother [[leonard_cecil_calvert|Leonard Cecil Calvert]] who died at Roebourne in 1896 — Leonard attended Grant's House, Westminster School (1913–17), served as a clerk at the Bank of England, and married Phyllis Mary Newnham on 26 July 1930."
+    ],
+    "sources": [
+      {
+        "label": "Westminster School Archive WSA-04361",
+        "url": "https://collections.westminster.org.uk/index.php/calvert-leonard-edward-lawrence-1899"
+      }
+    ]
+  },
+  {
+    "id": "alfred_edward_victor_calvert",
+    "name": "Alfred Edward Victor Calvert (b. 1900)",
+    "shortName": "Alfred E. V. Calvert",
+    "gen": 1,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "b. Q4 1900 (Edmonton)",
+    "roleShort": "Son of Dolphe Calvert & Bernardine Haugh",
+    "relation": "Son of Eudolphine John Calvert & Bernardine Haugh",
+    "kinship": "Tessa's 2nd cousin once removed",
+    "tagline": "Newly uncovered son of Eudolphine ('Dolphe') Calvert and Australian wife Bernardine Bridget Haugh, born in Harringay/Edmonton in late 1900.",
+    "photos": [],
+    "locations": [
+      "lon_80_grand_parade_harringay"
+    ],
+    "bio": [
+      "Discovered via GRO Historic Birth Indexes (Q4 1900 Edmonton, 03A/386, MMN Haugh), Alfred Edward Victor Calvert was the baby brother of actress [[dolphe_daughters_calvert|Evelyn Mary Calvert (b. 1899) and Grace Bernardine Calvert (d. 1932)]] born during [[eudolphine_john_calvert|Dolphe Calvert]]'s Harringay confectionery years."
+    ],
+    "sources": []
+  },
+  {
+    "id": "william_bernadine_wallace",
+    "name": "William Wallace & Bernadine Clara (Wallace) Mepham",
+    "shortName": "William & Bernadine Wallace",
+    "gen": 1,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "c.1900s – 1954+",
+    "roleShort": "Wallace Bros. Bournemouth & Co-Executrix (£21,165)",
+    "relation": "Children of John Alfred Grace Wallace",
+    "kinship": "Tessa's 2nd cousins once removed",
+    "tagline": "William continued the philatelic house as Wallace Bros. in Bournemouth; sister Bernadine Clara Mepham co-executed their father's £21,165 estate in September 1954.",
+    "photos": [],
+    "locations": [
+      "se_10_mckinley_bournemouth"
+    ],
+    "bio": [
+      "Alongside London Philatector inventors [[herbert_albert_wallace|Herbert & Albert Alfred Wallace]], 'Stamp King' [[john_alfred_wallace|John Alfred Grace Wallace]]'s children included William Wallace (carrying on Wallace Bros. in Bournemouth per the 1954 *Bournemouth Daily Echo*) and Bernadine Clara Mepham (wife of Robert Clifford Mepham), who co-executed her father's £21,165 8s. 7d. estate at Winchester on 9 September 1954."
+    ],
+    "sources": [
+      {
+        "label": "Bournemouth Echo — Wallace Stamp History",
+        "url": "https://www.bournemouthecho.co.uk/yoursay/letterstotheeditor/9805924.wallace-stamped-a-place-in-history/"
+      }
+    ]
+  },
+  {
+    "id": "catherine_ogilvie_macklam_dack",
+    "name": "Catherine Ogilvie (Macklam) Dack (1913–1958)",
+    "shortName": "Catherine Ogilvie Macklam",
+    "gen": 1,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "standard",
+    "dates": "c.1913 – 21 Dec 1958 (Sunderland)",
+    "roleShort": "Carrying the 'Ogilvie' Middle Name in Sunderland",
+    "relation": "Only daughter of Edwin Ogilvie Macklam",
+    "kinship": "Tessa's maternal 1st cousin once removed",
+    "tagline": "Mary Macklam's first cousin in Sunderland who carried the exact same proud middle name 'Ogilvie' a full generation before Tessa; married Edwin William Dack at St Andrew's, Roker (1942).",
+    "photos": [],
+    "locations": [
+      "ne_esh_laude_hill_top"
+    ],
+    "bio": [
+      "Only daughter of [[edwin_ogilvie_macklam|Edwin Ogilvie Macklam]] (49 Inverness Street, Fulwell, Sunderland, St John Ambulance stalwart), Catherine Ogilvie Macklam proved that carrying grandmother [[sarah_livingston_ogilvie|Sarah Livingston Ogilvie]]'s Scottish surname as a treasured middle name was a family-wide tradition long before [[mary_macklam|Mary Macklam]] chose it for Tessa in 1944.",
+      "Catherine married Edwin William Dack at St Andrew's Church, Roker on 6 April 1942 (*Sunderland Daily Echo*, 6 Apr 1942) and died on 21 December 1958 aged forty-five (*Sunderland Daily Echo*, 23 Dec 1958)."
+    ],
+    "sources": [
+      {
+        "label": "Sunderland Daily Echo Wedding (6 Apr 1942, p. 5)",
+        "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000640%2F19420406&page=0005&article=066"
+      }
+    ]
+  },
+  {
+    "id": "brett_sowerby_sr_gbs5",
+    "name": "Brett Sowerby Sr. — G. B. Sowerby V (b. 1904, NSW)",
+    "shortName": "Brett Sowerby Sr. (GBS V)",
+    "gen": 1,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "standard",
+    "dates": "b. 13 June 1904 (Tamworth, NSW)",
+    "roleShort": "NSW Licensed Surveyor · Father of Brett Jr.",
+    "relation": "Eldest son of G. B. Sowerby IV (Sydney)",
+    "kinship": "Tessa's half-1st cousin once removed",
+    "tagline": "Born at 'Fontenay', Tamworth NSW; registered NSW Licensed Surveyor (1932) at Bondi, Bundanoon & Gulgong, and father of Buckle Coupe racer Brett Sowerby Jr.",
+    "photos": [],
+    "locations": [
+      "anz_sydney_collaroy_tamworth"
+    ],
+    "bio": [
+      "Eldest son of Sydney dentist [[gb_sowerby_4|George Brettingham Sowerby IV]], Brett Sowerby Sr. (fifth in line to carry the famous conchological name) was born at 'Fontenay', Tamworth on 13 June 1904 and gazetted as a NSW Licensed Surveyor in September 1932.",
+      "Recorded at his father's Bondi Road address in 1937 before surveying across Bundanoon and Gulgong (surviving a 1942 house fire that destroyed their furniture per the *Barrier Miner*), he fathered industrial chemist and Buckle Coupe racer [[brett_sowerby_jr|Brett Sowerby Jr. (d. 2024)]]."
+    ],
+    "sources": [
+      {
+        "label": "Trove — SMH Family Notice (18 Apr 1951, p. 30)",
+        "url": "https://trove.nla.gov.au/newspaper/page/1046776"
+      }
+    ]
+  },
+  {
+    "id": "matron_elizabeth_sowerby",
+    "name": "Matron Elizabeth Sowerby (c.1904–1997, PNG)",
+    "shortName": "Matron Elizabeth Sowerby (PNG)",
+    "gen": 1,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "featured",
+    "dates": "c.1904 – 27 July 1997 (aged 93)",
+    "roleShort": "WWII Darwin Burns Nurse · Madang Hospital & Orchids",
+    "relation": "Wife of Roy Austin Sowerby (Madang, PNG)",
+    "kinship": "Tessa's half-1st cousin once removed (by marriage)",
+    "tagline": "WWII Theatre Sister at Adelaide River treating Darwin bombing burns who rebuilt war-shattered Madang Hospital, trained PNG's first surgical assistants, and created Madang's famed Orchid Collection.",
+    "photos": [],
+    "locations": [
+      "anz_madang_png"
+    ],
+    "bio": [
+      "Born in the Clarence River district of NSW and trained in outback Queensland, Matron Elizabeth (Kiernan) Sowerby served during WWII as Theatre Sister at Adelaide River Army Hospital treating severe burn victims from the Japanese bombings of Darwin.",
+      "Posted to Papua New Guinea in the late 1940s as Matron of Madang Hospital, she rebuilt a war-ravaged German-era hospital, trained local Papua New Guinean men as surgical orderlies, launched a village Mobile Baby Clinic, married [[roy_austin_sowerby|Roy Austin Sowerby]] in Madang in 1953, and cultivated the renowned *Elizabeth Sowerby Orchid Collection* at Madang Resort Hotel before passing away in Queensland in 1997 aged 93."
+    ],
+    "sources": [
+      {
+        "label": "PNGAA Una Voce Obituary — Elizabeth Sowerby",
+        "url": "https://www.pngaa.net/Obituaries/Obituaries_S.htm"
+      }
+    ]
+  },
+  {
+    "id": "rosemary_marcia_joy_jim_sowerby",
+    "name": "Rosemary, Marcia, Joy & Jim Sowerby (Sydney)",
+    "shortName": "Rosemary, Marcia, Joy & Jim",
+    "gen": 1,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "Confirmed living April 1951 (NSW)",
+    "roleShort": "Four Younger Children of G. B. Sowerby IV",
+    "relation": "Children of G. B. Sowerby IV (Collaroy, NSW)",
+    "kinship": "Tessa's half-1st cousins once removed",
+    "tagline": "Named alongside Brett, John Keith and Roy in the April 1951 Sydney Morning Herald notice — completing all seven Australian children of G. B. Sowerby IV.",
+    "photos": [],
+    "locations": [
+      "anz_sydney_collaroy_tamworth"
+    ],
+    "bio": [
+      "All four younger siblings of [[brett_sowerby_sr_gbs5|Brett Sr.]], [[john_keith_sowerby_aif|John Keith]] and [[roy_austin_sowerby|Roy Austin Sowerby]] are verified by name in the 18 April 1951 *Sydney Morning Herald* (p. 30) notice for the children of 'the late G. B. Sowerby and of Mrs. G. B. Sowerby, of 85 Pittwater Road, Collaroy'."
+    ],
+    "sources": [
+      {
+        "label": "Trove — Sydney Morning Herald (18 Apr 1951, p. 30)",
+        "url": "https://trove.nla.gov.au/newspaper/page/1046776"
+      }
+    ]
+  },
+  {
+    "id": "ann_john_sowerby_au",
+    "name": "Ann & John Sowerby (Maroubra, NSW)",
+    "shortName": "Ann & John Sowerby (NSW)",
+    "gen": 0,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "Living 1951 (Maroubra, Sydney)",
+    "roleShort": "Children of 'Rat of Tobruk' John Keith Sowerby",
+    "relation": "Children of Driver John Keith Sowerby & Pearl",
+    "kinship": "Tessa's half-2nd cousins",
+    "tagline": "Children of 9th Division AIF 'Rat of Tobruk' Driver John Keith Sowerby (d. 1951) and Pearl of 163 Robey Street, Maroubra, Sydney.",
+    "photos": [],
+    "locations": [
+      "anz_sydney_collaroy_tamworth"
+    ],
+    "bio": [
+      "Named in their father [[john_keith_sowerby_aif|John Keith Sowerby]]'s 18 April 1951 *Sydney Morning Herald* obituary as the young children of John Keith and Pearl ('Pete') Sowerby of 163 Robey Street, Maroubra, Sydney."
+    ],
+    "sources": [
+      {
+        "label": "Trove — SMH (18 Apr 1951, p. 30)",
+        "url": "https://trove.nla.gov.au/newspaper/page/1046776"
+      }
+    ]
+  },
+  {
+    "id": "kate_cassie_sowerby_au",
+    "name": "Kate & Cassie Sowerby (NSW, Australia)",
+    "shortName": "Kate & Cassie Sowerby (AU)",
+    "gen": -1,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "Modern Generation (NSW)",
+    "roleShort": "Daughters of Brett Sowerby Jr. & Jackie",
+    "relation": "Daughters of Brett Sowerby Jr. (d. Oct 2024)",
+    "kinship": "Philip & Kristian's Australian Sowerby cousins",
+    "tagline": "Modern Australian daughters of industrial chemist and Buckle Coupe racer Brett Sowerby Jr. (d. 28 October 2024), carrying the Sowerby dynasty into the 21st century.",
+    "photos": [],
+    "locations": [
+      "anz_sydney_collaroy_tamworth"
+    ],
+    "bio": [
+      "Named alongside partner Jackie in The Armidale School's *Binghi* tribute following the peaceful passing of [[brett_sowerby_jr|Brett Sowerby Jr.]] on 28 October 2024 — modern living Australian cousins on Tessa's Sowerby side."
+    ],
+    "sources": [
+      {
+        "label": "The Armidale School Binghi Magazine (2024)",
+        "url": "https://www.as.edu.au/wp-content/uploads/2024/11/The-Armidale-School-Binghi-Magazine-2024.pdf"
+      }
+    ]
+  },
+  {
+    "id": "dr_margaret_sowerby_lacey",
+    "name": "Dr. Margaret Sowerby Lacey, DSc (1893–1992)",
+    "shortName": "Dr. Margaret Lacey (Nature 1946)",
+    "gen": 1,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "featured",
+    "dates": "Q2 1893 – 1992 (aged 98)",
+    "roleShort": "Imperial College Bacteriologist · 1946 Nature Antibiotic",
+    "relation": "Daughter of Jessie Sowerby & Harry Lacey",
+    "kinship": "Tessa's half-1st cousin once removed",
+    "tagline": "Pioneering woman bacteriologist at Imperial College London (BSc 1st Class, MSc, DSc) who solved leafy-gall disease and co-discovered the fungal antibiotic javanicin in Nature (1946).",
+    "photos": [],
+    "locations": [
+      "lon_70_bowes_rd_southgate"
+    ],
+    "bio": [
+      "Granddaughter of [[gb_sowerby_3|G. B. Sowerby III]] and daughter of [[jessie_sowerby_lacey|Jessie Sowerby]] and fine-art publisher Harry Lacey, Margaret Sowerby Lacey won First Class Honours at Birkbeck (1914) before joining Imperial College London as a pioneering woman bacteriologist and mycologist (MSc 1927, DSc).",
+      "Her landmark *Studies in Bacteriosis* proved *Corynebacterium (Rhodococcus) fascians* causes leafy gall in plants — and in 1946 she collaborated with Imperial chemists H. R. V. Arnstein and A. H. Cook to publish the isolation of the blood-red antibacterial pigment **javanicin** from *Fusarium javanicum* in ***Nature*** (157, pp. 333–334) during the post-penicillin antibiotic race. She lived to ninety-eight."
+    ],
+    "sources": [
+      {
+        "label": "PubMed PMID 21066111 — Nature (1946)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21066111/"
+      },
+      {
+        "label": "Annual Review of Phytopathology (1969)",
+        "url": "https://www.annualreviews.org/doi/pdf/10.1146/annurev.py.07.090169.000305"
+      }
+    ]
+  },
+  {
+    "id": "edith_sowerby_lacey",
+    "name": "Edith Sowerby Lacey (b. 1890)",
+    "shortName": "Edith Sowerby Lacey",
+    "gen": 1,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "b. Q2 1890 (Edmonton)",
+    "roleShort": "Elder Sister of Dr. Margaret Lacey",
+    "relation": "Elder daughter of Jessie Sowerby & Harry Lacey",
+    "kinship": "Tessa's half-1st cousin once removed",
+    "tagline": "Enumerated aged 20 in her grandfather G. B. Sowerby III's Richmond household in 1911 and at 70 Bowes Road, Southgate in 1921.",
+    "photos": [],
+    "locations": [
+      "lon_70_bowes_rd_southgate",
+      "lon_26_ennerdale_rd"
+    ],
+    "bio": [
+      "Born Q2 1890 in Edmonton (3a/288, MMN Sowerby) to [[jessie_sowerby_lacey|Jessie Sowerby]] and Harry Lacey; photographed in census records staying with grandfather [[gb_sowerby_3|G. B. Sowerby III]] in Richmond (1911) and living with sister [[dr_margaret_sowerby_lacey|Dr. Margaret Sowerby Lacey]] at 70 Bowes Road, Southgate (1921)."
+    ],
+    "sources": []
+  },
+  {
+    "id": "james_de_carle_sowerby",
+    "name": "James de Carle Sowerby (1787–1871)",
+    "shortName": "James de Carle Sowerby",
+    "gen": 5,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "featured",
+    "dates": "5 June 1787 – 26 Aug 1871",
+    "roleShort": "Co-Founder, Royal Botanic Society · Mineralogist",
+    "relation": "Eldest son of James Sowerby & Anne Brettingham de Carle",
+    "kinship": "Tessa's 4× great-uncle",
+    "tagline": "Elder brother of G. B. Sowerby I; pioneering chemist, paleontologist, co-founder and longtime Secretary of the Royal Botanic Society, and patriarch of the China–Smithsonian Sowerby branch.",
+    "photos": [
+      {
+        "src": "photos/historical/james_de_carle_sowerby_portrait.jpg",
+        "caption": "James de Carle Sowerby (1787–1871) — co-founder of the Royal Botanic Society and elder brother of Tessa's 3× great-grandfather G. B. Sowerby I."
+      }
+    ],
+    "locations": [
+      "lon_2_mead_place",
+      "lon_highgate_sowerby"
+    ],
+    "bio": [
+      "Eldest son of [[james_sowerby|James Sowerby]] and [[anne_brettingham_de_carle|Anne Brettingham de Carle]], James de Carle Sowerby completed his father's monumental *Mineral Conchology of Great Britain*, illustrated fossil shells for Adam Sedgwick and Sir Roderick Murchison, and in 1839 co-founded the Royal Botanic Society at Regent's Park.",
+      "Through his sons [[william_sowerby_jellyfish|William Sowerby]] (discoverer of the freshwater jellyfish) and [[joseph_sowerby_grace_seguier|Joseph Sowerby]], he founded the extraordinary China–Smithsonian–Hong Kong Sowerby and Drake dynasties."
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — James de Carle Sowerby",
+        "url": "https://en.wikipedia.org/wiki/James_de_Carle_Sowerby"
+      }
+    ]
+  },
+  {
+    "id": "charles_edward_sowerby",
+    "name": "Charles Edward (1795–1842) & John Edward Sowerby (1825–70)",
+    "shortName": "Charles E. & John E. Sowerby",
+    "gen": 5,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "1795 – 1870",
+    "roleShort": "Botanical Publishers · Ferns of Great Britain",
+    "relation": "Youngest son & grandson of James Sowerby",
+    "kinship": "Tessa's 4× great-uncle & 1C4R",
+    "tagline": "Charles Edward published popular editions of English Botany; his son John Edward Sowerby illustrated The Ferns of Great Britain (1855) and the 12-volume 3rd edition of English Botany.",
+    "photos": [],
+    "locations": [
+      "lon_2_mead_place"
+    ],
+    "bio": [
+      "Youngest son of [[james_sowerby|James Sowerby]] and brother of [[gb_sowerby_1|G. B. Sowerby I]], Charles Edward Sowerby (1795–1842) carried on botanical publishing, while his son John Edward Sowerby (1825–1870) became one of Victorian Britain's finest botanical draughtsmen — illustrating *The Ferns of Great Britain* (1855) and the massive 12-volume third edition of *English Botany*."
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Sowerby Family",
+        "url": "https://en.wikipedia.org/wiki/Sowerby_family"
+      }
+    ]
+  },
+  {
+    "id": "henry_charlotte_sowerby",
+    "name": "Henry (1825–91, Melbourne) & Charlotte Sowerby (1820–65)",
+    "shortName": "Henry (Melb. 1854) & Charlotte",
+    "gen": 4,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "standard",
+    "dates": "1820 – 1891 (London & Melbourne)",
+    "roleShort": "1854 Melbourne Gold Miner & Botanical Painter",
+    "relation": "Younger siblings of G. B. Sowerby II",
+    "kinship": "Tessa's 3× great-uncle & 3× great-aunt",
+    "tagline": "Henry Sowerby (Linnean Society curator & author of Popular Mineralogy) emigrated to Melbourne in 1854 — 46 years before GBS IV! Sister Charlotte illustrated The Illustrated Bouquet.",
+    "photos": [],
+    "locations": [
+      "lon_highgate_sowerby",
+      "anz_melbourne_562_collins"
+    ],
+    "bio": [
+      "Children of [[gb_sowerby_1|G. B. Sowerby I]] and younger siblings of Tessa's 2× great-grandfather [[gb_sowerby_2|G. B. Sowerby II]]: Henry Sowerby (1825–1891) curated the Linnean Society library, published *Popular Mineralogy* (1850), and emigrated to Melbourne in 1854 — becoming draughtsman at the University of Melbourne and spending his last twenty years gold mining in Victoria!",
+      "His sister Charlotte Caroline Sowerby (1820–1865) was a celebrated Victorian botanical artist whose vivid hand-coloured plates adorned *The Illustrated Bouquet* (1857–64); she lies with GBS I & II in Highgate Cemetery."
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Sowerby Family",
+        "url": "https://en.wikipedia.org/wiki/Sowerby_family"
+      }
+    ]
+  },
+  {
+    "id": "william_sowerby_jellyfish",
+    "name": "William Sowerby (1827–1906) & Sarah Salter",
+    "shortName": "Wm. Sowerby (Jellyfish) & Sarah",
+    "gen": 4,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "standard",
+    "dates": "1819 – 1906 (Regent's Park)",
+    "roleShort": "Discoverer of Craspedacusta sowerbii (1880)",
+    "relation": "Children of James de Carle Sowerby",
+    "kinship": "Tessa's 1st cousins 4× removed",
+    "tagline": "Royal Botanic Society director William Sowerby discovered the world's first freshwater jellyfish (Craspedacusta sowerbii) in Regent's Park's giant water-lily tank in 1880; sister Sarah married trilobite authority J. W. Salter.",
+    "photos": [],
+    "locations": [
+      "lon_2_mead_place"
+    ],
+    "bio": [
+      "Succeeding his father [[james_de_carle_sowerby|James de Carle Sowerby]] as Director of the Royal Botanic Society in Regent's Park (1869), William Sowerby spotted tiny pulsating medusae inside the heated *Victoria amazonica* water-lily tank in June 1880 — the first freshwater jellyfish ever known to science, named ***Craspedacusta sowerbii*** in his honour by E. Ray Lankester. His sister Sarah ('Sally', b. 1819) married Geological Survey paleontologist John William Salter."
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Craspedacusta sowerbii",
+        "url": "https://en.wikipedia.org/wiki/Craspedacusta_sowerbii"
+      }
+    ]
+  },
+  {
+    "id": "joseph_sowerby_grace_seguier",
+    "name": "Joseph Sowerby (c.1829–70) & Grace Séguier",
+    "shortName": "Joseph Sowerby & Grace Séguier",
+    "gen": 4,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "c.1829 – 1879 (London)",
+    "roleShort": "Parents of the China Missionary Twins",
+    "relation": "Son of James de Carle Sowerby & Mary Edwards",
+    "kinship": "Tessa's 1st cousin 4× removed",
+    "tagline": "Married Grace Séguier (daughter of British Institution Superintendent John Séguier, niece of the National Gallery's first Keeper) — parents of twins Rev. Arthur Sowerby and Florence Drake.",
+    "photos": [],
+    "locations": [
+      "lon_2_mead_place"
+    ],
+    "bio": [
+      "Younger son of [[james_de_carle_sowerby|James de Carle Sowerby]], Joseph Sowerby married Grace Séguier (1828–1879), daughter of art restorer John Séguier (Superintendent of the British Institution and brother of William Séguier, the very first Keeper of the National Gallery). Their twin children [[rev_arthur_sowerby_china|Rev. Arthur Sowerby]] and [[florence_sowerby_drake|Florence Drake]] (b. 15 Oct 1857) carried the Sowerby intellect to China."
+    ],
+    "sources": []
+  },
+  {
+    "id": "rev_arthur_sowerby_china",
+    "name": "Rev. Arthur Sowerby (1857–1934, Shanxi China)",
+    "shortName": "Rev. Arthur Sowerby (China)",
+    "gen": 3,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "standard",
+    "dates": "15 Oct 1857 – 1934 (Taiyuan, China)",
+    "roleShort": "40-Year China Missionary · Escaped 1900 Boxer Massacre",
+    "relation": "Twin son of Joseph Sowerby & Grace Séguier",
+    "kinship": "Tessa's 2nd cousin 3× removed",
+    "tagline": "Baptist pioneer in Taiyuan, Shanxi for 40 years; he, wife Louisa Clayton, and children miraculously survived the July 1900 Boxer Rebellion Taiyuan Massacre solely because they were on furlough in England.",
+    "photos": [],
+    "locations": [
+      "asia_taiyuan_shanxi_china"
+    ],
+    "bio": [
+      "Arriving in Shanxi, China in 1882 to work beside Timothy Richard, Rev. Arthur Sowerby and his wife Louisa Clayton served forty years across North China. On 9 July 1900, Governor Yuxian executed dozens of Western missionaries and Chinese Christians in the infamous Taiyuan Massacre — Rev. Arthur and his family escaped death solely because they were home on furlough in England that summer, afterwards returning to erect the memorials to their fallen colleagues.",
+      "Their children included explorer [[arthur_de_carle_sowerby|Arthur de Carle Sowerby]], [[flora_grace_sowerby_mccoy|Flora Grace McCoy]], and South African emigrant Edward Seguier Sowerby."
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Arthur de Carle Sowerby (Family Background)",
+        "url": "https://en.wikipedia.org/wiki/Arthur_de_Carle_Sowerby"
+      }
+    ]
+  },
+  {
+    "id": "florence_sowerby_drake",
+    "name": "Florence (Sowerby) Drake (1857–1939) & Rev. S. B. Drake",
+    "shortName": "Florence Sowerby Drake (China)",
+    "gen": 3,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "15 Oct 1857 – Dec 1939",
+    "roleShort": "Twin China Missionary · Shantung & SOAS",
+    "relation": "Twin daughter of Joseph Sowerby & Grace Séguier",
+    "kinship": "Tessa's 2nd cousin 3× removed",
+    "tagline": "Arthur's twin sister; married Rev. Samuel Bingham Drake at the British Legation in Peking (1882), served 30 years in Shantung famine relief, and mothered two celebrated scholars of Asia.",
+    "photos": [],
+    "locations": [
+      "asia_taiyuan_shanxi_china"
+    ],
+    "bio": [
+      "Twin sister of [[rev_arthur_sowerby_china|Rev. Arthur Sowerby]], Florence wed Rev. Samuel Bingham Drake at the British Legation in Peking in October 1882. After thirty years doing flood and famine relief in Shandong (before Samuel taught Chinese at King's College London / SOAS), they launched the remarkable academic and literary [[frederick_seguier_drake|Frederick]] and [[henry_burgess_drake|Henry & Eric Drake]] dynasty."
+    ],
+    "sources": []
+  },
+  {
+    "id": "arthur_de_carle_sowerby",
+    "name": "Arthur de Carle Sowerby (1885–1954 — Explorer & Smithsonian)",
+    "shortName": "Arthur de Carle Sowerby (China)",
+    "gen": 2,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "featured",
+    "dates": "8 July 1885 – 16 Aug 1954",
+    "roleShort": "China Explorer · Smithsonian RU 7263 · Shanghai Museum",
+    "relation": "Son of Rev. Arthur Sowerby & Louisa Clayton",
+    "kinship": "Tessa's 3rd cousin 2× removed",
+    "tagline": "Taiyuan-born explorer of Manchuria & Mongolia, WWI Chinese Labour Corps officer, Smithsonian collector (42 archive boxes), China Journal founder, Shanghai Museum Director & WWII POW camp botany teacher.",
+    "photos": [],
+    "locations": [
+      "asia_taiyuan_shanxi_china",
+      "asia_shanghai_museum_china",
+      "amr_smithsonian_dc"
+    ],
+    "bio": [
+      "Born in Taiyuan, Shanxi to [[rev_arthur_sowerby_china|Rev. Arthur Sowerby]], Arthur de Carle Sowerby led the famed Clark–Sowerby Expeditions across North China, Inner Mongolia, and Manchuria, shipping thousands of biological specimens to the Smithsonian Institution (where Record Unit 7263 preserves 42 boxes of his diaries, paintings, and Roy Chapman Andrews photos!).",
+      "Serving in France during WWI as an officer/interpreter with the Chinese Labour Corps, he founded *The China Journal* (1923–41) and rebuilt the Shanghai Museum with landmark Giant Panda and Peking Man dioramas. Interned by the Japanese Army at Shanghai's Lincoln Avenue Camp (1944–45), he taught botany to fellow POWs before settling in Washington, D.C. and co-authoring the three-volume *The Sowerby Saga* (1952). Son: Arthur Mesny de Carle Sowerby."
+    ],
+    "sources": [
+      {
+        "label": "Smithsonian Institution Archives — RU 7263 (42 Boxes)",
+        "url": "https://siarchives.si.edu/collections/siris_arc_217420"
+      },
+      {
+        "label": "Wikipedia — Arthur de Carle Sowerby",
+        "url": "https://en.wikipedia.org/wiki/Arthur_de_Carle_Sowerby"
+      }
+    ]
+  },
+  {
+    "id": "flora_grace_sowerby_mccoy",
+    "name": "Flora Grace (Sowerby) McCoy (1884–1975) & Edward S. Sowerby",
+    "shortName": "Flora McCoy & Edward Sowerby",
+    "gen": 2,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "1884 – 1975 (China · CA · SA)",
+    "roleShort": "Siblings of Arthur de Carle Sowerby",
+    "relation": "Children of Rev. Arthur Sowerby & Louisa Clayton",
+    "kinship": "Tessa's 3rd cousins 2× removed",
+    "tagline": "Flora Grace married Kenneth Twichell McCoy in Taiyuan (1906) → California & RCAF hero son Kenneth McCoy; brother Edward Seguier Sowerby (1889–1933) emigrated to Port Elizabeth, South Africa.",
+    "photos": [],
+    "locations": [
+      "asia_taiyuan_shanxi_china"
+    ],
+    "bio": [
+      "Siblings of explorer [[arthur_de_carle_sowerby|Arthur de Carle Sowerby]]: Flora Grace Sowerby (1884–1975) married Kenneth Twichell McCoy in Taiyuan in 1906 before settling in Santa Monica, California (mothering WWII RCAF evader-hero [[kenneth_mccoy_rcaf|WO2 Kenneth Lloyd Douglas McCoy]]); younger brother Edward Seguier Sowerby (1889–1933) moved from China to Port Elizabeth, South Africa."
+    ],
+    "sources": []
+  },
+  {
+    "id": "frederick_seguier_drake",
+    "name": "Prof. Frederick Seguier Drake (1892–1974 — HKU Dean)",
+    "shortName": "Prof. F. S. Drake (Hong Kong)",
+    "gen": 2,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "featured",
+    "dates": "13 Apr 1892 – 21 Aug 1974",
+    "roleShort": "HKU Dean of Arts · Lei Cheng Uk Han Tomb Excavator",
+    "relation": "Son of Florence Sowerby & Rev. Samuel Bingham Drake",
+    "kinship": "Tessa's 3rd cousin 2× removed",
+    "tagline": "Head of Chinese Studies & Dean of Arts at the University of Hong Kong, discoverer of the Shang-dynasty city of Daxinzhuang, and leader of the 1955 excavation of Hong Kong's 2,000-year-old Lei Cheng Uk Han Tomb.",
+    "photos": [],
+    "locations": [
+      "asia_lei_cheng_uk_hong_kong"
+    ],
+    "bio": [
+      "Born in Zouping, Shandong to [[florence_sowerby_drake|Florence Sowerby & Rev. Samuel Bingham Drake]], Frederick Seguier Drake became one of the twentieth century's great Sinologists and archaeologists — discovering the ancient Shang-dynasty site of Daxinzhuang while at Cheeloo University.",
+      "Appointed Professor & Head of Chinese Studies and Dean of Arts (1956–61) at the University of Hong Kong, he founded the collections behind HKU's University Museum and Art Gallery and directed the historic 1955 excavation of the 2,000-year-old Eastern Han brick tomb at Lei Cheng Uk, Kowloon."
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Frederick Seguier Drake",
+        "url": "https://en.wikipedia.org/wiki/Frederick_Seguier_Drake"
+      }
+    ]
+  },
+  {
+    "id": "henry_burgess_drake",
+    "name": "Henry Burgess Drake (1894–1963) & Eric Sowerby Drake",
+    "shortName": "H. B. Drake (Lovecraft) & Eric",
+    "gen": 2,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "standard",
+    "dates": "1894 – 1988 (Seoul · UK · Sydney)",
+    "roleShort": "Novelist Praised by H. P. Lovecraft & Sydney Master",
+    "relation": "Sons of Florence Sowerby & Rev. Samuel Bingham Drake",
+    "kinship": "Tessa's 3rd cousins 2× removed",
+    "tagline": "Henry taught in Seoul (Keijo) and wrote the occult classic The Shadowy Thing, praised by H. P. Lovecraft (and later illustrated by Mervyn Peake); brother Eric taught at The King's School, Parramatta.",
+    "photos": [],
+    "locations": [
+      "anz_sydney_collaroy_tamworth"
+    ],
+    "bio": [
+      "Younger brothers of [[frederick_seguier_drake|Prof. Frederick Seguier Drake]]: Henry Burgess Drake (1894–1963) served in WWI, taught English in Seoul (Korea), and authored the acclaimed occult novel *The Shadowy Thing* (1925) — praised by H. P. Lovecraft in *Supernatural Horror in Literature* for summoning 'strange and terrible vistas' — while Mervyn Peake illustrated his 1952 fantasy *The Book of Lyonne*. Brother Eric Sowerby Drake (1898–1988) emigrated to Sydney, becoming a celebrated English master at The King's School, Parramatta."
+    ],
+    "sources": []
+  },
+  {
+    "id": "kenneth_mccoy_rcaf",
+    "name": "WO2 Kenneth Lloyd Douglas McCoy, RCAF (1921–1945)",
+    "shortName": "WO2 Kenneth McCoy, RCAF",
+    "gen": 1,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "featured",
+    "dates": "1 Mar 1921 – KIA 3/4 Mar 1945",
+    "roleShort": "WWII Lancaster Evader · Runnymede Panel 281",
+    "relation": "Son of Flora Grace Sowerby & Kenneth T. McCoy",
+    "kinship": "Tessa's 4th cousin once removed",
+    "tagline": "China-born Sowerby cousin and RCAF Lancaster bomb aimer shot down over Duisburg in May 1944 — escaped/evaded back to Britain and volunteered to fly ops again, falling over the Kattegat in March 1945.",
+    "photos": [],
+    "locations": [
+      "se_runnymede_memorial"
+    ],
+    "bio": [
+      "Born in Tientsin, China on 1 March 1921 to [[flora_grace_sowerby_mccoy|Flora Grace Sowerby]] (sister of explorer [[arthur_de_carle_sowerby|Arthur de Carle Sowerby]]) and raised in California, Warrant Officer 2nd Class Kenneth Lloyd Douglas McCoy (R/143248, RCAF) flew as a Lancaster bomb aimer with No. 626 Squadron RAF.",
+      "Shot down over Duisburg on 21–22 May 1944, Kenneth pulled off a daring escape and evasion back to Britain — and remarkably returned to operational combat flying with No. 153 Squadron RCAF! On 3–4 March 1945 aboard Lancaster III *LM750* laying mines over the Kattegat, his aircraft was intercepted by German night-fighter ace Maj. Werner Husemann. Aged twenty-four, he is commemorated on Panel 281 of the Runnymede Air Forces Memorial. (Alongside cousin Arthur Mesny de Carle Sowerby.)"
+    ],
+    "sources": [
+      {
+        "label": "CWGC Casualty 1079209 — WO2 K. L. D. McCoy",
+        "url": "https://www.cwgc.org/find-war-casualty/casualty/1079209/mccoy,-kenneth-lloyd-douglas/"
+      },
+      {
+        "label": "Canadian Virtual War Memorial",
+        "url": "https://www.veterans.gc.ca/en/remembrance/memorials/canadian-virtual-war-memorial/detail/1079209"
+      }
+    ]
   }
 ];

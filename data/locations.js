@@ -6635,7 +6635,7 @@ window.HERITAGE_LOCATIONS = [
       "Druggists William & George (Tessa's 2× great-uncles)",
       "Ancient Sowerby · Ogilvie · Macklam (Tessa's ancient allied clans)"
     ],
-    "summary": "Burial ground of Tessa's maternal 3× great-grandmother Christina Ogilvie née Donaldson (buried Abbey Churchyard, Arbroath, Aug 1859, D1859 279/45), and home of her druggist sons George Peter Kellie Ogilvie (2 Millgate Loan) & William Ogilvie and daughter Janet Cartwright (24 Howard Street, St Vigeans, d. 21 Nov 1872).",
+    "summary": "Burial ground of Tessa's maternal 3× great-grandmother Christina Ogilvie née Donaldson (buried Abbey Churchyard, Arbroath, Aug 1859, D1859 279/45), and home of her druggist sons George Peter Kellie Ogilvie (2 Millgate Loan) & William Ogilvie and daughter Janet Cartwright (24 Howard Street, St Vigeans, d. 21 Nov 1872). Also the exact battleground of the bloody Battle of Arbroath (23 Jan 1446), where Clan Ogilvy fought the Lindsays right outside the Abbey gates 413 years before Christian Donaldson Ogilvie was buried here!",
     "branch": "maternal",
     "people_links": [
       {
@@ -10738,5 +10738,1211 @@ window.HERITAGE_LOCATIONS = [
       }
     ],
     "branch": "maternal"
+  },
+  {
+    "id": "eu_lunel_france",
+    "name": "Lunel Old Town (Château des Gaucelm), Hérault, France",
+    "region": "Europe & Mediterranean",
+    "lat": 43.67544,
+    "lon": 4.13197,
+    "people": [
+      "Ancient Linnell (de Lunel) (Geoff's medieval surname roots (1181))"
+    ],
+    "summary": "Medieval Occitan Barony of Lunel (c.1000–1295), famed 12th-century Tibbonid Jewish Academy ('Petite Jérusalem médiévale'), Pescalunes moon-fishers legend, parallel azure-and-crescent arms, and homeland of post-1685 Huguenot Lunells — evaluated against Walter Lunel's Lower Normandy Bessin root.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.67544,4.13197",
+    "precision": "landmark",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6 Nominatim 5-decimal / OS / Archival Verification",
+    "canonical_url": "https://en.wikipedia.org/wiki/Lunel",
+    "audit_note": "Lunel Old Town (Château des Gaucelm), Hérault, France (Phase 6 verified)",
+    "people_links": [
+      {
+        "id": "ancient_linnell",
+        "name": "Ancient Linnell (de Lunel)",
+        "kinship": "Geoff's medieval surname roots (1181)",
+        "branch": "ancient"
+      }
+    ]
+  },
+  {
+    "id": "eu_cahagnes_normandy",
+    "name": "Cahagnes, Calvados, Normandy, France",
+    "region": "Europe & Mediterranean",
+    "lat": 49.068,
+    "lon": -0.76796,
+    "people": [
+      "Ancient Linnell (de Lunel) (Geoff's medieval surname roots (1181))"
+    ],
+    "summary": "Ancestral Norman barony of Ralph de Cahaignes (de Keynes), Walter Lunel's exact 1181 feudal overlord at Farthingstone and Dodford — sitting barely 10.5 miles (17 km) from 1198 'Rob. Lunel' in the Bessin Exchequer Roll!",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=49.06800,-0.76796",
+    "precision": "village",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6 Nominatim 5-decimal / OS / Archival Verification",
+    "canonical_url": "https://en.wikipedia.org/wiki/Cahagnes",
+    "audit_note": "Cahagnes, Calvados, Normandy, France (Phase 6 verified)",
+    "people_links": [
+      {
+        "id": "ancient_linnell",
+        "name": "Ancient Linnell (de Lunel)",
+        "kinship": "Geoff's medieval surname roots (1181)",
+        "branch": "ancient"
+      }
+    ]
+  },
+  {
+    "id": "eu_bayeux_semilly_normandy",
+    "name": "Saint-Pierre-de-Semilly & Bayeux (Bessin 1198 Roll), Normandy, France",
+    "region": "Europe & Mediterranean",
+    "lat": 49.12069,
+    "lon": -1.00567,
+    "people": [
+      "Ancient Linnell (de Lunel) (Geoff's medieval surname roots (1181))"
+    ],
+    "summary": "Lower Normandy's Bessin bailiwick, where Stapleton's 1198 Great Roll of the Exchequer of Normandy (Vol. 2, p. 378) records bare 'Rob[ertus] Lunel' — our strongest continental match for Geoff's 1181 Farthingstone Lunel knights.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=49.12069,-1.00567",
+    "precision": "village",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6 Nominatim 5-decimal / OS / Archival Verification",
+    "canonical_url": "https://archive.org/details/MagniRotuliScaccariiNormanniaeSubRegibusAngliae.Volume2.1844",
+    "audit_note": "Saint-Pierre-de-Semilly & Bayeux (Bessin 1198 Roll), Normandy, France (Phase 6 verified)",
+    "people_links": [
+      {
+        "id": "ancient_linnell",
+        "name": "Ancient Linnell (de Lunel)",
+        "kinship": "Geoff's medieval surname roots (1181)",
+        "branch": "ancient"
+      }
+    ]
+  },
+  {
+    "id": "eu_ivry_la_bataille_normandy",
+    "name": "Château d'Ivry-la-Bataille, Eure, Normandy, France",
+    "region": "Europe & Mediterranean",
+    "lat": 48.88799,
+    "lon": 1.45409,
+    "people": [
+      "Ancient Linnell (de Lunel) (Geoff's medieval surname roots (1181))"
+    ],
+    "summary": "Fortress of Ascelin Goël and William Lovel ('Lupellus'), progenitors of Northamptonshire's Barons Lovel of Titchmarsh — whose palaeographic minim confusion with 'Lunel' explains 12th–14th century spelling swings.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=48.88799,1.45409",
+    "precision": "landmark",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6 Nominatim 5-decimal / OS / Archival Verification",
+    "canonical_url": "https://en.wikipedia.org/wiki/Ivry-la-Bataille",
+    "audit_note": "Château d'Ivry-la-Bataille, Eure, Normandy, France (Phase 6 verified)",
+    "people_links": [
+      {
+        "id": "ancient_linnell",
+        "name": "Ancient Linnell (de Lunel)",
+        "kinship": "Geoff's medieval surname roots (1181)",
+        "branch": "ancient"
+      }
+    ]
+  },
+  {
+    "id": "mid_dodford_northants",
+    "name": "St Mary's Church, Dodford, Northamptonshire",
+    "region": "Midlands (Northamptonshire & Warwickshire)",
+    "lat": 52.24095,
+    "lon": -1.10122,
+    "people": [
+      "Ancient Linnell (de Lunel) (Geoff's medieval surname roots (1181))"
+    ],
+    "summary": "Caput of Ralph de Keynes (de Cahaignes), feudal overlord of Walter Lunel's Farthingstone and Kislingbury knight's fee from at least 1181.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.24095,-1.10122",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6 Nominatim 5-decimal / OS / Archival Verification",
+    "canonical_url": "https://archive.org/details/piperollsociety31pipeuoft/page/134",
+    "audit_note": "St Mary's Church, Dodford, Northamptonshire (Phase 6 verified)",
+    "people_links": [
+      {
+        "id": "ancient_linnell",
+        "name": "Ancient Linnell (de Lunel)",
+        "kinship": "Geoff's medieval surname roots (1181)",
+        "branch": "ancient"
+      }
+    ]
+  },
+  {
+    "id": "mid_titchmarsh_northants",
+    "name": "Titchmarsh, Northamptonshire",
+    "region": "Midlands (Northamptonshire & Warwickshire)",
+    "lat": 52.39997,
+    "lon": -0.48932,
+    "people": [
+      "Ancient Linnell (de Lunel) (Geoff's medieval surname roots (1181))"
+    ],
+    "summary": "Seat of the Barons Lovel (bearing wavy gold-and-red bars), demonstrating via heraldry why Geoff's Farthingstone Lunels (three golden crescents on blue) were a distinct Anglo-Norman line.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.39997,-0.48932",
+    "precision": "village",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6 Nominatim 5-decimal / OS / Archival Verification",
+    "canonical_url": "https://www.british-history.ac.uk/vch/northants/vol3/pp142-149",
+    "audit_note": "Titchmarsh, Northamptonshire (Phase 6 verified)",
+    "people_links": [
+      {
+        "id": "ancient_linnell",
+        "name": "Ancient Linnell (de Lunel)",
+        "kinship": "Geoff's medieval surname roots (1181)",
+        "branch": "ancient"
+      }
+    ]
+  },
+  {
+    "id": "mid_upper_shuckburgh",
+    "name": "St John the Baptist, Upper Shuckburgh & Napton-on-the-Hill, Warwickshire",
+    "region": "Midlands (Northamptonshire & Warwickshire)",
+    "lat": 52.25231,
+    "lon": -1.27313,
+    "people": [
+      "Ancient Linnell (de Lunel) (Geoff's medieval surname roots (1181))"
+    ],
+    "summary": "Churches preserving the medieval Shuckburgh–Lunel stained-glass arms (Azure, a fess argent between three crescents or) passed via Farthingstone heiress Katherine Lunel in 1460.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.25231,-1.27313",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6 Nominatim 5-decimal / OS / Archival Verification",
+    "canonical_url": "https://archive.org/details/visitationcount01britgoog/page/n376",
+    "audit_note": "St John the Baptist, Upper Shuckburgh & Napton-on-the-Hill, Warwickshire (Phase 6 verified)",
+    "people_links": [
+      {
+        "id": "ancient_linnell",
+        "name": "Ancient Linnell (de Lunel)",
+        "kinship": "Geoff's medieval surname roots (1181)",
+        "branch": "ancient"
+      }
+    ]
+  },
+  {
+    "id": "nw_acorn_bank_temple_sowerby",
+    "name": "Acorn Bank (Knights Templar Manor), Temple Sowerby, Cumbria",
+    "region": "North West (Lancashire & Cheshire)",
+    "lat": 54.6475,
+    "lon": -2.5947,
+    "people": [
+      "Ancient Sowerby · Ogilvie · Macklam (Tessa's ancient allied clans)",
+      "James Sowerby (Tessa's 4× great-grandfather)"
+    ],
+    "summary": "Manor house site of the Knights Templar at Temple Sowerby (granted c.1228 by the Viponts, seized Dec 1307, held by the Knights Hospitaller 1323–1543).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=54.64750,-2.59470",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6 Nominatim 5-decimal / OS / Archival Verification",
+    "canonical_url": "https://www.nationaltrust.org.uk/visit/lake-district/acorn-bank",
+    "audit_note": "Acorn Bank (Knights Templar Manor), Temple Sowerby, Cumbria (Phase 6 verified)",
+    "people_links": [
+      {
+        "id": "ancient_sowerby_ogilvie_macklam",
+        "name": "Ancient Sowerby · Ogilvie · Macklam",
+        "kinship": "Tessa's ancient allied clans",
+        "branch": "ancient"
+      },
+      {
+        "id": "james_sowerby",
+        "name": "James Sowerby",
+        "kinship": "Tessa's 4× great-grandfather",
+        "branch": "maternal"
+      }
+    ]
+  },
+  {
+    "id": "ne_sowerby_thirsk_1086",
+    "name": "Sowerby near Thirsk (1086 Domesday 'Sorebi'), North Yorkshire",
+    "region": "North East & Yorkshire",
+    "lat": 54.23115,
+    "lon": -1.3442,
+    "people": [
+      "Ancient Sowerby · Ogilvie · Macklam (Tessa's ancient allied clans)"
+    ],
+    "summary": "Original Viking Old Norse Saurbýr ('marsh farmstead') settlement recorded as 'Sorebi' in the 1086 Domesday Book.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=54.23115,-1.34420",
+    "precision": "village",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6 Nominatim 5-decimal / OS / Archival Verification",
+    "canonical_url": "https://opendomesday.org/",
+    "audit_note": "Sowerby near Thirsk (1086 Domesday 'Sorebi'), North Yorkshire (Phase 6 verified)",
+    "people_links": [
+      {
+        "id": "ancient_sowerby_ogilvie_macklam",
+        "name": "Ancient Sowerby · Ogilvie · Macklam",
+        "kinship": "Tessa's ancient allied clans",
+        "branch": "ancient"
+      }
+    ]
+  },
+  {
+    "id": "ne_kiplin_danby_wiske",
+    "name": "Kiplin Hall & Danby Wiske, North Yorkshire",
+    "region": "North East & Yorkshire",
+    "lat": 54.3684,
+    "lon": -1.57134,
+    "people": [
+      "Ancient Calvert (Calveherd) (Tessa's medieval surname roots (1269))"
+    ],
+    "summary": "North Yorkshire calf-herdsman heartland (1269 Warin le Calfhirde; grazing estate of Leonard Calvert & birthplace of 1st Baron Baltimore) — proving native Old English Yorkshire origins over the 1622 Flemish legend.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=54.36840,-1.57134",
+    "precision": "landmark",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6 Nominatim 5-decimal / OS / Archival Verification",
+    "canonical_url": "https://www.british-history.ac.uk/vch/yorks/north/vol1/pp172-176",
+    "audit_note": "Kiplin Hall & Danby Wiske, North Yorkshire (Phase 6 verified)",
+    "people_links": [
+      {
+        "id": "ancient_calvert",
+        "name": "Ancient Calvert (Calveherd)",
+        "kinship": "Tessa's medieval surname roots (1269)",
+        "branch": "ancient"
+      }
+    ]
+  },
+  {
+    "id": "se_appledore_devon",
+    "name": "Appledore, North Devon",
+    "region": "South East & South West England",
+    "lat": 51.05398,
+    "lon": -4.19252,
+    "people": [
+      "Capt. Rowland Calvert (St Winnow collateral patriarch)",
+      "Edward Calvert (Artist) (St Winnow collateral artist)",
+      "Ancient Calvert (Calveherd) (Tessa's medieval surname roots (1269))"
+    ],
+    "summary": "Maritime home of Capt. Rowland Edward Calvert (Bideford Yeomanry), where he hosted pioneer watercolourist Thomas Girtin in Nov 1797 (TG1737) and where visionary printmaker Edward Calvert was born in 1799.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.05398,-4.19252",
+    "precision": "village",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6 Nominatim 5-decimal / OS / Archival Verification",
+    "canonical_url": "https://www.thomasgirtin.com/",
+    "audit_note": "Appledore, North Devon (Phase 6 verified)",
+    "people_links": [
+      {
+        "id": "rowland_edward_calvert",
+        "name": "Capt. Rowland Calvert",
+        "kinship": "St Winnow collateral patriarch",
+        "branch": "maternal"
+      },
+      {
+        "id": "edward_calvert_artist",
+        "name": "Edward Calvert (Artist)",
+        "kinship": "St Winnow collateral artist",
+        "branch": "maternal"
+      },
+      {
+        "id": "ancient_calvert",
+        "name": "Ancient Calvert (Calveherd)",
+        "kinship": "Tessa's medieval surname roots (1269)",
+        "branch": "ancient"
+      }
+    ]
+  },
+  {
+    "id": "sco_glamis_ogilvy",
+    "name": "Glamis (Barony of Ogilvy, c.1172), Angus, Scotland",
+    "region": "Scotland",
+    "lat": 56.62038,
+    "lon": -3.00199,
+    "people": [
+      "Ancient Sowerby · Ogilvie · Macklam (Tessa's ancient allied clans)",
+      "Clan Ogilvy · Dunnottar (1651) (Tessa's 1600s Clan Ogilvy heritage)"
+    ],
+    "summary": "Cradle of Tessa's middle name 'Ogilvy': lands granted around 1172 by King William the Lion to Gilbert, son of Gillebride, Pictish-Gaelic Mormaer of Angus — barely ten miles from Blairgowrie.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=56.62038,-3.00199",
+    "precision": "village",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6 Nominatim 5-decimal / OS / Archival Verification",
+    "canonical_url": "https://en.wikipedia.org/wiki/Clan_Ogilvy",
+    "audit_note": "Glamis (Barony of Ogilvy, c.1172), Angus, Scotland (Phase 6 verified)",
+    "people_links": [
+      {
+        "id": "ancient_sowerby_ogilvie_macklam",
+        "name": "Ancient Sowerby · Ogilvie · Macklam",
+        "kinship": "Tessa's ancient allied clans",
+        "branch": "ancient"
+      },
+      {
+        "id": "ogilvy_dunnottar_1651",
+        "name": "Clan Ogilvy · Dunnottar (1651)",
+        "kinship": "Tessa's 1600s Clan Ogilvy heritage",
+        "branch": "maternal"
+      }
+    ]
+  },
+  {
+    "id": "sco_cortachy_castle",
+    "name": "Cortachy Castle, Angus, Scotland",
+    "region": "Scotland",
+    "lat": 56.72373,
+    "lon": -2.98477,
+    "people": [
+      "Ancient Sowerby · Ogilvie · Macklam (Tessa's ancient allied clans)",
+      "Clan Ogilvy · Dunnottar (1651) (Tessa's 1600s Clan Ogilvy heritage)"
+    ],
+    "summary": "15th-century Angus fortress that became the chief seat of the Ogilvy Earls of Airlie after Argyll burned Airlie Castle ('The Bonnie House o' Airlie') in July 1640.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=56.72373,-2.98477",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6 Nominatim 5-decimal / OS / Archival Verification",
+    "canonical_url": "https://en.wikipedia.org/wiki/Cortachy_Castle",
+    "audit_note": "Cortachy Castle, Angus, Scotland (Phase 6 verified)",
+    "people_links": [
+      {
+        "id": "ancient_sowerby_ogilvie_macklam",
+        "name": "Ancient Sowerby · Ogilvie · Macklam",
+        "kinship": "Tessa's ancient allied clans",
+        "branch": "ancient"
+      },
+      {
+        "id": "ogilvy_dunnottar_1651",
+        "name": "Clan Ogilvy · Dunnottar (1651)",
+        "kinship": "Tessa's 1600s Clan Ogilvy heritage",
+        "branch": "maternal"
+      }
+    ]
+  },
+  {
+    "id": "sco_battle_of_harlaw",
+    "name": "Battle of Harlaw Monument (24 July 1411), Inverurie, Aberdeenshire",
+    "region": "Scotland",
+    "lat": 57.30657,
+    "lon": -2.41413,
+    "people": [
+      "Ancient Sowerby · Ogilvie · Macklam (Tessa's ancient allied clans)",
+      "Clan Ogilvy · Dunnottar (1651) (Tessa's 1600s Clan Ogilvy heritage)"
+    ],
+    "summary": "Field of 'Red Harlaw' (1411), where Clan Ogilvy chief Sir Alexander Ogilvy, Sheriff of Angus, and his eldest son George fell defending Aberdeen against the Lord of the Isles.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=57.30657,-2.41413",
+    "precision": "landmark",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6 Nominatim 5-decimal / OS / Archival Verification",
+    "canonical_url": "https://en.wikipedia.org/wiki/Battle_of_Harlaw",
+    "audit_note": "Battle of Harlaw Monument (24 July 1411), Inverurie, Aberdeenshire (Phase 6 verified)",
+    "people_links": [
+      {
+        "id": "ancient_sowerby_ogilvie_macklam",
+        "name": "Ancient Sowerby · Ogilvie · Macklam",
+        "kinship": "Tessa's ancient allied clans",
+        "branch": "ancient"
+      },
+      {
+        "id": "ogilvy_dunnottar_1651",
+        "name": "Clan Ogilvy · Dunnottar (1651)",
+        "kinship": "Tessa's 1600s Clan Ogilvy heritage",
+        "branch": "maternal"
+      }
+    ]
+  },
+  {
+    "id": "sco_mauchline_castle",
+    "name": "Mauchline Castle (Abbot Hunter's Tower), Ayrshire, Scotland",
+    "region": "Scotland",
+    "lat": 55.51596,
+    "lon": -4.38084,
+    "people": [
+      "Ancient Sowerby · Ogilvie · Macklam (Tessa's ancient allied clans)",
+      "Scottish Macklams (1607–1777) (Tessa's 1600s–1700s Scottish Macklams)"
+    ],
+    "summary": "Medieval Melrose Abbey grange tower three miles from Catrine/Sorn where Drymen-born brothers William and Duncan Macklam settled.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=55.51596,-4.38084",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6 Nominatim 5-decimal / OS / Archival Verification",
+    "canonical_url": "https://en.wikipedia.org/wiki/Mauchline_Castle",
+    "audit_note": "Mauchline Castle (Abbot Hunter's Tower), Ayrshire, Scotland (Phase 6 verified)",
+    "people_links": [
+      {
+        "id": "ancient_sowerby_ogilvie_macklam",
+        "name": "Ancient Sowerby · Ogilvie · Macklam",
+        "kinship": "Tessa's ancient allied clans",
+        "branch": "ancient"
+      },
+      {
+        "id": "early_macklams_1607_1777",
+        "name": "Scottish Macklams (1607–1777)",
+        "kinship": "Tessa's 1600s–1700s Scottish Macklams",
+        "branch": "maternal"
+      }
+    ]
+  },
+  {
+    "id": "irl_castle_donovan_cork",
+    "name": "Castle Donovan (c.1560), Drimoleague, West Cork, Ireland",
+    "region": "Ireland",
+    "lat": 51.69201,
+    "lon": -9.28284,
+    "people": [
+      "Ancient Kay · Donovan · Loughton · Whitmell (Geoff's ancient allied clans)",
+      "James N. Donnaven (Geoff's great-grandfather)"
+    ],
+    "summary": "Commanding 60-foot tower house erected c.1560 by Ó Donnabháin chieftain 'Donal of the Hides' (Lord of Clancahill) after the clan relocated from Limerick to West Cork; shattered by Cromwellian gunpowder c.1650.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.69201,-9.28284",
+    "precision": "landmark",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6 Nominatim 5-decimal / OS / Archival Verification",
+    "canonical_url": "https://en.wikipedia.org/wiki/Castle_Donovan",
+    "audit_note": "Castle Donovan (c.1560), Drimoleague, West Cork, Ireland (Phase 6 verified)",
+    "people_links": [
+      {
+        "id": "ancient_paternal_allied",
+        "name": "Ancient Kay · Donovan · Loughton · Whitmell",
+        "kinship": "Geoff's ancient allied clans",
+        "branch": "ancient"
+      },
+      {
+        "id": "james_nicholas_donnaven",
+        "name": "James N. Donnaven",
+        "kinship": "Geoff's great-grandfather",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "irl_croom_sulcoit",
+    "name": "Croom Castle (Co. Limerick) & Solohead / Sulcoit (968)",
+    "region": "Ireland",
+    "lat": 52.51549,
+    "lon": -8.71983,
+    "people": [
+      "Ancient Kay · Donovan · Loughton · Whitmell (Geoff's ancient allied clans)",
+      "James N. Donnaven (Geoff's great-grandfather)"
+    ],
+    "summary": "Co-capital along the River Maigue with Bruree of Gaelic King Donnubán mac Cathail (d. 980, Annals of Inisfallen), allied with Norse Limerick at the 968 Battle of Sulcoit.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.51549,-8.71983",
+    "precision": "landmark",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6 Nominatim 5-decimal / OS / Archival Verification",
+    "canonical_url": "https://celt.ucc.ie/document/T100004/",
+    "audit_note": "Croom Castle (Co. Limerick) & Solohead / Sulcoit (968) (Phase 6 verified)",
+    "people_links": [
+      {
+        "id": "ancient_paternal_allied",
+        "name": "Ancient Kay · Donovan · Loughton · Whitmell",
+        "kinship": "Geoff's ancient allied clans",
+        "branch": "ancient"
+      },
+      {
+        "id": "james_nicholas_donnaven",
+        "name": "James N. Donnaven",
+        "kinship": "Geoff's great-grandfather",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "eu_tournai_walloon",
+    "name": "Tournai, Hainaut, Belgium (Walloon Strangers Homeland)",
+    "region": "Europe & Mediterranean",
+    "lat": 50.60618,
+    "lon": 3.38582,
+    "people": [
+      "Ancient Sowerby · Ogilvie · Macklam (Tessa's ancient allied clans)",
+      "de Carle Strangers (1565) (Tessa's 1500s–1600s Norwich forebears)"
+    ],
+    "summary": "French-speaking Walloon textile city from which Protestant 'Strangers' (including the de Carle forebears of Anne Brettingham de Carle Sowerby) fled to Norwich under Elizabeth I's 1565 Letters Patent.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.60618,3.38582",
+    "precision": "city",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6 Nominatim 5-decimal / OS / Archival Verification",
+    "canonical_url": "https://en.wikipedia.org/wiki/St_Mary_the_Less,_Norwich",
+    "audit_note": "Tournai, Hainaut, Belgium (Walloon Strangers Homeland) (Phase 6 verified)",
+    "people_links": [
+      {
+        "id": "ancient_sowerby_ogilvie_macklam",
+        "name": "Ancient Sowerby · Ogilvie · Macklam",
+        "kinship": "Tessa's ancient allied clans",
+        "branch": "ancient"
+      },
+      {
+        "id": "norwich_de_carle_strangers_1565",
+        "name": "de Carle Strangers (1565)",
+        "kinship": "Tessa's 1500s–1600s Norwich forebears",
+        "branch": "maternal"
+      }
+    ]
+  },
+  {
+    "id": "eu_valenciennes_ghent",
+    "name": "Valenciennes, Lille & Ghent (Low Countries Strangers)",
+    "region": "Europe & Mediterranean",
+    "lat": 50.35793,
+    "lon": 3.52348,
+    "people": [
+      "Ancient Sowerby · Ogilvie · Macklam (Tessa's ancient allied clans)",
+      "de Carle Strangers (1565) (Tessa's 1500s–1600s Norwich forebears)"
+    ],
+    "summary": "Walloon and Flemish refuge corridor linking northern France and Flanders directly to Norwich's 1565 Strangers community and St Mary the Less Walloon Church.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.35793,3.52348",
+    "precision": "city",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6 Nominatim 5-decimal / OS / Archival Verification",
+    "canonical_url": "https://en.wikipedia.org/wiki/St_Mary_the_Less,_Norwich",
+    "audit_note": "Valenciennes, Lille & Ghent (Low Countries Strangers) (Phase 6 verified)",
+    "people_links": [
+      {
+        "id": "ancient_sowerby_ogilvie_macklam",
+        "name": "Ancient Sowerby · Ogilvie · Macklam",
+        "kinship": "Tessa's ancient allied clans",
+        "branch": "ancient"
+      },
+      {
+        "id": "norwich_de_carle_strangers_1565",
+        "name": "de Carle Strangers (1565)",
+        "kinship": "Tessa's 1500s–1600s Norwich forebears",
+        "branch": "maternal"
+      }
+    ]
+  },
+  {
+    "id": "se_bury_st_edmunds_de_carle",
+    "name": "Bury St Edmunds (de Carle Carving Workshop, 1792), Suffolk",
+    "region": "East Anglia & Lincolnshire",
+    "lat": 52.24604,
+    "lon": 0.71252,
+    "people": [
+      "Brettingham & de Carle (Tessa's 5×–6× great-kin (Holkham))",
+      "Anne de Carle (Tessa's 4× great-grandmother)"
+    ],
+    "summary": "East Anglian monumental masonry hub purchased in July 1792 by Anne Brettingham de Carle's sculptor kinsmen John and Robert de Carle II, frequent collaborators with Sir John Soane.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.24604,0.71252",
+    "precision": "city",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6 Nominatim 5-decimal / OS / Archival Verification",
+    "canonical_url": "https://www.staugustinesnorwich.org.uk/",
+    "audit_note": "Bury St Edmunds (de Carle Carving Workshop, 1792), Suffolk (Phase 6 verified)",
+    "people_links": [
+      {
+        "id": "de_carle_brettingham",
+        "name": "Brettingham & de Carle",
+        "kinship": "Tessa's 5×–6× great-kin (Holkham)",
+        "branch": "maternal"
+      },
+      {
+        "id": "anne_brettingham_de_carle",
+        "name": "Anne de Carle",
+        "kinship": "Tessa's 4× great-grandmother",
+        "branch": "maternal"
+      }
+    ]
+  },
+  {
+    "id": "lon_norfolk_house_st_james",
+    "name": "Norfolk House Site, 31 St James's Square, London SW1",
+    "region": "London & Greater London",
+    "lat": 51.50709,
+    "lon": -0.13402,
+    "people": [
+      "Brettingham & de Carle (Tessa's 5×–6× great-kin (Holkham))",
+      "Anne de Carle (Tessa's 4× great-grandmother)"
+    ],
+    "summary": "London's grandest Palladian town palace (1748–1752), designed solely by Matthew Brettingham the Elder (great-uncle of Tessa's 4× great-grandmother Anne Brettingham de Carle) for the 9th Duke of Norfolk.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.50709,-0.13402",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6 Nominatim 5-decimal / OS / Archival Verification",
+    "canonical_url": "https://www.british-history.ac.uk/survey-london/vols29-30/pt1/pp187-202",
+    "audit_note": "Norfolk House Site, 31 St James's Square, London SW1 (Phase 6 verified)",
+    "people_links": [
+      {
+        "id": "de_carle_brettingham",
+        "name": "Brettingham & de Carle",
+        "kinship": "Tessa's 5×–6× great-kin (Holkham)",
+        "branch": "maternal"
+      },
+      {
+        "id": "anne_brettingham_de_carle",
+        "name": "Anne de Carle",
+        "kinship": "Tessa's 4× great-grandmother",
+        "branch": "maternal"
+      }
+    ]
+  },
+  {
+    "id": "ne_woodsome_hall_kay",
+    "name": "Woodsome Hall, Almondbury, West Yorkshire",
+    "region": "North East & Yorkshire",
+    "lat": 53.62608,
+    "lon": -1.72914,
+    "people": [
+      "Ancient Kay · Donovan · Loughton · Whitmell (Geoff's ancient allied clans)",
+      "Tudor Kays of Bury (1598) (Geoff's 1500s–1600s Bury forebears)"
+    ],
+    "summary": "Seat of the aristocratic Yorkshire Kaye Baronets — historic Pennine cousins to Lancashire, mapped clearly to distinguish them from Geoff's Bury/Walmersley/Heywood Hall Kay forebears (1346 De Banco Roll).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.62608,-1.72914",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6 Nominatim 5-decimal / OS / Archival Verification",
+    "canonical_url": "https://www.british-history.ac.uk/vch/lancs/vol5/pp122-128",
+    "audit_note": "Woodsome Hall, Almondbury, West Yorkshire (Phase 6 verified)",
+    "people_links": [
+      {
+        "id": "ancient_paternal_allied",
+        "name": "Ancient Kay · Donovan · Loughton · Whitmell",
+        "kinship": "Geoff's ancient allied clans",
+        "branch": "ancient"
+      },
+      {
+        "id": "tudor_kays_bury_1598",
+        "name": "Tudor Kays of Bury (1598)",
+        "kinship": "Geoff's 1500s–1600s Bury forebears",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "eu_montbray_normandy",
+    "name": "Montbray, Manche, Normandy, France",
+    "region": "Europe & Mediterranean",
+    "lat": 48.8803,
+    "lon": -1.09626,
+    "people": [
+      "Ancient Kay · Donovan · Loughton · Whitmell (Geoff's ancient allied clans)",
+      "Martha Mowbray Chapman (Geoff's 2× great-grandmother)"
+    ],
+    "summary": "Ancestral Norman seat of the Barons de Mowbray — giving Lincolnshire its storied Mowbray heritage echoed in Martha Mowbray Chapman's cherished family middle name.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=48.88030,-1.09626",
+    "precision": "village",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6 Nominatim 5-decimal / OS / Archival Verification",
+    "canonical_url": "https://en.wikipedia.org/wiki/William_de_Mowbray",
+    "audit_note": "Montbray, Manche, Normandy, France (Phase 6 verified)",
+    "people_links": [
+      {
+        "id": "ancient_paternal_allied",
+        "name": "Ancient Kay · Donovan · Loughton · Whitmell",
+        "kinship": "Geoff's ancient allied clans",
+        "branch": "ancient"
+      },
+      {
+        "id": "martha_mowbray_chapman",
+        "name": "Martha Mowbray Chapman",
+        "kinship": "Geoff's 2× great-grandmother",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "mid_epworth_mowbray_axholme",
+    "name": "Epworth (Vinegarth Manor), Isle of Axholme, Lincolnshire",
+    "region": "East Anglia & Lincolnshire",
+    "lat": 53.52493,
+    "lon": -0.82019,
+    "people": [
+      "Ancient Kay · Donovan · Loughton · Whitmell (Geoff's ancient allied clans)",
+      "Martha Mowbray Chapman (Geoff's 2× great-grandmother)"
+    ],
+    "summary": "Chief Lincolnshire caput of the House of Mowbray (including 1215 Magna Carta surety William de Mowbray) and nearby Axholme Charterhouse (1397).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.52493,-0.82019",
+    "precision": "village",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6 Nominatim 5-decimal / OS / Archival Verification",
+    "canonical_url": "https://en.wikipedia.org/wiki/William_de_Mowbray",
+    "audit_note": "Epworth (Vinegarth Manor), Isle of Axholme, Lincolnshire (Phase 6 verified)",
+    "people_links": [
+      {
+        "id": "ancient_paternal_allied",
+        "name": "Ancient Kay · Donovan · Loughton · Whitmell",
+        "kinship": "Geoff's ancient allied clans",
+        "branch": "ancient"
+      },
+      {
+        "id": "martha_mowbray_chapman",
+        "name": "Martha Mowbray Chapman",
+        "kinship": "Geoff's 2× great-grandmother",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "mid_belvoir_castle",
+    "name": "Belvoir Castle, Leicestershire / Lincolnshire Rim",
+    "region": "Midlands (Northamptonshire & Warwickshire)",
+    "lat": 52.89469,
+    "lon": -0.78269,
+    "people": [
+      "Ancient Kay · Donovan · Loughton · Whitmell (Geoff's ancient allied clans)"
+    ],
+    "summary": "Towering Norman honor overlooking southern Lincolnshire associated with the early Mowbray and de Todeni barons.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.89469,-0.78269",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6 Nominatim 5-decimal / OS / Archival Verification",
+    "canonical_url": "https://en.wikipedia.org/wiki/Belvoir_Castle",
+    "audit_note": "Belvoir Castle, Leicestershire / Lincolnshire Rim (Phase 6 verified)",
+    "people_links": [
+      {
+        "id": "ancient_paternal_allied",
+        "name": "Ancient Kay · Donovan · Loughton · Whitmell",
+        "kinship": "Geoff's ancient allied clans",
+        "branch": "ancient"
+      }
+    ]
+  },
+  {
+    "id": "mid_lutton_luctone_1086",
+    "name": "Lutton ('Luctone', 1086 Domesday), Elloe Wapentake, Lincolnshire",
+    "region": "East Anglia & Lincolnshire",
+    "lat": 52.8043,
+    "lon": 0.12392,
+    "people": [
+      "Ancient Kay · Donovan · Loughton · Whitmell (Geoff's ancient allied clans)",
+      "Fenland Loughtons & Chapmans (1560) (Geoff's 1500s–1600s Fenland forebears)"
+    ],
+    "summary": "Logged in the 1086 Domesday Book as 'Luctone' (with a fishery rendering 12d.) right next to Gedney and Holbeach — the medieval Fenland phonetic twin of Loughton.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.80430,0.12392",
+    "precision": "village",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6 Nominatim 5-decimal / OS / Archival Verification",
+    "canonical_url": "https://opendomesday.org/",
+    "audit_note": "Lutton ('Luctone', 1086 Domesday), Elloe Wapentake, Lincolnshire (Phase 6 verified)",
+    "people_links": [
+      {
+        "id": "ancient_paternal_allied",
+        "name": "Ancient Kay · Donovan · Loughton · Whitmell",
+        "kinship": "Geoff's ancient allied clans",
+        "branch": "ancient"
+      },
+      {
+        "id": "tudor_fenland_chapman_loughton_1560",
+        "name": "Fenland Loughtons & Chapmans (1560)",
+        "kinship": "Geoff's 1500s–1600s Fenland forebears",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "ne_falstone_tarset_bellingham",
+    "name": "Falstone, Tarset (Black Middens Bastle) & Bellingham, North Tynedale",
+    "region": "North East & Yorkshire",
+    "lat": 55.18058,
+    "lon": -2.43589,
+    "people": [
+      "Ancient Sowerby · Ogilvie · Macklam (Tessa's ancient allied clans)",
+      "Border Reiver Robsons (1500s) (Tessa's 1500s–1600s Border heritage)"
+    ],
+    "summary": "Heartland of the Robson Border Reivers (one of North Tynedale's 'Four Graynes'), excommunicated by Prince Bishop Fox in 1498 and riders in the fierce 1597 Raid of Liddesdale.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=55.18058,-2.43589",
+    "precision": "landmark",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6 Nominatim 5-decimal / OS / Archival Verification",
+    "canonical_url": "https://englandsnortheast.co.uk/border-reivers/",
+    "audit_note": "Falstone, Tarset (Black Middens Bastle) & Bellingham, North Tynedale (Phase 6 verified)",
+    "people_links": [
+      {
+        "id": "ancient_sowerby_ogilvie_macklam",
+        "name": "Ancient Sowerby · Ogilvie · Macklam",
+        "kinship": "Tessa's ancient allied clans",
+        "branch": "ancient"
+      },
+      {
+        "id": "tynedale_robsons_1600",
+        "name": "Border Reiver Robsons (1500s)",
+        "kinship": "Tessa's 1500s–1600s Border heritage",
+        "branch": "maternal"
+      }
+    ]
+  },
+  {
+    "id": "eu_saint_aubin_normandy",
+    "name": "Saint-Aubin-sur-Scie, Normandy, France",
+    "region": "Europe & Mediterranean",
+    "lat": 49.87197,
+    "lon": 1.06961,
+    "people": [
+      "Ancient Sowerby · Ogilvie · Macklam (Tessa's ancient allied clans)",
+      "Mary ('Marie') Tobin (Tessa's grandmother)"
+    ],
+    "summary": "Norman origin of the knights 'de Saint Aubyn', who crossed into Ireland c.1170 to become the Tobins (Tóibín) of Tipperary.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=49.87197,1.06961",
+    "precision": "village",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6 Nominatim 5-decimal / OS / Archival Verification",
+    "canonical_url": "https://en.wikipedia.org/wiki/Tobin_(surname)",
+    "audit_note": "Saint-Aubin-sur-Scie, Normandy, France (Phase 6 verified)",
+    "people_links": [
+      {
+        "id": "ancient_sowerby_ogilvie_macklam",
+        "name": "Ancient Sowerby · Ogilvie · Macklam",
+        "kinship": "Tessa's ancient allied clans",
+        "branch": "ancient"
+      },
+      {
+        "id": "marie_tobin",
+        "name": "Mary ('Marie') Tobin",
+        "kinship": "Tessa's grandmother",
+        "branch": "maternal"
+      }
+    ]
+  },
+  {
+    "id": "irl_killaghy_castle_tipperary",
+    "name": "Killaghy Castle (Compsey), Mullinahone, Co. Tipperary, Ireland",
+    "region": "Ireland",
+    "lat": 52.51652,
+    "lon": -7.5141,
+    "people": [
+      "Ancient Sowerby · Ogilvie · Macklam (Tessa's ancient allied clans)",
+      "Mary ('Marie') Tobin (Tessa's grandmother)"
+    ],
+    "summary": "Founded c.1206 as a St Aubyn stronghold and held by senior Tobin chieftains of Compsey (Cumshinagh) for over 450 years until Cromwellian forfeitures c.1653.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.51652,-7.51410",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6 Nominatim 5-decimal / OS / Archival Verification",
+    "canonical_url": "https://killaghycastle.ie/",
+    "audit_note": "Killaghy Castle (Compsey), Mullinahone, Co. Tipperary, Ireland (Phase 6 verified)",
+    "people_links": [
+      {
+        "id": "ancient_sowerby_ogilvie_macklam",
+        "name": "Ancient Sowerby · Ogilvie · Macklam",
+        "kinship": "Tessa's ancient allied clans",
+        "branch": "ancient"
+      },
+      {
+        "id": "marie_tobin",
+        "name": "Mary ('Marie') Tobin",
+        "kinship": "Tessa's grandmother",
+        "branch": "maternal"
+      }
+    ]
+  },
+  {
+    "id": "mid_nuneaton_trent_valley",
+    "name": "Nuneaton Trent Valley Railway Station, Warwickshire",
+    "region": "Midlands (Northamptonshire & Warwickshire)",
+    "lat": 52.52627,
+    "lon": -1.46317,
+    "people": [
+      "Levi Charles Watkins (Geoff's 1st cousin 2× removed)",
+      "Harry Watkins (Nuneaton FC) (Geoff's 1st cousin 2× removed)",
+      "'Nina Vivienne' (Stage Star) (Geoff's 1st cousin 2× removed)"
+    ],
+    "summary": "West Coast Main Line hub where Andrew Watkins's eldest son Levi Charles Watkins (named after 1864 hero uncle Levi) served decades as Chief Goods Foreman, beside brother Harry Watkins (Chairman of Nuneaton Borough F.C.) and stage-star sister 'Nina Vivienne'.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.52627,-1.46317",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6 Nominatim 5-decimal / OS / Archival Verification",
+    "canonical_url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0003335%2F19500915&page=0006&article=096",
+    "audit_note": "Nuneaton Trent Valley Railway Station, Warwickshire (Phase 6 verified)",
+    "people_links": [
+      {
+        "id": "levi_charles_watkins",
+        "name": "Levi Charles Watkins",
+        "kinship": "Geoff's 1st cousin 2× removed",
+        "branch": "paternal"
+      },
+      {
+        "id": "charles_harry_watkins",
+        "name": "Harry Watkins (Nuneaton FC)",
+        "kinship": "Geoff's 1st cousin 2× removed",
+        "branch": "paternal"
+      },
+      {
+        "id": "lily_nina_vivienne_watkins",
+        "name": "'Nina Vivienne' (Stage Star)",
+        "kinship": "Geoff's 1st cousin 2× removed",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "mid_oversley_mill_alcester",
+    "name": "Oversley Mill, River Arrow, Alcester, Warwickshire",
+    "region": "Midlands (Northamptonshire & Warwickshire)",
+    "lat": 52.2108,
+    "lon": -1.8639,
+    "people": [
+      "James Adlard Loughton (Geoff's great-grandfather)",
+      "James & Wm. Loughton (1882) (Geoff's paternal great-uncles)"
+    ],
+    "summary": "Historic Warwickshire watermill run by Geoff's great-grandfather James Adlard Loughton in 1882 — scene of twin family tragedies when seven-year-old James drowned in July and three-year-old William Adlard died in December.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.21080,-1.86390",
+    "precision": "landmark",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6 Nominatim 5-decimal / OS / Archival Verification",
+    "canonical_url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000319%2F18820701&page=0008&article=043",
+    "audit_note": "Oversley Mill, River Arrow, Alcester, Warwickshire (Phase 6 verified)",
+    "people_links": [
+      {
+        "id": "james_adlard_loughton",
+        "name": "James Adlard Loughton",
+        "kinship": "Geoff's great-grandfather",
+        "branch": "paternal"
+      },
+      {
+        "id": "james_william_loughton_1882",
+        "name": "James & Wm. Loughton (1882)",
+        "kinship": "Geoff's paternal great-uncles",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "nw_poulton_le_fylde",
+    "name": "St Chad's Church & 110 Moorland Road, Poulton-le-Fylde, Lancashire",
+    "region": "North West (Lancashire & Cheshire)",
+    "lat": 53.8477,
+    "lon": -2.9918,
+    "people": [
+      "Clifton Kay (Poulton & IoM) (Geoff's maternal 1st cousin)",
+      "Ian Michael Kay (Philip & Kristian's 2nd cousin (Geoff's 1C1R))",
+      "Uncle Frank Kay ('OUR FRANK') (Geoff's uncle)",
+      "Garth & Clifton Kay (Geoff's first cousins)"
+    ],
+    "summary": "Three miles from Blackpool — where Uncle Frank's elder son Frank Clifton Kay (Chartered Auctioneer) wed Annette Pavey on 6 June 1959 and baptised son Ian Michael at nearby Singleton (1962), solving the Blackpool 'RFR' campervan plate!",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.84770,-2.99180",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6 Nominatim 5-decimal / OS / Archival Verification",
+    "canonical_url": "https://www.lan-opc.org.uk/Poulton-le-Fylde/stchad_marriagesnot1957-1963.html",
+    "audit_note": "St Chad's Church & 110 Moorland Road, Poulton-le-Fylde, Lancashire (Phase 6 verified)",
+    "people_links": [
+      {
+        "id": "frank_clifton_kay",
+        "name": "Clifton Kay (Poulton & IoM)",
+        "kinship": "Geoff's maternal 1st cousin",
+        "branch": "paternal"
+      },
+      {
+        "id": "ian_michael_kay",
+        "name": "Ian Michael Kay",
+        "kinship": "Philip & Kristian's 2nd cousin (Geoff's 1C1R)",
+        "branch": "paternal"
+      },
+      {
+        "id": "frank_kay_uncle_frank",
+        "name": "Uncle Frank Kay ('OUR FRANK')",
+        "kinship": "Geoff's uncle",
+        "branch": "paternal"
+      },
+      {
+        "id": "garth_kay",
+        "name": "Garth & Clifton Kay",
+        "kinship": "Geoff's first cousins",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "nw_laxey_iom",
+    "name": "Laxey & Port St. Mary, Isle of Man",
+    "region": "North West (Lancashire & Cheshire)",
+    "lat": 54.2302,
+    "lon": -4.4008,
+    "people": [
+      "Clifton Kay (Poulton & IoM) (Geoff's maternal 1st cousin)"
+    ],
+    "summary": "Isle of Man homes (Glen Chass, Port St. Mary & 'Pine Lodge', Laxey) of Geoff's maternal first cousin Frank Clifton ('Clifton') Kay (1980 Isle of Man Times).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=54.23020,-4.40080",
+    "precision": "village",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6 Nominatim 5-decimal / OS / Archival Verification",
+    "canonical_url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000169%2F19800129&page=0001&article=006",
+    "audit_note": "Laxey & Port St. Mary, Isle of Man (Phase 6 verified)",
+    "people_links": [
+      {
+        "id": "frank_clifton_kay",
+        "name": "Clifton Kay (Poulton & IoM)",
+        "kinship": "Geoff's maternal 1st cousin",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "afr_freetown_kambia_sierra_leone",
+    "name": "Freetown & Kambia, Sierra Leone, West Africa",
+    "region": "Africa & Middle East",
+    "lat": 8.484,
+    "lon": -13.22994,
+    "people": [
+      "Bert Gallagher (Sierra Leone) (Geoff's maternal 1st cousin once removed)",
+      "Anthony, Brian & Peter Gallagher (Geoff's maternal 2nd cousins)",
+      "Dr. Arthur Robin Gallagher (Geoff's maternal 2nd cousin)"
+    ],
+    "summary": "West African home for 17 years (1928–1945) of Ada Maud Donnaven's son James Albert ('Bert') Gallagher and Pat Dill (married Kambia, 11 Apr 1928), where all four Gallagher sons — including 2026 PhD author Dr. Arthur Robin Gallagher — trace their roots.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=8.48400,-13.22994",
+    "precision": "city",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6 Nominatim 5-decimal / OS / Archival Verification",
+    "canonical_url": "https://ray.yorksj.ac.uk/id/eprint/15486/",
+    "audit_note": "Freetown & Kambia, Sierra Leone, West Africa (Phase 6 verified)",
+    "people_links": [
+      {
+        "id": "james_albert_bert_gallagher",
+        "name": "Bert Gallagher (Sierra Leone)",
+        "kinship": "Geoff's maternal 1st cousin once removed",
+        "branch": "paternal"
+      },
+      {
+        "id": "anthony_brian_peter_gallagher",
+        "name": "Anthony, Brian & Peter Gallagher",
+        "kinship": "Geoff's maternal 2nd cousins",
+        "branch": "paternal"
+      },
+      {
+        "id": "arthur_robin_gallagher",
+        "name": "Dr. Arthur Robin Gallagher",
+        "kinship": "Geoff's maternal 2nd cousin",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "asia_taiyuan_shanxi_china",
+    "name": "Taiyuan, Shanxi Province, China",
+    "region": "Asia",
+    "lat": 37.87059,
+    "lon": 112.54888,
+    "people": [
+      "Rev. Arthur Sowerby (China) (Tessa's 2nd cousin 3× removed)",
+      "Arthur de Carle Sowerby (China) (Tessa's 3rd cousin 2× removed)",
+      "Flora McCoy & Edward Sowerby (Tessa's 3rd cousins 2× removed)"
+    ],
+    "summary": "40-year Baptist mission station of Rev. Arthur Sowerby (escaped the 1900 Boxer Taiyuan Massacre on furlough) and birthplace of explorer-naturalist Arthur de Carle Sowerby (1885–1954) and Flora Grace McCoy.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.87059,112.54888",
+    "precision": "city",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6 Nominatim 5-decimal / OS / Archival Verification",
+    "canonical_url": "https://siarchives.si.edu/collections/siris_arc_217420",
+    "audit_note": "Taiyuan, Shanxi Province, China (Phase 6 verified)",
+    "people_links": [
+      {
+        "id": "rev_arthur_sowerby_china",
+        "name": "Rev. Arthur Sowerby (China)",
+        "kinship": "Tessa's 2nd cousin 3× removed",
+        "branch": "maternal"
+      },
+      {
+        "id": "arthur_de_carle_sowerby",
+        "name": "Arthur de Carle Sowerby (China)",
+        "kinship": "Tessa's 3rd cousin 2× removed",
+        "branch": "maternal"
+      },
+      {
+        "id": "flora_grace_sowerby_mccoy",
+        "name": "Flora McCoy & Edward Sowerby",
+        "kinship": "Tessa's 3rd cousins 2× removed",
+        "branch": "maternal"
+      }
+    ]
+  },
+  {
+    "id": "asia_shanghai_museum_china",
+    "name": "Royal Asiatic Society / Old Shanghai Museum (20 Museum Rd), Shanghai, China",
+    "region": "Asia",
+    "lat": 31.2427,
+    "lon": 121.4879,
+    "people": [
+      "Arthur de Carle Sowerby (China) (Tessa's 3rd cousin 2× removed)"
+    ],
+    "summary": "Historic Shanghai Museum rebuilt in the 1930s by Honorary Director Arthur de Carle Sowerby with landmark Giant Panda and Peking Man dioramas, and editorial home of The China Journal (1923–41).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.24270,121.48790",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6 Nominatim 5-decimal / OS / Archival Verification",
+    "canonical_url": "https://en.wikipedia.org/wiki/Arthur_de_Carle_Sowerby",
+    "audit_note": "Royal Asiatic Society / Old Shanghai Museum (20 Museum Rd), Shanghai, China (Phase 6 verified)",
+    "people_links": [
+      {
+        "id": "arthur_de_carle_sowerby",
+        "name": "Arthur de Carle Sowerby (China)",
+        "kinship": "Tessa's 3rd cousin 2× removed",
+        "branch": "maternal"
+      }
+    ]
+  },
+  {
+    "id": "asia_lei_cheng_uk_hong_kong",
+    "name": "Lei Cheng Uk Han Tomb Museum & University of Hong Kong, Hong Kong",
+    "region": "Asia",
+    "lat": 22.33806,
+    "lon": 114.15972,
+    "people": [
+      "Prof. F. S. Drake (Hong Kong) (Tessa's 3rd cousin 2× removed)"
+    ],
+    "summary": "2,000-year-old Eastern Han brick tomb in Kowloon excavated in 1955 under Sowerby–Drake cousin Prof. Frederick Seguier Drake, Head of Chinese Studies and Dean of Arts at the University of Hong Kong.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=22.33806,114.15972",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6 Nominatim 5-decimal / OS / Archival Verification",
+    "canonical_url": "https://en.wikipedia.org/wiki/Frederick_Seguier_Drake",
+    "audit_note": "Lei Cheng Uk Han Tomb Museum & University of Hong Kong, Hong Kong (Phase 6 verified)",
+    "people_links": [
+      {
+        "id": "frederick_seguier_drake",
+        "name": "Prof. F. S. Drake (Hong Kong)",
+        "kinship": "Tessa's 3rd cousin 2× removed",
+        "branch": "maternal"
+      }
+    ]
+  },
+  {
+    "id": "se_runnymede_memorial",
+    "name": "Runnymede Air Forces Memorial (Panel 281), Englefield Green, Surrey",
+    "region": "South East & South West England",
+    "lat": 51.43795,
+    "lon": -0.56482,
+    "people": [
+      "WO2 Kenneth McCoy, RCAF (Tessa's 4th cousin once removed)"
+    ],
+    "summary": "Commemorates China-born Sowerby cousin WO2 Kenneth Lloyd Douglas McCoy, RCAF (1921–1945), who escaped capture after being shot down over Duisburg in May 1944, returned to combat flying, and fell over the Kattegat in March 1945.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.43795,-0.56482",
+    "precision": "landmark",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6 Nominatim 5-decimal / OS / Archival Verification",
+    "canonical_url": "https://www.cwgc.org/find-war-casualty/casualty/1079209/mccoy,-kenneth-lloyd-douglas/",
+    "audit_note": "Runnymede Air Forces Memorial (Panel 281), Englefield Green, Surrey (Phase 6 verified)",
+    "people_links": [
+      {
+        "id": "kenneth_mccoy_rcaf",
+        "name": "WO2 Kenneth McCoy, RCAF",
+        "kinship": "Tessa's 4th cousin once removed",
+        "branch": "maternal"
+      }
+    ]
+  },
+  {
+    "id": "anz_brightwater_wakefield_nz",
+    "name": "Brightwater, Aniseed Valley & Wakefield, Nelson, New Zealand",
+    "region": "Australia & New Zealand",
+    "lat": -41.3774,
+    "lon": 173.1112,
+    "people": [
+      "Mary Ann Faulkner (NZ 1856) (Geoff's 1st cousin 4× removed)",
+      "Murcott Children (Nelson, NZ) (Geoff's 2nd cousins 3× removed)",
+      "Henry Murcott (NZ Hero) (Geoff's 3rd cousin 2× removed)",
+      "Annie Russ & J. F. Murcott (NZ) (Geoff's 3rd cousins 2× removed)"
+    ],
+    "summary": "South Island pioneer settlements founded by 1856 Emma Colvin immigrants Mary Ann Faulkner (Elisha Linnell Sr.'s granddaughter) & George Murcott, home to one-armed pioneer hero Henry Murcott (1888–1951).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-41.37740,173.11120",
+    "precision": "village",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 6 Nominatim 5-decimal / OS / Archival Verification",
+    "canonical_url": "https://www.theprow.org.nz/people/henry-and-eliza-murcott-nee-harman/",
+    "audit_note": "Brightwater, Aniseed Valley & Wakefield, Nelson, New Zealand (Phase 6 verified)",
+    "people_links": [
+      {
+        "id": "mary_ann_faulkner_murcott",
+        "name": "Mary Ann Faulkner (NZ 1856)",
+        "kinship": "Geoff's 1st cousin 4× removed",
+        "branch": "paternal"
+      },
+      {
+        "id": "thomas_lucy_murcott_nz",
+        "name": "Murcott Children (Nelson, NZ)",
+        "kinship": "Geoff's 2nd cousins 3× removed",
+        "branch": "paternal"
+      },
+      {
+        "id": "henry_murcott_nz",
+        "name": "Henry Murcott (NZ Hero)",
+        "kinship": "Geoff's 3rd cousin 2× removed",
+        "branch": "paternal"
+      },
+      {
+        "id": "annie_murcott_russ_nz",
+        "name": "Annie Russ & J. F. Murcott (NZ)",
+        "kinship": "Geoff's 3rd cousins 2× removed",
+        "branch": "paternal"
+      }
+    ]
   }
 ];
