@@ -12476,5 +12476,77 @@ window.HERITAGE_LOCATIONS = [
     ],
     "branch": "paternal",
     "summary": "Headquarters of Lord Northcliffe's Amalgamated Press subscription arm, The Educational Book Company Ltd., to which Eliza Ann Kay of Nuneaton faithfully remitted £6 0s. 0d. in hard-won shillings and Postal Orders between September 1918 and 16 October 1919 (Account No. 015888) to buy Arthur Mee's 8-volume Children's Encyclopaedia for thirteen-year-old Winifred and young Fred."
+  },
+  {
+    "id": "amr_nyc_city_hall_astoria",
+    "name": "New York City Hall (Room No. 8, Board of Aldermen) — 1889 Kay–Donnaven Wedding",
+    "region": "Americas & Caribbean",
+    "lat": 40.7128,
+    "lon": -74.006,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.7128,-74.0060",
+    "precision": "exact",
+    "audit_note": "Exact verified wedding venue from the original 18 October 1889 Certificate of Marriage & Room No. 8 City Hall Board of Aldermen envelope inside Winifred Kay's handbag.",
+    "people": [
+      "Alfred Hilton Kay & Eliza Ann Donnaven (married here Friday 18 October 1889 by Alderman Cornelius Flynn)",
+      "Robert Dawson Kay (witness, of Astoria, N.Y.)"
+    ],
+    "people_links": [
+      {
+        "id": "alfred_hilton_kay",
+        "name": "Alfred Hilton Kay",
+        "kinship": "Geoff's maternal grandfather",
+        "branch": "paternal"
+      },
+      {
+        "id": "eliza_ann_donnaven",
+        "name": "Eliza Ann Donnaven / Kay",
+        "kinship": "Geoff's maternal grandmother",
+        "branch": "paternal"
+      },
+      {
+        "id": "robert_dawson_kay",
+        "name": "Robert Dawson Kay",
+        "kinship": "Geoff's maternal great-uncle",
+        "branch": "paternal"
+      }
+    ],
+    "branch": "paternal",
+    "summary": "Landmark Manhattan civic hall where — unlocked directly from Winifred Kay's handbag — Alfred Hilton Kay (25) and Eliza Ann Donnaven (21), both resident in Astoria, Queens, were joined in marriage on Friday 18 October 1889 by Tammany Hall 1st District Alderman Cornelius Flynn (Office of the Board of Aldermen, Room No. 8 City Hall), witnessed by elder brother Robert Dawson Kay and William F. Dixson and sealed by Civil War veteran Henry A. Van Pelt, Commissioner of Deeds."
+  },
+  {
+    "id": "amr_astoria_queens_ny",
+    "name": "Astoria, Queens, New York (1889 Residence of Alfred, Eliza Ann & Robert Kay)",
+    "region": "Americas & Caribbean",
+    "lat": 40.7644,
+    "lon": -73.9235,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.7644,-73.9235",
+    "precision": "locality",
+    "audit_note": "Stated residence of Alfred H. Kay, Eliza Ann Donnaven, witness Robert Dawson Kay, and witness William F. Dixson on their 18 October 1889 New York City Hall Marriage Certificate — right beside Queens' 1889 College Point India-rubber hub (I. B. Kleinert & Poppenhusen).",
+    "people": [
+      "Alfred Hilton Kay & Eliza Ann Donnaven (resident here Oct 1889)",
+      "Robert Dawson Kay (rubber manager & brother, resident here Oct 1889)"
+    ],
+    "people_links": [
+      {
+        "id": "alfred_hilton_kay",
+        "name": "Alfred Hilton Kay",
+        "kinship": "Geoff's maternal grandfather",
+        "branch": "paternal"
+      },
+      {
+        "id": "eliza_ann_donnaven",
+        "name": "Eliza Ann Donnaven / Kay",
+        "kinship": "Geoff's maternal grandmother",
+        "branch": "paternal"
+      },
+      {
+        "id": "robert_dawson_kay",
+        "name": "Robert Dawson Kay",
+        "kinship": "Geoff's maternal great-uncle",
+        "branch": "paternal"
+      }
+    ],
+    "branch": "paternal",
+    "summary": "Northwestern Queens waterfront town across the East River from Manhattan where Lancashire rubber-works managers Alfred Hilton Kay and Robert Dawson Kay lived alongside bride Eliza Ann Donnaven in October 1889 — steps from College Point's booming India-rubber factories (I. B. Kleinert Rubber Co.'s new 1889 brick plant & Poppenhusen's India Rubber Comb Works) — before Alfred & Eliza returned to Manchester for eldest daughter Marion's birth in late 1890."
   }
 ];
