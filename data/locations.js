@@ -473,7 +473,7 @@ window.HERITAGE_LOCATIONS = [
       "G. B. Sowerby III (Tessa's great-grandfather)",
       "Edith Sowerby (1871) (Tessa's half-great-aunt)",
       "G. B. Sowerby IV (Sydney) (Tessa's half-great-uncle)",
-      "Jessie & Dr. Margaret Lacey (Tessa's half-aunt & cousin)",
+      "Jessie & Dr. Margaret Lacey (Tessa's half-great-aunt & half-1st cousin 1× rem.)",
       "Rosetta Wilkie Sowerby (Wife of Tessa's great-grandfather)"
     ],
     "summary": "1881 residence ('Fontenay Lodge') of George Brettingham Sowerby III and his legal family in Tottenham/Wood Green, originating the house name 'Fontenay' carried to Richmond and Tamworth, Australia.",
@@ -524,7 +524,7 @@ window.HERITAGE_LOCATIONS = [
     "lon": -0.28964,
     "people": [
       "G. B. Sowerby III (Tessa's great-grandfather)",
-      "Jessie & Dr. Margaret Lacey (Tessa's half-aunt & cousin)",
+      "Jessie & Dr. Margaret Lacey (Tessa's half-great-aunt & half-1st cousin 1× rem.)",
       "Rosetta Wilkie Sowerby (Wife of Tessa's great-grandfather)"
     ],
     "summary": "Final home ('Fontenay') near Kew Gardens of biological great-great-grandfather George Brettingham Sowerby III (d. 31 Jan 1921, estate £3,572) and his widow Rosetta (d. 7 Dec 1924).",
@@ -706,7 +706,7 @@ window.HERITAGE_LOCATIONS = [
       "John Wallace ('Stamp King') (Tessa's 1st cousin 2× removed)",
       "H. & A. Wallace (Philatector) (Tessa's 2nd cousins once removed)"
     ],
-    "summary": "City of London headquarters of H. & A. Wallace (Philatelists) Ltd., run by John Wallace's sons Herbert and Albert, publishers of classic catalogues and inventors of The Philatector (GB522018A).",
+    "summary": "City of London headquarters of H. & A. Wallace (Philatelists) Ltd., run by John Wallace's sons Herbert and Albert, publishers of classic catalogues and distributors of The Philatector (GB522018A, invented by H. Levy).",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.51654,-0.08363",
     "precision": "building",
     "confidence": "[CONFIRMED]",
@@ -952,7 +952,7 @@ window.HERITAGE_LOCATIONS = [
     "people": [
       "Eudolphine ('Dolphe') Calvert (Tessa's 1st cousin 2× removed)"
     ],
-    "summary": "Final residence of previously unknown sister Grace Bernardine Easley Calvert (d. 11 April 1932, estate £1,205 administered by brother Eudolphine John Calvert).",
+    "summary": "Final residence of Grace Bernardine Easley Calvert (d. 11 April 1932, estate £1,205 administered by her parents Eudolphine John and Bridget Bernardine Calvert).",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.48884,-0.20509",
     "precision": "building",
     "confidence": "[CONFIRMED]",
@@ -2647,7 +2647,7 @@ window.HERITAGE_LOCATIONS = [
       "James Loughton Sr. (Geoff's 2× great-grandfather)",
       "Martha Mowbray Chapman (Geoff's 2× great-grandmother)"
     ],
-    "summary": "Historic Chilvers Coton pub ('The Dug', demolished 1964) founded and run by South Lincolnshire migrants James and Martha Mowbray Loughton, parents of James Adlard Loughton.",
+    "summary": "Historic Chilvers Coton pub ('The Dug', renamed The Merevale in 1964 and open until May 2004) founded and run by South Lincolnshire migrants James and Martha Mowbray Loughton, parents of James Adlard Loughton.",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.52178,-1.47027",
     "precision": "street",
     "confidence": "[CONFIRMED]",
@@ -2681,7 +2681,7 @@ window.HERITAGE_LOCATIONS = [
       "Pte. Harry Loughton (KIA 1916) (Geoff's great-uncle (KIA 1916))",
       "Sarah Ann Loughton (Geoff's grandmother)",
       "Mary Ann Bosworth (Geoff's great-grandmother)",
-      "Albert, Arthur, Alice, Edith & Lily (Geoff's great-aunts & uncles)",
+      "William Adlard, James, Priscilla & Adlard (Geoff's great-aunts & uncles)",
       "Frederick & Martha Loughton (Geoff's great-uncles & aunt)"
     ],
     "summary": "Home of railway/colliery engine driver James Adlard Loughton and Mary Ann Bosworth from at least 1904, right beside Nuneaton's Trent Valley LNWR engine sheds and son Frederick at No. 51.",
@@ -2718,7 +2718,7 @@ window.HERITAGE_LOCATIONS = [
       },
       {
         "id": "loughton_younger_siblings",
-        "name": "Albert, Arthur, Alice, Edith & Lily",
+        "name": "William Adlard, James, Priscilla & Adlard",
         "kinship": "Geoff's great-aunts & uncles",
         "branch": "paternal"
       },
@@ -2801,7 +2801,7 @@ window.HERITAGE_LOCATIONS = [
       "Beatrice & Charles Cure (Geoff's aunt)",
       "Uncle Bob Kay (Nuneaton) (Geoff's uncle)"
     ],
-    "summary": "Nuneaton family home of Alfred Hilton Kay and Eliza Ann Donnaven (where Eliza died on 13 January 1929 and where the Easter 1923 Kay family photographs were taken).",
+    "summary": "Nuneaton family home of Alfred Hilton Kay and Eliza Ann Donnaven (where Eliza died on 13 January 1929 (moving here from 20 Attleborough Road after Alfred's death in April 1924)).",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.52140,-1.46357",
     "precision": "building",
     "confidence": "[CONFIRMED]",
@@ -2933,7 +2933,7 @@ window.HERITAGE_LOCATIONS = [
     "people": [
       "Uncle Bob Kay (Nuneaton) (Geoff's uncle)"
     ],
-    "summary": "Attleborough, Nuneaton residence of Winifred Kay's elder brother Robert Nicholas Hilton Kay (d. 28 March 1965, estate £3,095).",
+    "summary": "Attleborough, Nuneaton residence of Winifred Kay's elder brother Robert Nicholas Hilton Kay (d. 28 March 1965, estate £5,396).",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.50676,-1.44682",
     "precision": "building",
     "confidence": "[CONFIRMED]",
@@ -3287,8 +3287,7 @@ window.HERITAGE_LOCATIONS = [
       "Alfred Hilton Kay (Geoff's grandfather)",
       "Eliza Ann Donnaven (Geoff's grandmother)",
       "Aunt Queen & Paddy Wilkinson (Geoff's aunt)",
-      "Aunt Nell (Maud Eleanor Kay) (Geoff's aunt)",
-      "Mary Ann Burch (Geoff's great-grandmother)"
+      "Aunt Nell (Maud Eleanor Kay) (Geoff's aunt)"
     ],
     "summary": "1888–1901 Nottinghamshire base where Alfred Hilton Kay served as Works Manager (named in Hilton Kay's 1888 will; adjacent to Northern Rubber Co. Victoria Works) and where daughters Nell and Queenie were born. Winifred Kay's handbag preserved two original letters (21 May 1883 & Whitsun Eve 23 May 1885) written to young Alfred Hilton Kay by Northern Rubber Co. chief Francis ('Frank') Pegler (1856–1938; High Sheriff of Notts 1919, co-founder of Peglers Valves of Doncaster, and grandfather of Flying Scotsman saviour Alan Pegler!), plus W. Henry Todd's 26 Feb 1901 Burch-estate letter misaddressed by his Manchester clerk as '23 Cross Hill, Bedford [Retford], Notts.'",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.31689,-0.94711",
@@ -3368,7 +3367,7 @@ window.HERITAGE_LOCATIONS = [
       "Philip & Kristian Calvert Linnell (Sons of Geoff & Tessa)",
       "Harry Donovan ('Don') Linnell (Geoff's brother)"
     ],
-    "summary": "Longtime Stockport family home of master plumber Harry Wilfred Linnell (d. 2 June 1986) and Winifred Kay after relocating from Nuneaton between 1938 and 1939.",
+    "summary": "Longtime Stockport family home of master plumber Harry Wilfred Linnell (d. 2 June 1986) and Winifred Kay after relocating from Nuneaton between late 1939 and 1941.",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.43142,-2.18206",
     "precision": "building",
     "confidence": "[CONFIRMED]",
@@ -4255,7 +4254,7 @@ window.HERITAGE_LOCATIONS = [
       "Clan Ogilvy · Dunnottar (1651) (Tessa's 1600s Clan Ogilvy heritage)",
       "Ancient Sowerby · Ogilvie · Macklam (Tessa's ancient allied clans)"
     ],
-    "summary": "Historic Angus seat immediately east of Blairgowrie where King William the Lion granted the Barony of Ogilvy to Gillebride, Earl of Angus in 1172.",
+    "summary": "Historic Angus seat immediately east of Blairgowrie where King William the Lion granted the Barony of Ogilvy around 1172 to Gilbert, son of Gillebride, Earl of Angus.",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=56.60832,-3.00319",
     "precision": "village",
     "confidence": "[CONFIRMED]",
@@ -5666,7 +5665,7 @@ window.HERITAGE_LOCATIONS = [
     "people": [
       "Sgt. Charles Macklam (KIA 1944) (Tessa's Durham Macklam cousin)"
     ],
-    "summary": "Normandy burial place of Sgt. Charles Norman Macklam (6th Bn. Durham Light Infantry, killed 14 June 1944 near Tilly-sur-Seulles aged 25 — the smallest CWGC cemetery in Normandy, holding just 47 graves).",
+    "summary": "Normandy burial place of Sgt. Charles Norman Macklam (6th Bn. Durham Light Infantry, killed 18 July 1944 aged 38, resting in Row B, Grave 12 — the smallest CWGC cemetery in Normandy, holding just 47 graves).",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=49.21013,-0.65195",
     "precision": "cemetery",
     "confidence": "[CONFIRMED]",
@@ -5692,7 +5691,7 @@ window.HERITAGE_LOCATIONS = [
       "Aunt Queen & Paddy Wilkinson (Geoff's aunt)",
       "Aunt Nell (Maud Eleanor Kay) (Geoff's aunt)"
     ],
-    "summary": "Swiss landmark featured on the c.1960 Swiss holiday postcard (20-rappen Grossmünster stamp) sent to Paddy Wilkinson at 'The Cottage, Rear of Townfield Hall, Altrincham' signed 'Love Queen, Nell & Nance'.",
+    "summary": "Swiss landmark featured on the c.1960 Swiss holiday postcard (30-centime Grossmünster stamp) sent to Paddy Wilkinson at 'The Cottage, Rear of Townfield Hall, Altrincham' signed 'Love Queen, Nell & Nance'.",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=47.37012,8.54391",
     "precision": "building",
     "confidence": "[CONFIRMED]",
@@ -6160,7 +6159,7 @@ window.HERITAGE_LOCATIONS = [
     "lat": 51.61294,
     "lon": -0.12028,
     "people": [
-      "Jessie & Dr. Margaret Lacey (Tessa's half-aunt & cousin)"
+      "Jessie & Dr. Margaret Lacey (Tessa's half-great-aunt & half-1st cousin 1× rem.)"
     ],
     "summary": "1921 Census home of G. B. Sowerby III's eldest daughter Jessie Lacey, portfolio manufacturer & fine-art dealer Harry Lacey, Edith S. Lacey, and Board of Agriculture research scientist Dr. Margaret Sowerby Lacey.",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.61481,-0.12734",
@@ -6375,7 +6374,7 @@ window.HERITAGE_LOCATIONS = [
     "people": [
       "David Aitken Ogilvie (Tessa's 2× great-grandfather)",
       "George Ogilvie (Tessa's 3× great-grandfather)",
-      "Aunt Janet Hovell (Tessa's 2× great-aunt)",
+      "Aunt Janet Hovell (Tessa's 3× great-aunt)",
       "Aunt Sarah L. Ogilvie (1817) (Tessa's 2× great-aunt (1817 namesake))"
     ],
     "summary": "Birthplace of David Aitken Ogilvie (c.1811), sister Janet (1813), sister Elizabeth (1816), and Aunt Sarah Livingston Ogilvie (bap. 31 Aug 1817 — exact namesake of our 1848 Sarah!). In 1851 (282/58/35), 43 Todburn Lane housed druggist brothers William & George Ogilvie, widowed mother Christina (67), sister Elizabeth, and married sister Jane Robertson next door.",
@@ -6585,7 +6584,7 @@ window.HERITAGE_LOCATIONS = [
       "George Ogilvie (Tessa's 3× great-grandfather)",
       "Christian Donaldson (Tessa's 3× great-grandmother)",
       "Margaret, Elizabeth & Jane (Tessa's 2× great-aunts)",
-      "Druggists William & George (Tessa's 2× great-uncles)",
+      "Druggists William & George (Tessa's 3× great-uncles)",
       "Ancient Sowerby · Ogilvie · Macklam (Tessa's ancient allied clans)"
     ],
     "summary": "Burial ground of Tessa's maternal 3× great-grandmother Christina Ogilvie née Donaldson (buried Abbey Churchyard, Arbroath, Aug 1859, D1859 279/45), and home of her druggist sons George Peter Kellie Ogilvie (2 Millgate Loan) & William Ogilvie and daughter Janet Cartwright (24 Howard Street, St Vigeans, d. 21 Nov 1872). Also the exact battleground of the bloody Battle of Arbroath (23 Jan 1446), where Clan Ogilvy fought the Lindsays right outside the Abbey gates 413 years before Christian Donaldson Ogilvie was buried here!",
@@ -6632,7 +6631,7 @@ window.HERITAGE_LOCATIONS = [
     "lon": -3.78389,
     "people": [
       "George Ogilvie (Tessa's 3× great-grandfather)",
-      "Druggists William & George (Tessa's 2× great-uncles)"
+      "Druggists William & George (Tessa's 3× great-uncles)"
     ],
     "summary": "Regimental posting of Tessa's 3× great-grandfather George Ogilvie of the Stirlingshire Militia during the Napoleonic Wars, where eldest son William Ogilvie (later Dundee & Arbroath Druggist) was born on 17 June 1810 (confirmed on 1851 Dundee Census 282/58/35).",
     "branch": "maternal",
@@ -7002,7 +7001,7 @@ window.HERITAGE_LOCATIONS = [
     "lat": 51.49911,
     "lon": -0.17473,
     "people": [
-      "Jessie & Dr. Margaret Lacey (Tessa's half-aunt & cousin)"
+      "Jessie & Dr. Margaret Lacey (Tessa's half-great-aunt & half-1st cousin 1× rem.)"
     ],
     "summary": "Bacteriological laboratory where Dr. Margaret Sowerby Lacey (1893–1992, granddaughter of G. B. Sowerby III) conducted her pioneering 1946 Nature antibiotic research.",
     "precision": "Exact Building",
@@ -7316,7 +7315,7 @@ window.HERITAGE_LOCATIONS = [
     "people": [
       "George Calvert (Tessa's grandfather)"
     ],
-    "summary": "Headquarters of the Royal Philatelic Society London on Thursday 15 May 1919 when George Calvert was elected Fellow alongside H.R.H. the Prince of Wales.",
+    "summary": "Headquarters of the Royal Philatelic Society London on Thursday 15 May 1919 when George Calvert was elected Fellow (listed in the June 1919 Annual Report on the same 1918–19 session roll led by H.R.H. the Prince of Wales).",
     "precision": "Exact Building",
     "verified_by": "ArcGIS PointAddress (score 99.19) -> 4 Southampton Row, Bloomsbury, Camden, London, England, WC1B 4AR",
     "people_links": [
@@ -8467,8 +8466,8 @@ window.HERITAGE_LOCATIONS = [
     "id": "mid_blakesley_sewell",
     "name": "Blakesley & Sewell, Northamptonshire NN12",
     "region": "Midlands Core (Northants, Oxon & Warwickshire)",
-    "lat": 52.14335,
-    "lon": -1.02881,
+    "lat": 52.1465,
+    "lon": -1.0857,
     "people": [
       "Ancient Linnell (de Lunel) (Geoff's medieval surname roots (1181))"
     ],
@@ -8483,7 +8482,8 @@ window.HERITAGE_LOCATIONS = [
         "branch": "ancient"
       }
     ],
-    "branch": "paternal"
+    "branch": "paternal",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.1465,-1.0857"
   },
   {
     "id": "mid_deacon_st_nuneaton",
@@ -9052,7 +9052,7 @@ window.HERITAGE_LOCATIONS = [
       "Tudor Kays of Bury (1598) (Geoff's 1500s–1600s Bury forebears)",
       "Ancient Kay · Donovan · Loughton · Whitmell (Geoff's ancient allied clans)"
     ],
-    "summary": "Medieval Lancashire homeland of the Kay clan (recorded at Cobhouse by 1346) where James Kay married Mary Hilton by bond in 1783.",
+    "summary": "Medieval Lancashire homeland of the Kay clan (recorded at Cobhouse by 1346) home of manufacturer James Kay, who married Mary Hilton at St Leonard's, Middleton by bond in 1783.",
     "precision": "Town / Parish",
     "verified_by": "ArcGIS POI (score 99.2) -> Bury Parish Church",
     "people_links": [
@@ -9670,7 +9670,7 @@ window.HERITAGE_LOCATIONS = [
       "Sarah Livingston Ogilvie (Tessa's great-grandmother)",
       "Christian Donaldson (Tessa's 3× great-grandmother)",
       "William Donaldson (Tessa's 4× great-grandfather)",
-      "Aunt Janet Hovell (Tessa's 2× great-aunt)",
+      "Aunt Janet Hovell (Tessa's 3× great-aunt)",
       "Jessie Ogilvie (1850) (Tessa's 2× great-aunt)"
     ],
     "summary": "Coupar Angus street where Christina Ogilvie née Donaldson died aged 77 on 3 August 1859, and where Aunt Janet Hovell sheltered 12-year-old Sarah & 11-year-old Jessie in 1861 just two doors from great-aunts Sophia & Sarah Donaldson.",
@@ -9783,7 +9783,7 @@ window.HERITAGE_LOCATIONS = [
       "George Ogilvie (Tessa's 3× great-grandfather)",
       "Christian Donaldson (Tessa's 3× great-grandmother)",
       "Margaret, Elizabeth & Jane (Tessa's 2× great-aunts)",
-      "Druggists William & George (Tessa's 2× great-uncles)"
+      "Druggists William & George (Tessa's 3× great-uncles)"
     ],
     "summary": "1851 Census home in Dundee of Druggist brothers William & George Ogilvie, widowed mother Christina (67), sister Elizabeth, and married sister Jane Robertson next door.",
     "precision": "Historic Street",
@@ -9824,7 +9824,7 @@ window.HERITAGE_LOCATIONS = [
     "lon": -2.58769,
     "people": [
       "George Ogilvie (Tessa's 3× great-grandfather)",
-      "Druggists William & George (Tessa's 2× great-uncles)"
+      "Druggists William & George (Tessa's 3× great-uncles)"
     ],
     "summary": "Pharmacy and home of Druggist George Peter Kellie Ogilvie (1819–1876, brother of David Aitken Ogilvie), who signed sister Janet Cartwright's 1872 death certificate.",
     "precision": "Exact Building",
@@ -9854,7 +9854,7 @@ window.HERITAGE_LOCATIONS = [
     "people": [
       "George Ogilvie (Tessa's 3× great-grandfather)",
       "Sarah Livingston Ogilvie (Tessa's great-grandmother)",
-      "Aunt Janet Hovell (Tessa's 2× great-aunt)"
+      "Aunt Janet Hovell (Tessa's 3× great-aunt)"
     ],
     "summary": "Exact address where Aunt Janet Hovell / Cartwright née Ogilvie (who sheltered orphaned Sarah & Jessie in 1861) died of heart disease aged 58 on 21 November 1872.",
     "precision": "Exact Building",
@@ -11937,7 +11937,7 @@ window.HERITAGE_LOCATIONS = [
     "lat": 51.41538,
     "lon": -0.75365,
     "people": [
-      "Garth Kay (Geoff's first cousins)",
+      "Garth Kay (Geoff's maternal first cousin)",
       "Anne & Mary Louise Kay (Philip & Kristian's maternal-paternal 2nd cousins (Geoff's 1C1R))"
     ],
     "summary": "Berkshire town where Uncle Frank Kay's younger son Garth Kay and his wife (née Coole) welcomed daughters Anne Stephanie (1974) and Mary Louise Kay (1976).",
@@ -12262,5 +12262,106 @@ window.HERITAGE_LOCATIONS = [
       "burch_aunts_latham"
     ],
     "branch": "paternal"
+  },
+  {
+    "id": "sw_larkhill_29_camp",
+    "name": "29 Camp, Larkhill, Salisbury Plain, Wiltshire (WWI Royal Defence Corps, 1917)",
+    "region": "South West England",
+    "lat": 51.1965,
+    "lon": -1.8152,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.1965,-1.8152",
+    "precision": "historic_site",
+    "audit_note": "Western sector of Larkhill Camp south of The Packway (Camps 20–30 toward Fargo Road / Stonehenge); verified from 1917 handbag envelope to Private A. Kay 13572, 253rd Protection Co., Royal Defence Corps.",
+    "people": [
+      "Alfred Hilton Kay (Geoff's grandfather — Pte. 13572, 253rd Royal Defence Corps, 1916–1917)"
+    ],
+    "people_links": [
+      {
+        "id": "alfred_hilton_kay",
+        "name": "Alfred Hilton Kay",
+        "kinship": "Geoff's maternal grandfather",
+        "branch": "paternal"
+      },
+      {
+        "id": "winifred_kay",
+        "name": "Winifred Kay / Linnell",
+        "kinship": "Geoff's mother",
+        "branch": "paternal"
+      }
+    ],
+    "branch": "paternal",
+    "summary": "Military garrison camp on Salisbury Plain where 52-year-old Nuneaton volunteer Private Alfred Hilton Kay (No. 13572) served in Southern Command's 253rd Protection Company, Royal Defence Corps in 1917 — proven by a surviving 1917 envelope mailed from 20 Attleborough Road, Nuneaton inside Winifred Kay's handbag. Camp 29 stood in Larkhill's western sector south of The Packway near Fargo Military Hospital and Stonehenge, where RDC Protection Companies guarded vital installations and German POW labour parties."
+  },
+  {
+    "id": "nth_manningham_mills_bradford",
+    "name": "Manningham Mills (Lister & Co. Ltd. HQ), Bradford, West Yorkshire",
+    "region": "Northern England",
+    "lat": 53.8124,
+    "lon": -1.7875,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.8124,-1.7875",
+    "precision": "exact",
+    "audit_note": "Exact landmark Italianate silk mill complex (1871–73, Lilycroft Rd / Heaton Rd, Bradford BD9 5BD); headquarters of Lister & Co. Ltd. (Branch Works: Addingham & Attleborough Mills, Nuneaton).",
+    "people": [
+      "Alfred Hilton Kay (Attleborough Mills employee, 19 Dec 1916 WWI Card)",
+      "Marion, Maud ('Nell') & Mary Irene ('Queen') Kay (Lister's Nuneaton branch staff)"
+    ],
+    "people_links": [
+      {
+        "id": "alfred_hilton_kay",
+        "name": "Alfred Hilton Kay",
+        "kinship": "Geoff's maternal grandfather",
+        "branch": "paternal"
+      },
+      {
+        "id": "marion_kay_perry",
+        "name": "Marion Elizabeth Kay / Perry",
+        "kinship": "Geoff's maternal aunt",
+        "branch": "paternal"
+      },
+      {
+        "id": "maud_eleanor_kay",
+        "name": "Maud Eleanor ('Aunt Nell') Kay",
+        "kinship": "Geoff's maternal aunt",
+        "branch": "paternal"
+      }
+    ],
+    "branch": "paternal",
+    "summary": "Monumental Italianate silk and velvet headquarters of Lister & Co. Ltd. (rebuilt 1871–73 with its 249-foot campanile chimney; incorporated 1889), which acquired Attleborough Mills, Nuneaton in 1892. Preserved in Winifred Kay's handbag are both Lister & Co.'s 19 December 1916 wartime Christmas card ('VICTORY, PEACE, YOUR SAFE RETURN') mailed to enlisted staff and a colour Manningham Mills trade card listing its Addingham and Nuneaton branch works."
+  },
+  {
+    "id": "mid_63_abbey_st_dudley",
+    "name": "63 Abbey Street (Horace Dudley Photographic Studio), Nuneaton",
+    "region": "Midlands",
+    "lat": 52.5236,
+    "lon": -1.4694,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.5236,-1.4694",
+    "precision": "street",
+    "audit_note": "Historic Abbey Street retail frontage in central Nuneaton (~15 min walk from 20 Attleborough Road), branch studio of Horace Henry Dudley (1877–1945) active 1910s–1940.",
+    "people": [
+      "Maud Eleanor ('Aunt Nell') Kay (c. 1914–18 Horace Dudley RPPC portraits)",
+      "Beatrice ('Bea') Kay & Frank Kay (Nuneaton Kay siblings)"
+    ],
+    "people_links": [
+      {
+        "id": "maud_eleanor_kay",
+        "name": "Maud Eleanor ('Aunt Nell') Kay",
+        "kinship": "Geoff's maternal aunt",
+        "branch": "paternal"
+      },
+      {
+        "id": "beatrice_kay_cure",
+        "name": "Beatrice Kay / Cure",
+        "kinship": "Geoff's maternal aunt",
+        "branch": "paternal"
+      },
+      {
+        "id": "frank_kay_uncle_frank",
+        "name": "Frank ('Uncle Frank') Kay",
+        "kinship": "Geoff's maternal uncle",
+        "branch": "paternal"
+      }
+    ],
+    "branch": "paternal",
+    "summary": "Nuneaton town-centre branch studio of prolific Midlands photographer Horace Henry Dudley (1877–1945) and brother Alfred J. C. Dudley, active from the 1910s through 1940. Two Real-Photograph Postcards preserved inside Winifred Kay's handbag carry Horace Dudley's studio imprints and capture teenage Aunt Nell Kay both solo and posed alongside a sister (prime candidate Beatrice Kay) during the 1914–1918 war years."
   }
 ];
