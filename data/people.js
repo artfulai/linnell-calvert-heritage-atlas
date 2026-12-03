@@ -22,6 +22,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/lunel_herault_france.jpg",
         "caption": "SOUTHERN FRANCE · Lunel (Hérault, Languedoc) — famed medieval Pescalunes barony tested and distinguished from our Lower Normandy Bessin Lunels."
+      },
+      {
+        "src": "photos/historical/whilton_manor_northants.jpg",
+        "caption": "The warm ironstone parish church of St Andrew, Whilton, Northamptonshire — the parish whose Manor of Whilton was purchased in 1625 by Nathaniel and Richard Lynnell, marking the Tudor–Stuart rise of the Northamptonshire Linnell yeomanry."
       }
     ],
     "locations": [
@@ -178,6 +182,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/glamis_castle_angus.jpg",
         "caption": "ANGUS, SCOTLAND · Glamis — historic neighbour to the medieval Barony of Ogilvy granted c.1172."
+      },
+      {
+        "src": "photos/historical/cortachy_castle_angus.jpg",
+        "caption": "Cortachy Castle in Glen Clova, Angus — historic stronghold of the Earls of Airlie and chiefs of Clan Ogilvy, overlooking the Strathmore glens just north of our Ogilvie ancestors' Perthshire heartland at Coupar Angus."
       }
     ],
     "locations": [
@@ -323,6 +331,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/holkham_hall_norfolk.jpg",
         "caption": "Holkham Hall, Norfolk — supervised for 30 years by Matthew Brettingham the Elder (1699–1769)."
+      },
+      {
+        "src": "photos/historical/tournai_belfry_belgium.jpg",
+        "caption": "Vintage view of the Grand-Place in Tournai, Wallonia, Belgium, dominated by the medieval Belfry (1188) and the five-towered Cathedral of Notre-Dame — the continental textile city from which French-speaking Walloon Protestant 'Strangers' fled Spanish persecution in 1565 to establish Norwich's de Carle family."
       }
     ],
     "locations": [
@@ -405,7 +417,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Yeomanry Capt. · St Winnow",
     "relation": "Key St Winnow Lead (Father of Artist Edward Calvert)",
     "tagline": "Commander of the Bideford Yeomanry and patron of watercolourist Thomas Girtin — the sole Calvert gentry household in tiny St Winnow, Cornwall.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/bideford_long_bridge_devon.jpg",
+        "caption": "Historic medieval Bideford Long Bridge spanning the River Torridge, North Devon — maritime gateway beside Appledore where Capt. Rowland Edward Calvert commanded Yeomanry cavalry and hosted artist Thomas Girtin in 1797."
+      }
+    ],
     "locations": [
       "se_st_winnow",
       "se_lostwithiel",
@@ -486,6 +503,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/sowerby_1804_beaked_whale_plate.jpg",
         "caption": "Natural-history figure of Sowerby's Beaked Whale (Mesoplodon bidens), first described to science by James Sowerby in 1804 from a Scottish stranding."
+      },
+      {
+        "src": "photos/historical/brodie_castle_morayshire.jpg",
+        "caption": "Brodie Castle, Morayshire — seat of the Lairds of Brodie who formed an astonishing 130-year link to our tree: James Brodie (21st Laird) sent James Sowerby the 1800 stranded whale skull (Sowerby's Beaked Whale), and Major Ian Brodie (24th Laird) bred the 1934 RHS daffodil 'Coverack Perfection' distributed by Roderick Calvert."
       }
     ],
     "locations": [
@@ -538,6 +559,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/james_de_carle_sowerby_portrait.jpg",
         "caption": "Her eldest son James de Carle Sowerby (1787–1871), Smithsonian Dibner Library Portrait Collection."
+      },
+      {
+        "src": "photos/historical/tournai_belfry_belgium.jpg",
+        "caption": "Vintage view of the Grand-Place in Tournai, Wallonia, Belgium, dominated by the medieval Belfry (1188) and the five-towered Cathedral of Notre-Dame — the continental textile city from which French-speaking Walloon Protestant 'Strangers' fled Spanish persecution in 1565 to establish Norwich's de Carle family."
       }
     ],
     "locations": [
@@ -584,6 +609,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/sowerby_grave_highgate.jpg",
         "caption": "The Sowerby family grave monument in West Highgate Cemetery, London."
+      },
+      {
+        "src": "photos/historical/hms_beagle_conrad_martens.jpg",
+        "caption": "HMS Beagle in Tierra del Fuego (watercolour by expedition artist Conrad Martens) — the survey vessel whose South American Tertiary fossil shells Charles Darwin entrusted to G. B. Sowerby I to describe in 1846."
       }
     ],
     "locations": [
@@ -707,6 +736,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/news_1897_john_calvert_british_australasian.jpg",
         "caption": "PRIMARY PRESS · The British Australasian (11 November 1897): Obituary noting Cornwall-born John Calvert (1811) was sole survivor of an 1847 Western Australia expedition of eight men."
+      },
+      {
+        "src": "photos/historical/wylds_great_globe_1851.jpg",
+        "caption": "James Wyld's Monster Great Globe in Leicester Square (1851 lithograph) — the sensational London exhibition hall where John Frederick Calvert leased 'Australian gold nuggets' exposed in the April 1854 Queen's Bench trial Wyld v. Calvert as gilded lead."
       }
     ],
     "locations": [
@@ -863,6 +896,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/darwin_letter_gbsowerby2_5250.jpg",
         "caption": "PRIMARY LETTER · Charles Darwin to George Brettingham Sowerby II from Down House (19 Oct 1866, DCP-LETT-5250): 'I like all the drawings very much, but 2 or 3 must be corrected...'"
+      },
+      {
+        "src": "photos/historical/hms_beagle_conrad_martens.jpg",
+        "caption": "HMS Beagle in Tierra del Fuego (watercolour by expedition artist Conrad Martens) — the survey vessel whose South American Tertiary fossil shells Charles Darwin entrusted to G. B. Sowerby I to describe in 1846."
       }
     ],
     "locations": [
@@ -1132,6 +1169,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/census_1901_15_harringay_gardens_wallace_calvert.jpg",
         "caption": "PRIMARY RECORD · 1901 Census (15 Harringay Gardens, Tottenham): Annie Wallace, stamp wholesaler John Alfred Grace Wallace, Eliza Clara Calvert, and young George Calvert."
+      },
+      {
+        "src": "photos/historical/penge_crystal_palace_anerley.jpg",
+        "caption": "Anerley Station Road, Anerley & Penge, c. 1900, looking up toward Crystal Palace and Upper Norwood — the South London neighbourhood where 'Stamp King' John Alfred Grace Wallace operated his Daimler Hire Service on Anerley Road and Eudolphine ('Dolphe') Calvert lived nearby at 25 Cintra Park."
       }
     ],
     "locations": [
@@ -1286,6 +1327,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/esh_laude_st_michael.jpg",
         "caption": "St Michael's RC Church, Esh Laude (1798), where Anthony, Sarah, and their fallen son Alfred are commemorated."
+      },
+      {
+        "src": "photos/historical/arras_april_1917_snow_wwi.jpg",
+        "caption": "British infantry moving forward across freshly dug assembly trenches under freezing wintry sleet and snow on Easter Monday, 9 April 1917, opening day of the Battle of Arras — the exact morning Private Alfred Joseph Macklam (10th Battalion, Durham Light Infantry) was killed in action (Imperial War Museum, Q 5119)."
       }
     ],
     "locations": [
@@ -1451,6 +1496,18 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/census_1881_33_caversham_rd_wallace_calvert.jpg",
         "caption": "PRIMARY RECORD · 1881 Census (33 Caversham Road, St Pancras): 2-year-old George's surname ditto deleted and overwritten 'Sowerby' in Aunt Annie Wallis's household alongside John, Grace, Albert, Dolphine, and Ellen Wallace."
+      },
+      {
+        "src": "photos/historical/margate_birchington_kent.jpg",
+        "caption": "The Square, Birchington-on-Sea, Isle of Thanet, Kent (c. 1913), with All Saints Church spire and vintage charabancs — the seaside Thanet parish adjoining Margate where Uncle Gordon Roland Calvert (1912–2005) lived from 1959 until his passing at age 93."
+      },
+      {
+        "src": "photos/historical/ludgershall_buckinghamshire.jpg",
+        "caption": "The medieval parish church of St Mary the Virgin at Ludgershall, Buckinghamshire — the quiet Vale of Aylesbury village where George Calvert, F.R.P.S.L. and Ideal Rose Bedford retired to 'The Ramblers' from 1926 until 1959."
+      },
+      {
+        "src": "photos/historical/penny_black_1840_stamp.jpg",
+        "caption": "Authentic 1840 Great Britain Penny Black postal cover with red Maltese Cross cancellation — emblematic of George Calvert F.R.P.S.L.'s celebrated Great Britain stamp collection and John Wallace's one-billion-stamp wholesale empire."
       }
     ],
     "locations": [
@@ -1528,6 +1585,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/cert_1907_george_ideal_marriage.jpg",
         "caption": "14 August 1907 wedding register of 17-year-old Ideal Rose Bedford of 25 Camden Square to George Calvert, witnessed by her mother Stella Bedford."
+      },
+      {
+        "src": "photos/historical/ludgershall_buckinghamshire.jpg",
+        "caption": "The medieval parish church of St Mary the Virgin at Ludgershall, Buckinghamshire — the quiet Vale of Aylesbury village where George Calvert, F.R.P.S.L. and Ideal Rose Bedford retired to 'The Ramblers' from 1926 until 1959."
       }
     ],
     "locations": [
@@ -1710,6 +1771,22 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/news_1923_xenia_albert_calvert.jpg",
         "caption": "PRIMARY CLIPPING · Yorkshire Post (18 Apr 1923): 'GRAND DUCHESS XENIA'S JEWELS · £10,000 DAMAGES' against Albert Frederick Calvert of Eton Avenue, Hampstead."
+      },
+      {
+        "src": "photos/historical/coverack_harbour_cornwall.jpg",
+        "caption": "Coverack Harbour on Cornwall's Lizard Peninsula, where Albert Frederick Calvert's twin son Roderick ('Rodrigo') Calvert established Carnsulan Nurseries and bred RHS-registered golden trumpet daffodils."
+      },
+      {
+        "src": "photos/historical/calvert_expedition_1896_wa.jpg",
+        "caption": "Members of the Calvert Scientific Exploring Expedition (1896–97), financed by Albert Frederick Calvert to chart Western Australia's Great Sandy Desert. Seated: C. F. Wells, expedition leader Lawrence A. Wells, and G. A. Keartland; standing: G. L. Lucas, famed Afghan cameleer Dervish Bejah, and A. T. Magarey (State Library of South Australia, B-9758)."
+      },
+      {
+        "src": "photos/historical/camborne_school_of_mines_cornwall.jpg",
+        "caption": "The Mineralogy Museum of the Camborne School of Mines, Cornwall, photographed by J. C. Burrows in 1893 ('Mongst Mines and Miners') — the celebrated Cornish mining academy where Albert Frederick Calvert's eldest son, 2nd Lt. Cecilius ('Cecil') F. H. Calvert, trained prior to commissioning for WWI tunnelling service at La Boisselle."
+      },
+      {
+        "src": "photos/historical/camborne_wwi_plaque_cecil_calvert.jpg",
+        "caption": "Original brass Great War memorial plaque of the Camborne Mining School ('Who Gave Their Lives for King & Country in the Great War, 1914–19'), explicitly commemorating 'C. F. H. CALVERT. S.STF.R.' (left column, 10th name) — 2nd Lt. Cecilius F. H. Calvert, attached 179th Tunnelling Co., R.E., killed underground at La Boisselle on 14 September 1915."
       }
     ],
     "locations": [
@@ -1767,7 +1844,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Confectioner & Boat/Billiard Builder",
     "relation": "First Cousin of George Calvert (Brother of Albert)",
     "tagline": "The mysterious 'Dolphine Calvet' of 1881 — revealed as a globetrotting confectioner, marine boat-builder, and billiard-table craftsman married to Australian Bernardine Haugh.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/penge_crystal_palace_anerley.jpg",
+        "caption": "Anerley Station Road, Anerley & Penge, c. 1900, looking up toward Crystal Palace and Upper Norwood — the South London neighbourhood where 'Stamp King' John Alfred Grace Wallace operated his Daimler Hire Service on Anerley Road and Eudolphine ('Dolphe') Calvert lived nearby at 25 Cintra Park."
+      }
+    ],
     "locations": [
       "lon_33_caversham",
       "lon_80_grand_parade_harringay",
@@ -1857,6 +1939,18 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/census_1901_15_harringay_gardens_wallace_calvert.jpg",
         "caption": "PRIMARY RECORD · 1901 Census (15 Harringay Gardens, Tottenham): Stamp dealer John Alfred Grace Wallace mentoring cousin George Calvert under the same roof."
+      },
+      {
+        "src": "photos/historical/philatector_bakelite_detector.jpg",
+        "caption": "Original boxed 'The Philatector' Electric Watermark Detector — the patented Bakelite optical instrument created and sold by brothers Herbert and Albert Wallace of H. & A. Wallace (Philatelists) Ltd., 94 Old Broad Street, London, allowing stamp collectors to inspect watermarks without chemical fluids."
+      },
+      {
+        "src": "photos/historical/penge_crystal_palace_anerley.jpg",
+        "caption": "Anerley Station Road, Anerley & Penge, c. 1900, looking up toward Crystal Palace and Upper Norwood — the South London neighbourhood where 'Stamp King' John Alfred Grace Wallace operated his Daimler Hire Service on Anerley Road and Eudolphine ('Dolphe') Calvert lived nearby at 25 Cintra Park."
+      },
+      {
+        "src": "photos/historical/penny_black_1840_stamp.jpg",
+        "caption": "Authentic 1840 Great Britain Penny Black postal cover with red Maltese Cross cancellation — emblematic of George Calvert F.R.P.S.L.'s celebrated Great Britain stamp collection and John Wallace's one-billion-stamp wholesale empire."
       }
     ],
     "locations": [
@@ -1951,7 +2045,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Sydney Dentist & Golf Champ",
     "relation": "Identically Named Half-Brother of George Calvert",
     "tagline": "Emigrated to New South Wales, won three straight Tamworth Golf Championships, named his Australian house 'Fontenay,' and founded a seven-child Australian Sowerby clan.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/collaroy_beach_sydney.jpg",
+        "caption": "Collaroy Beach on Sydney's Northern Beaches, c. 1920 (State Library of New South Wales) — the sweeping Pacific shoreline beside Pittwater Road where Sydney dentist George Brettingham Sowerby IV (1874–1950) raised his seven Australian children."
+      }
+    ],
     "locations": [
       "lon_palmerston_rd",
       "anz_tamworth_nsw",
@@ -1992,6 +2091,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/ushaw_college_durham.jpg",
         "caption": "Ushaw College, where James Macklam served as shoemaker to the College President in 1921."
+      },
+      {
+        "src": "photos/historical/st_john_of_god_scorton.jpg",
+        "caption": "The historic Victorian red-brick building of the Hospital of St John of God at Scorton, North Yorkshire (founded 1880 by the Hospitaller Order), where Uncle Joseph Macklam worked as Chef in 1933–34 before returning to London and County Durham."
       }
     ],
     "locations": [
@@ -2072,7 +2175,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "WWI 63rd Royal Naval Div.",
     "relation": "Maternal Great-Great-Uncle (Uncle of Mary Macklam)",
     "tagline": "Railway clerk who fought on the Western Front in Churchill's 63rd Royal Naval Division — hidden in the April 1918 Casualty List under the typo 'Lacklam.'",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/roker_st_andrews_sunderland.jpg",
+        "caption": "St Andrew's Church, Roker, Sunderland — designed by Edward Prior (1906–07) with fittings by Ernest Gimson and Burne-Jones, hailed as the 'Cathedral of the Arts & Crafts Movement', where Catherine Ogilvie Macklam married Edwin Dack in 1942."
+      }
+    ],
     "locations": [
       "nth_hill_top_esh",
       "nth_penshaw",
@@ -2122,6 +2230,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/tilloy_british_cemetery.jpg",
         "caption": "Tilloy British Cemetery near Arras, France — where Pte. Alfred Joseph Macklam (10th DLI, KIA Day 1 of Arras, 9 April 1917) rests in Grave I.BB.3."
+      },
+      {
+        "src": "photos/historical/arras_april_1917_snow_wwi.jpg",
+        "caption": "British infantry moving forward across freshly dug assembly trenches under freezing wintry sleet and snow on Easter Monday, 9 April 1917, opening day of the Battle of Arras — the exact morning Private Alfred Joseph Macklam (10th Battalion, Durham Light Infantry) was killed in action (Imperial War Museum, Q 5119)."
       }
     ],
     "locations": [
@@ -2206,6 +2318,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/census_1921_george_calvert_8_white_hart_lane.jpg",
         "caption": "PRIMARY RECORD · 1921 Census (8 White Hart Lane, Wood Green): 11-year-old Derrick George Calvert listed in father George Calvert's own handwriting."
+      },
+      {
+        "src": "photos/historical/meurchin_la_bassee_canal.jpg",
+        "caption": "Archival war photograph of a destroyed bridge along the La Bassée Canal, northern France — evoking the exposed canal approaches where 2nd Lt. Derrick George Calvert held his 25mm anti-tank gun on 26 May 1940."
       }
     ],
     "locations": [
@@ -2295,6 +2411,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/reg1939_mary_macklam_eardley.jpg",
         "caption": "PRIMARY RECORD · Original 1939 Register handwritten schedule for Mary Macklam at 67 Eardley Crescent, Kensington ('27th Feb. 14 | Shop Assistant (Stationery Dept.)', with wartime National Registration cross-reference 'See YAMA 1688111 17-4-42')."
+      },
+      {
+        "src": "photos/historical/derry_toms_roof_gardens.jpg",
+        "caption": "The famous Spanish & Tudor Roof Gardens atop Derry & Toms, 99 Kensington High Street — six storeys directly above the Stationery Department where Mary Macklam worked in the 1930s."
       }
     ],
     "locations": [
@@ -2350,6 +2470,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/news_1925_joseph_macklam_ushaw.jpg",
         "caption": "PRIMARY CLIPPING · Consett Guardian (4 Sep 1925): 'MISCHIEVOUS LADS.' — 16-year-old Joseph Macklam of Hill Top, Esh charged with smashing the Bishop's door, taking six stones of coke, and stealing Ushaw College's cricket bat."
+      },
+      {
+        "src": "photos/historical/st_john_of_god_scorton.jpg",
+        "caption": "The historic Victorian red-brick building of the Hospital of St John of God at Scorton, North Yorkshire (founded 1880 by the Hospitaller Order), where Uncle Joseph Macklam worked as Chef in 1933–34 before returning to London and County Durham."
       }
     ],
     "locations": [
@@ -2402,6 +2526,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/census_1921_george_calvert_8_white_hart_lane.jpg",
         "caption": "PRIMARY RECORD · 1921 Census (8 White Hart Lane, Wood Green): Two-year-old Aubrey Calvert listed in father George Calvert's own handwriting."
+      },
+      {
+        "src": "photos/historical/ludgershall_buckinghamshire.jpg",
+        "caption": "The medieval parish church of St Mary the Virgin at Ludgershall, Buckinghamshire — the quiet Vale of Aylesbury village where George Calvert, F.R.P.S.L. and Ideal Rose Bedford retired to 'The Ramblers' from 1926 until 1959."
       }
     ],
     "locations": [
@@ -2451,6 +2579,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/gro_1934_jack_malcolm_calvert_death.jpg",
         "caption": "PRIMARY GRO DEATH CERTIFICATE (5 June 1934, Barnet 3a/538): Jack Malcolm Calvert, aged 23, of 8 White Hart Lane, Wood Green, died at Middlesex Colony, Shenley of Pulmonary Tuberculosis."
+      },
+      {
+        "src": "photos/historical/ludgershall_buckinghamshire.jpg",
+        "caption": "The medieval parish church of St Mary the Virgin at Ludgershall, Buckinghamshire — the quiet Vale of Aylesbury village where George Calvert, F.R.P.S.L. and Ideal Rose Bedford retired to 'The Ramblers' from 1926 until 1959."
       }
     ],
     "locations": [
@@ -2486,7 +2618,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Emigrated to Australia",
     "relation": "Maternal Great-Uncle (Brother of Derrick)",
     "tagline": "MYSTERY SOLVED TO AGE 93: After 1934 Sydney Tanning School, Tessa's uncle Gordon returned to Thanet, Kent — living with Ethel Margaret Calvert (1913–2003) at 115 Station Rd, Birchington before dying in December 2005!",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/margate_birchington_kent.jpg",
+        "caption": "The Square, Birchington-on-Sea, Isle of Thanet, Kent (c. 1913), with All Saints Church spire and vintage charabancs — the seaside Thanet parish adjoining Margate where Uncle Gordon Roland Calvert (1912–2005) lived from 1959 until his passing at age 93."
+      }
+    ],
     "locations": [
       "lon_8_white_hart_ln",
       "anz_waterloo_tech"
@@ -2612,6 +2749,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/albert_communal_cemetery_extension.jpg",
         "caption": "Albert Communal Cemetery Extension, Somme, France — resting place of 2nd Lt. Cecil F. H. Calvert, R.E. (Grave I.A.3: 'HE GAVE HIS LIFE FOR A COMRADE')."
+      },
+      {
+        "src": "photos/historical/camborne_school_of_mines_cornwall.jpg",
+        "caption": "The Mineralogy Museum of the Camborne School of Mines, Cornwall, photographed by J. C. Burrows in 1893 ('Mongst Mines and Miners') — the celebrated Cornish mining academy where Albert Frederick Calvert's eldest son, 2nd Lt. Cecilius ('Cecil') F. H. Calvert, trained prior to commissioning for WWI tunnelling service at La Boisselle."
+      },
+      {
+        "src": "photos/historical/camborne_wwi_plaque_cecil_calvert.jpg",
+        "caption": "Original brass Great War memorial plaque of the Camborne Mining School ('Who Gave Their Lives for King & Country in the Great War, 1914–19'), explicitly commemorating 'C. F. H. CALVERT. S.STF.R.' (left column, 10th name) — 2nd Lt. Cecilius F. H. Calvert, attached 179th Tunnelling Co., R.E., killed underground at La Boisselle on 14 September 1915."
       }
     ],
     "locations": [
@@ -2668,6 +2813,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/gazette_cyril_calvert_1919_mc.jpg",
         "caption": "PRIMARY CLIPPING · The Edinburgh Gazette (Issue 13380, Jan 1919): Military Cross award for 'T./Capt. Albert Cyril Holcombe Calvert, 8th Bn., York & Lanc. R.'"
+      },
+      {
+        "src": "photos/historical/camborne_school_of_mines_cornwall.jpg",
+        "caption": "The Mineralogy Museum of the Camborne School of Mines, Cornwall, photographed by J. C. Burrows in 1893 ('Mongst Mines and Miners') — the celebrated Cornish mining academy where Albert Frederick Calvert's eldest son, 2nd Lt. Cecilius ('Cecil') F. H. Calvert, trained prior to commissioning for WWI tunnelling service at La Boisselle."
       }
     ],
     "locations": [
@@ -2709,7 +2858,16 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Papua New Guinea Pioneers",
     "relation": "Australian Sowerby Cousins (PNG)",
     "tagline": "Rabaul golf champion and Madang Technical School carpentry instructor married to Darwin's heroic WWII Army Theatre Sister — whose Madang Orchid Garden still honours her name.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/collaroy_beach_sydney.jpg",
+        "caption": "Collaroy Beach on Sydney's Northern Beaches, c. 1920 (State Library of New South Wales) — the sweeping Pacific shoreline beside Pittwater Road where Sydney dentist George Brettingham Sowerby IV (1874–1950) raised his seven Australian children."
+      },
+      {
+        "src": "photos/historical/madang_papua_new_guinea.jpg",
+        "caption": "Palm-fringed waters of Madang Lagoon on the north coast of Papua New Guinea — tropical harbour home of Roy Austin Sowerby (1908–1970) and Matron Elizabeth ('Betty') Kiernan Sowerby (1904–1997), who lived in Madang amid the region's famed wild orchid flora."
+      }
+    ],
     "locations": [
       "anz_tamworth_nsw",
       "anz_rabaul_png",
@@ -2789,7 +2947,7 @@ window.HERITAGE_PEOPLE = [
       "se_aylesbury"
     ],
     "bio": [
-      "Born in Berkhamsted, Hertfordshire on 20 March 1944 — literally one day after Geoffrey Frank Linnell was born in Stockport, just 59 days before her father [[derrick_george_calvert|Capt. Derrick George Calvert]] led his Monte Cassino Route 6 night ambush, and nine months before he fell in Athens — Tessa carries her great-great-grandmother [[sarah_livingston_ogilvie|Sarah Livingston Ogilvie]]'s Scottish surname alongside her mother [[mary_macklam|Mary Macklam]]'s name.",
+      "Born in Berkhamsted, Hertfordshire on 20 March 1944 — just 59 days before her father [[derrick_george_calvert|Capt. Derrick George Calvert]] led his Monte Cassino Route 6 night ambush, and nine months before he fell in Athens — Tessa carries her great-grandmother [[sarah_livingston_ogilvie|Sarah Livingston Ogilvie]]'s Scottish surname alongside her mother [[mary_macklam|Mary Macklam]]'s name.",
       "Her marriage to [[geoffrey_frank_linnell|Geoffrey Frank Linnell]] united eight centuries of Northamptonshire artisans, Lancashire millowners, and Irish inventors with London naturalists, Cornish gold hunters, philatelists, and County Durham Catholics."
     ],
     "parents": [
@@ -2846,7 +3004,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Chemist & Buckle Coupe Racer",
     "relation": "Son of NSW Surveyor Brett Sowerby Sr. (GBS V)",
     "tagline": "Armidale School alumnus (1951–57), industrial chemist who invented Australian fruit-box wax coatings, and original owner-racer of Warwick Green Buckle Coupe #93-888 at Oran Park's 1962 opening.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/collaroy_beach_sydney.jpg",
+        "caption": "Collaroy Beach on Sydney's Northern Beaches, c. 1920 (State Library of New South Wales) — the sweeping Pacific shoreline beside Pittwater Road where Sydney dentist George Brettingham Sowerby IV (1874–1950) raised his seven Australian children."
+      }
+    ],
     "locations": [
       "anz_armidale_nsw",
       "anz_244_bondi_rd"
@@ -2887,6 +3050,18 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/st_margaret_crick.jpg",
         "caption": "St Margaret of Antioch, Crick — home to the Grade II listed Whitmell chest tomb (NHLE 1057681)."
+      },
+      {
+        "src": "photos/historical/bugbrooke_st_michael_church.jpg",
+        "caption": "The medieval parish church of St Michael & All Angels, Bugbrooke, Northamptonshire, where Rev. John Lynnell served as Rector in 1531 and where Elisha Linnell Sr. and Amos ('Amas') Linnell appear in the 1770s parish and militia records."
+      },
+      {
+        "src": "photos/historical/maidford_church_northants.jpg",
+        "caption": "The medieval Church of St Peter & St Paul, Maidford, Northamptonshire, with its distinctive saddleback tower — ancestral parish of Henry Lunell/Lynnell (1579), the Tudor and Stuart Whitmells (from 1531/1611), and the Older Elisha Linnell branch."
+      },
+      {
+        "src": "photos/historical/crick_the_malting_1692.jpg",
+        "caption": "Traditional thatched and ironstone village cottages in the historic core of Crick, Northamptonshire — the West Northamptonshire yeoman stronghold where Thomas Whitmell erected Grade II-listed 'The Malting' in 1692 and whence both Ann Whitmell Linnell and the Redgrave acting dynasty descend."
       }
     ],
     "locations": [
@@ -2932,7 +3107,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Pattishall · Maidford · Bugbrooke",
     "relation": "18th-Century Patriarchal & Sibling Cluster around Elisha Sr.",
     "tagline": "Untangling four overlapping Elisha Linnells, uncovering 1748 Pattishall freeholder Abraham Linnel, Bugbrooke servant Amos Linnell (1777), and Abbey End draper Christian Linnell (1789).",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/maidford_church_northants.jpg",
+        "caption": "The medieval Church of St Peter & St Paul, Maidford, Northamptonshire, with its distinctive saddleback tower — ancestral parish of Henry Lunell/Lynnell (1579), the Tudor and Stuart Whitmells (from 1531/1611), and the Older Elisha Linnell branch."
+      }
+    ],
     "locations": [
       "mid_eastcote_pattishall",
       "mid_maidford",
@@ -3113,6 +3293,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/bap_1793_john_son_of_elisha_amy_linnell.jpg",
         "caption": "PRIMARY RECORD · Holy Cross Daventry Parish Baptism (18 October 1793): John, son of Elisha & Amy Linnell."
+      },
+      {
+        "src": "photos/historical/bugbrooke_st_michael_church.jpg",
+        "caption": "The medieval parish church of St Michael & All Angels, Bugbrooke, Northamptonshire, where Rev. John Lynnell served as Rector in 1531 and where Elisha Linnell Sr. and Amos ('Amas') Linnell appear in the 1770s parish and militia records."
+      },
+      {
+        "src": "photos/historical/greens_norton_st_bartholomew.jpg",
+        "caption": "The ironstone parish church of St Bartholomew, Greens Norton, Northamptonshire, where direct ancestors Elisha Linnell Sr. (c.1758–1829) and Emma ('Amy') Piercy (1761–1848) were married on 20 May 1784."
       }
     ],
     "locations": [
@@ -3188,6 +3376,26 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/burial_1863_charles_linnell_daventry.jpg",
         "caption": "PRIMARY RECORD · Holy Cross Daventry Parish Burial (29 September 1863): Charles Linnell of Daventry, aged 64 years."
+      },
+      {
+        "src": "photos/historical/braunston_canal_village_northants.jpg",
+        "caption": "The iconic 1834 Horseley Ironworks cast-iron Triple Bridge at Braunston Turn, where the Oxford and Grand Union Canals meet in Braunston, Northamptonshire — the bustling canal parish where Joseph John Linnell (1835–1875) and Phillippa Johnson kept the Cross Guns Inn and raised their five children."
+      },
+      {
+        "src": "photos/historical/greens_norton_st_bartholomew.jpg",
+        "caption": "The ironstone parish church of St Bartholomew, Greens Norton, Northamptonshire, where direct ancestors Elisha Linnell Sr. (c.1758–1829) and Emma ('Amy') Piercy (1761–1848) were married on 20 May 1784."
+      },
+      {
+        "src": "photos/historical/northampton_gaol_historic.jpg",
+        "caption": "The Grade I-listed Sessions House (built 1675–1678) on George Row, Northampton, directly adjoining the historic Northampton County Gaol complex where Daventry master plumber Charles Linnell (1799–1863) was twice confined for insolvency in 1828 and 1842 before rebuilding his craft."
+      },
+      {
+        "src": "photos/historical/cross_guns_inn_braunston.jpg",
+        "caption": "Historic photograph of The Cross Guns Inn on High Street, Braunston, Northamptonshire — kept by glazier Joseph John Linnell (1835–1875) and his resolute widow Phillippa Johnson Linnell right beside the Grand Union & Oxford Canal junction."
+      },
+      {
+        "src": "photos/historical/christ_church_oxford_tom_quad.jpg",
+        "caption": "Tom Quad and Tom Tower, Christ Church, Oxford — institutional landlord of 10 Market Place, Daventry (endowed from Daventry Cluniac Priory by Cardinal Wolsey in 1525), whose estate ledgers pinpoint Charles Linnell's lead-casting workshop."
       }
     ],
     "locations": [
@@ -3244,6 +3452,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/st_margaret_crick.jpg",
         "caption": "St Margaret's, Crick — ancestral parish of Ann Whitmell."
+      },
+      {
+        "src": "photos/historical/crick_the_malting_1692.jpg",
+        "caption": "Traditional thatched and ironstone village cottages in the historic core of Crick, Northamptonshire — the West Northamptonshire yeoman stronghold where Thomas Whitmell erected Grade II-listed 'The Malting' in 1692 and whence both Ann Whitmell Linnell and the Redgrave acting dynasty descend."
+      },
+      {
+        "src": "photos/historical/northampton_gaol_historic.jpg",
+        "caption": "The Grade I-listed Sessions House (built 1675–1678) on George Row, Northampton, directly adjoining the historic Northampton County Gaol complex where Daventry master plumber Charles Linnell (1799–1863) was twice confined for insolvency in 1828 and 1842 before rebuilding his craft."
       }
     ],
     "locations": [
@@ -3371,6 +3587,18 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/dugdale_arms_nuneaton_1940s.jpg",
         "caption": "The Dugdale Arms ('The Dug'), 80 Dugdale Street, Nuneaton c.1940s — founded by James & Martha Loughton."
+      },
+      {
+        "src": "photos/historical/leamington_spa_victorian.jpg",
+        "caption": "Authentic 1860s albumen-print street photograph of Lower Parade, Royal Leamington Spa, by Victorian master photographer Francis Bedford — capturing the fashionable Regency spa town just before James Adlard Loughton kept the Queen's Arms Inn on Queen Street until his 1878 insolvency."
+      },
+      {
+        "src": "photos/historical/long_sutton_st_mary_church.jpg",
+        "caption": "St Mary's Church, Long Sutton, South Lincolnshire — historic Fenland parish with its towering medieval lead spire just miles from Gedney and Holbeach in the Elloe heartland of the Loughton & Chapman families."
+      },
+      {
+        "src": "photos/historical/sibsey_trader_windmill_lincs.jpg",
+        "caption": "Sibsey Trader Mill, Lincolnshire — iconic six-sailed nineteenth-century Fenland tower windmill evoking the hereditary corn-milling world of James Loughton and James Adlard Loughton."
       }
     ],
     "locations": [
@@ -3474,6 +3702,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/st_john_baptist_hellidon.jpg",
         "caption": "St John the Baptist Church, Hellidon — Cox's Lane ran immediately beside the parish churchyard."
+      },
+      {
+        "src": "photos/historical/claydon_oxfordshire_village.jpg",
+        "caption": "Main Street and the traditional crossroads signpost in the golden-ironstone Oxfordshire village of Claydon, north of Banbury — scene of the tragic 5 August 1864 well disaster in which 17-year-old hero Levi Watkins descended a 45-foot well to save a fellow workman and perished from noxious gas."
       }
     ],
     "locations": [
@@ -3516,6 +3748,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/news_1864_levi_watkins_well.jpg",
         "caption": "PRIMARY CLIPPING · Bicester Herald (12 Aug 1864): 'DEATH IN A WELL AT CLAYDON' — verbatim account of 17-year-old Levi Watkins descending 45 feet with a rope to save unconscious cousin Luke Watkins."
+      },
+      {
+        "src": "photos/historical/claydon_oxfordshire_village.jpg",
+        "caption": "Main Street and the traditional crossroads signpost in the golden-ironstone Oxfordshire village of Claydon, north of Banbury — scene of the tragic 5 August 1864 well disaster in which 17-year-old hero Levi Watkins descended a 45-foot well to save a fellow workman and perished from noxious gas."
       }
     ],
     "locations": [
@@ -3557,7 +3793,28 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Corn Miller · Innkeeper · Engine Driver",
     "relation": "Great-Great-Grandparents (Paternal Loughton–Bosworth Line)",
     "tagline": "Findmypast unlocked his entire adventurous saga: Gedney Dyke miller, 1871 Neston bridegroom, 1878 bankrupt Leamington publican, Great Alne corn miller, and Nuneaton engine driver fathering nine children.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/nuneaton_trent_valley_station.jpg",
+        "caption": "Victorian archival photograph of Nuneaton Trent Valley railway station, c. 1870, showing station staff assembled along the platform. Levi Charles Watkins (c.1873–1950) rose to serve here as Chief Goods Foreman, while Nuneaton's rail hub also anchored James Adlard Loughton's locomotive and engine-driving community."
+      },
+      {
+        "src": "photos/historical/oversley_mill_alcester.jpg",
+        "caption": "The River Arrow winding past historic Warwickshire watermill buildings at Alcester, immediately beside Oversley Mill — the riverside setting of James Adlard Loughton's corn-milling years and the heartbreaking 1882 double tragedy that claimed his young sons James and William Adlard Loughton six months apart."
+      },
+      {
+        "src": "photos/historical/neston_church_cheshire.jpg",
+        "caption": "The historic red-sandstone parish church of St Mary & St Helen, Neston, on the Wirral Peninsula in Cheshire, where Gedney-born miller James Adlard Loughton married on 5 January 1871."
+      },
+      {
+        "src": "photos/historical/leamington_spa_victorian.jpg",
+        "caption": "Authentic 1860s albumen-print street photograph of Lower Parade, Royal Leamington Spa, by Victorian master photographer Francis Bedford — capturing the fashionable Regency spa town just before James Adlard Loughton kept the Queen's Arms Inn on Queen Street until his 1878 insolvency."
+      },
+      {
+        "src": "photos/historical/sibsey_trader_windmill_lincs.jpg",
+        "caption": "Sibsey Trader Mill, Lincolnshire — iconic six-sailed nineteenth-century Fenland tower windmill evoking the hereditary corn-milling world of James Loughton and James Adlard Loughton."
+      }
+    ],
     "locations": [
       "nth_gedney_dyke",
       "nth_holbeach",
@@ -3614,6 +3871,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/gazette_hilton_kay_1863_silver.jpg",
         "caption": "PRIMARY CLIPPING · The London Gazette (Issue 22744, 1863): 'Hilton Kay, of Corporation-street, Manchester, India Rubber Dealer' & trustee Stephen William Silver (founder of Silvertown)."
+      },
+      {
+        "src": "photos/historical/gee_cross_hyde_cheshire.jpg",
+        "caption": "Historic black-and-white photograph (1981) of a Victorian mill and chimney along the Peak Forest Canal in Hyde, Cheshire — capturing the industrial manufacturing landscape of Hyde and Gee Cross where Robert Dawson Kay (b. 1858) operated the Alpha Rubber Works as Kay & Company."
       }
     ],
     "locations": [
@@ -3675,6 +3936,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/news_1886_donnaven_simplex_tap.jpg",
         "caption": "PRIMARY ADVERT · Empire News & The Umpire (30 May 1886): 'THE SIMPLEX TAP IS PERFECTION — Saves Its Own Cost in Six Months — J. N. DONNAVEN, 15, Wilkinson Street, Rochdale Road, Manchester.'"
+      },
+      {
+        "src": "photos/historical/victorian_roller_skates_1876.jpg",
+        "caption": "Hand-coloured c. 1876 London sheet-music chromolithograph ('The Rink Galop', performed at the Royal Aquarium, Westminster, Chappell & Co., New Bond Street) capturing Britain's 1875–76 'Rinkomania' boom — the exact London craze during which James Nicholas Donnaven filed UK Patent No. 1701 for improved roller skates in May 1876."
       }
     ],
     "locations": [
@@ -3802,6 +4067,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/census_1901_henry_linnell_34_stewart_st.jpg",
         "caption": "PRIMARY RECORD · 1901 Census (34 Stewart Street, Chilvers Coton): 19-year-old bricklayer Harry Charles Linnell with parents Henry & Annie, sisters Annie & Margaret, and Ruabon Welsh terracotta modeller Lewellyn Davies."
+      },
+      {
+        "src": "photos/historical/nuneaton_trent_valley_station.jpg",
+        "caption": "Victorian archival photograph of Nuneaton Trent Valley railway station, c. 1870, showing station staff assembled along the platform. Levi Charles Watkins (c.1873–1950) rose to serve here as Chief Goods Foreman, while Nuneaton's rail hub also anchored James Adlard Loughton's locomotive and engine-driving community."
       }
     ],
     "locations": [
@@ -3968,6 +4237,18 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/news_1924_alfred_hilton_kay.jpg",
         "caption": "PRIMARY CLIPPING · Nuneaton Chronicle (11 Apr 1924): 'LOCAL MAN'S SUDDEN END' — inquest on Alfred Kay (60) of 20 Attleborough Rd dying suddenly at Attleborough Mills, with son Frank Kay testifying."
+      },
+      {
+        "src": "photos/historical/weddington_castle_nuneaton_historic.jpg",
+        "caption": "Historic pre-1928 photograph of ivy-clad Weddington Castle (Weddington Hall), Nuneaton, Warwickshire — demolished in 1928. Winifred Kay played lawn tennis on these very grounds in 1923, preserved in her cherished family album photograph."
+      },
+      {
+        "src": "photos/historical/listers_mills_attleborough_nuneaton.jpg",
+        "caption": "Charles Jacombs (1872–1926), 'Mill Walk, Nuneaton, Warwickshire' (1923, Nuneaton Museum and Art Gallery). Painted in the exact year before Alfred Hilton Kay suffered a sudden fatal stroke while at work at Lister & Co.'s Attleborough silk and velvet mills in Nuneaton on 7 April 1924."
+      },
+      {
+        "src": "photos/historical/gee_cross_hyde_cheshire.jpg",
+        "caption": "Historic black-and-white photograph (1981) of a Victorian mill and chimney along the Peak Forest Canal in Hyde, Cheshire — capturing the industrial manufacturing landscape of Hyde and Gee Cross where Robert Dawson Kay (b. 1858) operated the Alpha Rubber Works as Kay & Company."
       }
     ],
     "locations": [
@@ -4019,6 +4300,18 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/photo_special_to_winifred_eliza_ann.jpg",
         "caption": "A cherished family photograph marked as especially dear to Winifred Linnell."
+      },
+      {
+        "src": "photos/historical/weddington_castle_nuneaton_historic.jpg",
+        "caption": "Historic pre-1928 photograph of ivy-clad Weddington Castle (Weddington Hall), Nuneaton, Warwickshire — demolished in 1928. Winifred Kay played lawn tennis on these very grounds in 1923, preserved in her cherished family album photograph."
+      },
+      {
+        "src": "photos/historical/listers_mills_attleborough_nuneaton.jpg",
+        "caption": "Charles Jacombs (1872–1926), 'Mill Walk, Nuneaton, Warwickshire' (1923, Nuneaton Museum and Art Gallery). Painted in the exact year before Alfred Hilton Kay suffered a sudden fatal stroke while at work at Lister & Co.'s Attleborough silk and velvet mills in Nuneaton on 7 April 1924."
+      },
+      {
+        "src": "photos/historical/victorian_roller_skates_1876.jpg",
+        "caption": "Hand-coloured c. 1876 London sheet-music chromolithograph ('The Rink Galop', performed at the Royal Aquarium, Westminster, Chappell & Co., New Bond Street) capturing Britain's 1875–76 'Rinkomania' boom — the exact London craze during which James Nicholas Donnaven filed UK Patent No. 1701 for improved roller skates in May 1876."
       }
     ],
     "locations": [
@@ -4117,6 +4410,18 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/cert_1935_harry_wilfred_winifred_marriage.jpg",
         "caption": "6 June 1935 marriage certificate of master plumber Harry Wilfred Linnell (22 Bracebridge St) and Winifred Kay (31 Coton Rd) at Chilvers Coton."
+      },
+      {
+        "src": "photos/historical/weddington_castle_nuneaton_historic.jpg",
+        "caption": "Historic pre-1928 photograph of ivy-clad Weddington Castle (Weddington Hall), Nuneaton, Warwickshire — demolished in 1928. Winifred Kay played lawn tennis on these very grounds in 1923, preserved in her cherished family album photograph."
+      },
+      {
+        "src": "photos/historical/manor_park_nuneaton_borough.jpg",
+        "caption": "Archival view of the historic timber-gabled Main Stand and pitch at Manor Park, Nuneaton — the long-standing home ground of Nuneaton Borough F.C., where WWI civil engineer Charles Harry ('Harry') Watkins served as founding Chairman."
+      },
+      {
+        "src": "photos/historical/st_thomas_mellor_church.jpg",
+        "caption": "The ancient hilltop parish church and stone churchyard of St Thomas, Mellor, Stockport, overlooking the Cheshire and Pennine foothills — the peaceful resting place of Uncle Don (Harry Donovan Linnell, 1937–2012)."
       }
     ],
     "locations": [
@@ -4193,6 +4498,18 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/amateur_pantomime_cast.jpg",
         "caption": "Amateur theatrical / pantomime cast photograph treasured in Winifred's collection."
+      },
+      {
+        "src": "photos/historical/weddington_castle_nuneaton_historic.jpg",
+        "caption": "Historic pre-1928 photograph of ivy-clad Weddington Castle (Weddington Hall), Nuneaton, Warwickshire — demolished in 1928. Winifred Kay played lawn tennis on these very grounds in 1923, preserved in her cherished family album photograph."
+      },
+      {
+        "src": "photos/historical/listers_mills_attleborough_nuneaton.jpg",
+        "caption": "Charles Jacombs (1872–1926), 'Mill Walk, Nuneaton, Warwickshire' (1923, Nuneaton Museum and Art Gallery). Painted in the exact year before Alfred Hilton Kay suffered a sudden fatal stroke while at work at Lister & Co.'s Attleborough silk and velvet mills in Nuneaton on 7 April 1924."
+      },
+      {
+        "src": "photos/historical/st_thomas_mellor_church.jpg",
+        "caption": "The ancient hilltop parish church and stone churchyard of St Thomas, Mellor, Stockport, overlooking the Cheshire and Pennine foothills — the peaceful resting place of Uncle Don (Harry Donovan Linnell, 1937–2012)."
       }
     ],
     "locations": [
@@ -4332,6 +4649,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/kay_linnell_formal_dinner_group.jpg",
         "caption": "Formal family dinner — Dad's face key identifies Uncle Frank (3rd left) alongside son Clifton (4th left), Aunt Nell (5th left), Queenie, Harry Wilfred, and Uncle Bob (2nd right)."
+      },
+      {
+        "src": "photos/historical/listers_mills_attleborough_nuneaton.jpg",
+        "caption": "Charles Jacombs (1872–1926), 'Mill Walk, Nuneaton, Warwickshire' (1923, Nuneaton Museum and Art Gallery). Painted in the exact year before Alfred Hilton Kay suffered a sudden fatal stroke while at work at Lister & Co.'s Attleborough silk and velvet mills in Nuneaton on 7 April 1924."
+      },
+      {
+        "src": "photos/historical/george_tomlinson_mp_1950.jpg",
+        "caption": "Edwardian Farnworth Town Hall on Market Street, Farnworth, Lancashire — civic heart of the Farnworth parliamentary constituency where Conservative candidate Frank ('Uncle Frank') Kay polled an impressive 14,266 votes (31.8%) against Labour Minister of Education George Tomlinson MP in the February 1950 General Election."
       }
     ],
     "locations": [
@@ -4682,6 +5007,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/sylvia_birthday_postcard_alford_rd.jpg",
         "caption": "German Carl Spitzweg birthday postcard sent by Sylvia to 4 Alford Road, Heaton Chapel."
+      },
+      {
+        "src": "photos/historical/st_thomas_mellor_church.jpg",
+        "caption": "The ancient hilltop parish church and stone churchyard of St Thomas, Mellor, Stockport, overlooking the Cheshire and Pennine foothills — the peaceful resting place of Uncle Don (Harry Donovan Linnell, 1937–2012)."
       }
     ],
     "locations": [
@@ -4792,7 +5121,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Bugbrooke Servant (1777 Militia)",
     "relation": "Probable Brother or Cousin of Elisha Linnell Sr.",
     "tagline": "Recorded in the exact village of Bugbrooke seven years before Elisha Linnell Sr. married from Bugbrooke — part of West Northamptonshire's rare Old Testament Linnell cluster.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/bugbrooke_st_michael_church.jpg",
+        "caption": "The medieval parish church of St Michael & All Angels, Bugbrooke, Northamptonshire, where Rev. John Lynnell served as Rector in 1531 and where Elisha Linnell Sr. and Amos ('Amas') Linnell appear in the 1770s parish and militia records."
+      }
+    ],
     "locations": [
       "mid_bugbrooke",
       "mid_maidford"
@@ -4869,6 +5203,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/census_1851_charles_linnell_10_market_place.jpg",
         "caption": "PRIMARY RECORD · 1851 Census (10 Market Place, Daventry): Edward Linnell (20, Copying Clerk) and Joseph Linnell (15, Plumber & Glazier Apprentice)."
+      },
+      {
+        "src": "photos/historical/braunston_canal_village_northants.jpg",
+        "caption": "The iconic 1834 Horseley Ironworks cast-iron Triple Bridge at Braunston Turn, where the Oxford and Grand Union Canals meet in Braunston, Northamptonshire — the bustling canal parish where Joseph John Linnell (1835–1875) and Phillippa Johnson kept the Cross Guns Inn and raised their five children."
+      },
+      {
+        "src": "photos/historical/cross_guns_inn_braunston.jpg",
+        "caption": "Historic photograph of The Cross Guns Inn on High Street, Braunston, Northamptonshire — kept by glazier Joseph John Linnell (1835–1875) and his resolute widow Phillippa Johnson Linnell right beside the Grand Union & Oxford Canal junction."
       }
     ],
     "locations": [
@@ -4981,7 +5323,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Alpha Rubber Works · Hyde",
     "relation": "Paternal Great-Great-Uncle (Elder Brother of Alfred Hilton Kay)",
     "tagline": "Co-executor of Hilton Kay's 1888 will who carried the family India-rubber craft forward as proprietor of Alpha Rubber Works at Gee Cross, Hyde.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/gee_cross_hyde_cheshire.jpg",
+        "caption": "Historic black-and-white photograph (1981) of a Victorian mill and chimney along the Peak Forest Canal in Hyde, Cheshire — capturing the industrial manufacturing landscape of Hyde and Gee Cross where Robert Dawson Kay (b. 1858) operated the Alpha Rubber Works as Kay & Company."
+      }
+    ],
     "locations": [
       "nth_cheetham_clarence",
       "nth_gee_cross_hyde",
@@ -5054,6 +5401,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/philatector_patent_gb522018a.jpg",
         "caption": "PRIMARY PATENT · UK Patent GB522018A (1938/1940) — optical electric watermark detector commercialized by H. & A. Wallace as 'The Philatector'."
+      },
+      {
+        "src": "photos/historical/philatector_bakelite_detector.jpg",
+        "caption": "Original boxed 'The Philatector' Electric Watermark Detector — the patented Bakelite optical instrument created and sold by brothers Herbert and Albert Wallace of H. & A. Wallace (Philatelists) Ltd., 94 Old Broad Street, London, allowing stamp collectors to inspect watermarks without chemical fluids."
       }
     ],
     "locations": [
@@ -5094,7 +5445,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "9th Div. AIF · El Alamein",
     "relation": "Australian Sowerby Cousin (Son of GBS IV)",
     "tagline": "Australian cousin who fought at El Alamein with the 9th Division AIF — the very battlefield whose memorial commemorates his English cousin Rifleman Aubrey Cecil Calvert!",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/collaroy_beach_sydney.jpg",
+        "caption": "Collaroy Beach on Sydney's Northern Beaches, c. 1920 (State Library of New South Wales) — the sweeping Pacific shoreline beside Pittwater Road where Sydney dentist George Brettingham Sowerby IV (1874–1950) raised his seven Australian children."
+      }
+    ],
     "locations": [
       "anz_tamworth_nsw",
       "afr_el_alamein_mem",
@@ -5144,6 +5500,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/scot_1855_blairgowrie_vr_bridgelane.jpg",
         "caption": "PRIMARY RECORD · 1855–56 Blairgowrie Valuation Roll (VR011300001/166, Folio 160, Entry 171): Widow 'Mrs David Ogilvie, innkeeper', Proprietor & Occupier of House Property, Bridge Lane (£8/yr), next door to grocer James Ogilvie."
+      },
+      {
+        "src": "photos/historical/coupar_angus_perthshire.jpg",
+        "caption": "The red sandstone Tolbooth Steeple of Coupar Angus, Perthshire, built in 1762 during the lifetimes of wright John Bell and Margaret Craig — standing at the heart of the market town where the Ogilvie, Donaldson, Bell, and Craig families lived from 1750 to 1861."
       }
     ],
     "locations": [
@@ -5201,6 +5561,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/esh_laude_st_michael.jpg",
         "caption": "St Michael's Catholic Church, Esh Laude — where John Caselaw & Frances Newton baptized daughter Mary Caselaw in February 1820."
+      },
+      {
+        "src": "photos/historical/winlaton_stella_tyneside.jpg",
+        "caption": "Eighteenth-century Path Head Water Mill at Summerhill on the historic Stella Hall estate between Winlaton, Stella, and Blaydon-on-Tyne — evoking the industrial river-valley world of Tyneside ancestors John Caselaw (1793–1852) and George John Ogilvie (bap. 1843)."
       }
     ],
     "locations": [
@@ -5257,6 +5621,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/scot_1872_arbroath_janet_cartwright_death.jpg",
         "caption": "PRIMARY RECORD · 1872 Arbroath Death (272/390): Daughter Janet Cartwright (1st John Hovell, 2nd Thomas Cartwright Chelsea Pensioner), naming George Ogilvie Spirit Dealer & Christina Donaldson, signed by brother Druggist Geo. P. Ogilvie."
+      },
+      {
+        "src": "photos/historical/coupar_angus_perthshire.jpg",
+        "caption": "The red sandstone Tolbooth Steeple of Coupar Angus, Perthshire, built in 1762 during the lifetimes of wright John Bell and Margaret Craig — standing at the heart of the market town where the Ogilvie, Donaldson, Bell, and Craig families lived from 1750 to 1861."
+      },
+      {
+        "src": "photos/historical/cortachy_castle_angus.jpg",
+        "caption": "Cortachy Castle in Glen Clova, Angus — historic stronghold of the Earls of Airlie and chiefs of Clan Ogilvy, overlooking the Strathmore glens just north of our Ogilvie ancestors' Perthshire heartland at Coupar Angus."
       }
     ],
     "locations": [
@@ -5320,6 +5692,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/scot_1750_coupar_angus_janet_bell_opr.jpg",
         "caption": "PRIMARY RECORD · Coupar Angus OPR Baptism (279 10/284, 5 Jan 1750): Baptism of Janet Bell, daughter of Wright John Bell & Margaret Craig."
+      },
+      {
+        "src": "photos/historical/coupar_angus_perthshire.jpg",
+        "caption": "The red sandstone Tolbooth Steeple of Coupar Angus, Perthshire, built in 1762 during the lifetimes of wright John Bell and Margaret Craig — standing at the heart of the market town where the Ogilvie, Donaldson, Bell, and Craig families lived from 1750 to 1861."
       }
     ],
     "locations": [
@@ -5366,6 +5742,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/scot_1750_coupar_angus_janet_bell_opr.jpg",
         "caption": "PRIMARY RECORD · Coupar Angus Old Parish Register (279 10/284, 5 January 1750): 'Janry 5. 1750 — John Bell Wright in Coupar wt his Wife Margt Craig had a Child baptised named Janet The Minr having lectured before the Action.'"
+      },
+      {
+        "src": "photos/historical/coupar_angus_perthshire.jpg",
+        "caption": "The red sandstone Tolbooth Steeple of Coupar Angus, Perthshire, built in 1762 during the lifetimes of wright John Bell and Margaret Craig — standing at the heart of the market town where the Ogilvie, Donaldson, Bell, and Craig families lived from 1750 to 1861."
       }
     ],
     "locations": [
@@ -5400,7 +5780,16 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Music Teacher & Durham Journalist",
     "relation": "Tessa's maternal grandmother",
     "tagline": "County Durham music teacher and local journalist of Irish heritage (mother's maiden name Agnew), wife of Ushaw bootmaker James Macklam and mother of Mary and Joseph.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/st_john_of_god_scorton.jpg",
+        "caption": "The historic Victorian red-brick building of the Hospital of St John of God at Scorton, North Yorkshire (founded 1880 by the Hospitaller Order), where Uncle Joseph Macklam worked as Chef in 1933–34 before returning to London and County Durham."
+      },
+      {
+        "src": "photos/historical/killaghy_castle_tipperary.jpg",
+        "caption": "The medieval Norman tower house of Killaghy Castle beneath Slievenamon, County Tipperary — ancestral stronghold of the Anglo-Norman de Saint Aubyn ('Tobin') Lords of Comsey, the historic Tipperary clan of grandmother Mary ('Marie') Tobin Macklam."
+      }
+    ],
     "locations": [
       "nth_hill_top_esh",
       "nth_langley_park_durham",
@@ -5612,6 +6001,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/scot_1855_blairgowrie_vr_bridgelane.jpg",
         "caption": "1855–56 Valuation Roll: 'Mrs David Ogilvie, innkeeper', Bridge Lane, Blairgowrie (£8/yr)."
+      },
+      {
+        "src": "photos/historical/winlaton_stella_tyneside.jpg",
+        "caption": "Eighteenth-century Path Head Water Mill at Summerhill on the historic Stella Hall estate between Winlaton, Stella, and Blaydon-on-Tyne — evoking the industrial river-valley world of Tyneside ancestors John Caselaw (1793–1852) and George John Ogilvie (bap. 1843)."
       }
     ],
     "locations": [
@@ -5714,6 +6107,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/scot_1859_christina_donaldson_death.jpg",
         "caption": "August 1859 death register at Barlatch Street, Coupar Angus naming parents William Donaldson & Janet Bell and burial at Abbey Churchyard, Arbroath."
+      },
+      {
+        "src": "photos/historical/coupar_angus_perthshire.jpg",
+        "caption": "The red sandstone Tolbooth Steeple of Coupar Angus, Perthshire, built in 1762 during the lifetimes of wright John Bell and Margaret Craig — standing at the heart of the market town where the Ogilvie, Donaldson, Bell, and Craig families lived from 1750 to 1861."
       }
     ],
     "locations": [
@@ -5890,7 +6287,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Newburn Forebears",
     "relation": "Tessa's maternal 4× great-grandparents",
     "tagline": "Northumberland parents who baptized Stella Merchant Tailor John Caselaw at Newburn on 31 March 1793.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/winlaton_stella_tyneside.jpg",
+        "caption": "Eighteenth-century Path Head Water Mill at Summerhill on the historic Stella Hall estate between Winlaton, Stella, and Blaydon-on-Tyne — evoking the industrial river-valley world of Tyneside ancestors John Caselaw (1793–1852) and George John Ogilvie (bap. 1843)."
+      }
+    ],
     "locations": [
       "nth_newburn_caselaw",
       "nth_chester_le_street"
@@ -5918,6 +6320,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/scot_1750_coupar_angus_janet_bell_opr.jpg",
         "caption": "5 January 1750 Coupar Angus baptism of Janet Bell, daughter of Wright John Bell & Margaret Craig."
+      },
+      {
+        "src": "photos/historical/coupar_angus_perthshire.jpg",
+        "caption": "The red sandstone Tolbooth Steeple of Coupar Angus, Perthshire, built in 1762 during the lifetimes of wright John Bell and Margaret Craig — standing at the heart of the market town where the Ogilvie, Donaldson, Bell, and Craig families lived from 1750 to 1861."
       }
     ],
     "locations": [
@@ -5946,7 +6352,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Coupar Angus Matriarch",
     "relation": "Tessa's maternal 5× great-grandmother",
     "tagline": "Wife of Coupar Angus carpenter John Bell — standing with him at the 1750 frontier of Tessa's verified Scottish line.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/coupar_angus_perthshire.jpg",
+        "caption": "The red sandstone Tolbooth Steeple of Coupar Angus, Perthshire, built in 1762 during the lifetimes of wright John Bell and Margaret Craig — standing at the heart of the market town where the Ogilvie, Donaldson, Bell, and Craig families lived from 1750 to 1861."
+      }
+    ],
     "locations": [
       "scot_coupar_angus_kirk"
     ],
@@ -5999,6 +6410,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/cert_1833_joseph_easley_maria_robson_marriage.jpg",
         "caption": "13 May 1833 Horsleydown wedding of Joseph Easley and Maria Robson."
+      },
+      {
+        "src": "photos/historical/tynedale_tarset_northumberland.jpg",
+        "caption": "Looking across Tarset Burn and the wild North Tynedale fells from the medieval mound of Tarset Castle, Northumberland — ancestral Border Reiver heartland of the 'Four Graynes' Robson clan."
       }
     ],
     "locations": [
@@ -6107,7 +6522,24 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Albert F. Calvert's Younger Sons",
     "relation": "Tessa's 2nd cousins once removed",
     "tagline": "Astonishing twins: Roderick ('Rodrigo') became a famous Cornish RHS daffodil hybridizer at Coverack (m. in Durham 1942!), while twin Paul served with WWII Admiralty Scientific Research in Slough (son David 1941)!",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/coverack_harbour_cornwall.jpg",
+        "caption": "Coverack Harbour on Cornwall's Lizard Peninsula, where Albert Frederick Calvert's twin son Roderick ('Rodrigo') Calvert established Carnsulan Nurseries and bred RHS-registered golden trumpet daffodils."
+      },
+      {
+        "src": "photos/historical/cornish_daffodils_narcissus.jpg",
+        "caption": "Golden rows of Cornish daffodils blooming along the coastal slopes — the famed West Country horticulture in which Roderick ('Rodrigo') Calvert of Carnsulan Nurseries bred prizewinning RHS Narcissus cultivars."
+      },
+      {
+        "src": "photos/historical/narcissus_redoute_botanical_plate.jpg",
+        "caption": "Golden Trumpet Daffodil (Narcissus pseudonarcissus), botanical engraving from Pierre-Joseph Redouté's Les Liliacées (Vol. 3, Pl. 158) — illustrating the noble Narcissus lineage cultivated by Roderick ('Rodrigo') Calvert at Carnsulan Nurseries, Coverack."
+      },
+      {
+        "src": "photos/historical/brodie_castle_morayshire.jpg",
+        "caption": "Brodie Castle, Morayshire — seat of the Lairds of Brodie who formed an astonishing 130-year link to our tree: James Brodie (21st Laird) sent James Sowerby the 1800 stranded whale skull (Sowerby's Beaked Whale), and Major Ian Brodie (24th Laird) bred the 1934 RHS daffodil 'Coverack Perfection' distributed by Roderick Calvert."
+      }
+    ],
     "locations": [
       "lon_47_broadhurst_gdns",
       "lon_56_eton_ave"
@@ -6235,7 +6667,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Elizabethan Huguenot Refugees",
     "relation": "Tessa's 1500s–1600s Norwich forebears",
     "tagline": "French-speaking Walloon Protestant craftsmen invited by Queen Elizabeth I to Norwich in 1565 — ancestral community of Anne Brettingham de Carle.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/tournai_belfry_belgium.jpg",
+        "caption": "Vintage view of the Grand-Place in Tournai, Wallonia, Belgium, dominated by the medieval Belfry (1188) and the five-towered Cathedral of Notre-Dame — the continental textile city from which French-speaking Walloon Protestant 'Strangers' fled Spanish persecution in 1565 to establish Norwich's de Carle family."
+      }
+    ],
     "locations": [
       "se_norwich_walloon_church",
       "se_norwich",
@@ -6260,7 +6697,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "One of Tynedale's 'Four Graynes'",
     "relation": "Tessa's 1500s–1600s Border heritage",
     "tagline": "Historic Northumbrian riding clan of North Tynedale behind Maria Robson's surname.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/tynedale_tarset_northumberland.jpg",
+        "caption": "Looking across Tarset Burn and the wild North Tynedale fells from the medieval mound of Tarset Castle, Northumberland — ancestral Border Reiver heartland of the 'Four Graynes' Robson clan."
+      }
+    ],
     "locations": [
       "nth_newburn_caselaw"
     ],
@@ -6315,7 +6757,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Guardians of Scotland's Crown Jewels",
     "relation": "Tessa's 1600s Angus heritage",
     "tagline": "Ancestral Angus clan ten miles from Blairgowrie and Coupar Angus, immortalized by Sir George Ogilvy's 1651–52 siege defence of Scotland's Honours at Dunnottar Castle.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/cortachy_castle_angus.jpg",
+        "caption": "Cortachy Castle in Glen Clova, Angus — historic stronghold of the Earls of Airlie and chiefs of Clan Ogilvy, overlooking the Strathmore glens just north of our Ogilvie ancestors' Perthshire heartland at Coupar Angus."
+      }
+    ],
     "locations": [
       "scot_dunnottar_castle",
       "scot_kinneff_church",
@@ -6644,6 +7091,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/burials_1829_1848_elisha_sr_and_emma_daventry.jpg",
         "caption": "PRIMARY RECORD · Holy Cross Daventry Parish Burials: Elisha Linnell (23 February 1829, aged 70) and widow Emma Linnell (8 February 1848, aged 88)."
+      },
+      {
+        "src": "photos/historical/greens_norton_st_bartholomew.jpg",
+        "caption": "The ironstone parish church of St Bartholomew, Greens Norton, Northamptonshire, where direct ancestors Elisha Linnell Sr. (c.1758–1829) and Emma ('Amy') Piercy (1761–1848) were married on 20 May 1784."
       }
     ],
     "locations": [
@@ -6670,7 +7121,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Elder Sons of Elisha Sr.",
     "relation": "Geoff's 3× great-uncles",
     "tagline": "First three sons of Elisha Linnell Sr. and Emma Piercy born in Daventry before brother Charles.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/greens_norton_st_bartholomew.jpg",
+        "caption": "The ironstone parish church of St Bartholomew, Greens Norton, Northamptonshire, where direct ancestors Elisha Linnell Sr. (c.1758–1829) and Emma ('Amy') Piercy (1761–1848) were married on 20 May 1784."
+      }
+    ],
     "locations": [
       "mid_holy_cross_daventry"
     ],
@@ -6722,7 +7178,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Hellidon Mother of Hero Levi",
     "relation": "Geoff's 2× great-grandmother",
     "tagline": "Born into Hellidon's centuries-old Perkins family; wife of carpenter Charles Watkins and mother of Annie Perkins Watkins and 1864 well-hero Levi Watkins.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/claydon_oxfordshire_village.jpg",
+        "caption": "Main Street and the traditional crossroads signpost in the golden-ironstone Oxfordshire village of Claydon, north of Banbury — scene of the tragic 5 August 1864 well disaster in which 17-year-old hero Levi Watkins descended a 45-foot well to save a fellow workman and perished from noxious gas."
+      }
+    ],
     "locations": [
       "mid_hellidon"
     ],
@@ -6747,7 +7208,16 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Brothers of Annie & Levi Watkins",
     "relation": "Geoff's 2× great-uncles",
     "tagline": "Hellidon builder who moved to Nuneaton (d. Dec 1930, £1,414) — father of Nuneaton Borough F.C. Chairman Harry Watkins, Sir Seymour Hicks stage star 'Nina Vivienne', and Chief Goods Foreman Levi Charles Watkins!",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/manor_park_nuneaton_borough.jpg",
+        "caption": "Archival view of the historic timber-gabled Main Stand and pitch at Manor Park, Nuneaton — the long-standing home ground of Nuneaton Borough F.C., where WWI civil engineer Charles Harry ('Harry') Watkins served as founding Chairman."
+      },
+      {
+        "src": "photos/historical/seymour_hicks_1920s_stage.jpg",
+        "caption": "Archival 1930 press photograph (Bibliothèque nationale de France / Agence Rol) of celebrated West End actor-manager Sir Seymour Hicks (1871–1949) and his wife and co-star Ellaline Terriss — the theatrical impresario in whose musical comedy productions Lily Nina Vivienne Watkins ('Nina Vivienne') starred before emigrating to Canada in 1924."
+      }
+    ],
     "locations": [
       "mid_hellidon",
       "mid_33_warwick_st_daventry"
@@ -6804,7 +7274,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Birmingham-Born Nuneaton Matriarch",
     "relation": "Geoff's great-grandmother",
     "tagline": "Second wife of James Adlard Loughton (mother's maiden name Kimber); raised nine children across Alne Hills and 53 Aston Road, Nuneaton including Sarah Ann and fallen WWI soldier Harry Blythe.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/oversley_mill_alcester.jpg",
+        "caption": "The River Arrow winding past historic Warwickshire watermill buildings at Alcester, immediately beside Oversley Mill — the riverside setting of James Adlard Loughton's corn-milling years and the heartbreaking 1882 double tragedy that claimed his young sons James and William Adlard Loughton six months apart."
+      }
+    ],
     "locations": [
       "mid_birmingham",
       "mid_alne_hills",
@@ -6902,7 +7377,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Dublin & Ancoats Matriarch",
     "relation": "Geoff's 2× great-grandmother",
     "tagline": "Married Irish roller-skate inventor James Nicholas Donnaven in Dublin in 1867; mother of Eliza Ann Donnaven and Slough shopfitter Albert Donovan.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/victorian_roller_skates_1876.jpg",
+        "caption": "Hand-coloured c. 1876 London sheet-music chromolithograph ('The Rink Galop', performed at the Royal Aquarium, Westminster, Chappell & Co., New Bond Street) capturing Britain's 1875–76 'Rinkomania' boom — the exact London craze during which James Nicholas Donnaven filed UK Patent No. 1701 for improved roller skates in May 1876."
+      }
+    ],
     "locations": [
       "ire_12c_lower_abbey_dublin",
       "nth_15_george_leigh_st"
@@ -6956,7 +7436,20 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Tudor Rectors, Manor Buyers & 1638 Pilgrim",
     "relation": "Geoff's 1500s–1600s Northants forebears",
     "tagline": "Documented 16th- and 17th-century Linnells in Geoff's exact Northamptonshire parishes — from John Lynnell's 1520 Daventry will to Whilton Manor (1625) and Barnstable MA founder Robert Linnell (1638).",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/bugbrooke_st_michael_church.jpg",
+        "caption": "The medieval parish church of St Michael & All Angels, Bugbrooke, Northamptonshire, where Rev. John Lynnell served as Rector in 1531 and where Elisha Linnell Sr. and Amos ('Amas') Linnell appear in the 1770s parish and militia records."
+      },
+      {
+        "src": "photos/historical/maidford_church_northants.jpg",
+        "caption": "The medieval Church of St Peter & St Paul, Maidford, Northamptonshire, with its distinctive saddleback tower — ancestral parish of Henry Lunell/Lynnell (1579), the Tudor and Stuart Whitmells (from 1531/1611), and the Older Elisha Linnell branch."
+      },
+      {
+        "src": "photos/historical/whilton_manor_northants.jpg",
+        "caption": "The warm ironstone parish church of St Andrew, Whilton, Northamptonshire — the parish whose Manor of Whilton was purchased in 1625 by Nathaniel and Richard Lynnell, marking the Tudor–Stuart rise of the Northamptonshire Linnell yeomanry."
+      }
+    ],
     "locations": [
       "mid_daventry_priory",
       "mid_bugbrooke",
@@ -6984,7 +7477,16 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Northants Yeomen (Redgrave Kin)",
     "relation": "Geoff's 1500s–1600s Crick forebears",
     "tagline": "Documented in Maidford, Bugbrooke, and Crick probate rolls from 1531 onward — direct roots of Edward Whitmell (1653) and the Redgrave acting dynasty.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/maidford_church_northants.jpg",
+        "caption": "The medieval Church of St Peter & St Paul, Maidford, Northamptonshire, with its distinctive saddleback tower — ancestral parish of Henry Lunell/Lynnell (1579), the Tudor and Stuart Whitmells (from 1531/1611), and the Older Elisha Linnell branch."
+      },
+      {
+        "src": "photos/historical/crick_the_malting_1692.jpg",
+        "caption": "Traditional thatched and ironstone village cottages in the historic core of Crick, Northamptonshire — the West Northamptonshire yeoman stronghold where Thomas Whitmell erected Grade II-listed 'The Malting' in 1692 and whence both Ann Whitmell Linnell and the Redgrave acting dynasty descend."
+      }
+    ],
     "locations": [
       "mid_maidford",
       "mid_crick_st_margarets",
@@ -7082,7 +7584,16 @@ window.HERITAGE_PEOPLE = [
     "relation": "Son of Andrew Watkins & Esther Goode",
     "kinship": "Geoff's 1st cousin 2× removed",
     "tagline": "Named directly after his heroic 17-year-old uncle Levi Watkins (1864 Claydon well rescue); rose to Chief Goods Foreman at Nuneaton Trent Valley Station.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/nuneaton_trent_valley_station.jpg",
+        "caption": "Victorian archival photograph of Nuneaton Trent Valley railway station, c. 1870, showing station staff assembled along the platform. Levi Charles Watkins (c.1873–1950) rose to serve here as Chief Goods Foreman, while Nuneaton's rail hub also anchored James Adlard Loughton's locomotive and engine-driving community."
+      },
+      {
+        "src": "photos/historical/claydon_oxfordshire_village.jpg",
+        "caption": "Main Street and the traditional crossroads signpost in the golden-ironstone Oxfordshire village of Claydon, north of Banbury — scene of the tragic 5 August 1864 well disaster in which 17-year-old hero Levi Watkins descended a 45-foot well to save a fellow workman and perished from noxious gas."
+      }
+    ],
     "locations": [
       "mid_hellidon",
       "mid_nuneaton_trent_valley"
@@ -7115,7 +7626,12 @@ window.HERITAGE_PEOPLE = [
     "relation": "Son of Andrew Watkins & Esther Goode",
     "kinship": "Geoff's 1st cousin 2× removed",
     "tagline": "Born in Hellidon, WWI civil engineer in France, Nuneaton master contractor (Harry Watkins Ltd.), and founding Chairman of Nuneaton Borough F.C. who led their 1950 Football League bid.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/manor_park_nuneaton_borough.jpg",
+        "caption": "Archival view of the historic timber-gabled Main Stand and pitch at Manor Park, Nuneaton — the long-standing home ground of Nuneaton Borough F.C., where WWI civil engineer Charles Harry ('Harry') Watkins served as founding Chairman."
+      }
+    ],
     "locations": [
       "mid_hellidon",
       "mid_nuneaton_trent_valley"
@@ -7148,7 +7664,12 @@ window.HERITAGE_PEOPLE = [
     "relation": "Daughter of Andrew Watkins & Esther Goode",
     "kinship": "Geoff's 1st cousin 2× removed",
     "tagline": "Nuneaton musical comedy actress billed as 'Nina Vivienne' in many of Sir Seymour Hicks' theatrical productions before settling in Canada in 1924.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/seymour_hicks_1920s_stage.jpg",
+        "caption": "Archival 1930 press photograph (Bibliothèque nationale de France / Agence Rol) of celebrated West End actor-manager Sir Seymour Hicks (1871–1949) and his wife and co-star Ellaline Terriss — the theatrical impresario in whose musical comedy productions Lily Nina Vivienne Watkins ('Nina Vivienne') starred before emigrating to Canada in 1924."
+      }
+    ],
     "locations": [
       "mid_nuneaton_trent_valley"
     ],
@@ -7329,7 +7850,12 @@ window.HERITAGE_PEOPLE = [
     "relation": "Wife of Frank Kay; mother of Clifton & Garth",
     "kinship": "Geoff's maternal aunt (by marriage)",
     "tagline": "Warwickshire-born wife of Uncle Frank Kay ('OUR FRANK') from Exhall; mother of Frank Clifton and Garth Kay, passing away aged 43 in Stockport.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/george_tomlinson_mp_1950.jpg",
+        "caption": "Edwardian Farnworth Town Hall on Market Street, Farnworth, Lancashire — civic heart of the Farnworth parliamentary constituency where Conservative candidate Frank ('Uncle Frank') Kay polled an impressive 14,266 votes (31.8%) against Labour Minister of Education George Tomlinson MP in the February 1950 General Election."
+      }
+    ],
     "locations": [
       "nw_305_buxton_rd_stockport"
     ],
@@ -7356,7 +7882,12 @@ window.HERITAGE_PEOPLE = [
     "relation": "Elder son of Uncle Frank Kay & Elsie Gregory",
     "kinship": "Geoff's maternal 1st cousin",
     "tagline": "Chartered Auctioneer & Estate Agent at Poulton-le-Fylde (solving the Blackpool 'RFR' campervan plate!) who later settled on the Isle of Man at Port St. Mary and Laxey.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/george_tomlinson_mp_1950.jpg",
+        "caption": "Edwardian Farnworth Town Hall on Market Street, Farnworth, Lancashire — civic heart of the Farnworth parliamentary constituency where Conservative candidate Frank ('Uncle Frank') Kay polled an impressive 14,266 votes (31.8%) against Labour Minister of Education George Tomlinson MP in the February 1950 General Election."
+      }
+    ],
     "locations": [
       "nw_poulton_le_fylde",
       "nw_laxey_iom"
@@ -7509,7 +8040,12 @@ window.HERITAGE_PEOPLE = [
     "relation": "Daughter of James Nicholas Donnaven & Elizabeth Smith",
     "kinship": "Geoff's maternal great-aunt",
     "tagline": "Younger sister of Geoff's grandmother Eliza Ann Donnaven; married Ancoats calico-printer salesman and restaurateur James Richard Gallagher, founding the Sierra Leone Gallagher line.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/freetown_sierra_leone_historic.jpg",
+        "caption": "Original early-1930s real-photo postcard of Freetown Lighthouse beneath the misted Sierra Leone peninsula mountains — depicting colonial Freetown in the exact 1928–1945 era when James Albert ('Bert') Gallagher and Winifred Mary ('Pat') Dill married and lived in Sierra Leone."
+      }
+    ],
     "locations": [
       "nw_ancoats_george_leigh"
     ],
@@ -7536,7 +8072,16 @@ window.HERITAGE_PEOPLE = [
     "relation": "Son of Ada Maud Donnaven & James Richard Gallagher",
     "kinship": "Geoff's maternal 1st cousin once removed",
     "tagline": "Married Winifred Mary ('Pat') Dill in Kambia, Sierra Leone in April 1928 and spent 17 years in West Africa through the Depression and WWII convoy years, raising four sons.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/freetown_sierra_leone_historic.jpg",
+        "caption": "Original early-1930s real-photo postcard of Freetown Lighthouse beneath the misted Sierra Leone peninsula mountains — depicting colonial Freetown in the exact 1928–1945 era when James Albert ('Bert') Gallagher and Winifred Mary ('Pat') Dill married and lived in Sierra Leone."
+      },
+      {
+        "src": "photos/historical/york_minster_historic.jpg",
+        "caption": "York Minster glowing at dusk — where Bert & Pat Gallagher's youngest son Dr. Arthur Robin Gallagher (grandson of Ada Maud Donnaven) graduated with a PhD at age 85 in 2026 as York St John University's oldest-ever graduate."
+      }
+    ],
     "locations": [
       "afr_freetown_kambia_sierra_leone"
     ],
@@ -7564,7 +8109,12 @@ window.HERITAGE_PEOPLE = [
     "relation": "Sons of Bert Gallagher & Pat Dill",
     "kinship": "Geoff's maternal 2nd cousins",
     "tagline": "Three elder sons of Bert and Pat Gallagher born during their 1928–1945 Sierra Leone chapter before returning to Lancashire and Yorkshire.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/freetown_sierra_leone_historic.jpg",
+        "caption": "Original early-1930s real-photo postcard of Freetown Lighthouse beneath the misted Sierra Leone peninsula mountains — depicting colonial Freetown in the exact 1928–1945 era when James Albert ('Bert') Gallagher and Winifred Mary ('Pat') Dill married and lived in Sierra Leone."
+      }
+    ],
     "locations": [
       "afr_freetown_kambia_sierra_leone"
     ],
@@ -7586,7 +8136,12 @@ window.HERITAGE_PEOPLE = [
     "relation": "Youngest son of Bert Gallagher & Pat Dill",
     "kinship": "Geoff's maternal 2nd cousin",
     "tagline": "Youngest of the four Sierra Leone-rooted Donnaven–Gallagher sons; completed a 2026 creative-critical PhD at York St John University exploring family history, diaries, and inheritance.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/freetown_sierra_leone_historic.jpg",
+        "caption": "Original early-1930s real-photo postcard of Freetown Lighthouse beneath the misted Sierra Leone peninsula mountains — depicting colonial Freetown in the exact 1928–1945 era when James Albert ('Bert') Gallagher and Winifred Mary ('Pat') Dill married and lived in Sierra Leone."
+      }
+    ],
     "locations": [
       "afr_freetown_kambia_sierra_leone"
     ],
@@ -7614,7 +8169,12 @@ window.HERITAGE_PEOPLE = [
     "relation": "Young sons of James Adlard Loughton",
     "kinship": "Geoff's paternal great-uncles",
     "tagline": "Lost six months apart at Oversley Mill, Alcester in 1882: seven-year-old James drowned in the River Arrow in July, and three-year-old William Adlard died in December.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/oversley_mill_alcester.jpg",
+        "caption": "The River Arrow winding past historic Warwickshire watermill buildings at Alcester, immediately beside Oversley Mill — the riverside setting of James Adlard Loughton's corn-milling years and the heartbreaking 1882 double tragedy that claimed his young sons James and William Adlard Loughton six months apart."
+      }
+    ],
     "locations": [
       "mid_oversley_mill_alcester"
     ],
@@ -7645,7 +8205,12 @@ window.HERITAGE_PEOPLE = [
     "relation": "Elder sons of James Adlard Loughton",
     "kinship": "Geoff's paternal great-uncles",
     "tagline": "Joseph Laughton (b. c.1872 Cheshire to first wife Mary Conder, raised at The Dugdale Arms) and Thomas Loughton jun. of 11 Ashby Road, Hinckley bakery.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/neston_church_cheshire.jpg",
+        "caption": "The historic red-sandstone parish church of St Mary & St Helen, Neston, on the Wirral Peninsula in Cheshire, where Gedney-born miller James Adlard Loughton married on 5 January 1871."
+      }
+    ],
     "locations": [
       "mid_dugdale_arms"
     ],
@@ -7700,7 +8265,12 @@ window.HERITAGE_PEOPLE = [
     "relation": "Elder sister of Charles Linnell",
     "kinship": "Geoff's paternal 4× great-aunt",
     "tagline": "Baptised at Holy Cross, Daventry in Feb 1796; married William Faulkner, founding the pioneering New Zealand Linnell–Faulkner–Murcott branch.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/brightwater_nelson_nz.jpg",
+        "caption": "Contemporary 1865 wood engraving of the Entrance to Nelson Harbour, New Zealand ('Le Tour du Monde'), showing Arrow Rock and the Boulder Bank just nine years after Daventry-born Mary Ann (Faulkner) and George Murcott sailed into Nelson aboard the barque 'Emma Colvin' in 1856 to pioneer Brightwater and Wakefield."
+      }
+    ],
     "locations": [
       "mid_holy_cross_daventry"
     ],
@@ -7722,7 +8292,12 @@ window.HERITAGE_PEOPLE = [
     "relation": "Daughter of Catherine Linnell & William Faulkner",
     "kinship": "Geoff's 1st cousin 4× removed",
     "tagline": "Sailed from London aboard the immigrant ship Emma Colvin in March 1856 with 40+ Northamptonshire neighbours to pioneer Brightwater and Aniseed Valley, Nelson, New Zealand.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/brightwater_nelson_nz.jpg",
+        "caption": "Contemporary 1865 wood engraving of the Entrance to Nelson Harbour, New Zealand ('Le Tour du Monde'), showing Arrow Rock and the Boulder Bank just nine years after Daventry-born Mary Ann (Faulkner) and George Murcott sailed into Nelson aboard the barque 'Emma Colvin' in 1856 to pioneer Brightwater and Wakefield."
+      }
+    ],
     "locations": [
       "anz_brightwater_wakefield_nz"
     ],
@@ -7750,7 +8325,12 @@ window.HERITAGE_PEOPLE = [
     "relation": "Children of Mary Ann Faulkner & George Murcott",
     "kinship": "Geoff's 2nd cousins 3× removed",
     "tagline": "Thomas (who died in an 1885 Aniseed Valley cholera outbreak leaving five orphans including James Faulkner Murcott), William, Mary Ann Stratford (1857–1925), and Lucy Anna (1861–1935).",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/brightwater_nelson_nz.jpg",
+        "caption": "Contemporary 1865 wood engraving of the Entrance to Nelson Harbour, New Zealand ('Le Tour du Monde'), showing Arrow Rock and the Boulder Bank just nine years after Daventry-born Mary Ann (Faulkner) and George Murcott sailed into Nelson aboard the barque 'Emma Colvin' in 1856 to pioneer Brightwater and Wakefield."
+      }
+    ],
     "locations": [
       "anz_brightwater_wakefield_nz"
     ],
@@ -7772,7 +8352,12 @@ window.HERITAGE_PEOPLE = [
     "relation": "Son of Lucy Anna Murcott (Aniseed Valley, NZ)",
     "kinship": "Geoff's 3rd cousin 2× removed",
     "tagline": "Profiled by Nelson Provincial Museum's The Prow: survived a 1901 pocket-knife and shoelace-tourniquet field amputation aged 13, yet farmed one-handed, drove cars, and served on school boards.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/brightwater_nelson_nz.jpg",
+        "caption": "Contemporary 1865 wood engraving of the Entrance to Nelson Harbour, New Zealand ('Le Tour du Monde'), showing Arrow Rock and the Boulder Bank just nine years after Daventry-born Mary Ann (Faulkner) and George Murcott sailed into Nelson aboard the barque 'Emma Colvin' in 1856 to pioneer Brightwater and Wakefield."
+      }
+    ],
     "locations": [
       "anz_brightwater_wakefield_nz"
     ],
@@ -7800,7 +8385,12 @@ window.HERITAGE_PEOPLE = [
     "relation": "Grandchildren of Mary Ann Faulkner & George Murcott",
     "kinship": "Geoff's 3rd cousins 2× removed",
     "tagline": "Annie Murcott married Frederick Russ (1905), raising seven Nelson children including WWI-named Verdun Charles Russ; cousin James Faulkner Murcott (1881–1954) carried the Faulkner surname forward.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/brightwater_nelson_nz.jpg",
+        "caption": "Contemporary 1865 wood engraving of the Entrance to Nelson Harbour, New Zealand ('Le Tour du Monde'), showing Arrow Rock and the Boulder Bank just nine years after Daventry-born Mary Ann (Faulkner) and George Murcott sailed into Nelson aboard the barque 'Emma Colvin' in 1856 to pioneer Brightwater and Wakefield."
+      }
+    ],
     "locations": [
       "anz_brightwater_wakefield_nz"
     ],
@@ -7822,7 +8412,12 @@ window.HERITAGE_PEOPLE = [
     "relation": "Crick Whitmell Sister/Cousin of Ann Whitmell",
     "kinship": "Geoff's 3× great-aunt / Crick kinswoman",
     "tagline": "Daughter of Crick yeoman Thomas Whitmell; married Thomas Redgrave at St Margaret's, Crick in June 1809, launching Britain's greatest theatrical dynasty.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/crick_the_malting_1692.jpg",
+        "caption": "Traditional thatched and ironstone village cottages in the historic core of Crick, Northamptonshire — the West Northamptonshire yeoman stronghold where Thomas Whitmell erected Grade II-listed 'The Malting' in 1692 and whence both Ann Whitmell Linnell and the Redgrave acting dynasty descend."
+      }
+    ],
     "locations": [
       "mid_crick_st_margaret"
     ],
@@ -7849,7 +8444,12 @@ window.HERITAGE_PEOPLE = [
     "relation": "Descendants of Mary Whitmell & Thomas Redgrave",
     "kinship": "Geoff's Crick Whitmell collateral cousins",
     "tagline": "From Crick-born Cornelius Redgrave (1824) through silent-film actor Roy Redgrave to Sir Michael Redgrave, Oscar-winner Vanessa Redgrave, Corin, Lynn, Natasha & Joely Richardson.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/crick_the_malting_1692.jpg",
+        "caption": "Traditional thatched and ironstone village cottages in the historic core of Crick, Northamptonshire — the West Northamptonshire yeoman stronghold where Thomas Whitmell erected Grade II-listed 'The Malting' in 1692 and whence both Ann Whitmell Linnell and the Redgrave acting dynasty descend."
+      }
+    ],
     "locations": [
       "mid_crick_st_margaret"
     ],
@@ -8042,7 +8642,12 @@ window.HERITAGE_PEOPLE = [
     "relation": "Only daughter of Edwin Ogilvie Macklam",
     "kinship": "Tessa's maternal 1st cousin once removed",
     "tagline": "Mary Macklam's first cousin in Sunderland who carried the exact same proud middle name 'Ogilvie' a full generation before Tessa; married Edwin William Dack at St Andrew's, Roker (1942).",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/roker_st_andrews_sunderland.jpg",
+        "caption": "St Andrew's Church, Roker, Sunderland — designed by Edward Prior (1906–07) with fittings by Ernest Gimson and Burne-Jones, hailed as the 'Cathedral of the Arts & Crafts Movement', where Catherine Ogilvie Macklam married Edwin Dack in 1942."
+      }
+    ],
     "locations": [
       "ne_esh_laude_hill_top"
     ],
@@ -8070,7 +8675,12 @@ window.HERITAGE_PEOPLE = [
     "relation": "Eldest son of G. B. Sowerby IV (Sydney)",
     "kinship": "Tessa's half-1st cousin once removed",
     "tagline": "Born at 'Fontenay', Tamworth NSW; registered NSW Licensed Surveyor (1932) at Bondi, Bundanoon & Gulgong, and father of Buckle Coupe racer Brett Sowerby Jr.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/collaroy_beach_sydney.jpg",
+        "caption": "Collaroy Beach on Sydney's Northern Beaches, c. 1920 (State Library of New South Wales) — the sweeping Pacific shoreline beside Pittwater Road where Sydney dentist George Brettingham Sowerby IV (1874–1950) raised his seven Australian children."
+      }
+    ],
     "locations": [
       "anz_sydney_collaroy_tamworth"
     ],
@@ -8098,7 +8708,12 @@ window.HERITAGE_PEOPLE = [
     "relation": "Wife of Roy Austin Sowerby (Madang, PNG)",
     "kinship": "Tessa's half-1st cousin once removed (by marriage)",
     "tagline": "WWII Theatre Sister at Adelaide River treating Darwin bombing burns who rebuilt war-shattered Madang Hospital, trained PNG's first surgical assistants, and created Madang's famed Orchid Collection.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/madang_papua_new_guinea.jpg",
+        "caption": "Palm-fringed waters of Madang Lagoon on the north coast of Papua New Guinea — tropical harbour home of Roy Austin Sowerby (1908–1970) and Matron Elizabeth ('Betty') Kiernan Sowerby (1904–1997), who lived in Madang amid the region's famed wild orchid flora."
+      }
+    ],
     "locations": [
       "anz_madang_png"
     ],
@@ -8267,6 +8882,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/james_de_carle_sowerby_portrait.jpg",
         "caption": "James de Carle Sowerby (1787–1871) — co-founder of the Royal Botanic Society and elder brother of Tessa's 3× great-grandfather G. B. Sowerby I."
+      },
+      {
+        "src": "photos/historical/craspedacusta_sowerbii_jellyfish.jpg",
+        "caption": "Craspedacusta sowerbii, the world's first known freshwater jellyfish, discovered on 9 June 1880 by William Sowerby (Secretary of the Royal Botanic Society) inside the heated Victoria amazonica giant water-lily tank at Regent's Park and named in his honour by Prof. E. Ray Lankester."
+      },
+      {
+        "src": "photos/historical/burke_and_wills_1860_melbourne.jpg",
+        "caption": "Burke's Expedition starting from Royal Park, Melbourne (20 August 1860), painted by Samuel Thomas Gill. Natural-history artist Henry Sowerby—newly appointed to the University of Melbourne—applied on 19 February 1860 to join this ill-fated transcontinental expedition as its botanical draughtsman."
       }
     ],
     "locations": [
@@ -8324,7 +8947,12 @@ window.HERITAGE_PEOPLE = [
     "relation": "Younger siblings of G. B. Sowerby II",
     "kinship": "Tessa's 3× great-uncle & 3× great-aunt",
     "tagline": "Henry Sowerby (Linnean Society curator & author of Popular Mineralogy) emigrated to Melbourne in 1854 — 46 years before GBS IV! Sister Charlotte illustrated The Illustrated Bouquet.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/burke_and_wills_1860_melbourne.jpg",
+        "caption": "Burke's Expedition starting from Royal Park, Melbourne (20 August 1860), painted by Samuel Thomas Gill. Natural-history artist Henry Sowerby—newly appointed to the University of Melbourne—applied on 19 February 1860 to join this ill-fated transcontinental expedition as its botanical draughtsman."
+      }
+    ],
     "locations": [
       "lon_highgate_sowerby",
       "anz_melbourne_562_collins"
@@ -8355,7 +8983,12 @@ window.HERITAGE_PEOPLE = [
     "relation": "Children of James de Carle Sowerby",
     "kinship": "Tessa's 1st cousins 4× removed",
     "tagline": "Royal Botanic Society director William Sowerby discovered the world's first freshwater jellyfish (Craspedacusta sowerbii) in Regent's Park's giant water-lily tank in 1880; sister Sarah married trilobite authority J. W. Salter.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/craspedacusta_sowerbii_jellyfish.jpg",
+        "caption": "Craspedacusta sowerbii, the world's first known freshwater jellyfish, discovered on 9 June 1880 by William Sowerby (Secretary of the Royal Botanic Society) inside the heated Victoria amazonica giant water-lily tank at Regent's Park and named in his honour by Prof. E. Ray Lankester."
+      }
+    ],
     "locations": [
       "lon_2_mead_place"
     ],
@@ -8404,7 +9037,16 @@ window.HERITAGE_PEOPLE = [
     "relation": "Twin son of Joseph Sowerby & Grace Séguier",
     "kinship": "Tessa's 2nd cousin 3× removed",
     "tagline": "Baptist pioneer in Taiyuan, Shanxi for 40 years; he, wife Louisa Clayton, and children miraculously survived the July 1900 Boxer Rebellion Taiyuan Massacre solely because they were on furlough in England.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/arthur_de_carle_sowerby_china.jpg",
+        "caption": "Naturalist, explorer, and Smithsonian collector Arthur de Carle Sowerby (far left) alongside Robert Sterling Clark, Nathaniel H. Cobb, George A. Grant, and Capt. H. E. M. Douglas during the landmark 1908–09 expedition across Shaanxi and Gansu in northern China."
+      },
+      {
+        "src": "photos/historical/arthur_sowerby_portrait.jpg",
+        "caption": "Studio portrait of Arthur de Carle Sowerby (1885–1954) — great-grandson of James de Carle Sowerby, field collector for the Smithsonian Institution across China and Manchuria, founder of The China Journal, and Director of the Royal Asiatic Society's Shanghai Museum."
+      }
+    ],
     "locations": [
       "asia_taiyuan_shanxi_china"
     ],
@@ -8432,7 +9074,12 @@ window.HERITAGE_PEOPLE = [
     "relation": "Twin daughter of Joseph Sowerby & Grace Séguier",
     "kinship": "Tessa's 2nd cousin 3× removed",
     "tagline": "Arthur's twin sister; married Rev. Samuel Bingham Drake at the British Legation in Peking (1882), served 30 years in Shantung famine relief, and mothered two celebrated scholars of Asia.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/lei_cheng_uk_han_tomb_hk.jpg",
+        "caption": "The ancient barrel-vaulted brick chamber of the Eastern Han Dynasty (25–220 AD) Lei Cheng Uk Han Tomb in Kowloon, Hong Kong, whose historic August 1955 archaeological excavation was directed by Sowerby descendant Prof. Frederick Seguier Drake, Dean of Arts at the University of Hong Kong."
+      }
+    ],
     "locations": [
       "asia_taiyuan_shanxi_china"
     ],
@@ -8454,7 +9101,16 @@ window.HERITAGE_PEOPLE = [
     "relation": "Son of Rev. Arthur Sowerby & Louisa Clayton",
     "kinship": "Tessa's 3rd cousin 2× removed",
     "tagline": "Taiyuan-born explorer of Manchuria & Mongolia, WWI Chinese Labour Corps officer, Smithsonian collector (42 archive boxes), China Journal founder, Shanghai Museum Director & WWII POW camp botany teacher.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/arthur_de_carle_sowerby_china.jpg",
+        "caption": "Naturalist, explorer, and Smithsonian collector Arthur de Carle Sowerby (far left) alongside Robert Sterling Clark, Nathaniel H. Cobb, George A. Grant, and Capt. H. E. M. Douglas during the landmark 1908–09 expedition across Shaanxi and Gansu in northern China."
+      },
+      {
+        "src": "photos/historical/arthur_sowerby_portrait.jpg",
+        "caption": "Studio portrait of Arthur de Carle Sowerby (1885–1954) — great-grandson of James de Carle Sowerby, field collector for the Smithsonian Institution across China and Manchuria, founder of The China Journal, and Director of the Royal Asiatic Society's Shanghai Museum."
+      }
+    ],
     "locations": [
       "asia_taiyuan_shanxi_china",
       "asia_shanghai_museum_china",
@@ -8488,7 +9144,12 @@ window.HERITAGE_PEOPLE = [
     "relation": "Children of Rev. Arthur Sowerby & Louisa Clayton",
     "kinship": "Tessa's 3rd cousins 2× removed",
     "tagline": "Flora Grace married Kenneth Twichell McCoy in Taiyuan (1906) → California & RCAF hero son Kenneth McCoy; brother Edward Seguier Sowerby (1889–1933) emigrated to Port Elizabeth, South Africa.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/runnymede_air_forces_memorial.jpg",
+        "caption": "The Commonwealth Air Forces Memorial on Cooper's Hill, Runnymede, Surrey, designed by Sir Edward Maufe — where Sowerby descendant Warrant Officer Class II Kenneth Lloyd Douglas McCoy, RCAF (killed over the North Sea, 3/4 March 1945) is commemorated on Panel 281."
+      }
+    ],
     "locations": [
       "asia_taiyuan_shanxi_china"
     ],
@@ -8510,7 +9171,12 @@ window.HERITAGE_PEOPLE = [
     "relation": "Son of Florence Sowerby & Rev. Samuel Bingham Drake",
     "kinship": "Tessa's 3rd cousin 2× removed",
     "tagline": "Head of Chinese Studies & Dean of Arts at the University of Hong Kong, discoverer of the Shang-dynasty city of Daxinzhuang, and leader of the 1955 excavation of Hong Kong's 2,000-year-old Lei Cheng Uk Han Tomb.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/lei_cheng_uk_han_tomb_hk.jpg",
+        "caption": "The ancient barrel-vaulted brick chamber of the Eastern Han Dynasty (25–220 AD) Lei Cheng Uk Han Tomb in Kowloon, Hong Kong, whose historic August 1955 archaeological excavation was directed by Sowerby descendant Prof. Frederick Seguier Drake, Dean of Arts at the University of Hong Kong."
+      }
+    ],
     "locations": [
       "asia_lei_cheng_uk_hong_kong"
     ],
@@ -8560,7 +9226,12 @@ window.HERITAGE_PEOPLE = [
     "relation": "Son of Flora Grace Sowerby & Kenneth T. McCoy",
     "kinship": "Tessa's 4th cousin once removed",
     "tagline": "China-born Sowerby cousin and RCAF Lancaster bomb aimer shot down over Duisburg in May 1944 — escaped/evaded back to Britain and volunteered to fly ops again, falling over the Kattegat in March 1945.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/runnymede_air_forces_memorial.jpg",
+        "caption": "The Commonwealth Air Forces Memorial on Cooper's Hill, Runnymede, Surrey, designed by Sir Edward Maufe — where Sowerby descendant Warrant Officer Class II Kenneth Lloyd Douglas McCoy, RCAF (killed over the North Sea, 3/4 March 1945) is commemorated on Panel 281."
+      }
+    ],
     "locations": [
       "se_runnymede_memorial"
     ],
@@ -9019,7 +9690,12 @@ window.HERITAGE_PEOPLE = [
     "relation": "Children of Joseph John Linnell (1835–75) & Phillippa Johnson",
     "kinship": "Geoff's 1st cousins 3× removed",
     "tagline": "Five children raised inside Braunston's Cross Guns Inn by plumber-landlord Joseph John Linnell and Swan Inn daughter Phillippa Johnson — including posthumous son Joseph (b. 1875/76).",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/braunston_canal_village_northants.jpg",
+        "caption": "The iconic 1834 Horseley Ironworks cast-iron Triple Bridge at Braunston Turn, where the Oxford and Grand Union Canals meet in Braunston, Northamptonshire — the bustling canal parish where Joseph John Linnell (1835–1875) and Phillippa Johnson kept the Cross Guns Inn and raised their five children."
+      }
+    ],
     "locations": [
       "mid_daventry_10_market"
     ],
@@ -9244,7 +9920,12 @@ window.HERITAGE_PEOPLE = [
     "relation": "Eldest son of David Aitken Ogilvie & Mary Caselaw (m. Annie Daglish 1864)",
     "kinship": "Tessa's maternal great-great-uncle",
     "tagline": "Eldest brother of Sarah Livingston Ogilvie: returned from Blairgowrie to Blaydon/Winlaton (beside mother Mary Caselaw's Stella homeland!), worked as an iron-foundry cupola man, and raised 5 Ogilvie children — solving the 1915 Blaydon funeral!",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/historical/winlaton_stella_tyneside.jpg",
+        "caption": "Eighteenth-century Path Head Water Mill at Summerhill on the historic Stella Hall estate between Winlaton, Stella, and Blaydon-on-Tyne — evoking the industrial river-valley world of Tyneside ancestors John Caselaw (1793–1852) and George John Ogilvie (bap. 1843)."
+      }
+    ],
     "locations": [
       "ne_winlaton_blaydon_ogilvie"
     ],

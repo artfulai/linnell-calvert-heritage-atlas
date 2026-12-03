@@ -928,13 +928,14 @@
     if (!e.target.closest('.search-wrap')) searchDropdown.classList.add('hidden');
   });
 
-  // ================= VIEW SWITCHING (TREE / MAP / WHY OGILVY / HEROES / OVERLAPS) =================
+  // ================= VIEW SWITCHING (TREE / MAP / WHY OGILVIE / HEROES / OVERLAPS / THREADS) =================
   const btnTree = document.getElementById('btn-view-tree');
   const btnMap = document.getElementById('btn-view-map');
   const btnOgilvy = document.getElementById('btn-view-ogilvy');
   const btnHeroes = document.getElementById('btn-view-heroes');
   const btnOverlaps = document.getElementById('btn-view-overlaps');
-  const allModeBtns = [btnTree, btnMap, btnOgilvy, btnHeroes, btnOverlaps].filter(Boolean);
+  const btnThreads = document.getElementById('btn-view-threads');
+  const allModeBtns = [btnTree, btnMap, btnOgilvy, btnHeroes, btnOverlaps, btnThreads].filter(Boolean);
 
   const treeView = document.getElementById('tree-view');
   const mapView = document.getElementById('world-map-view');
@@ -989,7 +990,7 @@
     const st = STORIES[storyKey];
     if (!st || !storyView || !storyArticle) return;
 
-    const btnMapByKey = { why_ogilvy: btnOgilvy, heroes: btnHeroes, overlaps: btnOverlaps };
+    const btnMapByKey = { why_ogilvy: btnOgilvy, heroes: btnHeroes, overlaps: btnOverlaps, threads: btnThreads };
     setActiveNav(btnMapByKey[storyKey]);
     treeView.classList.add('hidden');
     mapView.classList.add('hidden');
@@ -1029,7 +1030,7 @@
         </div>
       ` : '';
       return `
-        <article class="story-block ${brCls}">
+        <article class="story-block ${brCls}" data-branch="${escapeHtml(b.branch || 'both')}">
           ${b.badge ? `<div class="story-block-badge">${escapeHtml(b.badge)}</div>` : ''}
           <h2 class="story-block-head">${escapeHtml(b.heading)}</h2>
           <div class="story-prose">
@@ -1039,6 +1040,16 @@
         </article>
       `;
     }).join('');
+
+    const patCount = (st.blocks || []).filter(b => b.branch === 'paternal').length;
+    const matCount = (st.blocks || []).filter(b => b.branch === 'maternal').length;
+    const filterHtml = st.filterable ? `
+      <div class="story-filter-bar" role="group" aria-label="Filter threads by family side">
+        <button type="button" class="sf-btn active" data-sf="all">All Threads (${(st.blocks || []).length})</button>
+        <button type="button" class="sf-btn sf-pat" data-sf="paternal">Linnell Side (${patCount})</button>
+        <button type="button" class="sf-btn sf-mat" data-sf="maternal">Calvert Side (${matCount})</button>
+      </div>
+    ` : '';
 
     storyArticle.innerHTML = `
       <div class="story-hero">
@@ -1053,11 +1064,23 @@
         ` : ''}
       </div>
       ${chainHtml}
+      ${filterHtml}
       <div class="story-blocks-wrap">${blocksHtml}</div>
       <div class="story-footer-cta">
         <button type="button" class="story-back-btn" id="btn-story-back-tree">← Return to the Parchment Family Tree</button>
       </div>
     `;
+
+    storyArticle.querySelectorAll('.sf-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const want = btn.dataset.sf;
+        storyArticle.querySelectorAll('.sf-btn').forEach(b => b.classList.toggle('active', b === btn));
+        storyArticle.querySelectorAll('.story-block').forEach(card => {
+          const br = card.dataset.branch || 'both';
+          card.style.display = (want === 'all' || br === want) ? '' : 'none';
+        });
+      });
+    });
 
     storyArticle.querySelectorAll('.story-rel-link').forEach(el => {
       el.addEventListener('click', () => jumpToPerson(el.dataset.jump));
@@ -1074,6 +1097,7 @@
   if (btnOgilvy) btnOgilvy.addEventListener('click', () => switchToStory('why_ogilvy'));
   if (btnHeroes) btnHeroes.addEventListener('click', () => switchToStory('heroes'));
   if (btnOverlaps) btnOverlaps.addEventListener('click', () => switchToStory('overlaps'));
+  if (btnThreads) btnThreads.addEventListener('click', () => switchToStory('threads'));
 
   const lightbox = document.getElementById('lightbox');
   const lbImg = document.getElementById('lightbox-img');
