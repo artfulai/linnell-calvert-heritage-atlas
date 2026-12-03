@@ -1272,21 +1272,21 @@ window.HERITAGE_LAYOUT = {
     },
     "sarah_livingston_ogilvie": {
       "x": 6280,
-      "y": 4120,
+      "y": 4086,
       "direct": true,
       "tier": "featured",
       "col": "M3"
     },
     "jessie_ogilvie_1850": {
       "x": 6280,
-      "y": 4240,
+      "y": 4190,
       "direct": false,
       "tier": "compact",
       "col": "M3"
     },
     "george_frances_ogilvie": {
       "x": 6280,
-      "y": 4345,
+      "y": 4383,
       "direct": false,
       "tier": "compact",
       "col": "M3"
@@ -1724,6 +1724,13 @@ window.HERITAGE_LAYOUT = {
       "direct": false,
       "tier": "compact",
       "col": "P2"
+    },
+    "george_john_ogilvie_winlaton": {
+      "x": 6280,
+      "y": 4286,
+      "direct": false,
+      "tier": "standard",
+      "col": "M3"
     }
   },
   "FAMILIES": [
@@ -2761,7 +2768,8 @@ window.HERITAGE_LAYOUT = {
       "children": [
         "sarah_livingston_ogilvie",
         "jessie_ogilvie_1850",
-        "george_frances_ogilvie"
+        "george_frances_ogilvie",
+        "george_john_ogilvie_winlaton"
       ],
       "directChild": "sarah_livingston_ogilvie",
       "branch": "maternal",

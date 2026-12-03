@@ -12021,14 +12021,14 @@ window.HERITAGE_LOCATIONS = [
   },
   {
     "id": "se_margate_weston_rd",
-    "name": "Weston Road, Margate, Kent",
+    "name": "Birchington & Margate (Gordon Roland Calvert, 1959–2005), Kent",
     "region": "South East & South West England",
     "lat": 51.3849,
     "lon": 1.3768,
     "people": [
       "Gordon Roland Calvert (Tessa's uncle)"
     ],
-    "summary": "Kent coastal street where Tessa's uncle Gordon Roland Calvert (b. 1912) lived in 1959–60 after returning from his 1930s Australian tanning career (East Kent Times, Jan 1960).",
+    "summary": "Thanet coast (Weston Rd, Margate 1959–60; 115 Station Rd, Birchington with Ethel Margaret Calvert 1913–2003; Fairview Close, Margate) where Tessa's uncle Gordon Roland Calvert lived until December 2005 aged 93.",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.38490,1.37680",
     "precision": "street",
     "confidence": "[CONFIRMED]",
@@ -12111,6 +12111,31 @@ window.HERITAGE_LOCATIONS = [
         "id": "herbert_albert_wallace",
         "name": "H. & A. Wallace (Philatector)",
         "kinship": "Tessa's 2nd cousins once removed",
+        "branch": "maternal"
+      }
+    ]
+  },
+  {
+    "id": "ne_winlaton_blaydon_ogilvie",
+    "name": "Winlaton & Blaydon (13 Mabel Street — George John Ogilvie), Gateshead, Durham",
+    "region": "North East (Durham & Northumberland)",
+    "lat": 54.95985,
+    "lon": -1.7204,
+    "people": [
+      "George John Ogilvie (Winlaton, 5 kids) (Tessa's maternal great-great-uncle)"
+    ],
+    "summary": "Iron-foundry village beside Stella where Sarah Livingston Ogilvie's eldest brother George John Ogilvie (bap. 1843) married Annie Daglish (1864) and raised five children (Mary, David, Jane, William & George), anchoring the Blaydon–Esh Laude Ogilvie–Macklam bond.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=54.95985,-1.72040",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Phase 7 Findmypast 1871-1891 Census & OSM",
+    "canonical_url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1891%2F0028747801",
+    "audit_note": "Winlaton Gateshead (Phase 7 verified)",
+    "people_links": [
+      {
+        "id": "george_john_ogilvie_winlaton",
+        "name": "George John Ogilvie (Winlaton, 5 kids)",
+        "kinship": "Tessa's maternal great-great-uncle",
         "branch": "maternal"
       }
     ]

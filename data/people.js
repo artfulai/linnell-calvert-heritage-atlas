@@ -2477,15 +2477,15 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "gordon_roland_calvert",
-    "name": "Gordon Roland Calvert (b. Nov 1912)",
+    "name": "Gordon Roland Calvert (1912–2005)",
     "shortName": "Gordon Roland Calvert",
     "gen": 5,
     "branch": "maternal",
     "direct": false,
-    "dates": "Nov 1912 – post-Jan 1960 (Sydney → Margate)",
+    "dates": "Nov 1912 – Dec 2005 (Sydney → Birchington/Margate)",
     "roleShort": "Emigrated to Australia",
     "relation": "Maternal Great-Uncle (Brother of Derrick)",
-    "tagline": "Left Wood Green for Australia — strongly linked to a 21-year-old 'Gordon R. Calvert' earning Grade A in Tanning at Sydney Technical College in January 1934.",
+    "tagline": "MYSTERY SOLVED TO AGE 93: After 1934 Sydney Tanning School, Tessa's uncle Gordon returned to Thanet, Kent — living with Ethel Margaret Calvert (1913–2003) at 115 Station Rd, Birchington before dying in December 2005!",
     "photos": [],
     "locations": [
       "lon_8_white_hart_ln",
@@ -2494,7 +2494,8 @@ window.HERITAGE_PEOPLE = [
     "bio": [
       "Born November 1912 in Edmonton RD to [[george_calvert|George]] and [[ideal_rose_bedford|Ideal Rose]], Gordon Roland Calvert left zero UK marriage or death records after the 1921 Census — confirming family memory that he emigrated to Australia.",
       "Trove surfaces a striking age-21 match in the Sydney Morning Herald (29 January 1934): 'Gordon R. Calvert' passing Stage III (Grade A) Tanning and Leather Dressing at Sydney Technical College / Waterloo Tanning School, alongside a possible 1954 dairy-farm notice at Blackbutt, Queensland.",
-      "MAJOR BREAKTHROUGH (BNA East Kent Times, 22 & 27 Jan 1960, p. 11): After passing Grade A Tanning at Sydney Technical College in 1934, **Gordon Roland Calvert** returned to England! The *East Kent Times* records **'Gordon Roland Calvert, of Weston-road, Margate'** fined £2 at Thanet Magistrates' Court (Broadstairs) for exceeding the speed limit in a goods van on Canterbury Road, Minster on 11 December 1959."
+      "MAJOR BREAKTHROUGH (BNA East Kent Times, 22 & 27 Jan 1960, p. 11): After passing Grade A Tanning at Sydney Technical College in 1934, **Gordon Roland Calvert** returned to England! The *East Kent Times* records **'Gordon Roland Calvert, of Weston-road, Margate'** fined £2 at Thanet Magistrates' Court (Broadstairs) for exceeding the speed limit in a goods van on Canterbury Road, Minster on 11 December 1959.",
+      "FINAL FINDMYPAST CLOSURE: UK Electoral Rolls & Death Registers solve Tessa's 'Australia uncle' all the way to age 93! Registered Q1 1913 Edmonton (3A/971, MMN Bedford), Gordon returned from Australia to Thanet, Kent (Weston-road, Margate in 1959–60), lived with **Ethel Margaret Calvert** (b. 2 Jul 1913 – d. April 2003, Kent 5641U) at **Lower Flat, 115 Station Road, Birchington, Kent** (2002 Electoral Roll), later resided at Fairview Close, Margate, and passed away in **December 2005** in Kent (District 5641U, Entry 091)!"
     ],
     "parents": [
       "george_calvert",
@@ -2507,7 +2508,8 @@ window.HERITAGE_PEOPLE = [
       }
     ],
     "tier": "standard",
-    "kinship": "Tessa's uncle"
+    "kinship": "Tessa's uncle",
+    "highlight": true
   },
   {
     "id": "iris_clara_calvert",
@@ -9226,6 +9228,38 @@ window.HERITAGE_PEOPLE = [
       {
         "label": "LancashireBMD Birth CHO/120/66 (1879)",
         "url": "https://www.lancashirebmd.org.uk/"
+      }
+    ]
+  },
+  {
+    "id": "george_john_ogilvie_winlaton",
+    "name": "George John Ogilvie (bap. 1843) & Annie Daglish (Winlaton/Blaydon)",
+    "shortName": "George John Ogilvie (Winlaton, 5 kids)",
+    "gen": 3,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "standard",
+    "dates": "bap. 31 Jul 1843 (Newcastle) – post-1891",
+    "roleShort": "Elder Brother of Sarah Livingston Ogilvie (5 Winlaton Children)",
+    "relation": "Eldest son of David Aitken Ogilvie & Mary Caselaw (m. Annie Daglish 1864)",
+    "kinship": "Tessa's maternal great-great-uncle",
+    "tagline": "Eldest brother of Sarah Livingston Ogilvie: returned from Blairgowrie to Blaydon/Winlaton (beside mother Mary Caselaw's Stella homeland!), worked as an iron-foundry cupola man, and raised 5 Ogilvie children — solving the 1915 Blaydon funeral!",
+    "photos": [],
+    "locations": [
+      "ne_winlaton_blaydon_ogilvie"
+    ],
+    "bio": [
+      "Baptised **31 July 1843** in Newcastle upon Tyne to [[david_aitken_ogilvie|David Aitken Ogilvie]] & [[mary_caselaw|Mary Caselaw]] and enumerated aged 7 at 24 High Street, Blairgowrie in 1851, George John returned south to his mother's Tyneside/Stella heartland and married Blaydon-born **Annie Daglish** in Q4 1864 (Gateshead 10A/929).",
+      "Across the 1871, 1881, and 1891 Censuses (Burn Side, Bridge Street & 13 Mabel Street, **Winlaton, Gateshead**), George worked as a foundry cupola man and raised five children: **Mary** (1866), **David** (1868, iron founder), **Jane** (1871), **William** (1876, apprentice fitter), and **George Ogilvie** (1879). When his widow Annie ('Mrs. Ogilvie') was buried in Blaydon in **May 1915** (*Blaydon Courier*, 1 May 1915), her mourners included brother-in-law [[anthony_macklam|Anthony Macklam]] and nephews [[james_macklam|James]] & [[edwin_ogilvie_macklam|Edwin Ogilvie Macklam]]!"
+    ],
+    "sources": [
+      {
+        "label": "Findmypast 1881 Census — Bridge St, Winlaton",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1881%2F0023622675"
+      },
+      {
+        "label": "Findmypast 1891 Census — 13 Mabel St, Winlaton",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1891%2F0028747801"
       }
     ]
   }
