@@ -4315,6 +4315,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/handbag2_1887_env_warrington_retford.jpg",
         "caption": "13–14 DECEMBER 1887 ENVELOPE: Mailed from Warrington to 'Mr A Kay, Victoria St, Retford, Notts' — earliest dated postal proof of Alfred's Victoria Street address, sent 13 days before father Hilton Kay died on Boxing Day."
+      },
+      {
+        "src": "photos/clippings/handbag3_rppc_soldier_royal_warwickshire_dudley.jpg",
+        "caption": "WINIFRED'S HANDBAG (c. 1915–1917, 'Photo By Horace Dudley.', 63 Abbey St, Nuneaton): Mature (~48–55) soldier wearing the heraldic Antelope cap badge of The Royal Warwickshire Regiment & pre-1920 left-shoulder white lanyard — strongest candidate portrait of Alfred Hilton Kay (aged 52 in 1916, RWR Supernumerary → 253rd Royal Defence Corps; shared facial structure with sons Bob & Frank)."
+      },
+      {
+        "src": "photos/clippings/handbag3_rppc_aif_tom_oconnor_1917.jpg",
+        "caption": "WINIFRED'S HANDBAG ('Your Old Pal / Tom O'Connor / 3/10/17'): Three 2nd Australian Division (1st AIF) diggers (2-tone horizontal diamond colour patches, Rising Sun collar badge & Qualified Signaller crossed flags) — from Rollestone Camp adjacent to Alfred's 29 Camp, Larkhill, 8 days before the 2nd Div Training Battalions moved to Fovant on 11 Oct 1917."
       }
     ],
     "locations": [
@@ -4328,13 +4336,16 @@ window.HERITAGE_PEOPLE = [
       "nth_225_stockport_rd_ardwick",
       "sw_larkhill_29_camp",
       "nth_manningham_mills_bradford",
-      "mid_63_abbey_st_dudley"
+      "mid_63_abbey_st_dudley",
+      "mid_53_victoria_st_nuneaton",
+      "sw_rollestone_camp_aif"
     ],
     "bio": [
       "Born in Cheetham, Manchester to [[hilton_kay|Hilton Kay]] and Mary Ann Burch, Alfred began as a 17-year-old solicitor's clerk in Salford (1881) before managing works on Victoria Street, East Retford (likely the Northern Rubber Co., Victoria Works — continuing his father's rubber trade!).",
       "With [[eliza_ann_donnaven|Eliza Ann Donnaven]] he raised seven children across North Manchester, East Retford, and 20 Attleborough Road, Nuneaton: [[marion_kay_perry|Marion]], [[robert_kay_uncle_bob|Robert ('Uncle Bob')]], [[frank_kay_uncle_frank|Frank ('Uncle Frank')]], [[beatrice_kay_cure|Beatrice]], [[maud_eleanor_kay|Maud ('Aunt Nell')]], [[mary_irene_kay|Mary Irene ('Aunt Queen')]], and [[winifred_kay|Winifred]], plus adopted son [[frederick_kay_uncle_fred|Frederick ('Uncle Fred')]]. On Monday morning 7 April 1924, just four days after returning from a seaside break, Alfred suffered a sudden stroke and died at Lister & Co.'s Attleborough Mills where he worked as warehouseman alongside Frank and his daughters.",
       "WINIFRED'S HANDBAG ARCHIVE (1883–1924) — EXACT BIRTHDATE, FRANCIS PEGLER'S RETFORD LETTERS & THE BURCH INHERITANCE: Four priceless original manuscripts from [[winifred_kay|Winifred]]'s handbag illuminate Alfred's entire adult life! First, eldest daughter [[marion_kay_perry|Marion Kay]]'s 9 May 1924 National Insurance Act Section 114 birth-certificate requisition for Liverpool Victoria Approved Society (stamped 10 May 1924, 32 days after Alfred's fatal stroke at Lister's Mills) pins his birthplace to 'Clarence St, Cheetham Hill Road, Manchester' and date as '11th day of March or April 1864' — which, combined with his 3 April 1881 Census age (17) and 7 April 1924 death age (60), locks his birthday to Friday 11 March 1864 (registered Q2 1864 as 'Alfred Kay'). Second, two personal letters signed 'Fras Pegler' — Francis ('Frank') Pegler (1856–1938), Managing Director of The Northern Rubber Company (Victoria Works, Retford), High Sheriff of Notts (1919), co-founder of Peglers Ltd. (Pegler Valves, Doncaster), and grandfather of Flying Scotsman saviour Alan Pegler! — prove Pegler personally wooed 19-year-old Alfred back from 5 Armitage Street, Lower Broughton on 21 May 1883 ('You know me & my ways & the constitution of the shop is unaltered') and on Whitsun Eve, 23 May 1885 sent a 10/- Postal Note asking 21-year-old Alfred to recruit 'some good workers' before Victoria Works reopened Thursday morning (28 May 1885). Third, Manchester solicitor W. Henry Todd's 26 February 1901 letter ('re Burch decd', misaddressed by Todd's clerk as '23 Cross Hill, Bedford [Retford] Notts') paid Alfred a £132 0s. 9d. 1/8th share from Aunt [[burch_aunts_latham|Sarah Burch]]'s £1,193 estate — comprising £80 cash, £15 of Rochdale Cotton Spinning Co. shares (6s. 6d. stamp charges via Booth St brokers Pilling & Co.), and a £36 14s. 3d. final balance!",
-      "FIRST WORLD WAR VOLUNTEER SERVICE UNCOVERED (1916–1917 — PRIVATE A. KAY 13572, 253RD ROYAL DEFENCE CORPS, LARKHILL): Two remarkable relics from Winifred's handbag reveal previously forgotten First World War military service! First, an unstamped Lister & Co. Ltd. (Manningham Mills, Bradford) monochrome postcard overprinted '19th December, [191]6 — With Best Wishes from the Firm for Xmas and 1917. We hope it will bring:— VICTORY, PEACE, YOUR SAFE RETURN' (enclosed inside a company Christmas parcel to enlisted staff), paired with a colour Lister's trade card listing 'Branch Works: Addingham, Yorkshire; and Nuneaton, Warwickshire' and wartime 'In Khaki' knitting silks. Second, a 1917 George V 1d scarlet envelope mailed 'From 20, Attleboro Road, Nuneaton' (Nuneaton cancel '... 4 ... 17') straight to 'Private A. Kay. 13572. / 253rd Royal Defence Corps. / 29. Camp. Larkhill. / Salisbury Plain / Wilts.' Aged 52 in 1916 — eleven years above the 1916 Military Service Acts' compulsory conscription cap of 41 — Alfred volunteered into Southern Command's 253rd Protection Company (Companies 251–300 drew directly across Warwickshire and Wiltshire, guarding key installations and German POW working parties at Larkhill's Camp 29 south of The Packway). Because Home Service RDC soldiers with no overseas deployment were ineligible for campaign medals and received no TNA WO 372 Medal Index Card, Winifred's handbag preserves a unique personal witness to her father's wartime duty."
+      "FIRST WORLD WAR VOLUNTEER SERVICE UNCOVERED (1916–1917 — PRIVATE A. KAY 13572, 253RD ROYAL DEFENCE CORPS, LARKHILL): Two remarkable relics from Winifred's handbag reveal previously forgotten First World War military service! First, an unstamped Lister & Co. Ltd. (Manningham Mills, Bradford) monochrome postcard overprinted '19th December, [191]6 — With Best Wishes from the Firm for Xmas and 1917. We hope it will bring:— VICTORY, PEACE, YOUR SAFE RETURN' (enclosed inside a company Christmas parcel to enlisted staff), paired with a colour Lister's trade card listing 'Branch Works: Addingham, Yorkshire; and Nuneaton, Warwickshire' and wartime 'In Khaki' knitting silks. Second, a 1917 George V 1d scarlet envelope mailed 'From 20, Attleboro Road, Nuneaton' (Nuneaton cancel '... 4 ... 17') straight to 'Private A. Kay. 13572. / 253rd Royal Defence Corps. / 29. Camp. Larkhill. / Salisbury Plain / Wilts.' Aged 52 in 1916 — eleven years above the 1916 Military Service Acts' compulsory conscription cap of 41 — Alfred volunteered into Southern Command's 253rd Protection Company (Companies 251–300 drew directly across Warwickshire and Wiltshire, guarding key installations and German POW working parties at Larkhill's Camp 29 south of The Packway). Because Home Service RDC soldiers with no overseas deployment were ineligible for campaign medals and received no TNA WO 372 Medal Index Card, Winifred's handbag preserves a unique personal witness to her father's wartime duty.",
+      "DOSE 3 HANDBAG REVELATIONS (1906 & 1916–1917): Eliza Ann Curnock's 22 May 1906 Buxton letter uncovers Alfred's earliest Nuneaton home at 53 Victoria Street, Nuneaton (an uncanny echo of Victoria Street, Retford, five months after baby Winifred's birth). Two WWI military postcards from Winifred's handbag illuminate his war service even further: (1) a Horace Dudley Nuneaton studio portrait ('Photo By Horace Dudley.', identical card stock to Aunt Nell's portrait) of a mature ~48–55-year-old soldier wearing the unmistakable heraldic Antelope cap badge of The Royal Warwickshire Regiment and a pre-1920 left-shoulder white braided lanyard — matching the historic Warwickshire National Reserve / Royal Warwickshire Supernumerary route into the 253rd Protection Company, Royal Defence Corps and sharing uncanny lower-face, brow, and nasal morphology with sons Bob and Frank (strongest candidate portrait of Alfred Hilton Kay himself, pending family confirmation); and (2) a portrait of three 2nd Australian Division (1st AIF) diggers (horizontal-split diamond colour patches & Qualified 2nd-Class Signaller crossed flags) signed 'Your Old Pal, Tom O'Connor, 3/10/17' — taken while all three 2nd Division AIF Training Battalions (5th, 6th & 7th) were stationed at Rollestone Camp literally beside Alfred's 29 Camp, Larkhill just eight days before relocating to Fovant on 11 October 1917 (top AIF database lead: married Sydney soldier Pte. Thomas Alfred O'Connor, No. 6606, 17th Battalion, Black-over-Green diamond)."
     ],
     "parents": [
       "hilton_kay"
@@ -4397,17 +4408,36 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/victorian_roller_skates_1876.jpg",
         "caption": "Hand-coloured c. 1876 London sheet-music chromolithograph ('The Rink Galop', performed at the Royal Aquarium, Westminster, Chappell & Co., New Bond Street) capturing Britain's 1875–76 'Rinkomania' boom — the exact London craze during which James Nicholas Donnaven filed UK Patent No. 1701 for improved roller skates in May 1876."
+      },
+      {
+        "src": "photos/clippings/handbag3_1919_edbook_statement_chns_ency.jpg",
+        "caption": "WINIFRED'S HANDBAG (3 JUNE 1919): Educational Book Co. Ltd. statement ('No. 015888, Mrs E. Kay, Nuneaton, Re Chns Ency.' — Arthur Mee's Children's Encyclopaedia, ordered 27.9.18 for £6 0s. 0d.) with Eliza Ann's handwritten 11 July (10s.) & Thursday 14 Aug registered-letter (10s.) deductions."
+      },
+      {
+        "src": "photos/clippings/handbag3_1919_edbook_receipt_oct1919.jpg",
+        "caption": "FINAL PAYOFF RECEIPT (16 OCTOBER 1919): Receipt No. 274926 (£1 15s. 0d., A/c 015888) clearing Eliza Ann Kay's £6 Children's Encyclopaedia account in full — under £2, so exempt from 1d Stamp Act duty."
+      },
+      {
+        "src": "photos/clippings/handbag3_1919_edbook_receipt_jun1919_stamp.jpg",
+        "caption": "JUNE 1919 INSTALMENT RECEIPT (No. 198550, £2 10s. 0d.): Signed across a George V 1d scarlet revenue stamp (mandatory for £2+ under the Stamp Act 1891) matching Eliza Ann's three 1 June 1919 Postal Orders (£1 + £1 + 10s.)."
+      },
+      {
+        "src": "photos/clippings/handbag3_1906_curnock_envelope_53_victoria_st.jpg",
+        "caption": "22 MAY 1906 ENVELOPE: Addressed to 'Mrs A H Kay, 53, Victoria Street, Nuneaton' from Cousin Eliza Ann Curnock at Ryecroft, Buxton."
       }
     ],
     "locations": [
       "nth_15_george_leigh_st",
       "nth_retford_victoria",
       "mid_8_attleborough_rd",
-      "mid_20_attleborough_rd"
+      "mid_20_attleborough_rd",
+      "mid_53_victoria_st_nuneaton",
+      "lon_17_new_bridge_st_edbook"
     ],
     "bio": [
       "Born in Ancoats, Manchester (Q3 1868) to Dublin roller-skate inventor [[james_nicholas_donnaven|James Nicholas Donnaven]] and Elizabeth Smith, Eliza Ann grew up amidst sawmills, inventions, and 'The George' beerhouse before uniting with [[alfred_hilton_kay|Alfred Hilton Kay]] and raising seven bright, enterprising children (plus adopted son [[frederick_kay_uncle_fred|Fred]]) at 20 and 8 Attleborough Road, Nuneaton.",
-      "Following Alfred's sudden 1924 passing, Eliza Ann resided at 8 Attleborough Road until her death on 13 January 1929 (£144 estate administered by eldest daughter [[marion_kay_perry|Marion]]). Her warm presence shines across our surviving family portraits."
+      "Following Alfred's sudden 1924 passing, Eliza Ann resided at 8 Attleborough Road until her death on 13 January 1929 (£144 estate administered by eldest daughter [[marion_kay_perry|Marion]]). Her warm presence shines across our surviving family portraits.",
+      "TWO TREASURED HANDBAG COLLECTIONS ILLUMINATE ELIZA ANN'S MOTHERHOOD (1906 & 1918–1919): First, on 22 May 1906, Hilton Kay's wealthy first cousin [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]] wrote warmly from Ryecroft, Buxton to 'Mrs A H Kay, 53, Victoria Street, Nuneaton' (five months after baby [[winifred_kay|Winifred]]'s December 1905 birth), insisting her winter gifts were never a loan and excusing any hurry over a £10 debt. Twelve years later — on 27 September 1918, six weeks before the Armistice — Eliza Ann ordered Arthur Mee's iconic 8-volume 'The Children's Encyclopaedia' ('Re Chns Ency.') from The Educational Book Company Ltd. (17 New Bridge Street, Ludgate Circus, London E.C.4, Account No. 015888) for £6 0s. 0d. (roughly two to three weeks' warehouseman's wages!) for 13-year-old Winifred and 9-year-old [[frederick_kay_uncle_fred|Fred]]. Her surviving 3 June 1919 statement, handwritten Postal Order serial log (1/6/19: £1 + £1 + 10s. = £2 10s. 0d., receipted across a George V 1d scarlet stamp per the Stamp Act 1891), 11 July (10s.) & Thursday 14 August 1919 registered-letter (10s.) notes, and final £1 15s. 0d. payoff receipt (No. 274926, 16 October 1919) chronicle a mother's quiet sacrifice for her children's education — echoing [[sarah_ann_loughton|Sarah Ann Linnell]] on the other side of Nuneaton."
     ],
     "parents": [
       "james_nicholas_donnaven"
@@ -4611,13 +4641,15 @@ window.HERITAGE_PEOPLE = [
       "nth_19_arkwright_rd",
       "mid_20_attleborough_rd",
       "mid_242_greenmoor_rd",
-      "mid_63_abbey_st_dudley"
+      "mid_63_abbey_st_dudley",
+      "mid_53_victoria_st_nuneaton"
     ],
     "bio": [
       "Youngest of [[alfred_hilton_kay|Alfred Hilton Kay]] and [[eliza_ann_donnaven|Eliza Ann Donnaven]]'s seven children, Winifred's extraordinary photo album brings interwar Nuneaton vividly alive: parasols in 1921, lawn tennis on the grounds of Gothic Revival Weddington Castle in 1923 (razed five years later), charabanc excursions, Higham Grange outings, and amateur pantomimes!",
       "Working as a Supervisor at 31 Coton Road (today Red Roofs Surgery) when she married [[harry_wilfred_linnell|Harry Wilfred Linnell]] in 1935, she moved with him to 4 Alford Road, Heaton Chapel, Stockport, raising [[harry_donovan_linnell|Don]] and [[geoffrey_frank_linnell|Geoffrey]] — while preserving the precious family heirloom letters from Rochdale statesman John Bright descended from her grandfather [[hilton_kay|Hilton Kay]]. She passed away peacefully on 5 November 1994 at 'Westwood', 19 Arkwright Road, Marple, aged 88.",
       "THE KEEPER OF THE HANDBAG ARCHIVE: Alongside her legendary John Bright letters, Winifred safeguarded an extraordinary 140-year-old packet of original Kay and Burch family manuscripts inside her own handbag — spanning Francis Pegler's 1883 and 1885 Retford letters to her teenage father [[alfred_hilton_kay|Alfred Hilton Kay]], grandfather [[hilton_kay|Hilton Kay]]'s heartbreaking 30 November 1887 Latchford deathbed letter and 29 December 1887 Penny-Lilac-stamped funeral account, W. Henry Todd's 1901 Manchester solicitor letter settling Aunt [[burch_aunts_latham|Sarah Burch]]'s estate (which unlocked her 1837 steam-locomotive inventor great-grandfather [[richard_burch_1837|Richard Burch]]!), and eldest sister [[marion_kay_perry|Marion]]'s 9 May 1924 Liverpool Victoria requisition filed a month after Alfred's death.",
-      "A second trove from Winifred's handbag widened the portrait dramatically: the 13–14 December 1887 Warrington-to-Retford postal cover mailed thirteen days before grandfather Hilton's death; an unused c. 1875–1897 engraved 'Office of the Board of Aldermen, No. 8 City Hall, City of New York' official envelope kept alongside the 1880s letters; Lister & Co.'s 19 December 1916 wartime Christmas card and colour Manningham Mills trade card; the 1917 Larkhill Camp envelope unveiling father Alfred's voluntary WWI service as Private 13572 in the 253rd Royal Defence Corps; and three early Nuneaton Real-Photograph Postcards from Horace Dudley's 63 Abbey Street studio preserving teenage Aunt Nell, young Uncle Frank, and their sister."
+      "A second trove from Winifred's handbag widened the portrait dramatically: the 13–14 December 1887 Warrington-to-Retford postal cover mailed thirteen days before grandfather Hilton's death; an unused c. 1875–1897 engraved 'Office of the Board of Aldermen, No. 8 City Hall, City of New York' official envelope kept alongside the 1880s letters; Lister & Co.'s 19 December 1916 wartime Christmas card and colour Manningham Mills trade card; the 1917 Larkhill Camp envelope unveiling father Alfred's voluntary WWI service as Private 13572 in the 253rd Royal Defence Corps; and three early Nuneaton Real-Photograph Postcards from Horace Dudley's 63 Abbey Street studio preserving teenage Aunt Nell, young Uncle Frank, and their sister.",
+      "A third handbag packet brought Winifred's childhood world into touching focus: Eliza Ann Curnock's 22 May 1906 Buxton letter (sending winter gifts around five-month-old Winifred's December 1905 birth to 53 Victoria Street, Nuneaton); mother Eliza Ann's 1918–1919 £6 Educational Book Company receipts paying off Arthur Mee's 8-volume Children's Encyclopaedia when Winifred was thirteen; a Horace Dudley Royal Warwickshire Regiment portrait (strongest candidate for father Alfred in WWI uniform); and a 3 October 1917 Salisbury Plain farewell postcard signed 'Your Old Pal, Tom O'Connor' by three 2nd Australian Division diggers."
     ],
     "parents": [
       "alfred_hilton_kay",
@@ -4827,12 +4859,14 @@ window.HERITAGE_PEOPLE = [
       "mid_8_attleborough_rd",
       "nth_112_sale_rd_manchester",
       "nth_townfield_altrincham",
-      "nth_groombridge_altrincham"
+      "nth_groombridge_altrincham",
+      "mid_53_victoria_st_nuneaton"
     ],
     "bio": [
       "Born in Blackley, Manchester in late 1890, Marion worked at Lister & Co.'s Attleborough Mills alongside sisters Nell and Queen, administered her mother [[eliza_ann_donnaven|Eliza Ann]]'s 1929 estate, and married James William ('Fred') Perry in 1932.",
       "Moving from 112 Sale Road, Manchester (1939) to grand detached Victorian villa Groombridge House on Townfield Road, Altrincham (right beside brother [[frank_kay_uncle_frank|Frank]]'s Townfield Hall Hotel and serving as Northern Office for Frederick Kay Engineering!), Marion lost Fred on 25 July 1953 (£8,082) and passed away on 4 November 1959 at 'The Cottage, Townfield Road,' leaving £11,414 17s. 3d.",
-      "WINIFRED'S HANDBAG ARCHIVE (9 MAY 1924): Thirty-two days after her father [[alfred_hilton_kay|Alfred Hilton Kay]] died suddenly at Lister's Mills (7 April 1924), thirty-three-year-old unmarried Marion took charge of the family's post-death paperwork at 20 Attleborough Road, Nuneaton — signing a National Insurance Act, 1911 (Section 114) 6d. birth-certificate requisition on 9 May 1924 (stamped 10 May 1924) for Liverpool Victoria Approved Society to prove Alfred's 1864 Cheetham Hill Road birth for death-benefit settlement. Preserved alongside it is an official O.H.M.S. Ministry of Labour, Employment and Insurance Department (E.D.E. 28, Nuneaton) envelope addressed to 'Miss M. Kay, 20 Attleboro Rd., Nuneaton' (from the post-1920 Unemployment Insurance Act silk-mill short-time era) which housed Hilton Kay's 1887 funeral account."
+      "WINIFRED'S HANDBAG ARCHIVE (9 MAY 1924): Thirty-two days after her father [[alfred_hilton_kay|Alfred Hilton Kay]] died suddenly at Lister's Mills (7 April 1924), thirty-three-year-old unmarried Marion took charge of the family's post-death paperwork at 20 Attleborough Road, Nuneaton — signing a National Insurance Act, 1911 (Section 114) 6d. birth-certificate requisition on 9 May 1924 (stamped 10 May 1924) for Liverpool Victoria Approved Society to prove Alfred's 1864 Cheetham Hill Road birth for death-benefit settlement. Preserved alongside it is an official O.H.M.S. Ministry of Labour, Employment and Insurance Department (E.D.E. 28, Nuneaton) envelope addressed to 'Miss M. Kay, 20 Attleboro Rd., Nuneaton' (from the post-1920 Unemployment Insurance Act silk-mill short-time era) which housed Hilton Kay's 1887 funeral account.",
+      "In May 1906, when Marion was sixteen at 53 Victoria Street, Nuneaton, wealthy Buxton cousin [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]] enclosed a printed card for her: 'I have put a little card in that perhaps Marion may like to learn: it wld be a bonnie little Recitation or if she thinks it too simple for her perhaps one of the younger children would.'"
     ],
     "parents": [
       "alfred_hilton_kay",
@@ -10197,16 +10231,30 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/handbag_1887_hilton_kay_letter_p3_sig.jpg",
         "caption": "WINIFRED'S HANDBAG ARCHIVE · Hilton Kay's 30 Nov 1887 letter recording how newly widowed cousin 'Mrs Curnock' made a fresh Will and got Bury/Heywood solicitor Alfred Grundy to reduce Hilton's interest from 5% to 4% (saving £4/year on £400)."
+      },
+      {
+        "src": "photos/clippings/handbag3_1906_curnock_envelope_53_victoria_st.jpg",
+        "caption": "WINIFRED'S HANDBAG (22 MAY 1906): Original envelope from Eliza Ann Curnock (Ryecroft, Buxton) addressed to 'Mrs A H Kay, 53, Victoria Street, Nuneaton' (postmark '... 06') — revealing Alfred & Eliza's first Nuneaton address five months after Winifred's birth."
+      },
+      {
+        "src": "photos/clippings/handbag3_1906_curnock_letter_p1_p4.jpg",
+        "caption": "22 MAY 1906 LETTER (PAGES 1 & 4): Signed 'Yours very Sincerely, E. A. Curnock' from 'Ryecroft, Buxton' (classic Victorian cross-writing across Page 1) — advising Alfred 'it is \"plod\" not brilliancy that succeeds' and enclosing a recitation card for Marion."
+      },
+      {
+        "src": "photos/clippings/handbag3_1906_curnock_letter_p2_p3.jpg",
+        "caption": "22 MAY 1906 LETTER (PAGES 2 & 3): Mentioning companion Esther holidaying near Keswick, excusing any rush over the £10 loan, and insisting her winter gifts (for baby Winifred's Dec 1905 birth) were never a loan."
       }
     ],
     "locations": [
       "nth_castle_rubber_warrington",
-      "nth_heywood_wrigley_brook"
+      "nth_heywood_wrigley_brook",
+      "mid_ryecroft_buxton"
     ],
     "bio": [
       "Unmasked from [[hilton_kay|Hilton Kay]]'s 30 November 1887 Latchford deathbed letter ('Mrs Curnock came & stopt all day with us. She told me that she has made a fresh Will, since Curnock's Death... Mrs Curnock has got him [Alfred Grundy] to reduce his Interest from 5 £% to £4% that will save me £4 a Year'), Eliza Ann Nuttall (b. c.1833–34, Birtle-cum-Bamford / Heap) was Hilton Kay's prosperous maternal first cousin!",
       "The 1851 Colchester Census (HO107/1781D) and 1861 Lytham Census (RG9/3147) prove the exact link: Eliza Ann lived with her widowed mother Elizabeth Nuttall (aged 67 in 1861, Freeholder, b. Heywood — exact age match to Betty Dawson, b. 25 July 1793, younger sister of Hilton's mother [[ann_dawson_kay|Ann Dawson]]!) alongside Hilton's unmarried sister Sarah Kay (30, b. Heap) explicitly entered as 'Niece.' In Q3 1876 (Manchester Register Office), Eliza Ann married Wesleyan Methodist minister Rev. George Curnock (c.1818–20 July 1887, Ivy House, Middletown, Montgomeryshire, £1,035 3s. 4d., proved 7 Sept 1887 — just four months before Hilton's letter!).",
-      "Acting as a quiet financial pillar of the Heywood Kay clan (she had also co-executed Elizabeth Kay's £612 Rochdale will in May 1886!), Eliza Ann used her standing as a prosperous Heap freeholder to lobby Heywood/Bury solicitor-magnate Alfred Grundy (d. 1892, £122,264) on dying cousin Hilton's behalf. She outlived Hilton by thirty years, dying 15 October 1917 aged 83 at 'Ryecroft,' Buxton, Derbyshire leaving £7,376 9s."
+      "Acting as a quiet financial pillar of the Heywood Kay clan (she had also co-executed Elizabeth Kay's £612 Rochdale will in May 1886!), Eliza Ann used her standing as a prosperous Heap freeholder to lobby Heywood/Bury solicitor-magnate Alfred Grundy (d. 1892, £122,264) on dying cousin Hilton's behalf. She outlived Hilton by thirty years, dying 15 October 1917 aged 83 at 'Ryecroft,' Buxton, Derbyshire leaving £7,376 9s.",
+      "Nineteen years after sitting beside dying cousin [[hilton_kay|Hilton Kay]] in Latchford, aged 72, Eliza Ann penned an affectionate four-page letter from 'Ryecroft, Buxton' (Ryecroft, Manchester Road, Buxton — confirmed in the 1911 Census with domestic servant Edith Mary Adams) on Tuesday 22 May 1906 to Hilton's daughter-in-law [[eliza_ann_donnaven|Eliza Ann (Donnaven) Kay]] at 53 Victoria Street, Nuneaton. Mentioning her companion 'Esther' holidaying near Keswick (strong candidate: co-executrix Sarah Esther Kay of Rochdale), Cousin Eliza Ann lovingly told Mrs. Kay not to worry about repaying a £10 loan until 'the children may be able to earn a little', insisted 'the trifles I sent last Winter [when baby Winifred was born in Dec 1905] were never intended to be a loan', counselled Alfred to stay steady ('A bird in the hand is worth two in the bush — it is \"plod\" not brilliancy that succeeds'), and enclosed a 'bonnie little Recitation' card for 16-year-old [[marion_kay_perry|Marion]] or the younger children."
     ],
     "sources": [
       {

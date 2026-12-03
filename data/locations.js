@@ -12363,5 +12363,118 @@ window.HERITAGE_LOCATIONS = [
     ],
     "branch": "paternal",
     "summary": "Nuneaton town-centre branch studio of prolific Midlands photographer Horace Henry Dudley (1877–1945) and brother Alfred J. C. Dudley, active from the 1910s through 1940. Two Real-Photograph Postcards preserved inside Winifred Kay's handbag carry Horace Dudley's studio imprints and capture teenage Aunt Nell Kay both solo and posed alongside a sister (prime candidate Beatrice Kay) during the 1914–1918 war years."
+  },
+  {
+    "id": "mid_53_victoria_st_nuneaton",
+    "name": "53 Victoria Street, Nuneaton, Warwickshire (1906 Kay Home)",
+    "region": "Midlands",
+    "lat": 52.5231,
+    "lon": -1.4744,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.5231,-1.4744",
+    "precision": "historic_site",
+    "audit_note": "Historic Victorian terraced street off Queen's Road near the Palace Cinema, demolished c. 1978 for Nuneaton's A444 Roanne Ringway inner ring road; unlocked from Eliza Ann Curnock's 22 May 1906 envelope to Mrs A H Kay.",
+    "people": [
+      "Alfred Hilton & Eliza Ann Kay (May 1906 home, 5 months after Winifred's birth)",
+      "Marion, Bob, Frank, Beatrice, Nell, Queenie & baby Winifred Kay"
+    ],
+    "people_links": [
+      {
+        "id": "alfred_hilton_kay",
+        "name": "Alfred Hilton Kay",
+        "kinship": "Geoff's maternal grandfather",
+        "branch": "paternal"
+      },
+      {
+        "id": "eliza_ann_donnaven",
+        "name": "Eliza Ann Donnaven / Kay",
+        "kinship": "Geoff's maternal grandmother",
+        "branch": "paternal"
+      },
+      {
+        "id": "winifred_kay",
+        "name": "Winifred Kay / Linnell",
+        "kinship": "Geoff's mother",
+        "branch": "paternal"
+      }
+    ],
+    "branch": "paternal",
+    "summary": "Earliest documented Nuneaton home of Alfred Hilton & Eliza Ann Kay — echoing their earlier Victoria Street home in East Retford! Preserved on the envelope of Cousin Eliza Ann Curnock's 22 May 1906 Buxton letter (five months after baby Winifred's December 1905 birth), Victoria Street's Victorian terraces off Queen's Road stood ten minutes from 20 Attleborough Road before clearance for Nuneaton's ring road around 1978."
+  },
+  {
+    "id": "mid_ryecroft_buxton",
+    "name": "Ryecroft, Manchester Road, Buxton, Derbyshire (Eliza Ann Curnock)",
+    "region": "Midlands",
+    "lat": 53.2602,
+    "lon": -1.9225,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.2602,-1.9225",
+    "precision": "street",
+    "audit_note": "Verified from 1911 Census ('Ryecroft, Manchester Road, Buxton', household of Eliza[beth] Ann Curnock) and her 22 May 1906 handbag letter + 15 Oct 1917 probate (£7,376 9s.).",
+    "people": [
+      "Eliza Ann (Nuttall) Curnock (Hilton Kay's wealthy first cousin, d. 15 Oct 1917, £7,376)"
+    ],
+    "people_links": [
+      {
+        "id": "eliza_ann_nuttall_curnock",
+        "name": "Eliza Ann (Nuttall) Curnock",
+        "kinship": "Hilton Kay's first cousin",
+        "branch": "paternal"
+      }
+    ],
+    "branch": "paternal",
+    "summary": "Spa-town villa on Manchester Road, Buxton from which Hilton Kay's wealthy widowed first cousin Eliza Ann (Nuttall) Curnock penned her affectionate 22 May 1906 letter to Mrs. A. H. Kay in Nuneaton — excusing a £10 loan, sending winter gifts for baby Winifred, and advising Alfred that 'it is \"plod\" not brilliancy that succeeds.' She lived here with companion Esther and domestic staff until dying on 15 October 1917 leaving £7,376 9s."
+  },
+  {
+    "id": "sw_rollestone_camp_aif",
+    "name": "Rollestone Camp (2nd Australian Division Training Bns, AIF), Salisbury Plain",
+    "region": "South West England",
+    "lat": 51.196,
+    "lon": -1.8602,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.1960,-1.8602",
+    "precision": "historic_site",
+    "audit_note": "No. 2 (B) Group AIF Training Camp directly west of 29 Camp, Larkhill along Fargo Road & the Amesbury–Larkhill Light Railway; home of 5th, 6th & 7th AIF Training Bns (2nd Division) until 11 Oct 1917.",
+    "people": [
+      "Tom O'Connor (2nd Australian Division AIF pal of Alfred Hilton Kay, 3 Oct 1917)",
+      "Alfred Hilton Kay (Pte. 13572, 253rd RDC at neighbouring 29 Camp, Larkhill)"
+    ],
+    "people_links": [
+      {
+        "id": "alfred_hilton_kay",
+        "name": "Alfred Hilton Kay",
+        "kinship": "Geoff's maternal grandfather",
+        "branch": "paternal"
+      }
+    ],
+    "branch": "paternal",
+    "summary": "Salisbury Plain camp directly adjacent to Alfred Hilton Kay's 29 Camp, Larkhill along Fargo Road, where all three 2nd Australian Division Training Battalions (5th, 6th & 7th — wearing horizontal-split diamond colour patches) trained through early October 1917 before shifting to Fovant on 11 October 1917 — directly explaining the 3 October 1917 postcard of three 2nd Division diggers signed 'Your Old Pal, Tom O'Connor' preserved in Winifred's handbag."
+  },
+  {
+    "id": "lon_17_new_bridge_st_edbook",
+    "name": "17 New Bridge Street, Ludgate Circus, London E.C.4 (Educational Book Co. Ltd.)",
+    "region": "London",
+    "lat": 51.5131,
+    "lon": -0.1043,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.5131,-0.1043",
+    "precision": "exact",
+    "audit_note": "Exact Ludgate Circus / Blackfriars headquarters of The Educational Book Company Ltd. (Amalgamated Press subsidiary), from 1918–1919 Account No. 015888 receipts in Winifred's handbag.",
+    "people": [
+      "Eliza Ann Donnaven / Kay (paid £6 in instalments for Arthur Mee's Children's Encyclopaedia, 1918–19)",
+      "Winifred Kay (aged 13) & Frederick Kay (aged 9–10)"
+    ],
+    "people_links": [
+      {
+        "id": "eliza_ann_donnaven",
+        "name": "Eliza Ann Donnaven / Kay",
+        "kinship": "Geoff's maternal grandmother",
+        "branch": "paternal"
+      },
+      {
+        "id": "winifred_kay",
+        "name": "Winifred Kay / Linnell",
+        "kinship": "Geoff's mother",
+        "branch": "paternal"
+      }
+    ],
+    "branch": "paternal",
+    "summary": "Headquarters of Lord Northcliffe's Amalgamated Press subscription arm, The Educational Book Company Ltd., to which Eliza Ann Kay of Nuneaton faithfully remitted £6 0s. 0d. in hard-won shillings and Postal Orders between September 1918 and 16 October 1919 (Account No. 015888) to buy Arthur Mee's 8-volume Children's Encyclopaedia for thirteen-year-old Winifred and young Fred."
   }
 ];
