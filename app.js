@@ -4,7 +4,7 @@
    - 247 Individually Placed Nodes (1520–Present, incl. Richard Burch, Sarah Burch, Eliza Ann Curnock & 100+ siblings)
    - 3 Visual Tiers: Featured (double gilded border), Standard, Compact
    - Elderly-Parent-Friendly Navigation: Drag anywhere + gentle zoom (zero clutter!)
-   - Shared Walking World Map Tab (391 verified pins + clickable relative links)
+   - Shared Walking World Map Tab (393 verified pins + clickable relative links)
    ============================================================================ */
 (function () {
   const PEOPLE = window.HERITAGE_PEOPLE || [];

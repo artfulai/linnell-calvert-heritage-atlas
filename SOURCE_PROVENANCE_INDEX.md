@@ -3,7 +3,7 @@
 
 **Purpose:** Permanent archival map enabling any future researcher or auditing agent to verify every fact, date, address, estate valuation, kinship link, photograph, and verbatim transcription across *The Linnells* (`The_Linnells.pdf`), *The Calverts* (`The_Calverts.pdf`), the live Family Heritage Atlas (`family-heritage-atlas/data/people.js`, `locations.js`, `stories.js`), and the Master Research Dossier (`family_history_deep_dive_dossier.md`).
 
-**Last Updated:** 3 December 2026 (Phase 13 — Post-Audit Corrections + Winifred Kay Linnell Handbag Archive Doses 1–4, 391 Verified Locations)
+**Last Updated:** 3 December 2026 (Phase 14 — Post-Audit Corrections + Winifred Kay Linnell Handbag Archive Doses 1–5, 393 Verified Locations)
 
 ---
 
@@ -87,6 +87,11 @@
 19. **Somerset House Principal Probate Registry Inquiry (`Form C`, `No. 336`, `12 AUG 1920`, OHMS Envelope)** → `handbag4_1920_curnock_somerset_house_form.jpg`, `handbag4_1920_curnock_somerset_schedule.jpg` (Alfred Hilton Kay's `2/6` check on `The Will of Eliza Ann Curnock`, proved `16 April 1918` at `Derby`, Effects `£7376`, `18 Folios`; quoted `10/6` plain / `15/3` certified).
 20. **c. 1893–1896 Victorian Brick-Courtyard Family Group (9 Figures, Leg-of-Mutton Sleeves)** → `handbag4_1890s_victorian_family_group.jpg` (abraded vertical backstamp; likely 1890s Kay, Donnaven, or Burch kin).
 21. **Two Vintage Real-Photograph Portrait Postcards (`A. Hinkins, Exchange St., Retford` & `Van Ralty Studios`)** → `handbag4_rppc_girl_white_dress_hinkins_retford.jpg` (Arthur Hinkins 1888–1935 on `T.I.C.` Horseshoe `POST x x CARD` stock, strictly **c. 1919–1922** — candidate teenage Winifred or Retford friend/cousin of Nell & Queenie) & `handbag4_rppc_girl_black_dress_vanralty.jpg` (Van Ralty Studios, Northern England 1911–1933 — candidate young Queenie, young Winifred, or northern Kay/Burch cousin).
+
+### Dose 5 (13 Raw Uploads in `.user_uploaded/media_17963080*`–`17963082*`, Processed in `scratch/phase14_handbag5/`, Clean Plates in `photos/clippings/handbag5_*`)
+22. **Mary Emma (Leslie) Curnock Four-Page Letter & Envelope (`Thu 12 Aug 1920`, postmarked `EPPING 12.45PM 14 AU 20`, 2d. orange stamp; `Kendalcroft, Epping`, `Tel: 7 Epping` → `Alfred Hilton Kay Esq., 20 Attleborough Road, Nuneaton`)** → `handbag5_1920_epping_envelope.jpg`, `handbag5_1920_epping_letter_p1.jpg`, `handbag5_1920_epping_letter_p2.jpg`, `handbag5_1920_epping_letter_p3.jpg`, `handbag5_1920_epping_letter_p4_sig.jpg` (Encloses Alfred's `£25 7s. 2d.` legacy cheque + offers return of Eliza Ann Curnock's Electro-Silver Tea Tray to Eliza Ann Kay; explains Messrs. Grundy & Co.'s dissolution; names Rochdale first cousins **James Spencer Kay** [b. 8 Mar 1863, pharmaceutical chemist] & **Sarah Esther Kay** [bap. 4 May 1865, d. c. 1919] via 17 Dec 1860 St Chad Rochdale marriage of William Kay × Elizabeth Spencer witnessed by Eliza Ann Nuttall! Forensic report: `scratch/phase14_handbag5/research_dose5_epping_curnock_lv.md`).
+23. **Marion Elizabeth Kay's Two National Health Insurance Member's Record Cards (`15.7.12` Entry — Day 1 of National Insurance Act 1911; `1917–1923`, `Liverpool Victoria, 18 St. Andrew St, London E.C.4`, Nuneaton Agent `J. Morris`, No. `S 110880`)** → `handbag5_1918_marion_nhi_card1_front.jpg`, `handbag5_1918_marion_nhi_card1_inside.jpg` (`6d./wk`, `52+52+53`), `handbag5_1921_marion_nhi_card2_inside.jpg` (`9d./wk` under July 1920 Act, `52+52+52` = **313/313 consecutive weeks, zero arrears**).
+24. **Uncle Frank Kay's Liverpool Victoria Friendly Society Weekly Premium Receipt Book (`Entrance 5.4.24` — 48 Hours Before Alfred's Death! — `Oct 1927 – Sep 1933`, `6 George Eliot Buildings, Coventry Street, Nuneaton`, Agents `J. Morris` & `M. Pattison, 102 Villiers St`)** → `handbag5_1927_lv_book_cover.jpg`, `handbag5_1924_lv_book_lives_assured.jpg`, `handbag5_1927_lv_book_payments.jpg` (Payer `Frank Kay`, `1/0` weekly covering all 6 siblings at `2d.` each: `Marion E. Kay` [32], `Maud E. Kay` [24], `Mary I. Kay` [22], `Winifred` [18], `Robert N. H. Kay` [31], & `Dorothy B. Cure` [Beatrice Cure, age 27], 52/52 clear weekly payments `Oct 1927 – Sep 1928`).
 
 ---
 

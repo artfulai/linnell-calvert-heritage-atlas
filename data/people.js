@@ -4335,6 +4335,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/handbag4_1920_curnock_somerset_schedule.jpg",
         "caption": "12 AUGUST 1920 FEE SCHEDULE (No. 336): Recording 2s. 6d. already received and quoting 10/6 (plain) or 15/3 (certified) for Eliza Ann Curnock's 18-folio Will."
+      },
+      {
+        "src": "photos/clippings/handbag5_1920_epping_envelope.jpg",
+        "caption": "14 August 1920 envelope from Epping (George V 2d orange stamp) addressed to Alfred Hilton Kay Esq., 20 Attleborough Road, Nuneaton."
+      },
+      {
+        "src": "photos/clippings/handbag5_1920_epping_letter_p1.jpg",
+        "caption": "Page 1 of Mary Curnock's 12/8/20 letter from Kendalcroft, Epping enclosing Alfred's £25 7s. 2d. legacy cheque from Cousin Eliza Ann Curnock's estate."
       }
     ],
     "locations": [
@@ -4361,7 +4369,8 @@ window.HERITAGE_PEOPLE = [
       "FIRST WORLD WAR VOLUNTEER SERVICE UNCOVERED (1916–1917 — PRIVATE A. KAY 13572, 253RD ROYAL DEFENCE CORPS, LARKHILL): Two remarkable relics from Winifred's handbag reveal previously forgotten First World War military service! First, an unstamped Lister & Co. Ltd. (Manningham Mills, Bradford) monochrome postcard overprinted '19th December, [191]6 — With Best Wishes from the Firm for Xmas and 1917. We hope it will bring:— VICTORY, PEACE, YOUR SAFE RETURN' (enclosed inside a company Christmas parcel to enlisted staff), paired with a colour Lister's trade card listing 'Branch Works: Addingham, Yorkshire; and Nuneaton, Warwickshire' and wartime 'In Khaki' knitting silks. Second, a 1917 George V 1d scarlet envelope mailed 'From 20, Attleboro Road, Nuneaton' (Nuneaton cancel '... 4 ... 17') straight to 'Private A. Kay. 13572. / 253rd Royal Defence Corps. / 29. Camp. Larkhill. / Salisbury Plain / Wilts.' Aged 52 in 1916 — eleven years above the 1916 Military Service Acts' compulsory conscription cap of 41 — Alfred volunteered into Southern Command's 253rd Protection Company (Companies 251–300 drew directly across Warwickshire and Wiltshire, guarding key installations and German POW working parties at Larkhill's Camp 29 south of The Packway). Because Home Service RDC soldiers with no overseas deployment were ineligible for campaign medals and received no TNA WO 372 Medal Index Card, Winifred's handbag preserves a unique personal witness to her father's wartime duty.",
       "DOSE 3 HANDBAG REVELATIONS (1906 & 1916–1917): Eliza Ann Curnock's 22 May 1906 Buxton letter uncovers Alfred's earliest Nuneaton home at 53 Victoria Street, Nuneaton (an uncanny echo of Victoria Street, Retford, five months after baby Winifred's birth). Two WWI military postcards from Winifred's handbag illuminate his war service even further: (1) a Horace Dudley Nuneaton studio portrait ('Photo By Horace Dudley.', identical card stock to Aunt Nell's portrait) of a mature ~48–55-year-old soldier wearing the unmistakable heraldic Antelope cap badge of The Royal Warwickshire Regiment and a pre-1920 left-shoulder white braided lanyard — matching the historic Warwickshire National Reserve / Royal Warwickshire Supernumerary route into the 253rd Protection Company, Royal Defence Corps and sharing uncanny lower-face, brow, and nasal morphology with sons Bob and Frank (strongest candidate portrait of Alfred Hilton Kay himself, pending family confirmation); and (2) a portrait of three 2nd Australian Division (1st AIF) diggers (horizontal-split diamond colour patches & Qualified 2nd-Class Signaller crossed flags) signed 'Your Old Pal, Tom O'Connor, 3/10/17' — taken while all three 2nd Division AIF Training Battalions (5th, 6th & 7th) were stationed at Rollestone Camp literally beside Alfred's 29 Camp, Larkhill just eight days before relocating to Fovant on 11 October 1917 (top AIF database lead: married Sydney soldier Pte. Thomas Alfred O'Connor, No. 6606, 17th Battalion, Black-over-Green diamond).",
       "TRANSATLANTIC MARRIAGE BOMBSHELL (FRIDAY 18 OCTOBER 1889 — NEW YORK CITY HALL & ASTORIA, QUEENS): Preserved complete with its embossed red wafer seal inside Winifred's handbag is the ornate original Certificate of Marriage (printed by W. R. Gould, 168 Nassau St., N.Y.) proving why no English wedding record ever existed: on 18 October 1889, [[alfred_hilton_kay|Alfred H. Kay]] and [[eliza_ann_donnaven|Eliza Ann Donnaven]] — both resident in Astoria, Queens, New York (right beside College Point's booming 1889 I. B. Kleinert & Poppenhusen India-rubber factories!) — were married 'At the City Hall, N.Y. City' by Tammany Hall Alderman Cornelius Flynn (1st District, Office of the Board of Aldermen, No. 8 City Hall — completely solving the torn City Hall envelope from Dose 2!), witnessed by elder brother [[robert_dawson_kay|Robert Dawson Kay]] of Astoria, N.Y. and William F. Dixson of Astoria, N.Y., and sealed by Civil War veteran Henry A. Van Pelt, Commissioner of Deeds! They sailed back to North Manchester by late 1890, where eldest daughter [[marion_kay_perry|Marion]] was born in Q4 1890.",
-      "SOMERSET HOUSE PROBATE CHECK (12 AUGUST 1920): Official Principal Probate Registry Form C (No. 336, stamped 12 AUG 1920, with OHMS Somerset House return envelope) shows Alfred Hilton Kay paid 2s. 6d. to search Cousin [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]]'s 18-folio Will (proved at Derby 16 April 1918, £7,376 — quoted 10/6 for a plain copy or 15/3 certified) — checking up on the 'fresh Will' his father Hilton had mentioned back on 30 November 1887!"
+      "SOMERSET HOUSE PROBATE CHECK (12 AUGUST 1920): Official Principal Probate Registry Form C (No. 336, stamped 12 AUG 1920, with OHMS Somerset House return envelope) shows Alfred Hilton Kay paid 2s. 6d. to search Cousin [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]]'s 18-folio Will (proved at Derby 16 April 1918, £7,376 — quoted 10/6 for a plain copy or 15/3 certified) — checking up on the 'fresh Will' his father Hilton had mentioned back on 30 November 1887!",
+      "WINIFRED'S HANDBAG — MARY CURNOCK'S 12 AUGUST 1920 EPPING LETTER (£25 7s. 2d. LEGACY & ELECTRO-SILVER TEA TRAY): Synchronized to the exact day of Alfred's 12 August 1920 Somerset House Will search, a four-page letter from Kendalcroft, Epping (Tel: 7 Epping, postmarked EPPING 12.45PM 14 AU 20 on a 2d orange stamp) written by widowed step-daughter-in-law Mary Emma (Leslie) Curnock enclosed Alfred's cheque for £25 7s. 2d. (£25 legacy from Cousin [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]] plus 7/2 Epping bank interest)! Mary explained why Bury/Heywood solicitors Messrs. Grundy & Co. (the exact firm from Hilton Kay's 1887 deathbed letter!) had never traced Alfred's Nuneaton address — 'the older members of the firm have passed away & since then Partnership has been dissolved' — and quoted Eliza Ann's private chattels note: 'The Electro Silver Tea Tray I should like to be returned to Eliza Ann Kay.' Mary also named Alfred's Rochdale first cousins Sarah Esther Kay (bap. 4 May 1865, Eliza Ann's lifelong Buxton companion) and James Spencer Kay (b. 8 Mar 1863, pharmaceutical chemist, son of Hilton's brother William Kay & Elizabeth Spencer — whose 17 Dec 1860 Rochdale marriage Eliza Ann Nuttall witnessed!), noting Spencer's son 'went all through the War without a scratch' and returned home one week before Aunt Esther died."
     ],
     "parents": [
       "hilton_kay"
@@ -4444,6 +4453,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/handbag4_1889_nyc_marriage_cert_alfred_eliza.jpg",
         "caption": "WINIFRED'S HANDBAG BOMBSHELL (18 OCTOBER 1889): Original New York City Hall Marriage Certificate joining Alfred H. Kay & Eliza Ann Donnaven (both of Astoria, NY), officiated by Alderman Cornelius Flynn (1st Dist., Room No. 8 City Hall), witnessed by brother Robert Dawson Kay & William F. Dixson, and sealed in red wax by Henry A. Van Pelt, Commissioner of Deeds."
+      },
+      {
+        "src": "photos/clippings/handbag5_1920_epping_letter_p2.jpg",
+        "caption": "Page 2 of Mary Curnock's 12 August 1920 Epping letter quoting Eliza Ann Curnock's note returning the Electro-Silver Tea Tray to Eliza Ann Kay."
       }
     ],
     "locations": [
@@ -4460,7 +4473,8 @@ window.HERITAGE_PEOPLE = [
       "Born in Ancoats, Manchester (Q3 1868) to Dublin roller-skate inventor [[james_nicholas_donnaven|James Nicholas Donnaven]] and Elizabeth Smith, Eliza Ann grew up amidst sawmills, inventions, and 'The George' beerhouse before uniting with [[alfred_hilton_kay|Alfred Hilton Kay]] and raising seven bright, enterprising children (plus adopted son [[frederick_kay_uncle_fred|Fred]]) at 20 and 8 Attleborough Road, Nuneaton.",
       "Following Alfred's sudden 1924 passing, Eliza Ann resided at 8 Attleborough Road until her death on 13 January 1929 (£144 estate administered by eldest daughter [[marion_kay_perry|Marion]]). Her warm presence shines across our surviving family portraits.",
       "TWO TREASURED HANDBAG COLLECTIONS ILLUMINATE ELIZA ANN'S MOTHERHOOD (1906 & 1918–1919): First, on 22 May 1906, Hilton Kay's wealthy first cousin [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]] wrote warmly from Ryecroft, Buxton to 'Mrs A H Kay, 53, Victoria Street, Nuneaton' (five months after baby [[winifred_kay|Winifred]]'s December 1905 birth), insisting her winter gifts were never a loan and excusing any hurry over a £10 debt. Twelve years later — on 27 September 1918, six weeks before the Armistice — Eliza Ann ordered Arthur Mee's iconic 8-volume 'The Children's Encyclopaedia' ('Re Chns Ency.') from The Educational Book Company Ltd. (17 New Bridge Street, Ludgate Circus, London E.C.4, Account No. 015888) for £6 0s. 0d. (roughly two to three weeks' warehouseman's wages!) for 13-year-old Winifred and 9-year-old [[frederick_kay_uncle_fred|Fred]]. Her surviving 3 June 1919 statement, handwritten Postal Order serial log (1/6/19: £1 + £1 + 10s. = £2 10s. 0d., receipted across a George V 1d scarlet stamp per the Stamp Act 1891), 11 July (10s.) & Thursday 14 August 1919 registered-letter (10s.) notes, and final £1 15s. 0d. payoff receipt (No. 274926, 16 October 1919) chronicle a mother's quiet sacrifice for her children's education — echoing [[sarah_ann_loughton|Sarah Ann Linnell]] on the other side of Nuneaton.",
-      "TRANSATLANTIC MARRIAGE BOMBSHELL (FRIDAY 18 OCTOBER 1889 — NEW YORK CITY HALL & ASTORIA, QUEENS): Preserved complete with its embossed red wafer seal inside Winifred's handbag is the ornate original Certificate of Marriage (printed by W. R. Gould, 168 Nassau St., N.Y.) proving why no English wedding record ever existed: on 18 October 1889, [[alfred_hilton_kay|Alfred H. Kay]] and [[eliza_ann_donnaven|Eliza Ann Donnaven]] — both resident in Astoria, Queens, New York (right beside College Point's booming 1889 I. B. Kleinert & Poppenhusen India-rubber factories!) — were married 'At the City Hall, N.Y. City' by Tammany Hall Alderman Cornelius Flynn (1st District, Office of the Board of Aldermen, No. 8 City Hall — completely solving the torn City Hall envelope from Dose 2!), witnessed by elder brother [[robert_dawson_kay|Robert Dawson Kay]] of Astoria, N.Y. and William F. Dixson of Astoria, N.Y., and sealed by Civil War veteran Henry A. Van Pelt, Commissioner of Deeds! They sailed back to North Manchester by late 1890, where eldest daughter [[marion_kay_perry|Marion]] was born in Q4 1890."
+      "TRANSATLANTIC MARRIAGE BOMBSHELL (FRIDAY 18 OCTOBER 1889 — NEW YORK CITY HALL & ASTORIA, QUEENS): Preserved complete with its embossed red wafer seal inside Winifred's handbag is the ornate original Certificate of Marriage (printed by W. R. Gould, 168 Nassau St., N.Y.) proving why no English wedding record ever existed: on 18 October 1889, [[alfred_hilton_kay|Alfred H. Kay]] and [[eliza_ann_donnaven|Eliza Ann Donnaven]] — both resident in Astoria, Queens, New York (right beside College Point's booming 1889 I. B. Kleinert & Poppenhusen India-rubber factories!) — were married 'At the City Hall, N.Y. City' by Tammany Hall Alderman Cornelius Flynn (1st District, Office of the Board of Aldermen, No. 8 City Hall — completely solving the torn City Hall envelope from Dose 2!), witnessed by elder brother [[robert_dawson_kay|Robert Dawson Kay]] of Astoria, N.Y. and William F. Dixson of Astoria, N.Y., and sealed by Civil War veteran Henry A. Van Pelt, Commissioner of Deeds! They sailed back to North Manchester by late 1890, where eldest daughter [[marion_kay_perry|Marion]] was born in Q4 1890.",
+      "ELIZA ANN CURNOCK'S ELECTRO-SILVER TEA TRAY BEQUEST (12 AUGUST 1920): In Mary Curnock's 12 August 1920 letter from Kendalcroft, Epping, she quoted a handwritten note found among Cousin [[eliza_ann_nuttall_curnock|Eliza Ann (Nuttall) Curnock]]'s papers: 'The Electro Silver Tea Tray I should like to be returned to Eliza Ann Kay.' Although Ryecroft's house and furniture had been sold to pay legacies, Mary carefully safeguarded the tray because Cousin Sarah Esther Kay remembered it had originally been given to the late Mrs. Curnock as a wedding present — offering to pack and ship it home to Alfred's wife Eliza Ann in Nuneaton."
     ],
     "parents": [
       "james_nicholas_donnaven"
@@ -4664,6 +4678,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/handbag4_rppc_girl_black_dress_vanralty.jpg",
         "caption": "WINIFRED'S HANDBAG (c. 1913–1918): 'Van Ralty Studios' (Manchester, Liverpool, Sheffield, Nottingham, Oldham, Bolton) RPPC of smiling girl (~10–13) with long ringlet curls & white hair bow (strong candidate: young Queenie, Winifred, or a Manchester/Oldham Kay–Burch cousin)."
+      },
+      {
+        "src": "photos/clippings/handbag5_1920_epping_envelope.jpg",
+        "caption": "14 August 1920 Epping envelope to Alfred Hilton Kay enclosing his £25 7s. 2d. legacy cheque from Cousin Eliza Ann Curnock's estate."
+      },
+      {
+        "src": "photos/clippings/handbag5_1924_lv_book_lives_assured.jpg",
+        "caption": "Frank Kay's 5 April 1924 Liverpool Victoria sibling policy book insuring 18-year-old Winifred alongside Marion, Nell, Queenie, Bob & Beatrice."
       }
     ],
     "locations": [
@@ -4684,7 +4706,8 @@ window.HERITAGE_PEOPLE = [
       "Working as a Supervisor at 31 Coton Road (today Red Roofs Surgery) when she married [[harry_wilfred_linnell|Harry Wilfred Linnell]] in 1935, she moved with him to 4 Alford Road, Heaton Chapel, Stockport, raising [[harry_donovan_linnell|Don]] and [[geoffrey_frank_linnell|Geoffrey]] — while preserving the precious family heirloom letters from Rochdale statesman John Bright descended from her grandfather [[hilton_kay|Hilton Kay]]. She passed away peacefully on 5 November 1994 at 'Westwood', 19 Arkwright Road, Marple, aged 88.",
       "THE KEEPER OF THE HANDBAG ARCHIVE: Alongside her legendary John Bright letters, Winifred safeguarded an extraordinary 140-year-old packet of original Kay and Burch family manuscripts inside her own handbag — spanning Francis Pegler's 1883 and 1885 Retford letters to her teenage father [[alfred_hilton_kay|Alfred Hilton Kay]], grandfather [[hilton_kay|Hilton Kay]]'s heartbreaking 30 November 1887 Latchford deathbed letter and 29 December 1887 Penny-Lilac-stamped funeral account, W. Henry Todd's 1901 Manchester solicitor letter settling Aunt [[burch_aunts_latham|Sarah Burch]]'s estate (which unlocked her 1837 steam-locomotive inventor great-grandfather [[richard_burch_1837|Richard Burch]]!), and eldest sister [[marion_kay_perry|Marion]]'s 9 May 1924 Liverpool Victoria requisition filed a month after Alfred's death.",
       "A second trove from Winifred's handbag widened the portrait dramatically: the 13–14 December 1887 Warrington-to-Retford postal cover mailed thirteen days before grandfather Hilton's death; the engraved 'Office of the Board of Aldermen, No. 8 City Hall, City of New York' envelope that originally held her parents' newly discovered 18 October 1889 New York City Hall marriage certificate (officiated by Alderman Cornelius Flynn while Alfred, Eliza Ann & Uncle Robert lived in Astoria, Queens!); Lister & Co.'s 19 December 1916 wartime Christmas card and colour Manningham Mills trade card; the 1917 Larkhill Camp envelope unveiling father Alfred's voluntary WWI service as Private 13572 in the 253rd Royal Defence Corps; and three early Nuneaton Real-Photograph Postcards from Horace Dudley's 63 Abbey Street studio preserving teenage Aunt Nell, young Uncle Frank, and their sister.",
-      "A third handbag packet brought Winifred's childhood world into touching focus: Eliza Ann Curnock's 22 May 1906 Buxton letter (sending winter gifts around five-month-old Winifred's December 1905 birth to 53 Victoria Street, Nuneaton); mother Eliza Ann's 1918–1919 £6 Educational Book Company receipts paying off Arthur Mee's 8-volume Children's Encyclopaedia when Winifred was thirteen; a Horace Dudley Royal Warwickshire Regiment portrait (strongest candidate for father Alfred in WWI uniform); and a 3 October 1917 Salisbury Plain farewell postcard signed 'Your Old Pal, Tom O'Connor' by three 2nd Australian Division diggers."
+      "A third handbag packet brought Winifred's childhood world into touching focus: Eliza Ann Curnock's 22 May 1906 Buxton letter (sending winter gifts around five-month-old Winifred's December 1905 birth to 53 Victoria Street, Nuneaton); mother Eliza Ann's 1918–1919 £6 Educational Book Company receipts paying off Arthur Mee's 8-volume Children's Encyclopaedia when Winifred was thirteen; a Horace Dudley Royal Warwickshire Regiment portrait (strongest candidate for father Alfred in WWI uniform); and a 3 October 1917 Salisbury Plain farewell postcard signed 'Your Old Pal, Tom O'Connor' by three 2nd Australian Division diggers.",
+      "HANDBAG ARCHIVE DOSE 5 (1912–1928): Also nestled inside Winifred's handbag were Mary Curnock's 12 August 1920 Epping letter sending Alfred his £25 7s. 2d. legacy and offering to return Cousin Eliza Ann Curnock's Electro-Silver Tea Tray to Eliza Ann Kay (naming Rochdale first cousins James Spencer & Sarah Esther Kay), sister [[marion_kay_perry|Marion]]'s two National Health Insurance Record Cards starting on Day One of the 1911 Act (15.7.12, 313/313 perfect weeks 1917–23), and brother [[frank_kay_uncle_frank|Frank Kay]]'s Liverpool Victoria sibling Funeral Expenses book opened 5 April 1924 (listing 18-year-old Winifred beside all five siblings just two days before their father Alfred died at Lister's Mills!)."
     ],
     "parents": [
       "alfred_hilton_kay",
@@ -4820,6 +4843,18 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/handbag2_rppc_frank_and_sister_couple.jpg",
         "caption": "WINIFRED'S HANDBAG (c. 1915–1920): Vignetted RPPC portrait of young Uncle Frank Kay in his unmistakable wire-rimmed pince-nez glasses beside the same dark-browed Kay sister seated with Aunt Nell in the Horace Dudley studio card (prime candidate Beatrice Kay, b. 1897)."
+      },
+      {
+        "src": "photos/clippings/handbag5_1927_lv_book_cover.jpg",
+        "caption": "Liverpool Victoria Friendly Society Weekly Premium Receipt Book (Oct 1927 – Sep 1933, 6 George Eliot Buildings, Coventry Street, Nuneaton)."
+      },
+      {
+        "src": "photos/clippings/handbag5_1924_lv_book_lives_assured.jpg",
+        "caption": "Lives Assured entered 5.4.24 (Saturday 5 April 1924 — 48 hours before Alfred's death!): all six Kay siblings paid for by brother Frank Kay (1/0 weekly)."
+      },
+      {
+        "src": "photos/clippings/handbag5_1927_lv_book_payments.jpg",
+        "caption": "52 unbroken weekly payments (1 Oct 1927 – 29 Sep 1928, 'New Book', initialled 'J M' [J. Morris], marked 'C' Clear every single week!)."
       }
     ],
     "locations": [
@@ -4838,7 +4873,8 @@ window.HERITAGE_PEOPLE = [
     "bio": [
       "Born in Ashton-under-Lyne (Q2 1895, GRO MMN 'DONNAREN' for Donnaven!) and educated at Vicarage Street Schools, Nuneaton, Frank worked beside his father [[alfred_hilton_kay|Alfred]] at Lister's Attleborough Mills before building an astonishing North-West empire from ~1929 onward: Chairman & Managing Director of Frank Kay Ltd. (Wilmslow Rd, Withington), Townfield Hall Hotel (Altrincham), Brearley's Ltd. (iconic Levenshulme Milk Bar just 1.2 miles from 4 Alford Rd!), Jervis's Ltd. (Blackpool Hotels), Walton's Property Repairing, and Frederick Kay (Engineering) Ltd. (Nashleigh Works, Chesham).",
       "In June 1925 he married Elsie Gregory of Exhall (d. 5 Dec 1945 at 'The Hawthorns', 48 Heaton Moor Road), fathering the two once-mysterious photo boys: Frank C. ('Clifton') Kay (b. 8 Dec 1934, m. Pavey 1959 Fylde) and [[garth_kay|Garth Kay]] (b. Q4 1939 Stockport)! Standing as Conservative candidate for Farnworth on 23 Feb 1950 ('OUR FRANK'), he polled 14,266 votes (31.82%) against Labour Cabinet Minister George Tomlinson, and inspired [[geoffrey_frank_linnell|Geoffrey Frank Linnell]]'s middle name.",
-      "A vignetted Real-Photograph Postcard preserved in sister Winifred's handbag captures young Frank Kay in his signature round wire-rimmed pince-nez glasses (c. 1915–1920) posed warmly beside the exact same dark-browed Kay sister who sat alongside Aunt Nell at Horace Dudley's 63 Abbey Street, Nuneaton studio (prime candidate sister Beatrice, b. 1897)."
+      "A vignetted Real-Photograph Postcard preserved in sister Winifred's handbag captures young Frank Kay in his signature round wire-rimmed pince-nez glasses (c. 1915–1920) posed warmly beside the exact same dark-browed Kay sister who sat alongside Aunt Nell at Horace Dudley's 63 Abbey Street, Nuneaton studio (prime candidate sister Beatrice, b. 1897).",
+      "BROTHERLY GUARDIAN — 5 APRIL 1924 LIVERPOOL VICTORIA SIX-SIBLING ASSURANCE BOOK (48 HOURS BEFORE ALFRED'S DEATH!): Inside sister [[winifred_kay|Winifred]]'s handbag survived a worn yellow Liverpool Victoria Friendly Society Weekly Premium Receipt Book (Oct 1927 – Sep 1933 continuation, Head Office Victoria House, Southampton Row; Nuneaton District Office 6 George Eliot Buildings, Coventry St, District Manager J. Cady; initialled 'J M' [J. Morris] & later collector M. Pattison, 102 Villiers St). On Saturday 5 April 1924 ('5.4.24') — literally forty-eight hours before father [[alfred_hilton_kay|Alfred Hilton Kay]] collapsed and died at Lister's Mills on Monday 7 April 1924! — 28-year-old Frank Kay stepped forward as Payer for 'Funeral Expenses' assurances on ALL SIX of his brothers and sisters at 2d. each (1/0 per week): Marion E. Kay (age 32), Maud E. Kay (24), Mary I. Kay (22), Winifred (18), Robert N. H. Kay (31), and married sister Dorothy B. Cure [Beatrice Cure] (27)! Frank paid his shilling every single Saturday across Oct 1927 – Sep 1928 with 'C' (Clear, zero arrears) on every single line."
     ],
     "parents": [
       "alfred_hilton_kay",
@@ -4888,6 +4924,18 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/handbag_1920s_envelope_miss_m_kay.jpg",
         "caption": "WINIFRED'S HANDBAG ARCHIVE · Official 1920s Ministry of Labour Employment & Insurance Dept. envelope (E.D.E. 28, Nuneaton) addressed to 'Miss M. Kay, 20 Attleboro Rd., Nuneaton' — in which Hilton Kay's 1887 funeral bill was preserved."
+      },
+      {
+        "src": "photos/clippings/handbag5_1918_marion_nhi_card1_front.jpg",
+        "caption": "Marion E. Kay's National Health Insurance Record Card (Liverpool Victoria No. S 110880, Nuneaton Agent J. Morris, 20 Attleboro Rd)."
+      },
+      {
+        "src": "photos/clippings/handbag5_1918_marion_nhi_card1_inside.jpg",
+        "caption": "Inside 1918–1920 NHI Record Card (6d./wk): Date of entry 15.7.12 (Day One of the National Insurance Act!) — 52 + 52 + 53 weeks, zero arrears."
+      },
+      {
+        "src": "photos/clippings/handbag5_1921_marion_nhi_card2_inside.jpg",
+        "caption": "Inside 1921–1923 NHI Record Card (9d./wk after the July 1920 Act): 52 + 52 + 52 weeks — 313 out of 313 consecutive weeks without missing one!"
       }
     ],
     "locations": [
@@ -4901,7 +4949,8 @@ window.HERITAGE_PEOPLE = [
       "Born in Blackley, Manchester in late 1890, Marion worked at Lister & Co.'s Attleborough Mills alongside sisters Nell and Queen, administered her mother [[eliza_ann_donnaven|Eliza Ann]]'s 1929 estate, and married James William ('Fred') Perry in 1932.",
       "Moving from 112 Sale Road, Manchester (1939) to grand detached Victorian villa Groombridge House on Townfield Road, Altrincham (right beside brother [[frank_kay_uncle_frank|Frank]]'s Townfield Hall Hotel and serving as Northern Office for Frederick Kay Engineering!), Marion lost Fred on 25 July 1953 (£8,082) and passed away on 4 November 1959 at 'The Cottage, Townfield Road,' leaving £11,414 17s. 3d.",
       "WINIFRED'S HANDBAG ARCHIVE (9 MAY 1924): Thirty-two days after her father [[alfred_hilton_kay|Alfred Hilton Kay]] died suddenly at Lister's Mills (7 April 1924), thirty-three-year-old unmarried Marion took charge of the family's post-death paperwork at 20 Attleborough Road, Nuneaton — signing a National Insurance Act, 1911 (Section 114) 6d. birth-certificate requisition on 9 May 1924 (stamped 10 May 1924) for Liverpool Victoria Approved Society to prove Alfred's 1864 Cheetham Hill Road birth for death-benefit settlement. Preserved alongside it is an official O.H.M.S. Ministry of Labour, Employment and Insurance Department (E.D.E. 28, Nuneaton) envelope addressed to 'Miss M. Kay, 20 Attleboro Rd., Nuneaton' (from the post-1920 Unemployment Insurance Act silk-mill short-time era) which housed Hilton Kay's 1887 funeral account.",
-      "In May 1906, when Marion was sixteen at 53 Victoria Street, Nuneaton, wealthy Buxton cousin [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]] enclosed a printed card for her: 'I have put a little card in that perhaps Marion may like to learn: it wld be a bonnie little Recitation or if she thinks it too simple for her perhaps one of the younger children would.'"
+      "In May 1906, when Marion was sixteen at 53 Victoria Street, Nuneaton, wealthy Buxton cousin [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]] enclosed a printed card for her: 'I have put a little card in that perhaps Marion may like to learn: it wld be a bonnie little Recitation or if she thinks it too simple for her perhaps one of the younger children would.'",
+      "DAY ONE OF THE BRITISH WELFARE STATE (15 JULY 1912) & 313/313 PERFECT WEEKS (1917–1923): Preserved inside sister [[winifred_kay|Winifred]]'s handbag are two original National Health Insurance Member's Record Cards (Liverpool Victoria Approved Society, 18 St. Andrew Street, London E.C.4; Nuneaton Agent J. Morris; Membership No. S 110880, 20 Attleboro Rd). Both record Marion's 'Date of entry into Insurance' as 15.7.12 — Monday 15 July 1912, literally Day One of Lloyd George's National Insurance Act 1911! Across six full years (1917–1923), capturing the exact July 1920 statutory jump from 6d. to 9d. a week under the National Health Insurance Act 1920, Marion logged 313 out of 313 consecutive weekly stamps (52 + 52 + 53 + 52 + 52 + 52) with ZERO missed weeks and Arrears Penalty: Nil — even through the 1918–19 influenza pandemic! She also stands first on brother [[frank_kay_uncle_frank|Frank Kay]]'s 5 April 1924 Liverpool Victoria six-sibling Funeral Expenses book (2d./week)."
     ],
     "parents": [
       "alfred_hilton_kay",
@@ -5084,6 +5133,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/handbag2_rppc_nell_and_sister_dudley.jpg",
         "caption": "CANDIDATE PORTRAIT (WINIFRED'S HANDBAG, c. 1915–1918): Horace Dudley (63 Abbey Street, Nuneaton) studio RPPC showing Aunt Nell standing right alongside a dark-browed Kay sister — prime candidate Beatrice ('Bea') Kay (1897–1969, born right between Frank and Nell)."
+      },
+      {
+        "src": "photos/clippings/handbag5_1924_lv_book_lives_assured.jpg",
+        "caption": "Frank Kay's 5 April 1924 Liverpool Victoria sibling policy roster listing married sister Beatrice Cure (age 27) on Line 6 as 'Dorothy B. Cure'."
       }
     ],
     "locations": [
@@ -5094,7 +5147,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Born in Newton Heath, Manchester on 24 February 1897, Beatrice married Charles Cure in Nuneaton in 1919 and made their long-term family home at 81 Greenmoor Road — literally doors from [[harry_charles_linnell|Harry Charles]] (No. 75) and down the road from [[harry_wilfred_linnell|Harry Wilfred & Winifred]] (No. 242) in 1939!",
-      "Their sons Charles Frank Hilton Cure (b. 1919, m. Josephine Hart 1945 → Rodney H. 1946 & Patrick C. 1950) and Robert William Cure (1923–1979, m. Jean Campbell 1948 → Stephanie J. 1950 & Jennifer E. 1954) continued the line in Nuneaton. Charles died in 1954 (£1,061) and Beatrice on 19 October 1969 (£5,349)."
+      "Their sons Charles Frank Hilton Cure (b. 1919, m. Josephine Hart 1945 → Rodney H. 1946 & Patrick C. 1950) and Robert William Cure (1923–1979, m. Jean Campbell 1948 → Stephanie J. 1950 & Jennifer E. 1954) continued the line in Nuneaton. Charles died in 1954 (£1,061) and Beatrice on 19 October 1969 (£5,349).",
+      "LIVERPOOL VICTORIA POLICY BOOK ENTRY (5 APRIL 1924): Listed as the sixth sibling on brother [[frank_kay_uncle_frank|Frank Kay]]'s 5 April 1924 Liverpool Victoria Funeral Expenses assurance book ('5.4.24', 2d./week) as 'Dorothy B. Cure', age 27 — matching Beatrice's exact age on 5 April 1924 (born 24 February 1897, turned 27 six weeks earlier!) and suggesting she may have used 'Dorothy' informally alongside Beatrice (or a clerk's transcription of 'Dorothy Beatrice Cure')."
     ],
     "parents": [
       "alfred_hilton_kay",
@@ -10302,6 +10356,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/handbag4_1920_curnock_somerset_schedule.jpg",
         "caption": "12 AUGUST 1920 FEE SCHEDULE (No. 336): Recording 2s. 6d. already received and quoting 10/6 (plain) or 15/3 (certified) for Eliza Ann Curnock's 18-folio Will."
+      },
+      {
+        "src": "photos/clippings/handbag5_1920_epping_letter_p1.jpg",
+        "caption": "Mary Curnock's 12 August 1920 letter from Kendalcroft, Epping (Tel: 7 Epping) settling Cousin Eliza Ann Curnock's £25 legacy to Alfred Hilton Kay."
+      },
+      {
+        "src": "photos/clippings/handbag5_1920_epping_letter_p4_sig.jpg",
+        "caption": "Final page of Mary Curnock's Epping letter explaining Messrs. Grundy & Co.'s dissolution and praising Spencer Kay's WWI-survivor son."
       }
     ],
     "locations": [
@@ -10314,7 +10376,8 @@ window.HERITAGE_PEOPLE = [
       "The 1851 Colchester Census (HO107/1781D) and 1861 Lytham Census (RG9/3147) prove the exact link: Eliza Ann lived with her widowed mother Elizabeth Nuttall (aged 67 in 1861, Freeholder, b. Heywood — exact age match to Betty Dawson, b. 25 July 1793, younger sister of Hilton's mother [[ann_dawson_kay|Ann Dawson]]!) alongside Hilton's unmarried sister Sarah Kay (30, b. Heap) explicitly entered as 'Niece.' In Q3 1876 (Manchester Register Office), Eliza Ann married Wesleyan Methodist minister Rev. George Curnock (c.1818–20 July 1887, Ivy House, Middletown, Montgomeryshire, £1,035 3s. 4d., proved 7 Sept 1887 — just four months before Hilton's letter!).",
       "Acting as a quiet financial pillar of the Heywood Kay clan (she had also co-executed Elizabeth Kay's £612 Rochdale will in May 1886!), Eliza Ann used her standing as a prosperous Heap freeholder to lobby Heywood/Bury solicitor-magnate Alfred Grundy (d. 1892, £122,264) on dying cousin Hilton's behalf. She outlived Hilton by thirty years, dying 15 October 1917 aged 83 at 'Ryecroft,' Buxton, Derbyshire leaving £7,376 9s.",
       "Nineteen years after sitting beside dying cousin [[hilton_kay|Hilton Kay]] in Latchford, aged 72, Eliza Ann penned an affectionate four-page letter from 'Ryecroft, Buxton' (Ryecroft, Manchester Road, Buxton — confirmed in the 1911 Census with domestic servant Edith Mary Adams) on Tuesday 22 May 1906 to Hilton's daughter-in-law [[eliza_ann_donnaven|Eliza Ann (Donnaven) Kay]] at 53 Victoria Street, Nuneaton. Mentioning her companion 'Esther' holidaying near Keswick (strong candidate: co-executrix Sarah Esther Kay of Rochdale), Cousin Eliza Ann lovingly told Mrs. Kay not to worry about repaying a £10 loan until 'the children may be able to earn a little', insisted 'the trifles I sent last Winter [when baby Winifred was born in Dec 1905] were never intended to be a loan', counselled Alfred to stay steady ('A bird in the hand is worth two in the bush — it is \"plod\" not brilliancy that succeeds'), and enclosed a 'bonnie little Recitation' card for 16-year-old [[marion_kay_perry|Marion]] or the younger children.",
-      "SOMERSET HOUSE PROBATE CHECK (12 AUGUST 1920): Official Principal Probate Registry Form C (No. 336, stamped 12 AUG 1920, with OHMS Somerset House return envelope) shows Alfred Hilton Kay paid 2s. 6d. to search Cousin [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]]'s 18-folio Will (proved at Derby 16 April 1918, £7,376 — quoted 10/6 for a plain copy or 15/3 certified) — checking up on the 'fresh Will' his father Hilton had mentioned back on 30 November 1887!"
+      "SOMERSET HOUSE PROBATE CHECK (12 AUGUST 1920): Official Principal Probate Registry Form C (No. 336, stamped 12 AUG 1920, with OHMS Somerset House return envelope) shows Alfred Hilton Kay paid 2s. 6d. to search Cousin [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]]'s 18-folio Will (proved at Derby 16 April 1918, £7,376 — quoted 10/6 for a plain copy or 15/3 certified) — checking up on the 'fresh Will' his father Hilton had mentioned back on 30 November 1887!",
+      "EPPING LETTER & ROCHDALE FIRST COUSINS RESOLVED (12 AUGUST 1920): Mary Curnock of Kendalcroft, Epping (widow of dental surgeon George Dennis Curnock, 1857–1911 — Rev. George Curnock's son by his first marriage, making Mary Eliza Ann's step-daughter-in-law and Derby probate executrix!) wrote to [[alfred_hilton_kay|Alfred Hilton Kay]] on 12 August 1920 sending his £25 legacy plus 7/2 interest (£25 7s. 2d.) and offering to return Eliza Ann's Electro-Silver Tea Tray to [[eliza_ann_donnaven|Eliza Ann Kay]]. She also solved the identity of 'Esther' from the 1906 Buxton letter as first cousin Sarah Esther Kay (bap. 4 May 1865 St Chad, Rochdale, d. c. 1919) — daughter of Hilton's brother William Kay & Elizabeth Spencer, whose 17 Dec 1860 St Chad Rochdale wedding Eliza Ann Nuttall personally witnessed! — alongside brother James Spencer Kay (b. 8 Mar 1863 Rochdale, pharmaceutical chemist) whose WWI-veteran son came home 'without a scratch' one week before Aunt Esther died."
     ],
     "sources": [
       {

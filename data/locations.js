@@ -12548,5 +12548,35 @@ window.HERITAGE_LOCATIONS = [
     ],
     "branch": "paternal",
     "summary": "Northwestern Queens waterfront town across the East River from Manhattan where Lancashire rubber-works managers Alfred Hilton Kay and Robert Dawson Kay lived alongside bride Eliza Ann Donnaven in October 1889 — steps from College Point's booming India-rubber factories (I. B. Kleinert Rubber Co.'s new 1889 brick plant & Poppenhusen's India Rubber Comb Works) — before Alfred & Eliza returned to Manchester for eldest daughter Marion's birth in late 1890."
+  },
+  {
+    "id": "kendalcroft_epping_essex",
+    "name": "Kendalcroft, Epping (Mary Curnock's 1920 Legacy Letter)",
+    "region": "South-East & London",
+    "lat": 51.6989,
+    "lon": 0.1118,
+    "people": [
+      "Alfred Hilton Kay",
+      "Eliza Ann (Nuttall) Curnock",
+      "Eliza Ann Donnaven / Kay"
+    ],
+    "summary": "Epping residence (Telephone: 7 Epping, near St John's & Hartland Road) of widowed executrix Mary Emma (Leslie) Curnock (wife of dental surgeon George Dennis Curnock & mother of Dr. Dennis Reginald Curnock), whence she wrote on 12 August 1920 enclosing Alfred Hilton Kay's £25 7s. 2d. legacy cheque and offering to return Cousin Eliza Ann Curnock's Electro-Silver Tea Tray to Eliza Ann Kay [CONFIRMED].",
+    "image": "photos/clippings/handbag5_1920_epping_envelope.jpg",
+    "branch": "paternal"
+  },
+  {
+    "id": "george_eliot_buildings_nuneaton",
+    "name": "6 George Eliot Buildings, Coventry Street, Nuneaton",
+    "region": "Warwickshire & Midlands",
+    "lat": 52.5218,
+    "lon": -1.4694,
+    "people": [
+      "Frank ('Uncle Frank') Kay",
+      "Marion Elizabeth Kay / Perry",
+      "Winifred Kay / Linnell"
+    ],
+    "summary": "Commercial landmark opened 1925–26 at the corner of Mill Walk and Coventry Street — Nuneaton District Office of Liverpool Victoria Friendly Society (District Manager J. Cady; agents J. Morris & M. Pattison of 102 Villiers Street), administering Marion Kay's Day-1 (15 July 1912) National Health Insurance cards and Uncle Frank Kay's 5 April 1924 six-sibling Funeral Expenses policy book [CONFIRMED].",
+    "image": "photos/clippings/handbag5_1927_lv_book_cover.jpg",
+    "branch": "paternal"
   }
 ];
