@@ -198,7 +198,7 @@ window.HERITAGE_STORIES = {
         badge: "1830s–1930s · London, Dublin & Manchester",
         branch: "both",
         paragraphs: [
-          "Both families shared an uncanny Victorian itch to invent, classify, and patent. On Geoff’s side, Dublin-born machinist <strong>[[james_nicholas_donnaven|James Nicholas Donnaven]]</strong> won <strong>UK Patent 1701</strong> for improved roller skates (1876) and marketed <em>The Simplex Tap</em> (1886), while Manchester cotton master <strong>[[hilton_kay|Hilton Kay]]</strong> pivoted into vulcanized India rubber alongside Silvertown’s famous Stephen William Silver (1863) and stood in the exact same 14 June 1850 <em>Hansard</em> debate as reformer John Bright.",
+          "Both families shared an uncanny Victorian itch to invent, classify, and patent. On Geoff’s side, Winifred Kay’s handbag unlocked Heywood gas engineer <strong>[[richard_burch_1837|Richard Burch]]</strong> (British Patent No. 7301, 1837, for the oscillating-cylinder opposed-piston steam locomotive!), Dublin-born machinist <strong>[[james_nicholas_donnaven|James Nicholas Donnaven]]</strong> won <strong>UK Patent 1701</strong> for improved roller skates (1876) and marketed <em>The Simplex Tap</em> (1886), while Manchester cotton master <strong>[[hilton_kay|Hilton Kay]]</strong> pivoted into vulcanized India rubber alongside Silvertown’s famous Stephen William Silver (1863) and stood in the exact same 14 June 1850 <em>Hansard</em> debate as reformer John Bright.",
           "On Tessa’s side, five generations of <strong>[[james_sowerby|Sowerbys]]</strong> illustrated Charles Darwin’s <em>Beagle</em> fossils and barnacles (and granddaughter Dr. Margaret Sowerby Lacey published 1946 <em>Nature</em> antibiotic research), <strong>[[john_calvert|John Calvert]]</strong> packed 200 crates of fossils now at the Smithsonian and Princeton, and cousins <strong>[[herbert_albert_wallace|Herbert & Albert Wallace]]</strong> marketed the patented electric watermark detector <em>The Philatector</em> (1938)."
         ],
         media: [
@@ -265,11 +265,11 @@ window.HERITAGE_STORIES = {
   threads: {
     kicker: "Generational Echoes · Nine Centuries Across Both Family Trees",
     title: "Threads Through Time",
-    subtitle: "Surprising within-family continuations, recurring trades, geographic boomerangs, and long-gap historical echoes — grouped cleanly into our Paternal (Linnell) and Maternal (Calvert) lineages. Use the filter below to read all eleven threads together or focus on one side.",
+    subtitle: "Surprising within-family continuations, recurring trades, geographic boomerangs, and long-gap historical echoes — grouped cleanly into our Paternal (Linnell) and Maternal (Calvert) lineages. Use the filter below to read all twelve threads together or focus on one side.",
     filterable: true,
     leadQuote: {
-      text: "Look across nine centuries of primary archives and a hidden music emerges: six straight generations of builders and naturalists, centuries-old boomerangs back to Maidford, Arbroath, Esh Laude, and Cornwall, and a creative grit linking 1565 Norwich stonemasons, 1777 Lancashire mills, Glastonbury 1992, and an 85-year-old’s 2026 doctorate in York Minster.",
-      cite: "Eleven Verified Within-Family Continuations (5 Paternal Linnell · 6 Maternal Calvert)"
+      text: "Look across nine centuries of primary archives and a hidden music emerges: six straight generations of builders and naturalists, centuries-old boomerangs back to Maidford, Arbroath, Esh Laude, and Cornwall, a Victorian steam-locomotive inventor unlocked from Winifred’s handbag, and a creative grit linking 1565 Norwich stonemasons, 1777 Lancashire mills, Glastonbury 1992, and an 85-year-old’s 2026 doctorate in York Minster.",
+      cite: "Twelve Verified Within-Family Continuations (6 Paternal Linnell · 6 Maternal Calvert)"
     },
     blocks: [
       {
@@ -288,11 +288,11 @@ window.HERITAGE_STORIES = {
         ]
       },
       {
-        heading: "P2. Cotton, Rubber, Rollerskates & Boilers: Inventors & Entrepreneurs (1777–1960s)",
+        heading: "P2. Steam, Cotton, Rubber, Rollerskates & Boilers: Four Generations of Patent-Holders (1777–1960s)",
         badge: "Linnell Side · 185+ Years of Industrial Daring",
         branch: "paternal",
         paragraphs: [
-          "On Geoffrey’s maternal-paternal side, the Lancashire Kays and Dublin–Manchester Donnavens chased every wave of British technology for nearly two centuries. Starting with Heywood’s very first cotton-spinning mill at Wrigley Brook (1777) under [[john_hilton_kay|John Hilton Kay]] of Heywood Hall, son [[hilton_kay|Hilton Kay]] pivoted fearlessly after an 1851 cotton bankruptcy into vulcanized India rubber alongside East London’s Silvertown founder Stephen William Silver (1863). Both surviving sons carried the polymer frontier forward: [[robert_dawson_kay|Robert Dawson Kay]] won five British and German patents (including an 1887 German life-saving breathing valve) and weathered a 1901 boiler explosion at Gee Cross’s Alpha Rubber Works, while [[alfred_hilton_kay|Alfred Hilton Kay]] managed Retford’s Victoria Works (Northern Rubber Co., founded 1871 — still making aerospace polymers today!).",
+          "On Geoffrey’s maternal-paternal side, the Lancashire Burches, Kays, and Dublin–Manchester Donnavens chased every wave of British technology for nearly two centuries — launching a newly discovered chain of patent-holding inventors. Starting with Heywood’s very first cotton-spinning mill at Wrigley Brook (1777) under [[john_hilton_kay|John Hilton Kay]] of Heywood Hall, his neighbour on Queen Street, Heywood was Gas Works Manager <strong>[[richard_burch_1837|Richard Burch]]</strong> (c.1800–1870, newly unlocked through Winifred Kay’s handbag!) — holder of <strong>British Patent No. 7301 (1837)</strong> for the ingenious oscillating-cylinder opposed-piston steam locomotive! When Richard’s daughter [[mary_ann_burch_kay|Mary Ann Burch]] wed [[hilton_kay|Hilton Kay]] in 1852, Hilton pivoted fearlessly after an 1851 cotton bankruptcy into vulcanized India rubber alongside East London’s Silvertown founder Stephen William Silver (1863). Both surviving sons carried the polymer frontier forward: [[robert_dawson_kay|Robert Dawson Kay]] managed the Garment &amp; Mechanical Departments at Warrington’s Castle Rubber Works (1887), won five British and German patents (including an 1887 German life-saving breathing valve), and weathered a 1901 boiler explosion at Gee Cross’s Alpha Rubber Works, while [[alfred_hilton_kay|Alfred Hilton Kay]] was personally wooed back to Retford’s Victoria Works in 1883 and 1885 by Northern Rubber Co. chief Francis (‘Frank’) Pegler (co-founder of Peglers Valves and grandfather of <em>Flying Scotsman</em> saviour Alan Pegler!).",
           "Marrying straight into that drive was Dublin machinist [[james_nicholas_donnaven|James Nicholas Donnaven]], who won UK Roller-Skate Patent 1701 at the height of 1876 ‘Rinkomania’, ran Manchester’s Lever Street steam sawmills, and invented the automatic Simplex Bar Tap (1886). His son [[albert_nicholas_donovan|Albert Nicholas Donovan]] founded Donovan (Shopfitters) Ltd. on Slough Trading Estate (1928) before serving as Works Manager to Messrs. Barker at Slough crafting solid-walnut Art Deco store counters — while nephew [[frank_kay_uncle_frank|Uncle Frank Kay]] chaired Frederick Kay (Engineering) Ltd. in Chesham, manufacturing the celebrated cream-enamel ‘Kayenco Superb’ automatic gas-fired central heating boilers across 1950s–60s Britain."
         ],
         media: [
@@ -345,6 +345,21 @@ window.HERITAGE_STORIES = {
           { src: "photos/historical/seymour_hicks_1920s_stage.jpg", caption: "Sir Seymour Hicks & Ellaline Terriss (1930 press photo) — Lily ‘Nina Vivienne’ Watkins starred in his musical comedies before moving to Canada." },
           { src: "photos/historical/freetown_sierra_leone_historic.jpg", caption: "Early-1930s postcard of Freetown, Sierra Leone — wartime home of Bert & Pat Gallagher (1928–1945)." },
           { src: "photos/historical/york_minster_historic.jpg", caption: "York Minster — where Bert & Pat’s son Dr. Arthur Robin Gallagher graduated PhD at age 85 in 2026, writing on family inheritance." }
+        ]
+      },
+      {
+        heading: "P6. Out of Winifred’s Handbag: Four Generations of Private Manuscripts (1837–1924)",
+        badge: "Linnell Side · Newly Decoded Family Heirlooms",
+        branch: "paternal",
+        paragraphs: [
+          "Kept carefully inside [[winifred_kay|Winifred Kay Linnell]]’s own handbag for decades — and likely passed straight from her father [[alfred_hilton_kay|Alfred Hilton Kay]] (1864–1924) and eldest sister [[marion_kay_perry|Marion Kay]] — five fragile Victorian and Edwardian papers transformed our understanding of four paternal generations. Two original letters signed <em>‘Fras Pegler’</em> (21 May 1883 to 5 Armitage Street, Lower Broughton &amp; Whitsun Eve, 23 May 1885 on Northern Rubber Co. printed letterhead enclosing a 10/- Postal Note) proved teenage Alfred was personally recruited to Retford by Francis (‘Frank’) Pegler (1856–1938, High Sheriff of Notts, co-founder of Peglers Valves, and grandfather of <em>Flying Scotsman</em> rescuer Alan Pegler!).",
+          "Even more moving is grandfather [[hilton_kay|Hilton Kay]]’s own three-page pencil deathbed letter (<em>‘Latchford Novr 30th 1887’</em> on red Station Temperance Hotel, Palatine Buildings, Blackpool stationery) written 26 days before his Boxing Day death — detailing [[robert_dawson_kay|Robert]]’s rise at Warrington’s Castle Rubber Works right after Chairman Capt. Sylvanus Reynolds’s fatal Risley Moss shooting accident (13 Nov 1887), wealthy first cousin [[eliza_ann_nuttall_curnock|Mrs. Eliza Ann Curnock]] convincing Heywood solicitor Alfred Grundy to cut Hilton’s £400 interest from 5% to 4%, and Hilton’s unforgettable 3 o’clock postscript complaining Robert had spent his 2/6 stamps while <em>‘on the fuddle on Saturday’</em> — paired with Robert’s £12 15s. 0d. funeral account (29 Dec 1887), receipted over a Queen Victoria Penny Lilac stamp on 16 February 1888 for Alfred’s £6 7s. 6d. half share! Finally, Manchester solicitor W. Henry Todd’s 26 February 1901 account (<em>‘re Burch decd’</em>, misaddressed to <em>‘23 Cross Hill, Bedford [Retford], Notts’</em>) settled Aunt [[burch_aunts_latham|Sarah Burch]]’s £1,193 estate (paying Alfred £132 0s. 9d. including £15 of Rochdale Spinning Co. shares via Pilling &amp; Co.) and unlocked Mary Ann Burch’s father — 1837 steam-locomotive inventor [[richard_burch_1837|Richard Burch]] — while Marion’s 9 May 1924 Liverpool Victoria requisition locked Alfred’s exact birthday to Friday 11 March 1864 at Clarence Street, Cheetham Hill Road."
+        ],
+        media: [
+          { src: "photos/clippings/handbag_1887_hilton_kay_letter_p1.jpg", caption: "Page 1 of Hilton Kay’s own 30 November 1887 pencil deathbed letter on Station Temperance Hotel, Blackpool stationery." },
+          { src: "photos/clippings/handbag_1887_hilton_kay_funeral_bill.jpg", caption: "29 Dec 1887 itemized funeral bill (£12 15s. 0d.) receipted by Robert Dawson Kay across a 1d Queen Victoria Lilac stamp on 16 Feb 1888." },
+          { src: "photos/clippings/handbag_1885_northern_rubber_memo.jpg", caption: "Whitsun Eve (23 May 1885) Northern Rubber Co. memorandum signed by Francis (‘Frank’) Pegler enclosing a 10/- Postal Note." },
+          { src: "photos/clippings/handbag_1901_todd_solicitor_burch_estate.jpg", caption: "26 Feb 1901 Manchester solicitor letter (‘re Burch decd’) settling Aunt Sarah Burch’s estate & unlocking 1837 locomotive inventor Richard Burch." }
         ]
       },
       {

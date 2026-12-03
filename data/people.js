@@ -3875,6 +3875,22 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/gee_cross_hyde_cheshire.jpg",
         "caption": "Historic black-and-white photograph (1981) of a Victorian mill and chimney along the Peak Forest Canal in Hyde, Cheshire — capturing the industrial manufacturing landscape of Hyde and Gee Cross where Robert Dawson Kay (b. 1858) operated the Alpha Rubber Works as Kay & Company."
+      },
+      {
+        "src": "photos/clippings/handbag_1887_hilton_kay_letter_p1.jpg",
+        "caption": "WINIFRED'S HANDBAG ARCHIVE · Page 1 of Hilton Kay's own pencil deathbed letter ('Latchford Novr 30th 1887' on Station Temperance Hotel, Palatine Buildings, Blackpool stationery) written 26 days before his death."
+      },
+      {
+        "src": "photos/clippings/handbag_1887_hilton_kay_letter_p2.jpg",
+        "caption": "WINIFRED'S HANDBAG ARCHIVE · Page 2 of Hilton Kay's 30 Nov 1887 letter naming Jim Jevons, Castle Rubber's Mr. Taylor, Rebecca, L. White, and wealthy widowed cousin Mrs. Curnock."
+      },
+      {
+        "src": "photos/clippings/handbag_1887_hilton_kay_letter_p3_sig.jpg",
+        "caption": "WINIFRED'S HANDBAG ARCHIVE · Final page signed 'Your Affectionate Father, Hilton Kay' — recording Alfred Grundy's 5%→4% interest cut (£400 loan) and the 3 o'clock postscript complaining Robert was 'on the fuddle on Saturday.'"
+      },
+      {
+        "src": "photos/clippings/handbag_1887_hilton_kay_funeral_bill.jpg",
+        "caption": "WINIFRED'S HANDBAG ARCHIVE · Original 29 Dec 1887 itemized funeral bill of Hilton Kay (£12 15s. 0d.: Connor coaches, Lowden Wells coffin, Mrs. Siddall attendance), receipted by Robert D. Kay over a 1d Queen Victoria Lilac stamp on 16 Feb 1888 for Alfred's £6 7s. 6d. half share."
       }
     ],
     "locations": [
@@ -3887,11 +3903,15 @@ window.HERITAGE_PEOPLE = [
       "nth_heywood_hall",
       "nth_wrigley_brook_mill",
       "nth_17_new_brown_st_mcr",
-      "nth_35_corporation_st_mcr"
+      "nth_35_corporation_st_mcr",
+      "nth_castle_rubber_warrington",
+      "nth_5_armitage_st_broughton",
+      "nth_palatine_buildings_blackpool"
     ],
     "bio": [
       "Son of [[john_hilton_kay|John Hilton Kay]] and Ann Dawson, Hilton Kay began as a prominent Heywood cotton spinner and Poor Law Guardian — sitting beside Jacob Bright Jr. at the Heywood Mechanics' Institution (Jan 1848) and leading Heywood's factory-reform petition in the exact 14 June 1850 House of Commons Hansard debate in which Rochdale MP John Bright spoke! That Rochdale–Heywood millowner orbit finally explains why granddaughter [[winifred_kay|Winifred Kay]] treasured original John Bright letters.",
-      "Following an 1851 cotton bankruptcy, Hilton pivoted boldly into Victorian India-rubber on Corporation Street, Manchester — advertising fishing boots and S. W. Silver's patent steam packing before a Cotton Famine conveyance directly to Stephen William Silver (founder of Silvertown, London Gazette 1863). Widowed young when wife Mary Ann Burch died in Salford aged 37 (1867), Hilton raised sons Robert Dawson Kay (Alpha Rubber Works, Hyde) and [[alfred_hilton_kay|Alfred Hilton Kay]], dying in Latchford/Warrington in 1887 aged 71."
+      "Following an 1851 cotton bankruptcy, Hilton pivoted boldly into Victorian India-rubber on Corporation Street, Manchester — advertising fishing boots and S. W. Silver's patent steam packing before a Cotton Famine conveyance directly to Stephen William Silver (founder of Silvertown, London Gazette 1863). Widowed young when wife Mary Ann Burch died in Salford aged 37 (1867), Hilton raised sons Robert Dawson Kay (Alpha Rubber Works, Hyde) and [[alfred_hilton_kay|Alfred Hilton Kay]], dying in Latchford/Warrington in 1887 aged 71.",
+      "WINIFRED'S HANDBAG TREASURE (30 NOVEMBER 1887 DEATHBED LETTER & 29 DECEMBER 1887 FUNERAL BILL): Preserved inside granddaughter [[winifred_kay|Winifred Kay]]'s handbag for over a century is Hilton Kay's own haunting three-page pencil letter written on red-lettered stationery of the Station Temperance Hotel, Palatine Buildings, Blackpool, datelined 'Latchford Novr 30th 1887' — just 26 days before he died on Boxing Day (26 Dec 1887) at 275 Catherine Terrace, Latchford (formerly an Agent at 25 Victoria Street, Lower Broughton). Confined to bed for a fortnight after a severe stomach haemorrhage ('I parted with some blood from my Stomach & it left me very weak... Emily is too busy'), he begged youngest son [[alfred_hilton_kay|Alfred]] in Retford for stamps, urged him to buy back his 'solid fine Gold' ring held by landlady Mrs. Baker against a 25s. debt ('it will make you a handsome Scarf Ring'), noted he had not heard from former 1881 housekeeper Rebecca (likely Rebecca Rabbitt, who married George Harrison in Salford in 1886), and praised wealthy widowed first cousin [[eliza_ann_nuttall_curnock|Mrs. Eliza Ann Curnock]] for spending the day with him and persuading Bury/Heywood solicitor Alfred Grundy (d. 1892, £122,264) to cut his interest from 5% to 4% — saving £4/year on a £400 loan! In a priceless 3 o'clock postscript, Hilton grumbled that elder son [[robert_dawson_kay|Robert]] had spent Alfred's 2s. 6d. postal stamps 'as he was on the fuddle on Saturday — you ought to know better than send him my bit of Tit-bit money.' Also inside the handbag is Robert's itemized funeral bill dated 29 December 1887 (£12 15s. 0d. total: Edward Connor's coaches £4 4s., two drivers 7s., Warrington undertaker Lowden Wells's coffin £2, Latchford nurse Mrs. Siddall 10s., minister's fee & grave £1 14s., doctor's bill £1 5s., miscellaneous/railway fares £2 15s.), receipted by Robert across a Queen Victoria 1d Lilac Inland Revenue stamp on 16 February 1888 — the exact day Chester Probate was granted (£20) — recording £6 7s. 6d. received from Alfred for his half share."
     ],
     "parents": [
       "john_hilton_kay"
@@ -3912,6 +3932,10 @@ window.HERITAGE_PEOPLE = [
       {
         "label": "1881 Census: 110 Clarence St, Salford",
         "url": "https://www.ancestry.co.uk/search/collections/7572/records/10535722"
+      },
+      {
+        "label": "Chester Probate (16 Feb 1888): Hilton Kay, 275 Catherine Terrace, Latchford (£20)",
+        "url": "https://probatesearch.service.gov.uk/"
       }
     ],
     "tier": "featured",
@@ -4249,6 +4273,22 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/gee_cross_hyde_cheshire.jpg",
         "caption": "Historic black-and-white photograph (1981) of a Victorian mill and chimney along the Peak Forest Canal in Hyde, Cheshire — capturing the industrial manufacturing landscape of Hyde and Gee Cross where Robert Dawson Kay (b. 1858) operated the Alpha Rubber Works as Kay & Company."
+      },
+      {
+        "src": "photos/clippings/handbag_1883_pegler_retford_letter.jpg",
+        "caption": "WINIFRED'S HANDBAG ARCHIVE · 21 May 1883 personal letter from Northern Rubber Co. chief Francis ('Frank') Pegler to 19-year-old Alfred Kay at 5 Armitage St, Lower Broughton inviting him back to Retford."
+      },
+      {
+        "src": "photos/clippings/handbag_1885_northern_rubber_memo.jpg",
+        "caption": "WINIFRED'S HANDBAG ARCHIVE · 23 May 1885 (Whitsun Eve) printed Memorandum of The Northern Rubber Company, Retford signed by Francis Pegler, sending Alfred a 10/- Postal Note and asking for 'some good workers.'"
+      },
+      {
+        "src": "photos/clippings/handbag_1901_todd_solicitor_burch_estate.jpg",
+        "caption": "WINIFRED'S HANDBAG ARCHIVE · 26 February 1901 estate account from W. Henry Todd, Solicitor (82 Market St, Manchester) paying Alfred £132 0s. 9d. (incl. £15 Rochdale Spinning Co. shares) from Aunt Sarah Burch's estate."
+      },
+      {
+        "src": "photos/clippings/handbag_1924_marion_kay_nat_ins_form.jpg",
+        "caption": "WINIFRED'S HANDBAG ARCHIVE · Marion Kay's 9 May 1924 National Insurance Act Section 114 birth-certificate requisition for Alfred Hilton Kay (Liverpool Victoria Approved Society, stamped 10 May 1924)."
       }
     ],
     "locations": [
@@ -4257,11 +4297,14 @@ window.HERITAGE_PEOPLE = [
       "nth_retford_victoria",
       "mid_8_attleborough_rd",
       "mid_20_attleborough_rd",
-      "mid_attleborough_mills"
+      "mid_attleborough_mills",
+      "nth_5_armitage_st_broughton",
+      "nth_225_stockport_rd_ardwick"
     ],
     "bio": [
       "Born in Cheetham, Manchester to [[hilton_kay|Hilton Kay]] and Mary Ann Burch, Alfred began as a 17-year-old solicitor's clerk in Salford (1881) before managing works on Victoria Street, East Retford (likely the Northern Rubber Co., Victoria Works — continuing his father's rubber trade!).",
-      "With [[eliza_ann_donnaven|Eliza Ann Donnaven]] he raised seven children across North Manchester, East Retford, and 20 Attleborough Road, Nuneaton: [[marion_kay_perry|Marion]], [[robert_kay_uncle_bob|Robert ('Uncle Bob')]], [[frank_kay_uncle_frank|Frank ('Uncle Frank')]], [[beatrice_kay_cure|Beatrice]], [[maud_eleanor_kay|Maud ('Aunt Nell')]], [[mary_irene_kay|Mary Irene ('Aunt Queen')]], and [[winifred_kay|Winifred]], plus adopted son [[frederick_kay_uncle_fred|Frederick ('Uncle Fred')]]. On Monday morning 7 April 1924, just four days after returning from a seaside break, Alfred suffered a sudden stroke and died at Lister & Co.'s Attleborough Mills where he worked as warehouseman alongside Frank and his daughters."
+      "With [[eliza_ann_donnaven|Eliza Ann Donnaven]] he raised seven children across North Manchester, East Retford, and 20 Attleborough Road, Nuneaton: [[marion_kay_perry|Marion]], [[robert_kay_uncle_bob|Robert ('Uncle Bob')]], [[frank_kay_uncle_frank|Frank ('Uncle Frank')]], [[beatrice_kay_cure|Beatrice]], [[maud_eleanor_kay|Maud ('Aunt Nell')]], [[mary_irene_kay|Mary Irene ('Aunt Queen')]], and [[winifred_kay|Winifred]], plus adopted son [[frederick_kay_uncle_fred|Frederick ('Uncle Fred')]]. On Monday morning 7 April 1924, just four days after returning from a seaside break, Alfred suffered a sudden stroke and died at Lister & Co.'s Attleborough Mills where he worked as warehouseman alongside Frank and his daughters.",
+      "WINIFRED'S HANDBAG ARCHIVE (1883–1924) — EXACT BIRTHDATE, FRANCIS PEGLER'S RETFORD LETTERS & THE BURCH INHERITANCE: Four priceless original manuscripts from [[winifred_kay|Winifred]]'s handbag illuminate Alfred's entire adult life! First, eldest daughter [[marion_kay_perry|Marion Kay]]'s 9 May 1924 National Insurance Act Section 114 birth-certificate requisition for Liverpool Victoria Approved Society (stamped 10 May 1924, 32 days after Alfred's fatal stroke at Lister's Mills) pins his birthplace to 'Clarence St, Cheetham Hill Road, Manchester' and date as '11th day of March or April 1864' — which, combined with his 3 April 1881 Census age (17) and 7 April 1924 death age (60), locks his birthday to Friday 11 March 1864 (registered Q2 1864 as 'Alfred Kay'). Second, two personal letters signed 'Fras Pegler' — Francis ('Frank') Pegler (1856–1938), Managing Director of The Northern Rubber Company (Victoria Works, Retford), High Sheriff of Notts (1919), co-founder of Peglers Ltd. (Pegler Valves, Doncaster), and grandfather of Flying Scotsman saviour Alan Pegler! — prove Pegler personally wooed 19-year-old Alfred back from 5 Armitage Street, Lower Broughton on 21 May 1883 ('You know me & my ways & the constitution of the shop is unaltered') and on Whitsun Eve, 23 May 1885 sent a 10/- Postal Note asking 21-year-old Alfred to recruit 'some good workers' before Victoria Works reopened Thursday morning (28 May 1885). Third, Manchester solicitor W. Henry Todd's 26 February 1901 letter ('re Burch decd', misaddressed by Todd's clerk as '23 Cross Hill, Bedford [Retford] Notts') paid Alfred a £132 0s. 9d. 1/8th share from Aunt [[burch_aunts_latham|Sarah Burch]]'s £1,193 estate — comprising £80 cash, £15 of Rochdale Cotton Spinning Co. shares (6s. 6d. stamp charges via Booth St brokers Pilling & Co.), and a £36 14s. 3d. final balance!"
     ],
     "parents": [
       "hilton_kay"
@@ -4276,6 +4319,14 @@ window.HERITAGE_PEOPLE = [
       },
       {
         "label": "Grace's Guide: Northern Rubber Co. Retford",
+        "url": "https://www.gracesguide.co.uk/Northern_Rubber_Co"
+      },
+      {
+        "label": "LancashireBMD Birth Index (Q2 1864): Alfred Kay, Cheetham (CHE/25/78) → 11 Mar 1864",
+        "url": "https://www.lancashirebmd.org.uk/"
+      },
+      {
+        "label": "Grace's Guide: The Northern Rubber Co., Victoria Works, Retford (Francis Pegler)",
         "url": "https://www.gracesguide.co.uk/Northern_Rubber_Co"
       }
     ],
@@ -4525,7 +4576,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Youngest of [[alfred_hilton_kay|Alfred Hilton Kay]] and [[eliza_ann_donnaven|Eliza Ann Donnaven]]'s seven children, Winifred's extraordinary photo album brings interwar Nuneaton vividly alive: parasols in 1921, lawn tennis on the grounds of Gothic Revival Weddington Castle in 1923 (razed five years later), charabanc excursions, Higham Grange outings, and amateur pantomimes!",
-      "Working as a Supervisor at 31 Coton Road (today Red Roofs Surgery) when she married [[harry_wilfred_linnell|Harry Wilfred Linnell]] in 1935, she moved with him to 4 Alford Road, Heaton Chapel, Stockport, raising [[harry_donovan_linnell|Don]] and [[geoffrey_frank_linnell|Geoffrey]] — while preserving the precious family heirloom letters from Rochdale statesman John Bright descended from her grandfather [[hilton_kay|Hilton Kay]]. She passed away peacefully on 5 November 1994 at 'Westwood', 19 Arkwright Road, Marple, aged 88."
+      "Working as a Supervisor at 31 Coton Road (today Red Roofs Surgery) when she married [[harry_wilfred_linnell|Harry Wilfred Linnell]] in 1935, she moved with him to 4 Alford Road, Heaton Chapel, Stockport, raising [[harry_donovan_linnell|Don]] and [[geoffrey_frank_linnell|Geoffrey]] — while preserving the precious family heirloom letters from Rochdale statesman John Bright descended from her grandfather [[hilton_kay|Hilton Kay]]. She passed away peacefully on 5 November 1994 at 'Westwood', 19 Arkwright Road, Marple, aged 88.",
+      "THE KEEPER OF THE HANDBAG ARCHIVE: Alongside her legendary John Bright letters, Winifred safeguarded an extraordinary 140-year-old packet of original Kay and Burch family manuscripts inside her own handbag — spanning Francis Pegler's 1883 and 1885 Retford letters to her teenage father [[alfred_hilton_kay|Alfred Hilton Kay]], grandfather [[hilton_kay|Hilton Kay]]'s heartbreaking 30 November 1887 Latchford deathbed letter and 29 December 1887 Penny-Lilac-stamped funeral account, W. Henry Todd's 1901 Manchester solicitor letter settling Aunt [[burch_aunts_latham|Sarah Burch]]'s estate (which unlocked her 1837 steam-locomotive inventor great-grandfather [[richard_burch_1837|Richard Burch]]!), and eldest sister [[marion_kay_perry|Marion]]'s 9 May 1924 Liverpool Victoria requisition filed a month after Alfred's death."
     ],
     "parents": [
       "alfred_hilton_kay",
@@ -4715,6 +4767,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/marion_and_fred_perry_wedding.jpg",
         "caption": "Wedding photograph of Marion Elizabeth Kay and James William ('Fred') Perry, Nuneaton, 1932."
+      },
+      {
+        "src": "photos/clippings/handbag_1924_marion_kay_nat_ins_form.jpg",
+        "caption": "WINIFRED'S HANDBAG ARCHIVE · Signed 'Marion Kay, 20, Attleborough Road, Nuneaton' on 9 May 1924 (8 years before her 1932 marriage to Fred Perry) requesting Alfred Hilton Kay's 6d. birth certificate."
+      },
+      {
+        "src": "photos/clippings/handbag_1920s_envelope_miss_m_kay.jpg",
+        "caption": "WINIFRED'S HANDBAG ARCHIVE · Official 1920s Ministry of Labour Employment & Insurance Dept. envelope (E.D.E. 28, Nuneaton) addressed to 'Miss M. Kay, 20 Attleboro Rd., Nuneaton' — in which Hilton Kay's 1887 funeral bill was preserved."
       }
     ],
     "locations": [
@@ -4725,7 +4785,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Born in Blackley, Manchester in late 1890, Marion worked at Lister & Co.'s Attleborough Mills alongside sisters Nell and Queen, administered her mother [[eliza_ann_donnaven|Eliza Ann]]'s 1929 estate, and married James William ('Fred') Perry in 1932.",
-      "Moving from 112 Sale Road, Manchester (1939) to grand detached Victorian villa Groombridge House on Townfield Road, Altrincham (right beside brother [[frank_kay_uncle_frank|Frank]]'s Townfield Hall Hotel and serving as Northern Office for Frederick Kay Engineering!), Marion lost Fred on 25 July 1953 (£8,082) and passed away on 4 November 1959 at 'The Cottage, Townfield Road,' leaving £11,414 17s. 3d."
+      "Moving from 112 Sale Road, Manchester (1939) to grand detached Victorian villa Groombridge House on Townfield Road, Altrincham (right beside brother [[frank_kay_uncle_frank|Frank]]'s Townfield Hall Hotel and serving as Northern Office for Frederick Kay Engineering!), Marion lost Fred on 25 July 1953 (£8,082) and passed away on 4 November 1959 at 'The Cottage, Townfield Road,' leaving £11,414 17s. 3d.",
+      "WINIFRED'S HANDBAG ARCHIVE (9 MAY 1924): Thirty-two days after her father [[alfred_hilton_kay|Alfred Hilton Kay]] died suddenly at Lister's Mills (7 April 1924), thirty-three-year-old unmarried Marion took charge of the family's post-death paperwork at 20 Attleborough Road, Nuneaton — signing a National Insurance Act, 1911 (Section 114) 6d. birth-certificate requisition on 9 May 1924 (stamped 10 May 1924) for Liverpool Victoria Approved Society to prove Alfred's 1864 Cheetham Hill Road birth for death-benefit settlement. Preserved alongside it is an official O.H.M.S. Ministry of Labour, Employment and Insurance Department (E.D.E. 28, Nuneaton) envelope addressed to 'Miss M. Kay, 20 Attleboro Rd., Nuneaton' (from the post-1920 Unemployment Insurance Act silk-mill short-time era) which housed Hilton Kay's 1887 funeral account."
     ],
     "parents": [
       "alfred_hilton_kay",
@@ -5327,17 +5388,27 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/gee_cross_hyde_cheshire.jpg",
         "caption": "Historic black-and-white photograph (1981) of a Victorian mill and chimney along the Peak Forest Canal in Hyde, Cheshire — capturing the industrial manufacturing landscape of Hyde and Gee Cross where Robert Dawson Kay (b. 1858) operated the Alpha Rubber Works as Kay & Company."
+      },
+      {
+        "src": "photos/clippings/handbag_1887_hilton_kay_funeral_bill.jpg",
+        "caption": "WINIFRED'S HANDBAG ARCHIVE · Robert Dawson Kay's own handwriting & bold signature across a 1d Queen Victoria Lilac stamp (16 Feb 1888) receipting brother Alfred's £6 7s. 6d. half of Hilton Kay's £12 15s. 0d. funeral bill."
+      },
+      {
+        "src": "photos/clippings/handbag_1887_hilton_kay_letter_p3_sig.jpg",
+        "caption": "WINIFRED'S HANDBAG ARCHIVE · Hilton Kay's candid 3 o'clock postscript (30 Nov 1887) grumbling that Robert was 'on the fuddle on Saturday' with his 2/6 stamp money."
       }
     ],
     "locations": [
       "nth_cheetham_clarence",
       "nth_gee_cross_hyde",
-      "nth_latchford_warrington"
+      "nth_latchford_warrington",
+      "nth_castle_rubber_warrington"
     ],
     "bio": [
       "Son of [[hilton_kay|Hilton Kay]] and Mary Ann Burch — carrying his paternal grandmother Ann Dawson's surname — Robert Dawson Kay partnered with his brother [[alfred_hilton_kay|Alfred Hilton Kay]] as co-executor of their father's 1888 Chester will.",
       "While Alfred managed rubber works in Retford, Robert ran the Alpha Rubber Works in Clayton and Gee Cross, Hyde (strictly separated from unrelated Accrington textile chemist Richard Dugdale Kay, 1824–73!). Their baby sister Emmeline (d. 1861 age 18m) was carried all the way back to St James, Heywood for burial.",
-      "HUGE BNA & PATENT BREAKTHROUGH: Married **Emily Coulter** (Q2 1878 Chorlton) → daughter [[annie_kay_1879|Annie Kay (1879)]]; held **FIVE patents** across Britain and Germany — 1884 Swansea waterproof garments, 1885 Swansea ventilation, **14 Aug 1887 German Imperial Patent (*Ventil an Rettungsapparaten*, life-saving respiratory valve, Warrington)**, 1896 Hyde inflatable articles (`14153`), and 1909 Manchester advertising (`14193`); weathered the **1901 Board of Trade Boiler Explosion (No. 1,265)** at Alpha Rubber Works, Hyde; stood trial in Nov 1906 at Birmingham Quarter Sessions (*'MANAGER GOT TIRED'*); and died in Kensington in Q3 1924 aged 66!"
+      "HUGE BNA & PATENT BREAKTHROUGH: Married **Emily Coulter** (Q2 1878 Chorlton) → daughter [[annie_kay_1879|Annie Kay (1879)]]; held **FIVE patents** across Britain and Germany — 1884 Swansea waterproof garments, 1885 Swansea ventilation, **14 Aug 1887 German Imperial Patent (*Ventil an Rettungsapparaten*, life-saving respiratory valve, Warrington)**, 1896 Hyde inflatable articles (`14153`), and 1909 Manchester advertising (`14193`); weathered the **1901 Board of Trade Boiler Explosion (No. 1,265)** at Alpha Rubber Works, Hyde; stood trial in Nov 1906 at Birmingham Quarter Sessions (*'MANAGER GOT TIRED'*); and died in Kensington in Q3 1924 aged 66!",
+      "WINIFRED'S HANDBAG REVELATION — CASTLE RUBBER WORKS, CAPT. SYLVANUS REYNOLDS & 'ON THE FUDDLE': [[hilton_kay|Hilton Kay]]'s 30 November 1887 deathbed letter from Latchford captures Robert Dawson Kay at the height of his Warrington rise — newly promoted to 'Management of the Garment & half the Mechanical Department' at The Castle Rubber Company Ltd. (Bridge St / Wharf St, Warrington), just 17 days after Castle Rubber Chairman Capt. Sylvanus Reynolds, J.P. (of Raddon Court, Latchford, £157,689 estate) died from a tragic shotgun accident on Risley Moss on 13 November 1887! With acting chief Mr. Taylor refusing to act until Reynolds's five executors obtained probate (11 Jan 1888) and 'young Reynolds' (Arthur James or Sylvanus Jr.) returning from Canada, Robert gave an impudent colleague named Jim Jevons 'the cold shoulder' over £7 of Warrington clothes credit. Yet Hilton's candid 3 o'clock postscript also catches Robert's wilder streak — complaining Robert had spent Alfred's 2s. 6d. stamps because 'he was on the fuddle on Saturday' — before Robert faithfully organized Hilton's £12 15s. 0d. funeral (29 Dec 1887) and signed his bold receipt across a Queen Victoria Penny Lilac stamp on 16 February 1888 for Alfred's £6 7s. 6d. half share."
     ],
     "parents": [
       "hilton_kay"
@@ -5346,6 +5417,10 @@ window.HERITAGE_PEOPLE = [
       {
         "label": "LAN-OPC: St James Heywood Burials (Emmeline 1861)",
         "url": "https://www.lan-opc.org.uk/Bury/Heywood/stjames/burials_1860-1864.html"
+      },
+      {
+        "label": "Probate Calendar (11 Jan 1888): Capt. Sylvanus Reynolds, Castle Rubber Chairman (£157,689)",
+        "url": "https://probatesearch.service.gov.uk/"
       }
     ],
     "tier": "standard",
@@ -7330,16 +7405,31 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Wife of Hilton Kay",
     "relation": "Geoff's 2× great-grandmother",
     "tagline": "Married Manchester cotton and India-rubber merchant Hilton Kay; mother of Alfred Hilton Kay and Alpha Rubber Works manager Robert Dawson Kay.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/clippings/handbag_1901_todd_solicitor_burch_estate.jpg",
+        "caption": "WINIFRED'S HANDBAG ARCHIVE · 26 February 1901 letter from W. Henry Todd, Solicitor (82 Market St, Manchester) 're Burch decd' — settling Aunt Sarah Burch's estate and unlocking Mary Ann Burch's father, 1837 locomotive inventor Richard Burch!"
+      }
+    ],
     "locations": [
       "nth_110_clarence_salford",
-      "nth_retford_victoria"
+      "nth_retford_victoria",
+      "nth_heywood_gas_works_burch",
+      "nth_225_stockport_rd_ardwick"
     ],
     "bio": [
-      "Wife of Lancashire industrialist [[hilton_kay|Hilton Kay]], raising [[alfred_hilton_kay|Alfred Hilton Kay]] and [[robert_dawson_kay|Robert Dawson Kay]] across Manchester, Lower Broughton, and East Retford's Northern Rubber Works."
+      "Wife of Lancashire industrialist [[hilton_kay|Hilton Kay]], raising [[alfred_hilton_kay|Alfred Hilton Kay]] and [[robert_dawson_kay|Robert Dawson Kay]] across Manchester, Lower Broughton, and East Retford's Northern Rubber Works.",
+      "WINIFRED'S HANDBAG BREAKTHROUGH — DAUGHTER OF STEAM-LOCOMOTIVE INVENTOR RICHARD BURCH: Manchester solicitor W. Henry Todd's 26 February 1901 letter ('re Burch decd', 82 Market Street, Manchester) preserved in [[winifred_kay|Winifred Kay]]'s handbag cracked Mary Ann's long-hidden parentage wide open! It settled the £1,193 2s. 2d. intestate estate of Mary Ann's unmarried sister [[burch_aunts_latham|Sarah Burch]] (c.1830–14 Jan 1900, 225 Stockport Road, Ardwick), administered by surviving sister [[burch_aunts_latham|Jane Elizabeth (Burch) Latham]] (1836–1912, St. Annes-on-Sea, £2,453). Jane Elizabeth's 22 December 1864 marriage register at St Paul's, Halliwell explicitly names their father as [[richard_burch_1837|Richard Burch, Gas Engineer]] — Manager of the Heywood Gas Works (Hooley Bridge & Queen Street, Heywood — literally streets from [[hilton_kay|Hilton Kay]]'s St. James' Square home!) AND holder of British Patent No. 7301 (1837) for the oscillating-cylinder opposed-piston steam locomotive! Her mother was '... Hope' (m. 1827, Ashton-under-Lyne), and Mary Ann's younger brother Alfred Burch (b. 1841 Heywood) almost certainly inspired the naming of her son [[alfred_hilton_kay|Alfred Hilton Kay]] (1864–1924)."
     ],
-    "parents": [],
-    "sources": [],
+    "parents": [
+      "richard_burch_1837"
+    ],
+    "sources": [
+      {
+        "label": "St Paul's Halliwell Marriage Register (22 Dec 1864): Sister Jane Elizabeth Burch, father Richard Burch, Gas Engineer",
+        "url": "https://www.lan-opc.org.uk/"
+      }
+    ],
     "kinship": "Geoff's great-grandmother"
   },
   {
@@ -9941,6 +10031,132 @@ window.HERITAGE_PEOPLE = [
       {
         "label": "Findmypast 1891 Census — 13 Mabel St, Winlaton",
         "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1891%2F0028747801"
+      }
+    ]
+  },
+  {
+    "id": "richard_burch_1837",
+    "name": "Richard Burch & Wife (née Hope)",
+    "shortName": "Richard Burch",
+    "branch": "paternal",
+    "direct": true,
+    "tier": "featured",
+    "gen": 2,
+    "dates": "c. 1800 – prob. Q1 1870",
+    "roleShort": "1837 Locomotive Inventor & Gas Mgr",
+    "relation": "Geoff's 2× Great-Grandfather (Philip's 3× Great-Grandfather)",
+    "kinship": "Geoff's 2× great-grandfather (Philip's 3× great-grandfather)",
+    "tagline": "Victorian steam-locomotive inventor (British Patent No. 7301, 1837) & Manager of Heywood Gas Works — newly unlocked via Winifred's handbag!",
+    "parents": [],
+    "photos": [
+      {
+        "src": "photos/clippings/handbag_1901_todd_solicitor_burch_estate.jpg",
+        "caption": "THE ARCHIVAL KEY · W. Henry Todd's 26 February 1901 letter 're Burch decd' from Winifred's handbag — tracing Aunt Sarah Burch's estate to administratrix Jane Elizabeth Latham, whose 1864 marriage register proved father Richard Burch, Gas Engineer of Heywood!"
+      }
+    ],
+    "locations": [
+      "nth_heywood_gas_works_burch",
+      "nth_225_stockport_rd_ardwick"
+    ],
+    "bio": [
+      "Unlocked entirely through the 26 February 1901 Manchester solicitor's letter ('re Burch decd') preserved inside granddaughter [[winifred_kay|Winifred Kay]]'s handbag, Richard Burch (c. 1799/1800 – prob. Q1 1870, Stockport RD aged 70) stands out as one of the most remarkable mechanical minds in the entire paternal tree — launching a four-generation chain of British patent-holding inventors on the Burch–Kay–Donnaven line!",
+      "In 1827, Richard Burch married '... Hope' at St Michael & All Angels, Ashton-under-Lyne (confirmed by Mother's Maiden Name 'HOPE' on all four civil-registered Heywood sons born 1838–1844). Moving between Bury (where daughters [[mary_ann_burch_kay|Mary Ann]], c.1829, and [[burch_aunts_latham|Jane Elizabeth]], c.1836–37, were born) and Heywood, Richard became Manager of the Heywood Gas Works at Hooley Bridge (1841 Directory) and resided on Queen Street, Heywood (1850 Directory) — mere streets from [[hilton_kay|Hilton Kay, Esq.]] of St. James' Square, directly explaining how Hilton met and married Mary Ann Burch in September 1852!",
+      "Even more remarkably, in 1837 'Richard Burch, of Heywood, in the County of Lancaster, Mechanist' secured British Patent No. 7301 for 'Certain improvements in locomotive steam engines to be used either upon rail or other roads; which improvements are also applicable to marine and stationary steam engines' — the ingenious Burch Oscillating-Cylinder Opposed-Piston Steam Locomotive, illustrated in The London Journal of Arts & Sciences (Vol. XI, 1838) and profiled in Douglas Self's Museum of Retro Technology! He signed in person as 'Richard Burch, Gas Engineer' at daughter Jane Elizabeth's 22 December 1864 wedding at St Paul's, Halliwell, Bolton, and probably died in Q1 1870 aged 70 in Stockport RD (the exact district & adjacent page to his tin-plate-worker son Alfred Burch of 46 Hyde Lane, Hyde, d. 4 March 1873)."
+    ],
+    "sources": [
+      {
+        "label": "British Patent No. 7301 (1837): Burch Oscillating-Cylinder Steam Locomotive",
+        "url": "http://www.douglas-self.com/MUSEUM/LOCOLOCO/balance/balance.htm"
+      },
+      {
+        "label": "St Paul's Halliwell Marriage Register (22 Dec 1864): Richard Burch, Gas Engineer",
+        "url": "https://www.lan-opc.org.uk/"
+      },
+      {
+        "label": "Ashton-under-Lyne Parish Register (1827): Richard Burch & ... Hope",
+        "url": "https://www.lan-opc.org.uk/"
+      }
+    ]
+  },
+  {
+    "id": "burch_aunts_latham",
+    "name": "Sarah Burch, Jane Elizabeth Latham & Brothers",
+    "shortName": "Sarah & Jane Burch",
+    "branch": "paternal",
+    "direct": false,
+    "tier": "standard",
+    "gen": 3,
+    "dates": "1830 – 1912",
+    "roleShort": "'re Burch decd' Estate & Brothers",
+    "relation": "Geoff's 2× Great-Aunts & Uncles (Siblings of Mary Ann Burch)",
+    "kinship": "Geoff's 2× great-aunts & 2× great-uncles (Philip's 3× great-aunts/uncles)",
+    "tagline": "Aunt Sarah Burch ('re Burch decd', £1,193 intestate, 1900), administratrix Jane Elizabeth Latham (£2,453, mother of Vicar of Worsthorne), & four Heywood brothers",
+    "parents": [
+      "richard_burch_1837"
+    ],
+    "photos": [
+      {
+        "src": "photos/clippings/handbag_1901_todd_solicitor_burch_estate.jpg",
+        "caption": "WINIFRED'S HANDBAG ARCHIVE · 26 February 1901 settlement of Aunt Sarah Burch's £1,193 2s. 2d. estate ('re Burch decd'), paying nephew Alfred Hilton Kay a 1/8th share (£132 0s. 9d.) including £15 of Rochdale Spinning Co. shares."
+      }
+    ],
+    "locations": [
+      "nth_225_stockport_rd_ardwick",
+      "nth_heywood_gas_works_burch"
+    ],
+    "bio": [
+      "The siblings of [[mary_ann_burch_kay|Mary Ann (Burch) Kay]] emerged straight from [[winifred_kay|Winifred Kay]]'s handbag via Manchester solicitor W. Henry Todd's 26 February 1901 letter ('re Burch decd'). The deceased was Mary Ann's unmarried sister Sarah Burch (b. c.1830–31), who lived at 225 Stockport Road, Ardwick, Manchester and died intestate on 14 January 1900 aged 69 (Chorlton 8c/599), leaving £1,193 2s. 2d. — including shares in the 70,000-spindle Rochdale Cotton Spinning Co. Ltd. (Vavasour Street, built 1884). Under the Statute of Distribution, nephew [[alfred_hilton_kay|Alfred Hilton Kay]] received an exact 1/8th net share (£132 0s. 9d.: £80 cash, £15 Rochdale Spinning Co. shares transferred via Booth Street brokers Pilling & Co., 6s. 6d. stamps, and £36 14s. 3d. balance).",
+      "Sarah's administratrix (Letters of Administration, Manchester, 30 March 1900) was surviving sister Jane Elizabeth Burch (b. c.1836–37, Bury), who taught at the National School in Halliwell, Bolton (1861 Census, 7 Victoria Row) before marrying oil and tallow merchant William Latham on 22 December 1864 at St Paul's, Halliwell (witnessed by father [[richard_burch_1837|Richard Burch, Gas Engineer]]). Retiring to 'Sunnyside,' South Drive, St. Annes-on-Sea, Jane Elizabeth died 11 December 1912 aged 75 leaving £2,453 16s. 2d. to her son, The Reverend John Alfred Latham (bap. 24 Dec 1865, Halliwell), longtime Vicar of Worsthorne near Burnley (Geoff's 1st cousin twice removed!).",
+      "Four younger brothers were civil-registered in Heywood with Mother's Maiden Name HOPE (LancashireBMD): Frederick (1838), Richard (1840), Alfred Burch (1841 — almost certainly the Tin Plate Worker of 46 Hyde Lane, Hyde who died 4 March 1873 aged 31 leaving <£450 to widow Sarah, inspiring nephew Alfred Hilton Kay's name!), and George (1844)."
+    ],
+    "sources": [
+      {
+        "label": "Manchester Probate Admin (30 Mar 1900): Sarah Burch, 225 Stockport Rd, Ardwick (£1,193 2s. 2d.)",
+        "url": "https://probatesearch.service.gov.uk/"
+      },
+      {
+        "label": "Probate Calendar (1913): Jane Elizabeth Latham, St. Annes-on-Sea (£2,453 16s. 2d.)",
+        "url": "https://probatesearch.service.gov.uk/"
+      }
+    ]
+  },
+  {
+    "id": "eliza_ann_nuttall_curnock",
+    "name": "Eliza Ann (Nuttall) Curnock ('Mrs Curnock')",
+    "shortName": "Eliza Ann Curnock",
+    "branch": "paternal",
+    "direct": false,
+    "tier": "standard",
+    "gen": 3,
+    "dates": "c. 1834 – 15 Oct 1917",
+    "roleShort": "Hilton Kay's 1st Cousin (£7,376)",
+    "relation": "Hilton Kay's First Cousin (Geoff's 1st Cousin 3× Removed)",
+    "kinship": "Geoff's 1st cousin 3× removed (Hilton Kay's maternal first cousin)",
+    "tagline": "Wealthy Wesleyan minister's widow (£7,376) who visited dying Hilton Kay in Nov 1887 & persuaded Alfred Grundy to cut his £400 interest from 5% to 4%",
+    "parents": [],
+    "photos": [
+      {
+        "src": "photos/clippings/handbag_1887_hilton_kay_letter_p3_sig.jpg",
+        "caption": "WINIFRED'S HANDBAG ARCHIVE · Hilton Kay's 30 Nov 1887 letter recording how newly widowed cousin 'Mrs Curnock' made a fresh Will and got Bury/Heywood solicitor Alfred Grundy to reduce Hilton's interest from 5% to 4% (saving £4/year on £400)."
+      }
+    ],
+    "locations": [
+      "nth_castle_rubber_warrington",
+      "nth_heywood_wrigley_brook"
+    ],
+    "bio": [
+      "Unmasked from [[hilton_kay|Hilton Kay]]'s 30 November 1887 Latchford deathbed letter ('Mrs Curnock came & stopt all day with us. She told me that she has made a fresh Will, since Curnock's Death... Mrs Curnock has got him [Alfred Grundy] to reduce his Interest from 5 £% to £4% that will save me £4 a Year'), Eliza Ann Nuttall (b. c.1833–34, Birtle-cum-Bamford / Heap) was Hilton Kay's prosperous maternal first cousin!",
+      "The 1851 Colchester Census (HO107/1781D) and 1861 Lytham Census (RG9/3147) prove the exact link: Eliza Ann lived with her widowed mother Elizabeth Nuttall (aged 67 in 1861, Freeholder, b. Heywood — exact age match to Betty Dawson, b. 25 July 1793, younger sister of Hilton's mother [[ann_dawson_kay|Ann Dawson]]!) alongside Hilton's unmarried sister Sarah Kay (30, b. Heap) explicitly entered as 'Niece.' In Q3 1876 (Manchester Register Office), Eliza Ann married Wesleyan Methodist minister Rev. George Curnock (c.1818–20 July 1887, Ivy House, Middletown, Montgomeryshire, £1,035 3s. 4d., proved 7 Sept 1887 — just four months before Hilton's letter!).",
+      "Acting as a quiet financial pillar of the Heywood Kay clan (she had also co-executed Elizabeth Kay's £612 Rochdale will in May 1886!), Eliza Ann used her standing as a prosperous Heap freeholder to lobby Heywood/Bury solicitor-magnate Alfred Grundy (d. 1892, £122,264) on dying cousin Hilton's behalf. She outlived Hilton by thirty years, dying 15 October 1917 aged 83 at 'Ryecroft,' Buxton, Derbyshire leaving £7,376 9s."
+    ],
+    "sources": [
+      {
+        "label": "Probate Calendar (7 Sep 1887): Rev. George Curnock, Middletown (£1,035 3s. 4d.)",
+        "url": "https://probatesearch.service.gov.uk/"
+      },
+      {
+        "label": "Probate Calendar (1917): Eliza Ann Curnock, Ryecroft, Buxton (£7,376 9s.)",
+        "url": "https://probatesearch.service.gov.uk/"
       }
     ]
   }

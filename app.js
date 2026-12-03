@@ -1,10 +1,10 @@
 /* ============================================================================
    THE LINNELL & CALVERT GRAND FAMILY TREE (TRADITIONAL PARCHMENT EDITION)
    - Center: Geoffrey Frank Linnell & Tessa Mary Ogilvie Calvert (Kristian & Philip)
-   - 244 Individually Placed Nodes (1520–Present, incl. Marie Tobin & 100+ siblings)
+   - 247 Individually Placed Nodes (1520–Present, incl. Richard Burch, Sarah Burch, Eliza Ann Curnock & 100+ siblings)
    - 3 Visual Tiers: Featured (double gilded border), Standard, Compact
    - Elderly-Parent-Friendly Navigation: Drag anywhere + gentle zoom (zero clutter!)
-   - Shared Walking World Map Tab (377 verified pins + clickable relative links)
+   - Shared Walking World Map Tab (382 verified pins + clickable relative links)
    ============================================================================ */
 (function () {
   const PEOPLE = window.HERITAGE_PEOPLE || [];

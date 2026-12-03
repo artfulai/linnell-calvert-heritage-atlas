@@ -3290,7 +3290,7 @@ window.HERITAGE_LOCATIONS = [
       "Aunt Nell (Maud Eleanor Kay) (Geoff's aunt)",
       "Mary Ann Burch (Geoff's great-grandmother)"
     ],
-    "summary": "1888–1901 Nottinghamshire base where Alfred Hilton Kay served as Works Manager (named in Hilton Kay's 1888 will; adjacent to Northern Rubber Co. Victoria Works) and where daughters Nell and Queenie were born.",
+    "summary": "1888–1901 Nottinghamshire base where Alfred Hilton Kay served as Works Manager (named in Hilton Kay's 1888 will; adjacent to Northern Rubber Co. Victoria Works) and where daughters Nell and Queenie were born. Winifred Kay's handbag preserved two original letters (21 May 1883 & Whitsun Eve 23 May 1885) written to young Alfred Hilton Kay by Northern Rubber Co. chief Francis ('Frank') Pegler (1856–1938; High Sheriff of Notts 1919, co-founder of Peglers Valves of Doncaster, and grandfather of Flying Scotsman saviour Alan Pegler!), plus W. Henry Todd's 26 Feb 1901 Burch-estate letter misaddressed by his Manchester clerk as '23 Cross Hill, Bedford [Retford], Notts.'",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.31689,-0.94711",
     "precision": "street",
     "confidence": "[CONFIRMED]",
@@ -12139,5 +12139,128 @@ window.HERITAGE_LOCATIONS = [
         "branch": "maternal"
       }
     ]
+  },
+  {
+    "id": "nth_castle_rubber_warrington",
+    "name": "Castle Rubber Works & 275 Catherine Terrace, Latchford, Warrington",
+    "region": "Cheshire & Lancashire",
+    "lat": 53.3848,
+    "lon": -2.5872,
+    "people": [
+      "Hilton Kay (1816–1887)",
+      "Robert Dawson Kay (1858–1924)",
+      "Eliza Ann Curnock (1834–1917)"
+    ],
+    "summary": "Riverside Bridge Street/Wharf Street works of The Castle Rubber Company Ltd. (where Robert Dawson Kay managed the Garment & half the Mechanical Department under Chairman Capt. Sylvanus Reynolds, killed in a Risley Moss shooting accident 13 Nov 1887) and nearby 275 Catherine Terrace, Latchford (off Knutsford Rd), where dying Hilton Kay penned his 30 Nov 1887 pencil letter 26 days before his Boxing Day death (funeral 29 Dec 1887 by Edward Connor & Lowden Wells, £12 15s. 0d.).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.3848,-2.5872",
+    "precision": "approximate",
+    "confidence": "CONFIRMED",
+    "verification_source": "Winifred Kay handbag archive (30 Nov 1887 letter & 29 Dec 1887 funeral bill), Chester Probate 16 Feb 1888, UK Probate Calendar 1888 (Sylvanus Reynolds).",
+    "canonical_url": "https://probatesearch.service.gov.uk/",
+    "audit_note": "Castle Rubber Works on Bridge St/Wharf St off Mersey St; Catherine Terrace off Knutsford Rd, Latchford.",
+    "people_links": [
+      "hilton_kay",
+      "robert_dawson_kay",
+      "eliza_ann_nuttall_curnock"
+    ],
+    "branch": "paternal"
+  },
+  {
+    "id": "nth_heywood_gas_works_burch",
+    "name": "Heywood Gas Works (Hooley Bridge) & Queen Street, Heywood",
+    "region": "Lancashire (Heywood & Bury)",
+    "lat": 53.5912,
+    "lon": -2.2305,
+    "people": [
+      "Richard Burch (c.1800–1870)",
+      "Mary Ann Burch (c.1829–1867)",
+      "Sarah & Jane Elizabeth Burch"
+    ],
+    "summary": "Industrial workplace and Queen Street home of Geoff's 2× great-grandfather Richard Burch — Manager of the Heywood Gas Light & Coke Co. (1841 Directory) and inventor of the 1837 Burch Oscillating-Cylinder Opposed-Piston Steam Locomotive (British Patent No. 7301), living streets from Hilton Kay's St. James' Square house!",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.5912,-2.2305",
+    "precision": "approximate",
+    "confidence": "CONFIRMED",
+    "verification_source": "British Patent No. 7301 (1837), Heywood Directories 1841 & 1850, St Paul Halliwell Marriage Register 22 Dec 1864 (LAN-OPC).",
+    "canonical_url": "https://www.heywoodhistory.org/",
+    "audit_note": "Hooley Bridge Gas Works & Queen Street, Heywood.",
+    "people_links": [
+      "richard_burch_1837",
+      "mary_ann_burch_kay",
+      "burch_aunts_latham"
+    ],
+    "branch": "paternal"
+  },
+  {
+    "id": "nth_5_armitage_st_broughton",
+    "name": "5 Armitage Street & 25 Victoria Street, Lower Broughton, Salford",
+    "region": "Greater Manchester & Salford",
+    "lat": 53.4968,
+    "lon": -2.2618,
+    "people": [
+      "Alfred Hilton Kay (1864–1924)",
+      "Hilton Kay (1816–1887)"
+    ],
+    "summary": "Victorian Lower Broughton streets mere metres from Hilton Kay's 1868 (67 Hough Lane) and 1881 (110 Clarence St) homes: Francis Pegler addressed his 21 May 1883 Retford job offer to 19-year-old Alfred at 5 Armitage Street (by The Beehive pub/Poets Corner), while Hilton's 1888 probate lists him formerly Agent of 25 Victoria Street, Lower Broughton.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.4968,-2.2618",
+    "precision": "approximate",
+    "confidence": "CONFIRMED",
+    "verification_source": "Francis Pegler original letter 21 May 1883 (Winifred Kay handbag); Chester Probate 16 Feb 1888.",
+    "canonical_url": "https://www.britainfromabove.org.uk/",
+    "audit_note": "Historic Armitage St / Hough Lane / Lower Broughton Rd footprint (cleared in late 20th c.).",
+    "people_links": [
+      "alfred_hilton_kay",
+      "hilton_kay"
+    ],
+    "branch": "paternal"
+  },
+  {
+    "id": "nth_225_stockport_rd_ardwick",
+    "name": "225 Stockport Road, Ardwick & 82 Market Street, Manchester",
+    "region": "Greater Manchester & Salford",
+    "lat": 53.4706,
+    "lon": -2.2127,
+    "people": [
+      "Sarah Burch (c.1830–1900)",
+      "Jane Elizabeth Latham (c.1836–1912)",
+      "Alfred Hilton Kay (1864–1924)"
+    ],
+    "summary": "Final home of Aunt Sarah Burch ('re Burch decd', spinster, d. 14 Jan 1900 leaving £1,193 2s. 2d. intestate), whose estate — including Rochdale Cotton Spinning Co. shares transferred via Booth Street brokers Pilling & Co. — was distributed from W. Henry Todd's chambers at 82 Market Street (Spring Gardens Corner) on 26 Feb 1901, paying nephew Alfred Hilton Kay £132 0s. 9d.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.4706,-2.2127",
+    "precision": "exact",
+    "confidence": "CONFIRMED",
+    "verification_source": "W. Henry Todd original letter 26 Feb 1901 (Winifred Kay handbag); Manchester Probate Administration 30 Mar 1900 (Sarah Burch).",
+    "canonical_url": "https://probatesearch.service.gov.uk/",
+    "audit_note": "225 Stockport Road, Ardwick, Manchester.",
+    "people_links": [
+      "burch_aunts_latham",
+      "mary_ann_burch_kay",
+      "alfred_hilton_kay"
+    ],
+    "branch": "paternal"
+  },
+  {
+    "id": "nth_palatine_buildings_blackpool",
+    "name": "Palatine Buildings (Station Temperance Hotel), Central Promenade, Blackpool",
+    "region": "Lancashire Coast (Blackpool & Fylde)",
+    "lat": 53.8135,
+    "lon": -3.0558,
+    "people": [
+      "Hilton Kay (1816–1887)",
+      "Eliza Ann Curnock (1834–1917)",
+      "Jane Elizabeth Latham (c.1836–1912)"
+    ],
+    "summary": "Iconic 1866–1973 Blackpool promenade landmark at Bank Hey Street directly opposite Blackpool Central Station, whose red printed 'Station Temperance Hotel, Palatine Buildings, Blackpool' notepaper Hilton Kay used for his 30 November 1887 deathbed letter — echoing his family's Fylde Coast ties (Cousin Eliza Ann Nuttall in Lytham, sister-in-law Jane Elizabeth Latham in St. Annes, and grandson Frank Kay's later Blackpool hotels).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.8135,-3.0558",
+    "precision": "exact",
+    "confidence": "CONFIRMED",
+    "verification_source": "Original printed red letterhead of Hilton Kay's 30 Nov 1887 letter (Winifred Kay handbag); Blackpool local archives.",
+    "canonical_url": "https://www.blackpoolgazette.co.uk/",
+    "audit_note": "Historic corner of Central Promenade & Bank Hey Street (demolished 1973, now Coral Island site).",
+    "people_links": [
+      "hilton_kay",
+      "eliza_ann_nuttall_curnock",
+      "burch_aunts_latham"
+    ],
+    "branch": "paternal"
   }
 ];

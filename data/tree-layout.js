@@ -1731,6 +1731,27 @@ window.HERITAGE_LAYOUT = {
       "direct": false,
       "tier": "standard",
       "col": "M3"
+    },
+    "richard_burch_1837": {
+      "x": 1680,
+      "y": 3370,
+      "direct": true,
+      "tier": "featured",
+      "col": "P4"
+    },
+    "burch_aunts_latham": {
+      "x": 2120,
+      "y": 3755,
+      "direct": false,
+      "tier": "standard",
+      "col": "P3"
+    },
+    "eliza_ann_nuttall_curnock": {
+      "x": 2120,
+      "y": 2880,
+      "direct": false,
+      "tier": "standard",
+      "col": "P3"
     }
   },
   "FAMILIES": [
@@ -3175,6 +3196,19 @@ window.HERITAGE_LAYOUT = {
       ],
       "branch": "paternal",
       "showBox": false
+    },
+    {
+      "id": "fam_richard_burch",
+      "parents": [
+        "richard_burch_1837"
+      ],
+      "children": [
+        "mary_ann_burch_kay",
+        "burch_aunts_latham"
+      ],
+      "directChild": "mary_ann_burch_kay",
+      "branch": "paternal",
+      "showBox": false
     }
   ],
   "EXTRA_LINKS": [
@@ -3209,6 +3243,12 @@ window.HERITAGE_LAYOUT = {
       "from": "rowland_edward_calvert",
       "to": "edward_calvert_artist",
       "kind": "kinsman"
+    },
+    {
+      "from": "hilton_kay",
+      "to": "eliza_ann_nuttall_curnock",
+      "kind": "kinsman",
+      "label": "1st cousin (1887)"
     }
   ]
 };
