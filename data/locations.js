@@ -12606,8 +12606,100 @@ window.HERITAGE_LOCATIONS = [
       "Marion Elizabeth Kay / Perry",
       "Winifred Kay / Linnell"
     ],
-    "summary": "Commercial landmark opened 1925–26 at the corner of Mill Walk and Coventry Street — Nuneaton District Office of Liverpool Victoria Friendly Society (District Manager J. Cady; agents J. Morris & M. Pattison of 102 Villiers Street), administering Marion Kay's Day-1 (15 July 1912) National Health Insurance cards and Uncle Frank Kay's 5 April 1924 six-sibling Funeral Expenses policy book [CONFIRMED].",
+    "summary": "1931–1939 home of County Durham-born Liverpool Victoria Friendly Society Agent Matthew Pattison (b. 24 Mar 1892, Collierley & Pontop, Co. Durham; 1939 Register RG101/5683F/018/24 with wife Elizabeth & Linda), who took over Nuneaton weekly collections on 4 April 1931 (Folio 49 ledger) and signed the Section 22 Form 284a policy receipts for Miss Marion Kay on 31 August 1933 (10 policies, 3 books) and 22 August 1935 (Frank Kay 1917 policy N/3 174520).",
     "image": "photos/clippings/handbag5_1927_lv_book_cover.jpg",
     "branch": "paternal"
+  },
+  {
+    "id": "lon_54_chesterton_road_kensington",
+    "name": "54 Chesterton Road, North Kensington, London W10",
+    "region": "London & South East",
+    "lat": 51.51993,
+    "lon": -0.21292,
+    "branch": "paternal",
+    "people": [
+      "Robert Dawson Kay (Geoff's great-uncle, 1858–1924)",
+      "Alfred Hilton Kay (Geoff's maternal grandfather, 1864–1924)",
+      "Mary Irene 'Queenie' ('Polly') Kay (Geoff's maternal aunt, 1901–post-1960)"
+    ],
+    "summary": "1920–1921 home of Alfred Hilton Kay's sole surviving brother Robert Dawson Kay (1858–1924, Rubber Trade Commercial Traveller, d. Q3 1924 Kensington aged 66) and his wife Emily Kay née Coulter (b. 1855 Manchester; 1921 Census RG15/00166/0575/01–02). From here in July 1920, \"Aunt Emily\" (signed \"E. Kay\") personally inspected cousin Eliza Ann Curnock's 1918 will at Somerset House and wrote two urgent letters to niece \"Polly\" (Mary Irene Kay) alerting Nuneaton to Alfred's unclaimed £25 legacy at Messrs. Alfred Grundy & Co., King St., Manchester.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.51993,-0.21292",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Winifred Handbag Dose 6 letters + 1921 Census RG15/00166/0575/01-02 + OS Postcodes.io W10 6ER",
+    "canonical_url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1921%2FRG15%2F00166%2F0575%2F01",
+    "audit_note": "Phase 17 (Handbag Dose 6) verified rooftop/postcode W10 6ER",
+    "people_links": [
+      {
+        "id": "robert_dawson_kay",
+        "name": "Robert Dawson Kay",
+        "kinship": "Geoff's great-uncle",
+        "branch": "paternal"
+      },
+      {
+        "id": "alfred_hilton_kay",
+        "name": "Alfred Hilton Kay",
+        "kinship": "Geoff's maternal grandfather",
+        "branch": "paternal"
+      },
+      {
+        "id": "mary_irene_kay",
+        "name": "Mary Irene (Queenie/Polly) Kay",
+        "kinship": "Geoff's maternal aunt",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "lon_248_goldhawk_road_hammersmith",
+    "name": "248 Goldhawk Road, Shepherd's Bush / Hammersmith, London W12",
+    "region": "London & South East",
+    "lat": 51.50008,
+    "lon": -0.23815,
+    "branch": "paternal",
+    "people": [
+      "Robert Dawson Kay (Geoff's great-uncle, 1858–1924)"
+    ],
+    "summary": "1911 Census home (RG14PN209 SN12) of Robert Dawson Kay (53, Rubber Commercial Traveller) and Emily Coulter Kay (54, married 33 years; 4 children born, 3 living), minutes from son Hilton Kay (1882–1943, Patrol Motor Engineer at 13 Caxton Road, Shepherd's Bush, married Jessie Dennis 1909 in Aston).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.50008,-0.23815",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "1911 Census RG14PN209 SN12 + OS Postcodes.io W12 9PE",
+    "canonical_url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1911%2FRG14%2F00209%2F0023%2F1",
+    "audit_note": "Phase 17 (Handbag Dose 6) verified W12 9PE",
+    "people_links": [
+      {
+        "id": "robert_dawson_kay",
+        "name": "Robert Dawson Kay",
+        "kinship": "Geoff's great-uncle",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "lon_20_wyleu_street_lewisham",
+    "name": "20 Wyleu Street, Honor Oak Park, Lewisham, London SE23",
+    "region": "London & South East",
+    "lat": 51.44842,
+    "lon": -0.04276,
+    "branch": "paternal",
+    "people": [
+      "Robert Dawson Kay (Geoff's great-uncle, 1858–1924)"
+    ],
+    "summary": "1901 Census London home (RG13/559/51/36/244, indexed Wylen St) of Robert Dawson Kay (44, Commercial Traveller) and Emily (45) with daughters Eleanor \"Nellie\" Kay (20, Actress, b. Clayton, Lancs) and Retford-born Ida Louisa Kay (17, b. Q4 1883 East Retford).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.44842,-0.04276",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "1901 Census RG13/559/51/36/244 + OS Postcodes.io SE23 1DU",
+    "canonical_url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1901%2F0006063681",
+    "audit_note": "Phase 17 (Handbag Dose 6) verified SE23 1DU",
+    "people_links": [
+      {
+        "id": "robert_dawson_kay",
+        "name": "Robert Dawson Kay",
+        "kinship": "Geoff's great-uncle",
+        "branch": "paternal"
+      }
+    ]
   }
 ];
