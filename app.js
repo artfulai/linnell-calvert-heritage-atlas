@@ -195,10 +195,10 @@
     function claimSpineX(gutterKey, idealX, yMin, yMax, dir) {
       const list = usedSpines[gutterKey] || (usedSpines[gutterKey] = []);
       let x = idealX;
-      for (let tries = 0; tries < 10; tries++) {
-        const clash = list.some(s => Math.abs(s.x - x) < 9 && !(yMax < s.yMin - 6 || yMin > s.yMax + 6));
+      for (let tries = 0; tries < 24; tries++) {
+        const clash = list.some(s => Math.abs(s.x - x) < 12 && !(yMax < s.yMin - 8 || yMin > s.yMax + 8));
         if (!clash) break;
-        const step = Math.ceil((tries + 1) / 2) * 11 * (tries % 2 === 0 ? -dir : dir);
+        const step = Math.ceil((tries + 1) / 2) * 13 * (tries % 2 === 0 ? -dir : dir);
         x = idealX + step;
       }
       list.push({ x, yMin, yMax });
