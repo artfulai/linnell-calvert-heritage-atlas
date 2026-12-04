@@ -5236,7 +5236,7 @@ window.HERITAGE_LOCATIONS = [
     "people": [
       "Capt. Derrick Calvert (Tessa's father)"
     ],
-    "summary": "Pre-war West African colonial port to which Derrick George Calvert sailed aboard SS Adda from Liverpool in 1937 as a colonial commercial manager (returning to England in 1938 ahead of his August 1939 Essex Regiment commission).",
+    "summary": "Deep-water Gold Coast (modern Ghana) port serving the western gold, diamond, and manganese mining belt where Derrick George Calvert completed a 12-month tour as 'Manager.' (2nd Class, Elder Dempster Lines): sailing out from Liverpool aboard M.V. Adda on 18 August 1937 (TNA BT 27, Sheet P.M. 21) alongside Gold Coast miners, diamond drillers, geologists, and alluvial mining assistant A. N. Bennett, and returning from Takoradi to Plymouth aboard M.V. Apapa on 21 August 1938 (TNA BT 26/1148/32, Line 94 — two lines below the exact same A. N. Bennett) to 62 Hertford Road, East Finchley.",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=4.92746,-1.74902",
     "precision": "city",
     "confidence": "[CONFIRMED]",
@@ -5261,7 +5261,7 @@ window.HERITAGE_LOCATIONS = [
     "people": [
       "Capt. Derrick Calvert (Tessa's father)"
     ],
-    "summary": "1938 London home address recorded on Derrick George Calvert's incoming UK passenger list (BT 26) upon returning from the Gold Coast (Ghana).",
+    "summary": "1937–1938 London address ('62, Hertford Road, E. Finchley, London N.2') recorded by Derrick George Calvert ('Manager.') on BOTH his 18 August 1937 outbound M.V. Adda manifest to Takoradi (TNA BT 27) and his 21 August 1938 return M.V. Apapa manifest from the Gold Coast (TNA BT 26/1148/32) — standing empty five weeks after his 23 August 1939 Essex Regiment commission in the September 1939 Register (RG101/0773I/010/18).",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.59347,-0.16359",
     "precision": "building",
     "confidence": "[CONFIRMED]",

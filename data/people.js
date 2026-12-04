@@ -2356,8 +2356,9 @@ window.HERITAGE_PEOPLE = [
       "afr_mena_house_cairo"
     ],
     "bio": [
-      "Son of [[george_calvert|George Calvert]] and [[ideal_rose_bedford|Ideal Rose Bedford]], Derrick first sailed to West Africa aboard SS Adda in 1937 as a colonial manager in Sekondi-Takoradi, Gold Coast (Ghana), returning to 62 Hertford Road, East Finchley in 1938 before receiving his Essex Regiment commission on 23 August 1939 — eleven days before World War II broke out.",
+      "Son of [[george_calvert|George Calvert]] and [[ideal_rose_bedford|Ideal Rose Bedford]], Derrick completed a full 12-month colonial contract tour in the Gold Coast (modern Ghana) before the war — confirmed directly from original Board of Trade passenger manifests at The National Archives! On 18 August 1937 (indexed 16 Aug; TNA BT 27, Sheet P.M. 21), 'Calvert D. G.' (age 28, 'Manager.', 2nd Class, last UK address 62 Hertford Road, East Finchley, N.2) sailed from Liverpool to Takoradi aboard Elder Dempster's M.V. Adda alongside an almost wholly Gold Coast mining and engineering cohort (Cornish and Scottish miners, mining engineers, alluvial mining assistant A. N. Bennett, diamond drillers, shaft sinker, shift foreman, and geologist). Almost exactly one year later, on 21 August 1938 (TNA BT 26/1148/32, Sheet 6, Line 94), he disembarked at Plymouth from Takoradi aboard Elder Dempster's M.V. Apapa (2nd Class, age 29, 'Manager.', returning to 62 Hertford Road, East Finchley — just two lines below the exact same alluvial engineer A. N. Bennett!), strongly indicating a non-technical / camp / stores or West African trading management post operating inland from Takoradi. Five weeks after his 23 August 1939 commission into The Essex Regiment (Personal No. 96685; Chelmsford Chronicle 25 Aug 1939), 62 Hertford Road stood empty in the September 1939 Register (RG101/0773I/010/18).",
       "In May 1940, commanding 2nd Battalion The Essex Regiment's 25mm Hotchkiss anti-tank platoon (25th Infantry Brigade) along the La Bassée Canal near Meurchin, his gun engaged the lead German armoured fighting vehicle on 26 May — which 'burst into flames after the third shot from the 25mm gun' — before he evacuated from Dunkirk. After marrying [[mary_macklam|Mary Macklam]] in Kensington (Q2 1943, 176 Finborough Road), he deployed overseas with 4th British Infantry Division / 2nd Bn. Bedfordshire & Hertfordshire Regiment: their secret December 1943 – February 1944 refit in Egypt (Operation Hercules, with Cairo/Mena Camp passes) explains your treasured Pyramids photograph!",
+      "1940 WOUNDED RECORD (TNA WO 417/2): War Office Casualty List No. 361 (15 November 1940) records 'A/Capt. D. G. Calvert (96685), Essex Regiment — Home. Wounded.' following the 1940 campaign, before his later deployment to Egypt, Italy (Monte Cassino & Gothic Line), and Greece.",
       "Just 59 days after daughter [[tessa_mary_calvert|Tessa]] was born, War Diary WO 170/1358 catches Lt. Calvert on the night of 17/18 May 1944 at Monte Cassino leading a ferocious 5-yard ambush on Route 6 — striding forward into the dark with one soldier and a Thompson submachine gun to bring back one wounded enemy and three German POWs (War Diary timestamps 0036–0200 hrs). Rushed to Greece on SS Banfora in December 1944 during the Dekemvriana, Temporary Captain Derrick Calvert was mortally wounded on 28 December 1944 fighting ELAS 1st Army Corps in Drougouti/Katsipodi, Athens. Buried at Phaleron War Cemetery (18.B.5), his headstone bears Mary's aching words: 'WE LOVED HIM SO — MOURNED BY WIFE MARY, DAUGHTER TESSA MARY AND ALL RELATIVES.'",
       "HISTORICAL INTERSECTIONS — ERWIN ROMMEL (MAY 1940) & WINSTON CHURCHILL (DEC 1944): On 26 May 1940 on the La Bassée Canal at Meurchin, Derrick's anti-tank action took place on the exact canal perimeter being forced on 26–27 May by Major-General Erwin Rommel's 7th Panzer Division ('Ghost Division' — earning Rommel his Knight's Cross on 27 May), two years before Rommel's Afrika Korps killed Derrick's youngest brother [[aubrey_cecil_calvert|Aubrey]] at Gazala! Even more uncannily, on Christmas Day 25 December 1944 Prime Minister Winston Churchill flew secretly into besieged Athens aboard HMS Ajax, narrowly escaped an ELAS ton-of-TNT sewer bomb beneath the Hotel Grande Bretagne, and chaired the emergency Athens peace conference there from 26 to 28 December 1944 — the exact closing day (28 December 1944) that Capt. Derrick George Calvert was killed in action fighting ELAS in those very streets."
     ],
@@ -2392,6 +2393,18 @@ window.HERITAGE_PEOPLE = [
       {
         "label": "TNA WO 170/1360 (Athens Dec 1944 War Diary)",
         "url": "https://discovery.nationalarchives.gov.uk/details/r/C960767"
+      },
+      {
+        "label": "TNA BT 27: M.V. Adda Outbound to Takoradi (18 Aug 1937)",
+        "url": "https://www.findmypast.co.uk/transcript?id=TNA%2FBT27%2F1478000095%2F00054"
+      },
+      {
+        "label": "TNA BT 26: M.V. Apapa Inbound from Takoradi (21 Aug 1938)",
+        "url": "https://www.findmypast.co.uk/transcript?id=BT26%2F11386152"
+      },
+      {
+        "label": "TNA WO 417/2: Wounded Casualty List No. 361 (15 Nov 1940)",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBM%2FWO417%2F0007624"
       }
     ],
     "tier": "featured",
