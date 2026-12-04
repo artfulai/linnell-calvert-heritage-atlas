@@ -4471,6 +4471,22 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/handbag6_1920_lv_lives_assured_eliza_struck.jpg",
         "caption": "Liverpool Victoria Lives Assured roster (19.6.20): Eliza Ann Kay's line struck out in ink after her January 1929 death."
+      },
+      {
+        "src": "photos/clippings/handbag7_1910_singer_book1_cover_6085.jpg",
+        "caption": "10 Dec 1910 Singer Sewing Machine Book (A/c 6085, £9 5s., Abbey St Nuneaton, signed L. Ward) — earliest proof of 20 Attleborough Rd!"
+      },
+      {
+        "src": "photos/clippings/handbag7_1912_singer_book2_cover_6844.jpg",
+        "caption": "14 June 1912 Singer Book (A/c 6844, £9 10s., Clydebank Model 15K26 serial F 788394/1) recording Eliza Ann's family nickname: \"Mrs Lissy Kay\"!"
+      },
+      {
+        "src": "photos/clippings/handbag7_1915_singer_15k26_discount_slip.jpg",
+        "caption": "Dec 1915 wartime 10% payoff concession slip from Abbey St Nuneaton naming Style 15 K 26 (Clydebank, Scotland)."
+      },
+      {
+        "src": "photos/clippings/handbag7_1923_mrs_e_kay_lv_lives_11d.jpg",
+        "caption": "Original 1923–27 Liverpool Victoria book paid by \"Mrs E. Kay\" (11d./wk, before her Jan 1929 death dropped the book to 8d.)."
       }
     ],
     "locations": [
@@ -4481,7 +4497,9 @@ window.HERITAGE_PEOPLE = [
       "mid_53_victoria_st_nuneaton",
       "lon_17_new_bridge_st_edbook",
       "amr_nyc_city_hall_astoria",
-      "amr_astoria_queens_ny"
+      "amr_astoria_queens_ny",
+      "mid_singer_abbey_st_nuneaton",
+      "mid_76_dugdale_st_morris"
     ],
     "bio": [
       "Born in Ancoats, Manchester (Q3 1868) to Dublin roller-skate inventor [[james_nicholas_donnaven|James Nicholas Donnaven]] and Elizabeth Smith, Eliza Ann grew up amidst sawmills, inventions, and 'The George' beerhouse before uniting with [[alfred_hilton_kay|Alfred Hilton Kay]] and raising seven bright, enterprising children (plus adopted son [[frederick_kay_uncle_fred|Fred]]) at 20 and 8 Attleborough Road, Nuneaton.",
@@ -4489,7 +4507,8 @@ window.HERITAGE_PEOPLE = [
       "TWO TREASURED HANDBAG COLLECTIONS ILLUMINATE ELIZA ANN'S MOTHERHOOD (1906 & 1918–1919): First, on 22 May 1906, Hilton Kay's wealthy first cousin [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]] wrote warmly from Ryecroft, Buxton to 'Mrs A H Kay, 53, Victoria Street, Nuneaton' (five months after baby [[winifred_kay|Winifred]]'s December 1905 birth), insisting her winter gifts were never a loan and excusing any hurry over a £10 debt. Twelve years later — on 27 September 1918, six weeks before the Armistice — Eliza Ann ordered Arthur Mee's iconic 8-volume 'The Children's Encyclopaedia' ('Re Chns Ency.') from The Educational Book Company Ltd. (17 New Bridge Street, Ludgate Circus, London E.C.4, Account No. 015888) for £6 0s. 0d. (roughly two to three weeks' warehouseman's wages!) for 13-year-old Winifred and 9-year-old [[frederick_kay_uncle_fred|Fred]]. Her surviving 3 June 1919 statement, handwritten Postal Order serial log (1/6/19: £1 + £1 + 10s. = £2 10s. 0d., receipted across a George V 1d scarlet stamp per the Stamp Act 1891), 11 July (10s.) & Thursday 14 August 1919 registered-letter (10s.) notes, and final £1 15s. 0d. payoff receipt (No. 274926, 16 October 1919) chronicle a mother's quiet sacrifice for her children's education — echoing [[sarah_ann_loughton|Sarah Ann Linnell]] on the other side of Nuneaton.",
       "TRANSATLANTIC MARRIAGE BOMBSHELL (FRIDAY 18 OCTOBER 1889 — NEW YORK CITY HALL & ASTORIA, QUEENS): Preserved complete with its embossed red wafer seal inside Winifred's handbag is the ornate original Certificate of Marriage (printed by W. R. Gould, 168 Nassau St., N.Y.) proving why no English wedding record ever existed: on 18 October 1889, [[alfred_hilton_kay|Alfred H. Kay]] and [[eliza_ann_donnaven|Eliza Ann Donnaven]] — both resident in Astoria, Queens, New York (right beside College Point's booming 1889 I. B. Kleinert & Poppenhusen India-rubber factories!) — were married 'At the City Hall, N.Y. City' by Tammany Hall Alderman Cornelius Flynn (1st District, Office of the Board of Aldermen, No. 8 City Hall — completely solving the torn City Hall envelope from Dose 2!), witnessed by elder brother [[robert_dawson_kay|Robert Dawson Kay]] of Astoria, N.Y. and William F. Dixson of Astoria, N.Y., and sealed by Civil War veteran Henry A. Van Pelt, Commissioner of Deeds! They sailed back to North Manchester by late 1890, where eldest daughter [[marion_kay_perry|Marion]] was born in Q4 1890.",
       "ELIZA ANN CURNOCK'S ELECTRO-SILVER TEA TRAY BEQUEST (12 AUGUST 1920): In Mary Curnock's 12 August 1920 letter from Kendalcroft, Epping, she quoted a handwritten note found among Cousin [[eliza_ann_nuttall_curnock|Eliza Ann (Nuttall) Curnock]]'s papers: 'The Electro Silver Tea Tray I should like to be returned to Eliza Ann Kay.' Although Ryecroft's house and furniture had been sold to pay legacies, Mary carefully safeguarded the tray because Cousin Sarah Esther Kay remembered it had originally been given to the late Mrs. Curnock as a wedding present — offering to pack and ship it home to Alfred's wife Eliza Ann in Nuneaton.",
-      "Entered 19 June 1920 (3d./wk funeral policy) in Miss Marion E. Kay's 1927–1933 Liverpool Victoria book — her line is poignantly struck through in ink following her 13 January 1929 death, dropping the weekly total in green pencil to 8d."
+      "Entered 19 June 1920 (3d./wk funeral policy) in Miss Marion E. Kay's 1927–1933 Liverpool Victoria book — her line is poignantly struck through in ink following her 13 January 1929 death, dropping the weekly total in green pencil to 8d.",
+      "TWO EDWARDIAN SINGER SEWING MACHINE BOOKS (1910–1916) & FAMILY NICKNAME 'MRS LISSY KAY': Winifred's handbag preserved two yellow hire-purchase books from the Abbey Street, Nuneaton Singer shop signed by Clerk & Saleswoman Lois Adelaide Ward (52–53 Abbey St, 1911/1921 Censuses): Book 1 (A/c 6085, 10 Dec 1910, £9 5s., machine 25962 — earliest verified proof of 20 Attleborough Road, four months before the April 1911 Census!) with four red-notched Nottingham anti-fraud receipts (Dec 1910–Jul 1911), and Book 2 (A/c 6844, 14 June 1912, £9 10s., addressed to 'Mrs Lissy Kay, Attleboro' — capturing Eliza Ann's spoken family nickname!) for a Clydebank-built Singer Model 15K26 (serial F 788394/1, 1910 Kilbowie allotment) with July 1912 2/6 fortnightly receipts and a Dec 1915 wartime 10% payoff slip. Also preserved is her original 1923–27 Liverpool Victoria book (Payer 'Mrs E. Kay', 11d./wk under collector John Morris of 76 Dugdale St — two doors from the Loughtons' Dugdale Arms!) showing Eliza Ann's own 19.6.20 3d. policy intact prior to her January 1929 death."
     ],
     "parents": [
       "james_nicholas_donnaven"
@@ -4878,6 +4897,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/handbag6_1933_1935_lv_form284a_receipts.jpg",
         "caption": "Liverpool Victoria Form 284a policy receipts signed by Agent Matthew Pattison on 31 Aug 1933 (10 sibling policies) and 22 Aug 1935 (Frank Kay 1917 policy N/3 174520)."
+      },
+      {
+        "src": "photos/clippings/handbag7_1923_frank_kay_lv_cover_morris.jpg",
+        "caption": "Original Oct 1923–Sept 1927 LV book cover for Frank Kay stamped J. Morris, 76 Dugdale Street, Nuneaton (two doors from The Dugdale Arms!)."
+      },
+      {
+        "src": "photos/clippings/handbag7_1924_frank_kay_lv_fred_struck_1s2d.jpg",
+        "caption": "Original 5.4.24 7-life sibling entry (1/2 weekly) showing 14-year-old adopted brother Frederick struck through in ink under the Industrial Assurance Act 1923!"
       }
     ],
     "locations": [
@@ -4891,14 +4918,16 @@ window.HERITAGE_PEOPLE = [
       "nth_farnworth_bolton",
       "nth_15_bridge_st_stockport",
       "nth_davenport_station",
-      "mid_63_abbey_st_dudley"
+      "mid_63_abbey_st_dudley",
+      "mid_76_dugdale_st_morris"
     ],
     "bio": [
       "Born in Ashton-under-Lyne (Q2 1895, GRO MMN 'DONNAREN' for Donnaven!) and educated at Vicarage Street Schools, Nuneaton, Frank worked beside his father [[alfred_hilton_kay|Alfred]] at Lister's Attleborough Mills before building an astonishing North-West empire from ~1929 onward: Chairman & Managing Director of Frank Kay Ltd. (Wilmslow Rd, Withington), Townfield Hall Hotel (Altrincham), Brearley's Ltd. (iconic Levenshulme Milk Bar just 1.2 miles from 4 Alford Rd!), Jervis's Ltd. (Blackpool Hotels), Walton's Property Repairing, and Frederick Kay (Engineering) Ltd. (Nashleigh Works, Chesham).",
       "In June 1925 he married Elsie Gregory of Exhall (d. 5 Dec 1945 at 'The Hawthorns', 48 Heaton Moor Road), fathering the two once-mysterious photo boys: Frank C. ('Clifton') Kay (b. 8 Dec 1934, m. Pavey 1959 Fylde) and [[garth_kay|Garth Kay]] (b. Q4 1939 Stockport)! Standing as Conservative candidate for Farnworth on 23 Feb 1950 ('OUR FRANK'), he polled 14,266 votes (31.82%) against Labour Cabinet Minister George Tomlinson, and inspired [[geoffrey_frank_linnell|Geoffrey Frank Linnell]]'s middle name.",
       "A vignetted Real-Photograph Postcard preserved in sister Winifred's handbag captures young Frank Kay in his signature round wire-rimmed pince-nez glasses (c. 1915–1920) posed warmly beside the exact same dark-browed Kay sister who sat alongside Aunt Nell at Horace Dudley's 63 Abbey Street, Nuneaton studio (prime candidate sister Beatrice, b. 1897).",
       "BROTHERLY GUARDIAN — 5 APRIL 1924 LIVERPOOL VICTORIA SIX-SIBLING ASSURANCE BOOK (48 HOURS BEFORE ALFRED'S DEATH!): Inside sister [[winifred_kay|Winifred]]'s handbag survived a worn yellow Liverpool Victoria Friendly Society Weekly Premium Receipt Book (Oct 1927 – Sep 1933 continuation, Head Office Victoria House, Southampton Row; Nuneaton District Office 6 George Eliot Buildings, Coventry St, District Manager J. Cady; initialled 'J M' [J. Morris] & later collector M. Pattison, 102 Villiers St). On Saturday 5 April 1924 ('5.4.24') — literally forty-eight hours before father [[alfred_hilton_kay|Alfred Hilton Kay]] collapsed and died at Lister's Mills on Monday 7 April 1924! — 28-year-old Frank Kay stepped forward as Payer for 'Funeral Expenses' assurances on ALL SIX of his brothers and sisters at 2d. each (1/0 per week): Marion E. Kay (age 32), Maud E. Kay (24), Mary I. Kay (22), Winifred (18), Robert N. H. Kay (31), and married sister Dorothy B. Cure [Beatrice Cure] (27)! Frank paid his shilling every single Saturday across Oct 1927 – Sep 1928 with 'C' (Clear, zero arrears) on every single line.",
-      "Owned Liverpool Victoria Own-Life policy N/3 174520 opened 10 November 1917 (age 22, 3d./wk during WWI) — receipted by Nuneaton Agent Matthew Pattison on Form 284a on 22 August 1935 (11 weeks after Winifred's wedding). Also a strong visual match for the left-hand young man on the uncaptioned Edwardian/WWI garden bench postcard."
+      "Owned Liverpool Victoria Own-Life policy N/3 174520 opened 10 November 1917 (age 22, 3d./wk during WWI) — receipted by Nuneaton Agent Matthew Pattison on Form 284a on 22 August 1935 (11 weeks after Winifred's wedding). Also a strong visual match for the left-hand young man on the uncaptioned Edwardian/WWI garden bench postcard.",
+      "ORIGINAL 1923–1927 BOOK & UNCLE FRED'S STRIKE-THROUGH: The earlier Oct 1923–Sept 1927 volume of Frank's 5 April 1924 Liverpool Victoria book (stamped 'J. MORRIS, 76, DUGDALE STREET, NUNEATON' — Chilvers Coton-born collector John Morris, 1869–Q3 1930, living just two doors from the Loughtons' Dugdale Arms!) reveals Frank originally insured SEVEN young people at 2d. each (1/2 per week), including 14-year-old 'Frederick' (Marion's son raised as his brother). Frederick's line was later crossed out in black ink — dropping Frank's 1927 renewal book to 6 siblings at 1/0 — because Section 3 of the Industrial Assurance Act 1923 restricted Funeral Expenses policies strictly to parent, child, grandparent, grandchild, brother, or sister (excluding both nephews and informal pre-1926 adopted siblings), while Fred opened his own 4/3 monthly Own-Life policy at age 15 on 15 August 1925."
     ],
     "parents": [
       "alfred_hilton_kay",
@@ -4975,7 +5004,7 @@ window.HERITAGE_PEOPLE = [
       "WINIFRED'S HANDBAG ARCHIVE (9 MAY 1924): Thirty-two days after her father [[alfred_hilton_kay|Alfred Hilton Kay]] died suddenly at Lister's Mills (7 April 1924), thirty-three-year-old unmarried Marion took charge of the family's post-death paperwork at 20 Attleborough Road, Nuneaton — signing a National Insurance Act, 1911 (Section 114) 6d. birth-certificate requisition on 9 May 1924 (stamped 10 May 1924) for Liverpool Victoria Approved Society to prove Alfred's 1864 Cheetham Hill Road birth for death-benefit settlement. Preserved alongside it is an official O.H.M.S. Ministry of Labour, Employment and Insurance Department (E.D.E. 28, Nuneaton) envelope addressed to 'Miss M. Kay, 20 Attleboro Rd., Nuneaton' (from the post-1920 Unemployment Insurance Act silk-mill short-time era) which housed Hilton Kay's 1887 funeral account.",
       "In May 1906, when Marion was sixteen at 53 Victoria Street, Nuneaton, wealthy Buxton cousin [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]] enclosed a printed card for her: 'I have put a little card in that perhaps Marion may like to learn: it wld be a bonnie little Recitation or if she thinks it too simple for her perhaps one of the younger children would.'",
       "DAY ONE OF THE BRITISH WELFARE STATE (15 JULY 1912) & 313/313 PERFECT WEEKS (1917–1923): Preserved inside sister [[winifred_kay|Winifred]]'s handbag are two original National Health Insurance Member's Record Cards (Liverpool Victoria Approved Society, 18 St. Andrew Street, London E.C.4; Nuneaton Agent J. Morris; Membership No. S 110880, 20 Attleboro Rd). Both record Marion's 'Date of entry into Insurance' as 15.7.12 — Monday 15 July 1912, literally Day One of Lloyd George's National Insurance Act 1911! Across six full years (1917–1923), capturing the exact July 1920 statutory jump from 6d. to 9d. a week under the National Health Insurance Act 1920, Marion logged 313 out of 313 consecutive weekly stamps (52 + 52 + 53 + 52 + 52 + 52) with ZERO missed weeks and Arrears Penalty: Nil — even through the 1918–19 influenza pandemic! She also stands first on brother [[frank_kay_uncle_frank|Frank Kay]]'s 5 April 1924 Liverpool Victoria six-sibling Funeral Expenses book (2d./week).",
-      "Payer of Miss M. E. Kay's 1917–1933 Liverpool Victoria family book (taking over after Alfred's 1924 death; weekly shillings continued across Oct 1930–Sep 1931 on Folio 49 with zero arrears) and recipient of Agent Matthew Pattison's 31 Aug 1933 (10 policies, 3 books) and 22 Aug 1935 Form 284a receipts."
+      "Payer of Miss M. E. Kay's 1917–1933 Liverpool Victoria family book (taking over from mother Eliza Ann after Eliza's 13 January 1929 death — when the original 1923–27 11d./wk book paid by Mrs E. Kay dropped to 8d./wk; weekly shillings continued across Oct 1930–Sep 1931 on Folio 49 with zero arrears) and recipient of Agent Matthew Pattison's 31 Aug 1933 (10 policies, 3 books) and 22 Aug 1935 Form 284a receipts."
     ],
     "parents": [
       "alfred_hilton_kay",
@@ -5196,7 +5225,7 @@ window.HERITAGE_PEOPLE = [
     "gen": 5,
     "branch": "paternal",
     "direct": false,
-    "dates": "b. c.1909/10, Birmingham",
+    "dates": "b. c. Apr–May 1910, Birmingham",
     "roleShort": "Marion's Son · Raised by Alfred & Eliza",
     "relation": "Geoff's Maternal Uncle (Adopted)",
     "tagline": "The 1921 Census cracked the 'Uncle Fred' whisper: listed at 20 Attleborough Road as 'Frederick, age 11, born Birmingham, adopted son' — raised as Winifred's brother when eldest sister Marion was 19.",
@@ -5204,17 +5233,27 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/uncle_fred_son_wedding.jpg",
         "caption": "Wedding of Uncle Fred's son Bryan. Dad's note: \"Uncle Fred officially dads mums younger brother, but actually child of Marion, illegitimate, Fred children Bryan etc.\""
+      },
+      {
+        "src": "photos/clippings/handbag7_1925_fred_kay_lv_monthly_8_attleboro.jpg",
+        "caption": "15 August 1925: 15-year-old Frederick Kay's Own-Life Liverpool Victoria monthly policy (4/3, Table 10A) at \"8 Attleboro Rd Nuneaton\" — pinpointing the family's post-1924 move!"
+      },
+      {
+        "src": "photos/clippings/handbag7_1925_fred_kay_lv_monthly_cover.jpg",
+        "caption": "Cover of Fredrick Kay's LV Monthly Premium Receipt Book (6 George Eliot Buildings, Coventry St; Agent M. Pattison, 102 Villiers St)."
       }
     ],
     "locations": [
       "mid_birmingham",
       "mid_8_attleborough_rd",
-      "mid_20_attleborough_rd"
+      "mid_20_attleborough_rd",
+      "mid_76_dugdale_st_morris"
     ],
     "bio": [
       "Family memory whispered that 'Uncle Fred' — witness at [[harry_wilfred_linnell|Harry]] and [[winifred_kay|Winifred]]'s 1935 wedding — was actually eldest sister [[marion_kay_perry|Marion]]'s son quietly raised as a younger brother. The 1921 Census at 20 Attleborough Road delivered the smoking gun: living right inside [[alfred_hilton_kay|Alfred]] and [[eliza_ann_donnaven|Eliza Ann]]'s household was 'Frederick, age 11, born Birmingham, adopted son'!",
       "Born c.1909–10 when Marion was nineteen (explaining why he was born away from Nuneaton in Birmingham and ruling out a 1916 Prestwich namesake), Fred grew up deeply loved as one of the Kay siblings.",
-      "Geoffrey's notes beneath the Altrincham album confirm both the family oral history verified by our 1921 Census ('adopted son, b. Birmingham') and the name of Uncle Fred's son pictured at his wedding: Bryan."
+      "Geoffrey's notes beneath the Altrincham album confirm both the family oral history verified by our 1921 Census ('adopted son, b. Birmingham') and the name of Uncle Fred's son pictured at his wedding: Bryan.",
+      "WINIFRED'S HANDBAG & 1911/1921 CENSUS TRIANGULATION (1910–1925): The original 1911 Census scan for 20 Attleborough Road (RG14PN18464, 2 April 1911) lists Row 10 as 'Freddy Kay, Adopted Son, 11 months, born Warwickshire Birmingham' (with Eliza Ann confirming exactly 7 biological children born and living — ruling out Freddy as her 8th child, while zero 1909–10 Fred Kay civil births exist in Birmingham/Nuneaton, indicating registration under another birth surname). Paired with the 1921 Census (age 11y) and three Liverpool Victoria books (age 10 on 19.6.20, age 14 on 5.4.24, age 15 on 15.8.25), his birth locks to April–May 1910. Struck out of Uncle Frank's 5.4.24 Funeral Expenses book under Section 3 of the Industrial Assurance Act 1923 (though legally retained on grandmother Eliza Ann's & mother Marion's books as Policy N/3 202512), 15-year-old Fred opened his OWN Own-Life monthly policy (4/3 every four weeks, Table 10A) on 15 August 1925 — giving his address as '8 Attleboro Rd Nuneaton' and pinpointing the exact 1924–25 window when widow Eliza Ann moved the family six doors down from No. 20 to No. 8!"
     ],
     "parents": [
       "marion_kay_perry"

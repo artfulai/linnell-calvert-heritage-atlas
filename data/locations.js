@@ -2801,7 +2801,7 @@ window.HERITAGE_LOCATIONS = [
       "Beatrice & Charles Cure (Geoff's aunt)",
       "Uncle Bob Kay (Nuneaton) (Geoff's uncle)"
     ],
-    "summary": "Nuneaton family home of Alfred Hilton Kay and Eliza Ann Donnaven (where Eliza died on 13 January 1929 (moving here from 20 Attleborough Road after Alfred's death in April 1924)).",
+    "summary": "Nuneaton family home of Alfred Hilton Kay and Eliza Ann Donnaven (where Eliza died on 13 January 1929 (moving here from 20 Attleborough Road after Alfred's death in April 1924)). Occupied by railway signalman Albert Henry Terry in 1921 (RG15/14465/0421/01), then taken by widow Eliza Ann Kay between April 1924 and 15 August 1925 — proven by 15-year-old Frederick Kay’s Own-Life Liverpool Victoria book at \"8 Attleboro Rd Nuneaton\" (vacant by Sept 1939, RG101/5683B/017/21).",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.52140,-1.46357",
     "precision": "building",
     "confidence": "[CONFIRMED]",
@@ -8571,7 +8571,7 @@ window.HERITAGE_LOCATIONS = [
       "Winifred Kay (Geoff's mother)",
       "Bryan Kay (Geoff's cousin)"
     ],
-    "summary": "Iconic Kay family home where the treasured Easter 1923 family garden photograph was taken and where Alfred Hilton Kay lived before his sudden death in April 1924 (and where 11-year-old Uncle Fred was recorded in 1921).",
+    "summary": "Iconic Kay family home where the treasured Easter 1923 family garden photograph was taken and where Alfred Hilton Kay lived before his sudden death in April 1924 (and where 11-year-old Uncle Fred was recorded in 1921). Singer Sewing Machine Co. Hire Book No. 6085 (10 December 1910, Abbey St shop, £9 5s.) provides the earliest proof of the Kays residing at No. 20 — four months before the April 1911 Census — followed by Book No. 6844 (14 June 1912, Clydebank Singer Model 15K26 for \"Mrs Lissy Kay\").",
     "precision": "Exact Building",
     "verified_by": "ArcGIS PostalExt (score 98.43) -> CV11 4HZ, Nuneaton, England",
     "people_links": [
@@ -12698,6 +12698,87 @@ window.HERITAGE_LOCATIONS = [
         "id": "robert_dawson_kay",
         "name": "Robert Dawson Kay",
         "kinship": "Geoff's great-uncle",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "mid_76_dugdale_st_morris",
+    "name": "76 Dugdale Street (John Morris, Liverpool Victoria Collector), Nuneaton",
+    "region": "Midlands Core (Northants, Oxon & Warwickshire)",
+    "lat": 52.51971,
+    "lon": -1.46856,
+    "branch": "paternal",
+    "people": [
+      "Eliza Ann Donnaven (Geoff's grandmother)",
+      "Marion & Fred Perry (Geoff's aunt)",
+      "Uncle Frank Kay ('OUR FRANK') (Geoff's uncle)",
+      "Uncle Fred (Adopted Son) (Geoff's uncle / cousin)"
+    ],
+    "summary": "Home of Chilvers Coton-born Liverpool Victoria Friendly Society collector John Morris (1869–Q3 1930, 1921 Census RG15/14455/0119/01) — literally two doors from the Loughton family's Dugdale Arms at 80 Dugdale Street! Morris called weekly on the Kays from Day One of the National Insurance Act (15 July 1912) through 1928; his Q3 1930 death aged 61 triggered the Folio 49 collector handover (W.D. -> Matthew Pattison on 4 April 1931).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.51971,-1.46856",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Postcodes.io CV11 5QP + 1921 Census RG15/14455/0119/01 + Winifred Handbag 1923-27 LV Covers",
+    "canonical_url": "https://www.findmypast.co.uk/transcript?id=GBC/1921/RG15/14455/0119/01",
+    "audit_note": "76 Dugdale Street, Nuneaton CV11 5QP (adjacent to 80 Dugdale Street, The Dugdale Arms)",
+    "people_links": [
+      {
+        "id": "eliza_ann_donnaven",
+        "name": "Eliza Ann Donnaven",
+        "kinship": "Geoff's grandmother",
+        "branch": "paternal"
+      },
+      {
+        "id": "marion_kay_perry",
+        "name": "Marion & Fred Perry",
+        "kinship": "Geoff's aunt",
+        "branch": "paternal"
+      },
+      {
+        "id": "frank_kay_uncle_frank",
+        "name": "Uncle Frank Kay",
+        "kinship": "Geoff's uncle",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "mid_singer_abbey_st_nuneaton",
+    "name": "Singer Sewing Machine Co. Shop & 52–53 Abbey Street (Ward Sisters), Nuneaton",
+    "region": "Midlands Core (Northants, Oxon & Warwickshire)",
+    "lat": 52.52394,
+    "lon": -1.47032,
+    "branch": "paternal",
+    "people": [
+      "Eliza Ann Donnaven (Geoff's grandmother)",
+      "Marion & Fred Perry (Geoff's aunt)",
+      "Winifred Kay (Geoff's mother)"
+    ],
+    "summary": "Nuneaton Abbey Street branch of the Singer Sewing Machine Co., Ltd. (just doors from Horace Dudley's studio at 63 Abbey St) where Eliza Ann Kay signed two hire-purchase agreements: A/c No. 6085 (10 Dec 1910, £9 5s., earliest proof of 20 Attleborough Rd) and A/c No. 6844 (14 June 1912, £9 10s., addressed to \"Mrs Lissy Kay\", Clydebank Model 15K26 serial F 788394/1 with a Dec 1915 10% wartime payoff offer). Signed \"By L. Ward\" — confirmed via 1911/1921 Censuses (RG14PN18478 & RG15/14481/0283/01) as Clerk & Saleswoman Lois Adelaide Ward and her Singer-assistant sisters of 52 & 53 Abbey Street.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.52394,-1.47032",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Postcodes.io CV11 5BX + 1911/1921 Censuses RG14PN18478 & RG15/14481/0283/01 + Winifred Handbag 1910-16 Singer Books",
+    "canonical_url": "https://www.findmypast.co.uk/transcript?id=GBC/1921/RG15/14481/0283/01",
+    "audit_note": "Abbey Street Singer Shop & 52–53 Abbey Street, Nuneaton CV11 5BX",
+    "people_links": [
+      {
+        "id": "eliza_ann_donnaven",
+        "name": "Eliza Ann Donnaven",
+        "kinship": "Geoff's grandmother",
+        "branch": "paternal"
+      },
+      {
+        "id": "marion_kay_perry",
+        "name": "Marion & Fred Perry",
+        "kinship": "Geoff's aunt",
+        "branch": "paternal"
+      },
+      {
+        "id": "winifred_kay",
+        "name": "Winifred Kay",
+        "kinship": "Geoff's mother",
         "branch": "paternal"
       }
     ]
