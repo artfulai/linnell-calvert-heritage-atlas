@@ -13389,5 +13389,116 @@ window.HERITAGE_LOCATIONS = [
         "branch": "paternal"
       }
     ]
+  },
+  {
+    "id": "mid_queens_arms_leamington_loughton",
+    "name": "Queen's Arms Inn (82 Queen Street), Leamington Spa, Warwickshire CV32 4TJ",
+    "region": "Midlands Core (Northants, Oxon & Warwickshire)",
+    "lat": 52.29372,
+    "lon": -1.52657,
+    "branch": "paternal",
+    "people": [
+      "James Adlard Loughton (1845–1914)"
+    ],
+    "summary": "Leamington Spa pub kept by James Adlard Loughton prior to his March 1878 bankruptcy (£517 3s. 6d. liabilities; Leamington Spa Courier 16 Mar 1878, licence transferred to William Coles 13 Apr 1878) — months before first wife Mary died aged 41 at Swan's Mill, Leicester (2 Oct 1878).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.29372,-1.52657",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Postcodes.io CV32 4TJ (Queen Street, Leamington Spa) + Leamington Spa Courier 16 Mar 1878",
+    "canonical_url": "https://www.findmypast.co.uk/image-viewer?issue=BL%2F0000249%2F18780316&page=4&article=010",
+    "audit_note": "Former Queen's Arms, 82 Queen Street, Leamington Spa (CV32 4TJ)",
+    "people_links": [
+      {
+        "id": "james_adlard_loughton",
+        "name": "James Adlard Loughton",
+        "kinship": "Geoff's paternal great-grandfather",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "mid_oversley_mill_alcester_loughton",
+    "name": "Oversley Mill (River Arrow), Alcester, Warwickshire B49 6LL",
+    "region": "Midlands Core (Northants, Oxon & Warwickshire)",
+    "lat": 52.20795,
+    "lon": -1.8733,
+    "branch": "paternal",
+    "people": [
+      "James Adlard Loughton (1845–1914)"
+    ],
+    "summary": "Flour mill on the River Arrow managed by James Adlard Loughton in 1882 — scene of double family tragedy within six months when 7-year-old son James drowned in the River Arrow outside the mill (Leamington Spa Courier, 1 Jul 1882) and 3-year-old son William Adlard Loughton died on 27 Dec 1882 (Alcester Chronicle, 30 Dec 1882).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.20795,-1.8733",
+    "precision": "historic",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Postcodes.io B49 6LL (Oversley Mill, Alcester) + Leamington Spa Courier 1 Jul 1882 & Alcester Chronicle 30 Dec 1882",
+    "canonical_url": "https://www.findmypast.co.uk/image-viewer?issue=BL%2F0000319%2F18820701&page=8&article=043",
+    "audit_note": "Oversley Mill on the River Arrow, Alcester (B49 6LL)",
+    "people_links": [
+      {
+        "id": "james_adlard_loughton",
+        "name": "James Adlard Loughton",
+        "kinship": "Geoff's paternal great-grandfather",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "mid_nuneaton_cottage_hospital_linnell",
+    "name": "Nuneaton Cottage Hospital (Manor Court Road), Nuneaton CV11 5HX",
+    "region": "Midlands Core (Northants, Oxon & Warwickshire)",
+    "lat": 52.52701,
+    "lon": -1.4777,
+    "branch": "paternal",
+    "people": [
+      "Henry Linnell (1856–1934)",
+      "Harry Charles Linnell (1881–1951)"
+    ],
+    "summary": "Historic civic landmark built by the Linnell family — as Henry Linnell's 23 February 1934 Midland Counties Tribune obituary proudly recalled: 'Mr. Linnell laid the first brick of the Nuneaton Cottage Hospital when building operations were commenced in April, 1891, and Mr. Linnell's son, Mr. Harry Linnell, laid the last brick. The family, by the way, have been in the building trade for upwards of a century, five generations having been connected with it.'",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.52701,-1.4777",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Postcodes.io CV11 5HX (Manor Court Rd, Nuneaton) + Midland Counties Tribune 23 Feb 1934 p. 4",
+    "canonical_url": "https://www.findmypast.co.uk/image-viewer?issue=BL%2F0003335%2F19340223&page=4&article=056",
+    "audit_note": "Manor Court Road Cottage Hospital site, Nuneaton (CV11 5HX)",
+    "people_links": [
+      {
+        "id": "henry_linnell",
+        "name": "Henry Linnell",
+        "kinship": "Geoff's paternal great-grandfather",
+        "branch": "paternal"
+      },
+      {
+        "id": "harry_charles_linnell",
+        "name": "Harry Charles Linnell",
+        "kinship": "Geoff's paternal grandfather",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "se_margate_gordon_calvert",
+    "name": "Weston / Western Road, Margate, Kent CT9",
+    "region": "Southern & Eastern England, Wales & Cornwall",
+    "lat": 51.37886,
+    "lon": 1.40667,
+    "branch": "maternal",
+    "people": [
+      "Gordon Roland Calvert (1913–1980s)"
+    ],
+    "summary": "Confirmed 1959–1960 Kent residence of Gordon Roland Calvert (Tessa's uncle, brother of Capt. Derrick Calvert), revealed by the East Kent Times and Mail (22 & 27 Jan 1960, p. 11) when Gordon Roland Calvert of Weston-road, Margate was fined £2 by Thanet Magistrates for exceeding the speed limit in a goods van on Canterbury-road, Minster.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.37886,1.40667",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Postcodes.io CT9 3QW + East Kent Times and Mail 22 Jan 1960 p. 11",
+    "canonical_url": "https://www.findmypast.co.uk/image-viewer?issue=BL%2F0003350%2F19600122&page=0011&article=172",
+    "audit_note": "Margate, Kent CT9 (East Kent Times 22 Jan 1960)",
+    "people_links": [
+      {
+        "id": "gordon_roland_calvert",
+        "name": "Gordon Roland Calvert",
+        "kinship": "Tessa's uncle",
+        "branch": "maternal"
+      }
+    ]
   }
 ];

@@ -4,7 +4,7 @@
    - 255 Individually Placed Nodes (1520–Present, incl. 300-Year Dawson Fold Line, Betty Dawson, Eliza Ann Curnock, Rochdale & London Kays, Richard & Sarah Burch & 100+ siblings)
    - 3 Visual Tiers: Featured (double gilded border), Standard, Compact
    - Elderly-Parent-Friendly Navigation: Drag anywhere + gentle zoom (zero clutter!)
-   - Shared Walking World Map Tab (412 verified pins + gold Lunel glass markers + clickable relative links)
+   - Shared Walking World Map Tab (416 verified pins + gold Lunel glass markers + clickable relative links)
    ============================================================================ */
 (function () {
   const PEOPLE = window.HERITAGE_PEOPLE || [];
@@ -881,14 +881,14 @@
     const locs = (p.locations || []).map(id => locById[id]).filter(Boolean);
     document.getElementById('ancient-loc-list').innerHTML = locs.map((loc, i) => `
       <li>
-        <span><span class="loc-num" style="background:#5b4125">${i + 1}</span>${escapeHtml(loc.name)}</span>
+        <span><span class="loc-num" style="background:#5b4165">${i + 1}</span>${escapeHtml(loc.name)}</span>
         <span class="dir-links">
           <a class="gmap-link" href="map.html#loc=${encodeURIComponent(loc.id)}" target="_blank" rel="noopener">Walk Map ↗</a>
           <a class="gmap-link" href="${gmapsUrl(loc)}" target="_blank" rel="noopener">Google ↗</a>
         </span>
       </li>
     `).join('');
-    ancientMiniMap = renderMiniMap('ancient-mini-map', ancientMiniMap, p.locations, '#5b4125');
+    ancientMiniMap = renderMiniMap('ancient-mini-map', ancientMiniMap, p.locations, '#5b4165');
   }
 
   function closeAncient() {
