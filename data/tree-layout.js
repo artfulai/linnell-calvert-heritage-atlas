@@ -2,7 +2,7 @@ window.HERITAGE_LAYOUT = {
   "STAGE_W": 9600,
   "STAGE_H": 9700,
   "CX": 4800,
-  "CY": 5099,
+  "CY": 5249,
   "COL_X": {
     "PM1": 4420,
     "P0": 3920,
@@ -26,147 +26,147 @@ window.HERITAGE_LAYOUT = {
   "LAYOUT": {
     "ian_michael_kay": {
       "x": 4420,
-      "y": 3396,
+      "y": 3522,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "PM1"
     },
     "rodney_patrick_cure": {
       "x": 4420,
-      "y": 4190,
+      "y": 4352,
       "direct": false,
       "tier": "compact",
       "col": "PM1"
     },
     "stephanie_jennifer_cure": {
       "x": 4420,
-      "y": 4456,
+      "y": 4598,
       "direct": false,
       "tier": "compact",
       "col": "PM1"
     },
     "angela_ruth_clifford_dyason": {
       "x": 3920,
-      "y": 2396,
+      "y": 2531,
       "direct": false,
       "tier": "standard",
       "col": "P0"
     },
     "harry_donovan_linnell": {
       "x": 3920,
-      "y": 3081,
+      "y": 3553,
       "direct": false,
       "tier": "standard",
       "col": "P0"
     },
     "frank_clifton_kay": {
       "x": 3920,
-      "y": 3807,
+      "y": 4367,
       "direct": false,
       "tier": "featured",
       "col": "P0"
     },
     "garth_kay": {
       "x": 3920,
-      "y": 3929,
+      "y": 4493,
       "direct": false,
       "tier": "standard",
       "col": "P0"
     },
     "winifred_gladys_coton_kay": {
       "x": 3920,
-      "y": 4332,
+      "y": 4998,
       "direct": false,
       "tier": "compact",
       "col": "P0"
     },
     "edward_hilton_kay": {
       "x": 3920,
-      "y": 4430,
+      "y": 5086,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P0"
     },
     "charles_frank_hilton_cure": {
       "x": 3920,
-      "y": 4614,
+      "y": 5401,
       "direct": false,
       "tier": "featured",
       "col": "P0"
     },
     "robert_william_cure": {
       "x": 3920,
-      "y": 4736,
+      "y": 5527,
       "direct": false,
       "tier": "standard",
       "col": "P0"
     },
     "bryan_kay_fred_son": {
       "x": 3920,
-      "y": 5144,
+      "y": 5919,
       "direct": false,
       "tier": "compact",
       "col": "P0"
     },
     "anthony_brian_peter_gallagher": {
       "x": 3920,
-      "y": 5292,
+      "y": 6071,
       "direct": false,
       "tier": "compact",
       "col": "P0"
     },
     "arthur_robin_gallagher": {
       "x": 3920,
-      "y": 5602,
+      "y": 6337,
       "direct": false,
       "tier": "featured",
       "col": "P0"
     },
     "ernest_clifford": {
       "x": 3420,
-      "y": 2707,
+      "y": 2839,
       "direct": false,
       "tier": "compact",
       "col": "P1"
     },
     "elsie_ruth_linnell": {
       "x": 3420,
-      "y": 2985,
+      "y": 3097,
       "direct": false,
       "tier": "featured",
       "col": "P1"
     },
     "neville_charles_linnell": {
       "x": 3420,
-      "y": 3099,
+      "y": 3215,
       "direct": false,
       "tier": "compact",
       "col": "P1"
     },
     "harry_wilfred_linnell": {
       "x": 3420,
-      "y": 3213,
+      "y": 3333,
       "direct": true,
       "tier": "featured",
       "col": "P1"
     },
     "norman_thomas_loughton_pow": {
       "x": 3420,
-      "y": 4159,
+      "y": 4149,
       "direct": false,
       "tier": "standard",
       "col": "P1"
     },
     "winifred_kay": {
       "x": 3420,
-      "y": 6093,
+      "y": 6541,
       "direct": true,
       "tier": "featured",
       "col": "P1"
     },
     "frank_kay_uncle_frank": {
       "x": 3420,
-      "y": 6223,
+      "y": 6675,
       "direct": false,
       "tier": "featured",
       "col": "P1"
@@ -180,469 +180,469 @@ window.HERITAGE_LAYOUT = {
     },
     "marion_kay_perry": {
       "x": 3420,
-      "y": 6353,
+      "y": 6809,
       "direct": false,
       "tier": "featured",
       "col": "P1"
     },
     "robert_kay_uncle_bob": {
       "x": 3420,
-      "y": 6475,
+      "y": 6935,
       "direct": false,
       "tier": "standard",
       "col": "P1"
     },
     "beatrice_kay_cure": {
       "x": 3420,
-      "y": 6589,
+      "y": 7053,
       "direct": false,
       "tier": "standard",
       "col": "P1"
     },
     "charles_cure_sr": {
       "x": 3420,
-      "y": 7129,
+      "y": 7609,
       "direct": false,
       "tier": "standard",
       "col": "P1"
     },
     "maud_eleanor_kay": {
       "x": 3420,
-      "y": 6711,
+      "y": 7179,
       "direct": false,
       "tier": "featured",
       "col": "P1"
     },
     "mary_irene_kay": {
       "x": 3420,
-      "y": 6841,
+      "y": 7313,
       "direct": false,
       "tier": "featured",
       "col": "P1"
     },
     "frederick_kay_uncle_fred": {
       "x": 3420,
-      "y": 6971,
+      "y": 7447,
       "direct": false,
       "tier": "featured",
       "col": "P1"
     },
     "james_albert_bert_gallagher": {
       "x": 3420,
-      "y": 7487,
+      "y": 7923,
       "direct": false,
       "tier": "standard",
       "col": "P1"
     },
     "henry_murcott_nz": {
       "x": 2920,
-      "y": 786,
+      "y": 1136,
       "direct": false,
       "tier": "featured",
       "col": "P2"
     },
     "annie_murcott_russ_nz": {
       "x": 2920,
-      "y": 900,
+      "y": 1254,
       "direct": false,
       "tier": "compact",
       "col": "P2"
     },
     "annie_e_linnell_harris": {
       "x": 2920,
-      "y": 2785,
+      "y": 3353,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "margaret_linnell_1887": {
       "x": 2920,
-      "y": 2883,
+      "y": 3427,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "harry_charles_linnell": {
       "x": 2920,
-      "y": 2997,
+      "y": 3531,
       "direct": true,
       "tier": "featured",
       "col": "P2"
     },
     "sarah_ann_loughton": {
       "x": 2920,
-      "y": 3197,
+      "y": 3899,
       "direct": true,
       "tier": "featured",
       "col": "P2"
     },
     "harry_blythe_loughton": {
       "x": 2920,
-      "y": 3327,
+      "y": 4033,
       "direct": false,
       "tier": "featured",
       "col": "P2"
     },
     "frederick_martha_loughton": {
       "x": 2920,
-      "y": 3449,
+      "y": 4159,
       "direct": false,
       "tier": "standard",
       "col": "P2"
     },
     "james_william_loughton_1882": {
       "x": 2920,
-      "y": 3751,
+      "y": 4417,
       "direct": false,
       "tier": "compact",
       "col": "P2"
     },
     "thomas_loughton_hinckley": {
       "x": 2920,
-      "y": 3947,
+      "y": 4593,
       "direct": false,
       "tier": "compact",
       "col": "P2"
     },
     "loughton_younger_siblings": {
       "x": 2920,
-      "y": 4143,
+      "y": 4769,
       "direct": false,
       "tier": "compact",
       "col": "P2"
     },
     "levi_charles_watkins": {
       "x": 2920,
-      "y": 5321,
+      "y": 5763,
       "direct": false,
       "tier": "featured",
       "col": "P2"
     },
     "charles_harry_watkins": {
       "x": 2920,
-      "y": 5451,
+      "y": 5897,
       "direct": false,
       "tier": "featured",
       "col": "P2"
     },
     "lily_nina_vivienne_watkins": {
       "x": 2920,
-      "y": 5581,
+      "y": 6031,
       "direct": false,
       "tier": "featured",
       "col": "P2"
     },
     "amy_annie_may_watkins": {
       "x": 2920,
-      "y": 5695,
+      "y": 6149,
       "direct": false,
       "tier": "compact",
       "col": "P2"
     },
     "alfred_hilton_kay": {
       "x": 2920,
-      "y": 8139,
+      "y": 8195,
       "direct": true,
       "tier": "featured",
       "col": "P2"
     },
     "eliza_ann_donnaven": {
       "x": 2920,
-      "y": 7385,
+      "y": 7591,
       "direct": true,
       "tier": "featured",
       "col": "P2"
     },
     "albert_nicholas_donovan": {
       "x": 2920,
-      "y": 7515,
+      "y": 7725,
       "direct": false,
       "tier": "featured",
       "col": "P2"
     },
     "ada_maud_donnaven_gallagher": {
       "x": 2920,
-      "y": 7833,
+      "y": 7999,
       "direct": false,
       "tier": "standard",
       "col": "P2"
     },
     "thomas_lucy_murcott_nz": {
       "x": 2420,
-      "y": 1721,
+      "y": 1870,
       "direct": false,
       "tier": "compact",
       "col": "P3"
     },
     "edward_george_charles_linnell": {
       "x": 2420,
-      "y": 3441,
+      "y": 3574,
       "direct": false,
       "tier": "standard",
       "col": "P3"
     },
     "john_linnell_1860": {
       "x": 2420,
-      "y": 3743,
+      "y": 3818,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P3"
     },
     "henry_linnell": {
       "x": 2420,
-      "y": 3857,
+      "y": 3922,
       "direct": true,
       "tier": "featured",
       "col": "P3"
     },
     "annie_perkins_watkins": {
       "x": 2420,
-      "y": 4163,
+      "y": 4342,
       "direct": true,
       "tier": "standard",
       "col": "P3"
     },
     "levi_watkins": {
       "x": 2420,
-      "y": 4285,
+      "y": 4468,
       "direct": false,
       "tier": "featured",
       "col": "P3"
     },
     "andrew_charles_watkins": {
       "x": 2420,
-      "y": 4415,
+      "y": 4602,
       "direct": false,
       "tier": "featured",
       "col": "P3"
     },
     "james_adlard_loughton": {
       "x": 2420,
-      "y": 5093,
+      "y": 5188,
       "direct": true,
       "tier": "featured",
       "col": "P3"
     },
     "mary_ann_bosworth": {
       "x": 2420,
-      "y": 5643,
+      "y": 5646,
       "direct": true,
       "tier": "standard",
       "col": "P3"
     },
     "robert_dawson_kay": {
       "x": 2920,
-      "y": 8269,
+      "y": 8329,
       "direct": false,
       "tier": "featured",
       "col": "P2"
     },
     "hilton_kay": {
       "x": 2420,
-      "y": 6433,
+      "y": 6432,
       "direct": true,
       "tier": "featured",
       "col": "P3"
     },
     "mary_ann_burch_kay": {
       "x": 2420,
-      "y": 7195,
+      "y": 7075,
       "direct": true,
       "tier": "standard",
       "col": "P3"
     },
     "james_nicholas_donnaven": {
       "x": 2420,
-      "y": 6893,
+      "y": 6899,
       "direct": true,
       "tier": "featured",
       "col": "P3"
     },
     "elizabeth_smith_donnaven": {
       "x": 2420,
-      "y": 7031,
+      "y": 7495,
       "direct": true,
       "tier": "standard",
       "col": "P3"
     },
     "mary_ann_faulkner_murcott": {
       "x": 1920,
-      "y": 2078,
+      "y": 2108,
       "direct": false,
       "tier": "standard",
       "col": "P4"
     },
     "charles_linnell_1824": {
       "x": 1920,
-      "y": 2600,
+      "y": 2687,
       "direct": false,
       "tier": "compact",
       "col": "P4"
     },
     "joseph_john_edward_linnell": {
       "x": 1920,
-      "y": 2706,
+      "y": 2797,
       "direct": false,
       "tier": "standard",
       "col": "P4"
     },
     "emily_elizabeth_jane_maria_linnell": {
       "x": 1920,
-      "y": 2910,
+      "y": 2967,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P4"
     },
     "selina_harriet_frances_eliza_linnell": {
       "x": 1920,
-      "y": 3302,
+      "y": 3277,
       "direct": false,
       "tier": "compact",
       "col": "P4"
     },
     "john_linnell_1839_1841": {
       "x": 1920,
-      "y": 3694,
+      "y": 3587,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P4"
     },
     "elisha_linnell_jr": {
       "x": 1920,
-      "y": 3906,
+      "y": 3765,
       "direct": true,
       "tier": "featured",
       "col": "P4"
     },
     "eliza_wells_linnell": {
       "x": 1920,
-      "y": 4064,
+      "y": 3952,
       "direct": true,
       "tier": "standard",
       "col": "P4"
     },
     "redgrave_acting_dynasty": {
       "x": 1920,
-      "y": 4236,
+      "y": 4128,
       "direct": false,
       "tier": "featured",
       "col": "P4"
     },
     "charles_watkins": {
       "x": 1920,
-      "y": 4688,
+      "y": 4512,
       "direct": true,
       "tier": "standard",
       "col": "P4"
     },
     "ann_perkins_watkins": {
       "x": 1920,
-      "y": 4818,
+      "y": 4646,
       "direct": true,
       "tier": "standard",
       "col": "P4"
     },
     "james_loughton_sr": {
       "x": 1920,
-      "y": 4948,
+      "y": 4780,
       "direct": true,
       "tier": "standard",
       "col": "P4"
     },
     "martha_mowbray_chapman": {
       "x": 1920,
-      "y": 5226,
+      "y": 5216,
       "direct": true,
       "tier": "standard",
       "col": "P4"
     },
     "john_hilton_kay": {
       "x": 1920,
-      "y": 5612,
+      "y": 5586,
       "direct": true,
       "tier": "featured",
       "col": "P4"
     },
     "ann_dawson_kay": {
       "x": 1920,
-      "y": 5750,
+      "y": 5728,
       "direct": true,
       "tier": "standard",
       "col": "P4"
     },
     "catherine_linnell_faulkner": {
       "x": 1420,
-      "y": 2105,
+      "y": 2304,
       "direct": false,
       "tier": "compact",
       "col": "P5"
     },
     "elisha_sr_elder_sons": {
       "x": 1420,
-      "y": 2203,
+      "y": 2406,
       "direct": false,
       "tier": "compact",
       "col": "P5"
     },
     "edward_linnell_1803": {
       "x": 1420,
-      "y": 2505,
+      "y": 2664,
       "direct": false,
       "tier": "standard",
       "col": "P5"
     },
     "elisha_sr_daughters_elishas": {
       "x": 1420,
-      "y": 2709,
+      "y": 2834,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P5"
     },
     "charles_linnell": {
       "x": 1420,
-      "y": 3117,
+      "y": 3160,
       "direct": true,
       "tier": "featured",
       "col": "P5"
     },
     "ann_whitmell": {
       "x": 1420,
-      "y": 3295,
+      "y": 3373,
       "direct": true,
       "tier": "featured",
       "col": "P5"
     },
     "mary_whitmell_redgrave": {
       "x": 1420,
-      "y": 3453,
+      "y": 3687,
       "direct": false,
       "tier": "standard",
       "col": "P5"
     },
     "edward_hannah_wells": {
       "x": 1420,
-      "y": 3689,
+      "y": 3813,
       "direct": true,
       "tier": "compact",
       "col": "P5"
     },
     "hellidon_perkins_watkins_1700": {
       "x": 1420,
-      "y": 3925,
+      "y": 4029,
       "direct": true,
       "tier": "standard",
       "col": "P5"
     },
     "fenland_adlard_chapman_1700": {
       "x": 1420,
-      "y": 4508,
+      "y": 4599,
       "direct": true,
       "tier": "standard",
       "col": "P5"
     },
     "james_kay_heap": {
       "x": 1420,
-      "y": 5126,
+      "y": 5209,
       "direct": true,
       "tier": "standard",
       "col": "P5"
@@ -656,58 +656,58 @@ window.HERITAGE_LAYOUT = {
     },
     "elisha_linnell_sr": {
       "x": 920,
-      "y": 2720,
+      "y": 2832,
       "direct": true,
       "tier": "featured",
       "col": "P6"
     },
     "emma_piercy_linnell": {
       "x": 920,
-      "y": 3193,
+      "y": 3681,
       "direct": true,
       "tier": "standard",
       "col": "P6"
     },
     "abraham_older_elisha_linnell": {
       "x": 920,
-      "y": 2892,
+      "y": 3008,
       "direct": false,
       "tier": "standard",
       "col": "P6"
     },
     "amos_linnell_bugbrooke": {
       "x": 920,
-      "y": 3551,
+      "y": 3815,
       "direct": false,
       "tier": "standard",
       "col": "P6"
     },
     "edward_whitmell_1653": {
       "x": 920,
-      "y": 3909,
+      "y": 4219,
       "direct": true,
       "tier": "standard",
       "col": "P6"
     },
     "stuart_perkins_hellidon_1626": {
       "x": 920,
-      "y": 4031,
+      "y": 4107,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P6"
     },
     "tudor_fenland_chapman_loughton_1560": {
       "x": 920,
-      "y": 4381,
+      "y": 4511,
       "direct": false,
-      "tier": "standard",
+      "tier": "mini",
       "col": "P6"
     },
     "tudor_kays_bury_1598": {
       "x": 920,
-      "y": 4780,
+      "y": 4837,
       "direct": false,
-      "tier": "standard",
+      "tier": "mini",
       "col": "P6"
     },
     "tudor_linnells_1520": {
@@ -719,119 +719,119 @@ window.HERITAGE_LAYOUT = {
     },
     "tudor_whitmells_1531": {
       "x": 420,
-      "y": 4493,
+      "y": 4501,
       "direct": true,
       "tier": "standard",
       "col": "P7"
     },
     "kate_cassie_sowerby_au": {
       "x": 5180,
-      "y": 2100,
+      "y": 2188,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "MM1"
     },
     "adrian_bossey": {
       "x": 5180,
-      "y": 2792,
+      "y": 3038,
       "direct": false,
       "tier": "standard",
       "col": "MM1"
     },
     "neil_adele_mears": {
       "x": 5180,
-      "y": 2948,
+      "y": 3225,
       "direct": false,
       "tier": "compact",
       "col": "MM1"
     },
     "ann_john_sowerby_au": {
       "x": 5680,
-      "y": 2091,
+      "y": 2144,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M0"
     },
     "brett_sowerby_jr": {
       "x": 5680,
-      "y": 2332,
+      "y": 2370,
       "direct": false,
       "tier": "standard",
       "col": "M0"
     },
     "colin_graham_calvert_bossey": {
       "x": 5680,
-      "y": 3590,
+      "y": 3745,
       "direct": false,
       "tier": "standard",
       "col": "M0"
     },
     "elaina_bossey": {
       "x": 5680,
-      "y": 3696,
+      "y": 3841,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M0"
     },
     "rosemary_thompson": {
       "x": 5680,
-      "y": 4390,
+      "y": 4499,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M0"
     },
     "wendy_thompson_mulley": {
       "x": 5680,
-      "y": 4488,
+      "y": 4587,
       "direct": false,
       "tier": "compact",
       "col": "M0"
     },
     "rosemary_anne_baker": {
       "x": 5680,
-      "y": 5352,
+      "y": 5721,
       "direct": false,
       "tier": "standard",
       "col": "M0"
     },
     "james_g_macklam_1935": {
       "x": 5680,
-      "y": 5592,
+      "y": 5976,
       "direct": false,
       "tier": "compact",
       "col": "M0"
     },
     "vincent_d_macklam_1941": {
       "x": 5680,
-      "y": 5690,
+      "y": 6078,
       "direct": false,
       "tier": "compact",
       "col": "M0"
     },
     "isobel_m_macklam_1949": {
       "x": 5680,
-      "y": 5788,
+      "y": 6180,
       "direct": false,
       "tier": "compact",
       "col": "M0"
     },
     "kenneth_mccoy_rcaf": {
       "x": 6180,
-      "y": 1290,
+      "y": 1292,
       "direct": false,
       "tier": "featured",
       "col": "M1"
     },
     "john_keith_sowerby_aif": {
       "x": 6180,
-      "y": 2173,
+      "y": 2177,
       "direct": false,
       "tier": "standard",
       "col": "M1"
     },
     "roy_austin_sowerby": {
       "x": 6180,
-      "y": 2287,
+      "y": 2295,
       "direct": false,
       "tier": "standard",
       "col": "M1"
@@ -845,357 +845,357 @@ window.HERITAGE_LAYOUT = {
     },
     "brett_sowerby_sr_gbs5": {
       "x": 6180,
-      "y": 2401,
+      "y": 2413,
       "direct": false,
       "tier": "standard",
       "col": "M1"
     },
     "rosemary_marcia_joy_jim_sowerby": {
       "x": 6180,
-      "y": 2507,
+      "y": 2523,
       "direct": false,
       "tier": "compact",
       "col": "M1"
     },
     "dr_margaret_sowerby_lacey": {
       "x": 6180,
-      "y": 2985,
+      "y": 2933,
       "direct": false,
       "tier": "featured",
       "col": "M1"
     },
     "edith_sowerby_lacey": {
       "x": 6180,
-      "y": 3099,
+      "y": 3051,
       "direct": false,
       "tier": "compact",
       "col": "M1"
     },
     "cecil_f_h_calvert": {
       "x": 6180,
-      "y": 3283,
+      "y": 3239,
       "direct": false,
       "tier": "featured",
       "col": "M1"
     },
     "albert_cyril_calvert": {
       "x": 6180,
-      "y": 3405,
+      "y": 3365,
       "direct": false,
       "tier": "standard",
       "col": "M1"
     },
     "leonard_edward_lawrence_calvert": {
       "x": 6180,
-      "y": 3511,
+      "y": 3475,
       "direct": false,
       "tier": "compact",
       "col": "M1"
     },
     "albert_calvert_younger_sons": {
       "x": 6180,
-      "y": 3609,
+      "y": 3577,
       "direct": false,
       "tier": "compact",
       "col": "M1"
     },
     "charles_george_bossey": {
       "x": 6180,
-      "y": 3841,
+      "y": 3862,
       "direct": false,
       "tier": "compact",
       "col": "M1"
     },
     "iris_clara_calvert": {
       "x": 6180,
-      "y": 4111,
+      "y": 4112,
       "direct": false,
       "tier": "standard",
       "col": "M1"
     },
     "jack_malcolm_calvert": {
       "x": 6180,
-      "y": 4233,
+      "y": 4238,
       "direct": false,
       "tier": "featured",
       "col": "M1"
     },
     "gordon_roland_calvert": {
       "x": 6180,
-      "y": 4355,
+      "y": 4364,
       "direct": false,
       "tier": "standard",
       "col": "M1"
     },
     "marjorie_joan_calvert": {
       "x": 6180,
-      "y": 4461,
+      "y": 4474,
       "direct": false,
       "tier": "compact",
       "col": "M1"
     },
     "aubrey_cecil_calvert": {
       "x": 6180,
-      "y": 4575,
+      "y": 4592,
       "direct": false,
       "tier": "featured",
       "col": "M1"
     },
     "derrick_george_calvert": {
       "x": 6180,
-      "y": 4705,
+      "y": 4726,
       "direct": true,
       "tier": "featured",
       "col": "M1"
     },
     "herbert_albert_wallace": {
       "x": 6180,
-      "y": 5375,
+      "y": 5639,
       "direct": false,
       "tier": "standard",
       "col": "M1"
     },
     "william_bernadine_wallace": {
       "x": 6180,
-      "y": 5579,
+      "y": 5823,
       "direct": false,
       "tier": "compact",
       "col": "M1"
     },
     "dolphe_daughters_calvert": {
       "x": 6180,
-      "y": 5003,
+      "y": 4914,
       "direct": false,
       "tier": "compact",
       "col": "M1"
     },
     "alfred_edward_victor_calvert": {
       "x": 6180,
-      "y": 5199,
+      "y": 5090,
       "direct": false,
       "tier": "compact",
       "col": "M1"
     },
     "marjorie_stella_bedford": {
       "x": 6180,
-      "y": 6105,
+      "y": 5493,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M1"
     },
     "mary_macklam": {
       "x": 6180,
-      "y": 6383,
+      "y": 6397,
       "direct": true,
       "tier": "featured",
       "col": "M1"
     },
     "joseph_macklam": {
       "x": 6180,
-      "y": 6513,
+      "y": 6531,
       "direct": false,
       "tier": "featured",
       "col": "M1"
     },
     "norah_hearne_macklam": {
       "x": 6180,
-      "y": 7005,
+      "y": 7009,
       "direct": false,
       "tier": "compact",
       "col": "M1"
     },
     "catherine_ogilvie_macklam_dack": {
       "x": 6180,
-      "y": 7393,
+      "y": 7381,
       "direct": false,
       "tier": "standard",
       "col": "M1"
     },
     "arthur_de_carle_sowerby": {
       "x": 6680,
-      "y": 1152,
+      "y": 1264,
       "direct": false,
       "tier": "featured",
       "col": "M2"
     },
     "flora_grace_sowerby_mccoy": {
       "x": 6680,
-      "y": 1266,
+      "y": 1382,
       "direct": false,
       "tier": "compact",
       "col": "M2"
     },
     "frederick_seguier_drake": {
       "x": 6680,
-      "y": 1548,
+      "y": 1644,
       "direct": false,
       "tier": "featured",
       "col": "M2"
     },
     "henry_burgess_drake": {
       "x": 6680,
-      "y": 1670,
+      "y": 1770,
       "direct": false,
       "tier": "standard",
       "col": "M2"
     },
     "gb_sowerby_4": {
       "x": 6680,
-      "y": 1952,
+      "y": 2032,
       "direct": false,
       "tier": "standard",
       "col": "M2"
     },
     "jessie_sowerby_lacey": {
       "x": 6680,
-      "y": 2066,
+      "y": 2150,
       "direct": false,
       "tier": "standard",
       "col": "M2"
     },
     "edith_sowerby_1871": {
       "x": 6680,
-      "y": 2172,
+      "y": 2246,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M2"
     },
     "albert_frederick_calvert": {
       "x": 6680,
-      "y": 2783,
+      "y": 2790,
       "direct": false,
       "tier": "featured",
       "col": "M2"
     },
     "eudolphine_john_calvert": {
       "x": 6680,
-      "y": 2905,
+      "y": 2916,
       "direct": false,
       "tier": "standard",
       "col": "M2"
     },
     "leonard_cecil_calvert": {
       "x": 6680,
-      "y": 3019,
+      "y": 3034,
       "direct": false,
       "tier": "standard",
       "col": "M2"
     },
     "gwendoline_schalleaux": {
       "x": 6680,
-      "y": 3453,
+      "y": 3481,
       "direct": false,
       "tier": "featured",
       "col": "M2"
     },
     "george_calvert": {
       "x": 6680,
-      "y": 3307,
+      "y": 3196,
       "direct": true,
       "tier": "featured",
       "col": "M2"
     },
     "ideal_rose_bedford": {
       "x": 6680,
-      "y": 3747,
+      "y": 3755,
       "direct": true,
       "tier": "featured",
       "col": "M2"
     },
     "sweet_patience_bedford": {
       "x": 6680,
-      "y": 3869,
+      "y": 3881,
       "direct": false,
       "tier": "standard",
       "col": "M2"
     },
     "violet_bedford": {
       "x": 6680,
-      "y": 3983,
+      "y": 3999,
       "direct": false,
       "tier": "standard",
       "col": "M2"
     },
     "john_alfred_wallace": {
       "x": 6680,
-      "y": 4963,
+      "y": 4861,
       "direct": false,
       "tier": "featured",
       "col": "M2"
     },
     "ellen_wallace_1874": {
       "x": 6680,
-      "y": 5077,
+      "y": 4979,
       "direct": false,
       "tier": "compact",
       "col": "M2"
     },
     "marie_tobin": {
       "x": 6680,
-      "y": 5333,
+      "y": 5358,
       "direct": true,
       "tier": "standard",
       "col": "M2"
     },
     "james_macklam": {
       "x": 6680,
-      "y": 6301,
+      "y": 6291,
       "direct": true,
       "tier": "standard",
       "col": "M2"
     },
     "anthony_john_macklam": {
       "x": 6680,
-      "y": 6415,
+      "y": 6409,
       "direct": false,
       "tier": "standard",
       "col": "M2"
     },
     "edwin_ogilvie_macklam": {
       "x": 6680,
-      "y": 6529,
+      "y": 6527,
       "direct": false,
       "tier": "standard",
       "col": "M2"
     },
     "alfred_joseph_macklam": {
       "x": 6680,
-      "y": 6651,
+      "y": 6653,
       "direct": false,
       "tier": "featured",
       "col": "M2"
     },
     "edith_mary_eliza_macklam": {
       "x": 6680,
-      "y": 6773,
+      "y": 6779,
       "direct": false,
       "tier": "standard",
       "col": "M2"
     },
     "georgina_macklam": {
       "x": 6680,
-      "y": 6977,
+      "y": 6949,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M2"
     },
     "charles_norman_macklam": {
       "x": 6680,
-      "y": 7083,
+      "y": 7045,
       "direct": false,
       "tier": "standard",
       "col": "M2"
     },
     "rev_arthur_sowerby_china": {
       "x": 7180,
-      "y": 1442,
+      "y": 1490,
       "direct": false,
       "tier": "standard",
       "col": "M3"
     },
     "florence_sowerby_drake": {
       "x": 7180,
-      "y": 1548,
+      "y": 1600,
       "direct": false,
       "tier": "compact",
       "col": "M3"
@@ -1209,210 +1209,210 @@ window.HERITAGE_LAYOUT = {
     },
     "gb_sowerby_3": {
       "x": 7180,
-      "y": 2176,
+      "y": 2179,
       "direct": true,
       "tier": "featured",
       "col": "M3"
     },
     "john_frederick_calvert": {
       "x": 7180,
-      "y": 2738,
+      "y": 2735,
       "direct": false,
       "tier": "standard",
       "col": "M3"
     },
     "grace_henrietta_easley": {
       "x": 7180,
-      "y": 2953,
+      "y": 3037,
       "direct": false,
       "tier": "featured",
       "col": "M3"
     },
     "eliza_clara_easley": {
       "x": 7180,
-      "y": 3083,
+      "y": 3171,
       "direct": true,
       "tier": "featured",
       "col": "M3"
     },
     "annie_easley_wallace": {
       "x": 7180,
-      "y": 3303,
+      "y": 3371,
       "direct": false,
       "tier": "standard",
       "col": "M3"
     },
     "alfred_robert_easley": {
       "x": 7180,
-      "y": 3507,
+      "y": 3541,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M3"
     },
     "walter_bedford": {
       "x": 7180,
-      "y": 3649,
+      "y": 3673,
       "direct": true,
       "tier": "standard",
       "col": "M3"
     },
     "stella_bedford": {
       "x": 7180,
-      "y": 3821,
+      "y": 3849,
       "direct": true,
       "tier": "featured",
       "col": "M3"
     },
     "anthony_macklam": {
       "x": 7180,
-      "y": 4828,
+      "y": 4798,
       "direct": true,
       "tier": "featured",
       "col": "M3"
     },
     "sarah_livingston_ogilvie": {
       "x": 7180,
-      "y": 5748,
+      "y": 5829,
       "direct": true,
       "tier": "featured",
       "col": "M3"
     },
     "jessie_ogilvie_1850": {
       "x": 7180,
-      "y": 5862,
+      "y": 5947,
       "direct": false,
       "tier": "compact",
       "col": "M3"
     },
     "george_frances_ogilvie": {
       "x": 7180,
-      "y": 6074,
+      "y": 6167,
       "direct": false,
       "tier": "compact",
       "col": "M3"
     },
     "william_sowerby_jellyfish": {
       "x": 7680,
-      "y": 1350,
+      "y": 1402,
       "direct": false,
       "tier": "standard",
       "col": "M4"
     },
     "joseph_sowerby_grace_seguier": {
       "x": 7680,
-      "y": 1456,
+      "y": 1512,
       "direct": false,
       "tier": "compact",
       "col": "M4"
     },
     "henry_charlotte_sowerby": {
       "x": 7680,
-      "y": 1890,
+      "y": 1902,
       "direct": false,
       "tier": "standard",
       "col": "M4"
     },
     "gb_sowerby_2": {
       "x": 7680,
-      "y": 2110,
+      "y": 2102,
       "direct": true,
       "tier": "featured",
       "col": "M4"
     },
     "john_calvert": {
       "x": 7680,
-      "y": 2727,
+      "y": 2748,
       "direct": false,
       "tier": "featured",
       "col": "M4"
     },
     "joseph_easley": {
       "x": 7680,
-      "y": 3161,
+      "y": 3203,
       "direct": true,
       "tier": "standard",
       "col": "M4"
     },
     "maria_robson_easley": {
       "x": 7680,
-      "y": 3305,
+      "y": 3358,
       "direct": true,
       "tier": "standard",
       "col": "M4"
     },
     "thomas_aris": {
       "x": 7680,
-      "y": 3747,
+      "y": 3768,
       "direct": true,
       "tier": "standard",
       "col": "M4"
     },
     "mary_macklam_sr": {
       "x": 7680,
-      "y": 4729,
+      "y": 4737,
       "direct": true,
       "tier": "standard",
       "col": "M4"
     },
     "aunt_janet_hovell": {
       "x": 7680,
-      "y": 5225,
+      "y": 5215,
       "direct": false,
       "tier": "standard",
       "col": "M4"
     },
     "aunt_sarah_livingston_1817": {
       "x": 7680,
-      "y": 5429,
+      "y": 5385,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M4"
     },
     "william_george_ogilvie_druggists": {
       "x": 7680,
-      "y": 5527,
+      "y": 5473,
       "direct": false,
       "tier": "compact",
       "col": "M4"
     },
     "margaret_elizabeth_jane_ogilvie": {
       "x": 7680,
-      "y": 5723,
+      "y": 5635,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M4"
     },
     "david_aitken_ogilvie": {
       "x": 7680,
-      "y": 6033,
+      "y": 5887,
       "direct": true,
       "tier": "featured",
       "col": "M4"
     },
     "mary_caselaw": {
       "x": 7680,
-      "y": 6199,
+      "y": 6080,
       "direct": true,
       "tier": "featured",
       "col": "M4"
     },
     "james_de_carle_sowerby": {
       "x": 8180,
-      "y": 1489,
+      "y": 1547,
       "direct": false,
       "tier": "featured",
       "col": "M5"
     },
     "charles_edward_sowerby": {
       "x": 8180,
-      "y": 1603,
+      "y": 1665,
       "direct": false,
       "tier": "compact",
       "col": "M5"
     },
     "gb_sowerby_1": {
       "x": 8180,
-      "y": 1815,
+      "y": 1857,
       "direct": true,
       "tier": "featured",
       "col": "M5"
@@ -1440,7 +1440,7 @@ window.HERITAGE_LAYOUT = {
     },
     "tynedale_robsons_1600": {
       "x": 8180,
-      "y": 3475,
+      "y": 3483,
       "direct": false,
       "tier": "compact",
       "col": "M5"
@@ -1461,21 +1461,21 @@ window.HERITAGE_LAYOUT = {
     },
     "george_ogilvie_1808": {
       "x": 8180,
-      "y": 5187,
+      "y": 5139,
       "direct": true,
       "tier": "featured",
       "col": "M5"
     },
     "christian_donaldson": {
       "x": 8180,
-      "y": 5359,
+      "y": 5339,
       "direct": true,
       "tier": "standard",
       "col": "M5"
     },
     "john_caselaw_newburn": {
       "x": 8180,
-      "y": 5705,
+      "y": 5641,
       "direct": true,
       "tier": "standard",
       "col": "M5"
@@ -1489,14 +1489,14 @@ window.HERITAGE_LAYOUT = {
     },
     "james_sowerby": {
       "x": 8680,
-      "y": 1642,
+      "y": 1701,
       "direct": true,
       "tier": "featured",
       "col": "M6"
     },
     "anne_brettingham_de_carle": {
       "x": 8680,
-      "y": 1866,
+      "y": 1996,
       "direct": true,
       "tier": "standard",
       "col": "M6"
@@ -1517,14 +1517,14 @@ window.HERITAGE_LAYOUT = {
     },
     "janet_bell_1750": {
       "x": 8680,
-      "y": 5345,
+      "y": 5372,
       "direct": true,
       "tier": "standard",
       "col": "M6"
     },
     "william_elizabeth_caselaw": {
       "x": 8680,
-      "y": 5475,
+      "y": 5506,
       "direct": true,
       "tier": "standard",
       "col": "M6"
@@ -1545,14 +1545,14 @@ window.HERITAGE_LAYOUT = {
     },
     "de_carle_brettingham": {
       "x": 9180,
-      "y": 2226,
+      "y": 2371,
       "direct": true,
       "tier": "featured",
       "col": "M7"
     },
     "norwich_de_carle_strangers_1565": {
       "x": 9180,
-      "y": 2580,
+      "y": 2681,
       "direct": false,
       "tier": "standard",
       "col": "M7"
@@ -1566,168 +1566,168 @@ window.HERITAGE_LAYOUT = {
     },
     "margaret_craig_1750": {
       "x": 9180,
-      "y": 5502,
+      "y": 5506,
       "direct": true,
       "tier": "standard",
       "col": "M7"
     },
     "matthew_rebecca_linnell": {
       "x": 4420,
-      "y": 2723,
+      "y": 2864,
       "direct": false,
       "tier": "standard",
       "col": "PM1"
     },
     "suzanne_christine_linnell": {
       "x": 3920,
-      "y": 2571,
+      "y": 2725,
       "direct": false,
       "tier": "standard",
       "col": "P0"
     },
     "anne_mary_louise_kay": {
       "x": 4420,
-      "y": 3552,
+      "y": 3698,
       "direct": false,
-      "tier": "standard",
+      "tier": "mini",
       "col": "PM1"
     },
     "charley_dan_fred_watkins": {
       "x": 2920,
-      "y": 6087,
+      "y": 6473,
       "direct": false,
       "tier": "compact",
       "col": "P2"
     },
     "james_macklam_5_children": {
       "x": 5180,
-      "y": 4606,
+      "y": 4958,
       "direct": false,
       "tier": "standard",
       "col": "MM1"
     },
     "isobel_macklam_mitchell_children": {
       "x": 5180,
-      "y": 5182,
+      "y": 5442,
       "direct": false,
       "tier": "standard",
       "col": "MM1"
     },
     "pamela_neil_calvert": {
       "x": 5680,
-      "y": 3316,
+      "y": 3370,
       "direct": false,
       "tier": "compact",
       "col": "M0"
     },
     "christopher_ann_calvert": {
       "x": 5680,
-      "y": 3864,
+      "y": 3999,
       "direct": false,
       "tier": "compact",
       "col": "M0"
     },
     "david_j_calvert_1941": {
       "x": 5680,
-      "y": 4096,
+      "y": 4211,
       "direct": false,
       "tier": "compact",
       "col": "M0"
     },
     "mabel_lilian_myron_wallace": {
       "x": 6180,
-      "y": 5775,
+      "y": 5985,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M1"
     },
     "clive_jean_wallace": {
       "x": 5680,
-      "y": 4656,
+      "y": 4944,
       "direct": false,
       "tier": "compact",
       "col": "M0"
     },
     "ann_john_mepham": {
       "x": 5680,
-      "y": 4922,
+      "y": 5190,
       "direct": false,
       "tier": "compact",
       "col": "M0"
     },
     "ronald_ogilvie_macklam": {
       "x": 6180,
-      "y": 6891,
+      "y": 6775,
       "direct": false,
       "tier": "compact",
       "col": "M1"
     },
     "edwin_gordon_ogilvie_macklam": {
       "x": 6180,
-      "y": 7153,
+      "y": 7161,
       "direct": false,
       "tier": "compact",
       "col": "M1"
     },
     "braunston_linnell_children": {
       "x": 2420,
-      "y": 2183,
+      "y": 2340,
       "direct": false,
       "tier": "compact",
       "col": "P3"
     },
     "edward_george_4_children": {
       "x": 2920,
-      "y": 1801,
+      "y": 2661,
       "direct": false,
       "tier": "compact",
       "col": "P2"
     },
     "charles_alice_linnell_3_sons": {
       "x": 2920,
-      "y": 2193,
+      "y": 2971,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "harris_willars_linnell_cousins": {
       "x": 3420,
-      "y": 2155,
+      "y": 2397,
       "direct": false,
       "tier": "standard",
       "col": "P1"
     },
     "marilyn_coton_julie_deborah_kay": {
       "x": 4420,
-      "y": 3826,
+      "y": 4032,
       "direct": false,
       "tier": "compact",
       "col": "PM1"
     },
     "gillian_jeanette_cure_1944": {
       "x": 3920,
-      "y": 4912,
+      "y": 5707,
       "direct": false,
       "tier": "compact",
       "col": "P0"
     },
     "edna_vera_norma_loughton": {
       "x": 3420,
-      "y": 3609,
+      "y": 3685,
       "direct": false,
       "tier": "compact",
       "col": "P1"
     },
     "annie_kay_1879": {
       "x": 3420,
-      "y": 7643,
+      "y": 8083,
       "direct": false,
       "tier": "compact",
       "col": "P1"
     },
     "george_john_ogilvie_winlaton": {
       "x": 7180,
-      "y": 5968,
+      "y": 6057,
       "direct": false,
       "tier": "standard",
       "col": "M3"
@@ -1741,952 +1741,952 @@ window.HERITAGE_LAYOUT = {
     },
     "burch_aunts_latham": {
       "x": 2420,
-      "y": 7309,
+      "y": 7193,
       "direct": false,
       "tier": "standard",
       "col": "P3"
     },
     "eliza_ann_nuttall_curnock": {
       "x": 2420,
-      "y": 5781,
+      "y": 5788,
       "direct": false,
       "tier": "featured",
       "col": "P3"
     },
     "dawson_fold_heywood_1588": {
       "x": 1420,
-      "y": 4996,
+      "y": 5075,
       "direct": true,
       "tier": "standard",
       "col": "P5"
     },
     "betty_dawson_nuttall": {
       "x": 1920,
-      "y": 5474,
+      "y": 5444,
       "direct": false,
       "tier": "standard",
       "col": "P4"
     },
     "william_kay_elizabeth_spencer": {
       "x": 2420,
-      "y": 6197,
+      "y": 6188,
       "direct": false,
       "tier": "standard",
       "col": "P3"
     },
     "rochdale_kay_cousins": {
       "x": 2920,
-      "y": 6753,
+      "y": 7023,
       "direct": false,
       "tier": "standard",
       "col": "P2"
     },
     "emily_coulter_kay": {
       "x": 2920,
-      "y": 8933,
+      "y": 9315,
       "direct": false,
       "tier": "standard",
       "col": "P2"
     },
     "hilton_kay_heywood_children": {
       "x": 2920,
-      "y": 8383,
+      "y": 8447,
       "direct": false,
       "tier": "compact",
       "col": "P2"
     },
     "burch_latham_cousins_1900": {
       "x": 2920,
-      "y": 9097,
+      "y": 9013,
       "direct": false,
       "tier": "standard",
       "col": "P2"
     },
     "robert_london_kay_children": {
       "x": 3420,
-      "y": 7749,
+      "y": 8193,
       "direct": false,
       "tier": "standard",
       "col": "P1"
     },
     "elizabeth_ann_linnell_1832": {
       "x": 1920,
-      "y": 3008,
+      "y": 3041,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P4"
     },
     "jane_linnell_1834": {
       "x": 1920,
-      "y": 3106,
+      "y": 3115,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P4"
     },
     "maria_linnell_1837": {
       "x": 1920,
-      "y": 3204,
+      "y": 3189,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P4"
     },
     "harriet_linnell_1844": {
       "x": 1920,
-      "y": 3400,
+      "y": 3365,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P4"
     },
     "frances_linnell_1846": {
       "x": 1920,
-      "y": 3498,
+      "y": 3439,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P4"
     },
     "eliza_linnell_1849": {
       "x": 1920,
-      "y": 3596,
+      "y": 3513,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P4"
     },
     "john_linnell_1841": {
       "x": 1920,
-      "y": 3792,
+      "y": 3661,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P4"
     },
     "thomas_linnell_1787": {
       "x": 1420,
-      "y": 2301,
+      "y": 2494,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P5"
     },
     "richard_linnell_1789": {
       "x": 1420,
-      "y": 2399,
+      "y": 2568,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P5"
     },
     "sarah_linnell_1797": {
       "x": 1420,
-      "y": 2807,
+      "y": 2908,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P5"
     },
     "elisha_linnell_1801": {
       "x": 1420,
-      "y": 2905,
+      "y": 2982,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P5"
     },
     "elisha_linnell_1806": {
       "x": 1420,
-      "y": 3003,
+      "y": 3056,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P5"
     },
     "john_linnell_1793": {
       "x": 1420,
-      "y": 2611,
+      "y": 2760,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P5"
     },
     "edward_linnell_1831": {
       "x": 1920,
-      "y": 2812,
+      "y": 2893,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P4"
     },
     "charles_linnell_1863": {
       "x": 2420,
-      "y": 3547,
+      "y": 3670,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P3"
     },
     "mary_elizabeth_linnell_1865": {
       "x": 2420,
-      "y": 3645,
+      "y": 3744,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P3"
     },
     "rosa_linnell_braunston": {
       "x": 2420,
-      "y": 2281,
+      "y": 2428,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P3"
     },
     "hannah_linnell_braunston": {
       "x": 2420,
-      "y": 2379,
+      "y": 2502,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P3"
     },
     "lucy_linnell_braunston": {
       "x": 2420,
-      "y": 2477,
+      "y": 2576,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P3"
     },
     "joseph_linnell_braunston": {
       "x": 2420,
-      "y": 2575,
+      "y": 2650,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P3"
     },
     "edward_g_linnell_1892": {
       "x": 2920,
-      "y": 1899,
+      "y": 2749,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "ethel_linnell_1890s": {
       "x": 2920,
-      "y": 1997,
+      "y": 2823,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "hannah_linnell_1890s": {
       "x": 2920,
-      "y": 2095,
+      "y": 2897,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "cecil_linnell_1894": {
       "x": 2920,
-      "y": 2291,
+      "y": 3045,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "harry_linnell_1897": {
       "x": 2920,
-      "y": 2389,
+      "y": 3119,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "sidney_harris_1905": {
       "x": 3420,
-      "y": 2261,
+      "y": 2493,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P1"
     },
     "marjorie_harris_1913": {
       "x": 3420,
-      "y": 2359,
+      "y": 2567,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P1"
     },
     "thomas_willars_jr": {
       "x": 3420,
-      "y": 2457,
+      "y": 2641,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P1"
     },
     "dennis_willars": {
       "x": 3420,
-      "y": 2555,
+      "y": 2715,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P1"
     },
     "rebecca_elizabeth_linnell_1975": {
       "x": 4420,
-      "y": 2829,
+      "y": 2960,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "PM1"
     },
     "christine_l_linnell_1956": {
       "x": 3920,
-      "y": 2677,
+      "y": 2821,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P0"
     },
     "charles_watkins_jr_1851": {
       "x": 2420,
-      "y": 4529,
+      "y": 4706,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P3"
     },
     "dan_watkins": {
       "x": 2920,
-      "y": 6185,
+      "y": 6561,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "fred_watkins": {
       "x": 2920,
-      "y": 6283,
+      "y": 6635,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "esther_watkins": {
       "x": 2920,
-      "y": 6381,
+      "y": 6709,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "thomas_watkins_cousin": {
       "x": 2920,
-      "y": 6479,
+      "y": 6783,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "frank_watkins": {
       "x": 2920,
-      "y": 6577,
+      "y": 6857,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "annie_adeline_watkins": {
       "x": 2920,
-      "y": 5793,
+      "y": 6237,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "may_watkins": {
       "x": 2920,
-      "y": 5891,
+      "y": 6311,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "william_watkins_cousin": {
       "x": 2920,
-      "y": 5989,
+      "y": 6385,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "hannah_wells_daventry": {
       "x": 1420,
-      "y": 3803,
+      "y": 3917,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P5"
     },
     "thomas_henry_loughton_1884": {
       "x": 2920,
-      "y": 3555,
+      "y": 4255,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "martha_mowbray_loughton_1888": {
       "x": 2920,
-      "y": 3653,
+      "y": 4329,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "priscilla_loughton_1890": {
       "x": 2920,
-      "y": 4241,
+      "y": 4857,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "adlard_loughton_1892": {
       "x": 2920,
-      "y": 4339,
+      "y": 4931,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "william_adlard_loughton_1879": {
       "x": 2920,
-      "y": 3849,
+      "y": 4505,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "joseph_laughton_1872": {
       "x": 2920,
-      "y": 4045,
+      "y": 4681,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "vera_loughton_1915": {
       "x": 3420,
-      "y": 3707,
+      "y": 3773,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P1"
     },
     "norma_loughton_1922": {
       "x": 3420,
-      "y": 3805,
+      "y": 3847,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P1"
     },
     "phyllis_powell_1909": {
       "x": 3420,
-      "y": 3903,
+      "y": 3921,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P1"
     },
     "emmeline_kay_1856": {
       "x": 2920,
-      "y": 8481,
+      "y": 8535,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "mary_kay_1859": {
       "x": 2920,
-      "y": 8579,
+      "y": 8609,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "sarah_ann_kay_1861": {
       "x": 2920,
-      "y": 8677,
+      "y": 8683,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "sarah_esther_kay_1865": {
       "x": 2920,
-      "y": 6859,
+      "y": 7119,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "louisa_kay_1866": {
       "x": 2920,
-      "y": 6957,
+      "y": 7193,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "hilton_kay_1882": {
       "x": 3420,
-      "y": 7855,
+      "y": 8289,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P1"
     },
     "ida_louisa_kay_1883": {
       "x": 3420,
-      "y": 7953,
+      "y": 8363,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P1"
     },
     "jane_elizabeth_burch_latham": {
       "x": 2420,
-      "y": 7415,
+      "y": 7289,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P3"
     },
     "alfred_burch_1841": {
       "x": 2420,
-      "y": 7513,
+      "y": 7363,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P3"
     },
     "walter_burch_esq": {
       "x": 2920,
-      "y": 9203,
+      "y": 9109,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "miss_h_burch_1901": {
       "x": 2920,
-      "y": 9301,
+      "y": 9183,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "patrick_c_cure_1950": {
       "x": 4420,
-      "y": 4288,
+      "y": 4440,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "PM1"
     },
     "jennifer_e_cure_1954": {
       "x": 4420,
-      "y": 4554,
+      "y": 4686,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "PM1"
     },
     "jeanette_cure_1944": {
       "x": 3920,
-      "y": 5010,
+      "y": 5795,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P0"
     },
     "mary_louise_kay_1976": {
       "x": 4420,
-      "y": 3658,
+      "y": 3772,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "PM1"
     },
     "julie_m_kay_1960": {
       "x": 4420,
-      "y": 3924,
+      "y": 4120,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "PM1"
     },
     "deborah_j_kay_1961": {
       "x": 4420,
-      "y": 4022,
+      "y": 4194,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "PM1"
     },
     "brian_gallagher": {
       "x": 3920,
-      "y": 5390,
+      "y": 6159,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P0"
     },
     "peter_c_j_gallagher": {
       "x": 3920,
-      "y": 5488,
+      "y": 6233,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P0"
     },
     "william_murcott_nz": {
       "x": 2420,
-      "y": 1819,
+      "y": 1958,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P3"
     },
     "mary_ann_murcott_nz": {
       "x": 2420,
-      "y": 1917,
+      "y": 2032,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P3"
     },
     "lucy_anna_murcott_nz": {
       "x": 2420,
-      "y": 2015,
+      "y": 2106,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P3"
     },
     "james_faulkner_murcott_nz": {
       "x": 2920,
-      "y": 998,
+      "y": 1342,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "vanessa_redgrave": {
       "x": 1920,
-      "y": 4350,
+      "y": 4232,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P4"
     },
     "corin_redgrave": {
       "x": 1920,
-      "y": 4448,
+      "y": 4306,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P4"
     },
     "lynn_redgrave": {
       "x": 1920,
-      "y": 4546,
+      "y": 4380,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P4"
     },
     "abraham_linnell_1748": {
       "x": 920,
-      "y": 2998,
+      "y": 3104,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P6"
     },
     "lancelot_brettingham_1664": {
       "x": 9180,
-      "y": 2340,
+      "y": 2475,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M7"
     },
     "robert_de_carle_sr_1796": {
       "x": 9180,
-      "y": 2438,
+      "y": 2549,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M7"
     },
     "george_p_k_ogilvie_1819": {
       "x": 7680,
-      "y": 5625,
+      "y": 5561,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M4"
     },
     "elizabeth_ogilvie_1816": {
       "x": 7680,
-      "y": 5821,
+      "y": 5709,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M4"
     },
     "jane_ogilvie_1820": {
       "x": 7680,
-      "y": 5919,
+      "y": 5783,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M4"
     },
     "elizabeth_caselaw_1793": {
       "x": 8680,
-      "y": 5597,
+      "y": 5618,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M6"
     },
     "mary_eliza_macklam_1887": {
       "x": 6680,
-      "y": 6879,
+      "y": 6875,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M2"
     },
     "gordon_ogilvie_macklam_1930": {
       "x": 6180,
-      "y": 7251,
+      "y": 7249,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M1"
     },
     "sarah_macklam_child": {
       "x": 5180,
-      "y": 4712,
+      "y": 5054,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "MM1"
     },
     "clive_macklam_child": {
       "x": 5180,
-      "y": 4810,
+      "y": 5128,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "MM1"
     },
     "kathleen_macklam_child": {
       "x": 5180,
-      "y": 4908,
+      "y": 5202,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "MM1"
     },
     "jacqueline_macklam_child": {
       "x": 5180,
-      "y": 5006,
+      "y": 5276,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "MM1"
     },
     "peter_mitchell_1973": {
       "x": 5180,
-      "y": 5288,
+      "y": 5538,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "MM1"
     },
     "stephanie_mitchell_1976": {
       "x": 5180,
-      "y": 5386,
+      "y": 5612,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "MM1"
     },
     "albert_alfred_wallace_1903": {
       "x": 6180,
-      "y": 5481,
+      "y": 5735,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M1"
     },
     "bernardine_clare_wallace_mepham": {
       "x": 6180,
-      "y": 5677,
+      "y": 5911,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M1"
     },
     "lilian_wallace_1899": {
       "x": 6180,
-      "y": 5873,
+      "y": 6059,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M1"
     },
     "myron_annie_wallace_1908": {
       "x": 6180,
-      "y": 5971,
+      "y": 6133,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M1"
     },
     "jean_p_wallace_1931": {
       "x": 5680,
-      "y": 4754,
+      "y": 5032,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M0"
     },
     "john_r_mepham_1936": {
       "x": 5680,
-      "y": 5020,
+      "y": 5278,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M0"
     },
     "grace_bernardine_easley_calvert": {
       "x": 6180,
-      "y": 5101,
+      "y": 5002,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M1"
     },
     "paul_john_calvert_1907": {
       "x": 6180,
-      "y": 3707,
+      "y": 3665,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M1"
     },
     "neil_h_calvert_1947": {
       "x": 5680,
-      "y": 3414,
+      "y": 3458,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M0"
     },
     "ann_v_calvert_1938": {
       "x": 5680,
-      "y": 3962,
+      "y": 4087,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M0"
     },
     "adele_g_c_mears_1974": {
       "x": 5180,
-      "y": 3046,
+      "y": 3313,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "MM1"
     },
     "marcia_sowerby_au": {
       "x": 6180,
-      "y": 2605,
+      "y": 2611,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M1"
     },
     "joy_sowerby_au": {
       "x": 6180,
-      "y": 2703,
+      "y": 2685,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M1"
     },
     "jim_sowerby_au": {
       "x": 6180,
-      "y": 2801,
+      "y": 2759,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M1"
     },
     "john_sowerby_au_maroubra": {
       "x": 5680,
-      "y": 2189,
+      "y": 2218,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M0"
     },
     "cassie_sowerby_au": {
       "x": 5180,
-      "y": 2198,
+      "y": 2262,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "MM1"
     },
     "john_edward_sowerby_1825": {
       "x": 8180,
-      "y": 1701,
+      "y": 1753,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M5"
     },
     "charlotte_sowerby_1820": {
       "x": 7680,
-      "y": 1996,
+      "y": 1998,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M4"
     },
     "edward_s_sowerby_china": {
       "x": 6680,
-      "y": 1364,
+      "y": 1470,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M2"
     },
     "eric_sowerby_drake_1898": {
       "x": 6680,
-      "y": 1776,
+      "y": 1866,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M2"
     },
     "emily_hall_aris": {
       "x": 8180,
-      "y": 3877,
+      "y": 3881,
       "direct": true,
       "tier": "compact",
       "col": "M5"
     },
     "sarah_a_aris": {
       "x": 7680,
-      "y": 3869,
+      "y": 3894,
       "direct": true,
       "tier": "compact",
       "col": "M4"
     },
     "celia_aris_baker": {
       "x": 7180,
-      "y": 3935,
+      "y": 3967,
       "direct": false,
       "tier": "compact",
       "col": "M3"
     },
     "thomas_baker_aris": {
       "x": 7180,
-      "y": 4265,
+      "y": 4295,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M3"
     },
     "julia_emily_aris": {
       "x": 7180,
-      "y": 4033,
+      "y": 4069,
       "direct": false,
       "tier": "compact",
       "col": "M3"
     },
     "sarah_aris_1863": {
       "x": 7180,
-      "y": 4131,
+      "y": 4171,
       "direct": false,
       "tier": "compact",
       "col": "M3"
     },
     "thomas_aris_baker_1892": {
       "x": 6680,
-      "y": 4387,
+      "y": 4363,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M2"
     },
     "celia_d_baker_1893": {
       "x": 6680,
-      "y": 4485,
+      "y": 4451,
       "direct": false,
       "tier": "compact",
       "col": "M2"
     },
     "dorothy_sarah_j_baker_1894": {
       "x": 6680,
-      "y": 4583,
+      "y": 4539,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M2"
     },
     "ida_victoria_baker_1897": {
       "x": 6680,
-      "y": 4681,
+      "y": 4613,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M2"
     },
     "cyril_thomas_baker_1899": {
       "x": 6680,
-      "y": 4779,
+      "y": 4687,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M2"
     },
     "robert_b_pickworth": {
       "x": 6680,
-      "y": 4125,
+      "y": 4131,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M2"
     },
     "charles_george_robinson": {
       "x": 6680,
       "y": 4239,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M2"
     },
     "robert_de_carle_jr": {
       "x": 8680,
-      "y": 2130,
+      "y": 2268,
       "direct": false,
       "tier": "standard",
       "col": "M6"
     },
     "matthew_brettingham_sandwich_1772": {
       "x": 8680,
-      "y": 1980,
+      "y": 2114,
       "direct": false,
       "tier": "standard",
       "col": "M6"
@@ -2695,61 +2695,61 @@ window.HERITAGE_LAYOUT = {
       "x": 8180,
       "y": 2857,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M5"
     },
     "mary_bennell_calvert": {
       "x": 8180,
       "y": 3117,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M5"
     },
     "samuel_calvert_melbourne": {
       "x": 7680,
-      "y": 2918,
+      "y": 2971,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M4"
     },
     "william_calvert_torpedo": {
       "x": 7680,
-      "y": 3016,
+      "y": 3045,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M4"
     },
     "sarah_rutter_easley": {
       "x": 8180,
-      "y": 3361,
+      "y": 3365,
       "direct": true,
       "tier": "compact",
       "col": "M5"
     },
     "maria_louisa_easley_1839": {
       "x": 7180,
-      "y": 3197,
+      "y": 3275,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M3"
     },
     "emma_easley_1842": {
       "x": 7180,
-      "y": 3409,
+      "y": 3467,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M3"
     },
     "clara_wallace": {
       "x": 6680,
-      "y": 5211,
+      "y": 5232,
       "direct": false,
       "tier": "compact",
       "col": "M2"
     },
     "bernardine_bridget_haugh_calvert": {
       "x": 6680,
-      "y": 3169,
+      "y": 3338,
       "direct": false,
       "tier": "standard",
       "col": "M2"
@@ -2758,229 +2758,229 @@ window.HERITAGE_LAYOUT = {
       "x": 6680,
       "y": 2619,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M2"
     },
     "ethel_margaret_calvert": {
       "x": 6180,
-      "y": 3955,
+      "y": 3966,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M1"
     },
     "harry_lacey_1889": {
       "x": 6680,
-      "y": 2306,
+      "y": 2356,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M2"
     },
     "sarah_salter_sowerby": {
       "x": 7680,
-      "y": 1590,
+      "y": 1636,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M4"
     },
     "grace_seguier_sowerby": {
       "x": 7680,
-      "y": 1704,
+      "y": 1726,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M4"
     },
     "rev_samuel_bingham_drake": {
       "x": 7180,
-      "y": 1682,
+      "y": 1738,
       "direct": false,
       "tier": "compact",
       "col": "M3"
     },
     "alan_baker_st_albans": {
       "x": 6180,
-      "y": 6777,
+      "y": 6879,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M1"
     },
     "annie_daglish_ogilvie": {
       "x": 7180,
       "y": 5584,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M3"
     },
     "david_aitken_ogilvie_jr_1868": {
       "x": 6680,
-      "y": 5489,
+      "y": 5589,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M2"
     },
     "william_ogilvie_blaydon_1915": {
       "x": 6680,
-      "y": 5587,
+      "y": 5663,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M2"
     },
     "george_j_ogilvie_jesmond_1915": {
       "x": 6680,
-      "y": 5685,
+      "y": 5737,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M2"
     },
     "mrs_george_hayver_ogilvie": {
       "x": 6680,
-      "y": 5783,
+      "y": 5811,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M2"
     },
     "john_hayver_1915": {
       "x": 6180,
-      "y": 6663,
+      "y": 6671,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M1"
     },
     "dr_j_h_ogilvie_birtley": {
       "x": 7180,
-      "y": 6208,
+      "y": 6291,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M3"
     },
     "william_caselaw_1915": {
       "x": 7180,
-      "y": 6664,
+      "y": 6665,
       "direct": false,
       "tier": "compact",
       "col": "M3"
     },
     "lilias_ogilvie_dundee_1817": {
       "x": 7680,
-      "y": 5331,
+      "y": 5311,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M4"
     },
     "sophia_donaldson_coupar": {
       "x": 8180,
-      "y": 5465,
+      "y": 5435,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M5"
     },
     "sarah_donaldson_coupar": {
       "x": 8180,
-      "y": 5563,
+      "y": 5509,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M5"
     },
     "james_ogilvie_blairgowrie_1855": {
       "x": 7680,
       "y": 6329,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M4"
     },
     "florence_kendall_macklam": {
       "x": 6680,
-      "y": 5917,
+      "y": 5921,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M2"
     },
     "gertrude_blanckley_macklam": {
       "x": 6680,
       "y": 7339,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M2"
     },
     "duncan_macklam_catrine": {
       "x": 8180,
       "y": 4877,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M5"
     },
     "mary_hilton_kay": {
       "x": 1420,
-      "y": 5256,
+      "y": 5343,
       "direct": true,
       "tier": "standard",
       "col": "P5"
     },
     "jannet_cocker_kay": {
       "x": 1920,
-      "y": 5872,
+      "y": 5873,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P4"
     },
     "james_kay_heywood_1836": {
       "x": 2420,
-      "y": 6311,
+      "y": 6306,
       "direct": false,
       "tier": "standard",
       "col": "P3"
     },
     "samuel_kay_1831": {
       "x": 2420,
-      "y": 6547,
+      "y": 6536,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P3"
     },
     "samuel_kay_1832": {
       "x": 2420,
-      "y": 6645,
+      "y": 6610,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P3"
     },
     "robert_kay_heywood_1851": {
       "x": 2420,
-      "y": 6743,
+      "y": 6698,
       "direct": false,
       "tier": "compact",
       "col": "P3"
     },
     "annie_kay_1854_1868": {
       "x": 2920,
-      "y": 8783,
+      "y": 8757,
       "direct": false,
-      "tier": "standard",
+      "tier": "mini",
       "col": "P2"
     },
     "elizabeth_spencer_kay": {
       "x": 2420,
-      "y": 6041,
+      "y": 6042,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P3"
     },
     "mrs_burch_hope_1827": {
       "x": 1920,
-      "y": 6132,
+      "y": 6136,
       "direct": true,
       "tier": "compact",
       "col": "P4"
     },
     "rev_george_curnock": {
       "x": 2420,
-      "y": 5919,
+      "y": 5930,
       "direct": false,
       "tier": "standard",
       "col": "P3"
     },
     "mary_curnock_epping": {
       "x": 2920,
-      "y": 5157,
+      "y": 5595,
       "direct": false,
       "tier": "compact",
       "col": "P2"
@@ -2989,12 +2989,12 @@ window.HERITAGE_LAYOUT = {
       "x": 3420,
       "y": 4509,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P1"
     },
     "charles_cure_undertaker_1858": {
       "x": 2920,
-      "y": 7099,
+      "y": 7325,
       "direct": false,
       "tier": "standard",
       "col": "P2"
@@ -3003,229 +3003,229 @@ window.HERITAGE_LAYOUT = {
       "x": 3920,
       "y": 4184,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P0"
     },
     "james_w_fred_perry": {
       "x": 3420,
       "y": 4737,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P1"
     },
     "edward_paddy_wilkinson": {
       "x": 3420,
-      "y": 7251,
+      "y": 7721,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P1"
     },
     "sarah_helen_holland_kay": {
       "x": 3420,
       "y": 5929,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P1"
     },
     "christina_caren_donovan": {
       "x": 2920,
-      "y": 7221,
+      "y": 7437,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "lily_smith_donnaven_clay": {
       "x": 2920,
-      "y": 7629,
+      "y": 7829,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "florence_hill_donnaven_parkinson": {
       "x": 2920,
-      "y": 7727,
+      "y": 7903,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "james_richard_gallagher": {
       "x": 2920,
-      "y": 7975,
+      "y": 8867,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "winifred_mary_pat_dill": {
       "x": 3420,
-      "y": 7365,
+      "y": 7811,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P1"
     },
     "robert_kay_wrigley_brook_1807": {
       "x": 1420,
-      "y": 5378,
+      "y": 5455,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P5"
     },
     "william_loughton_1807": {
       "x": 1420,
-      "y": 4150,
+      "y": 4257,
       "direct": true,
       "tier": "standard",
       "col": "P5"
     },
     "ann_tomlisson_loughton": {
       "x": 1420,
-      "y": 4272,
+      "y": 4383,
       "direct": true,
       "tier": "compact",
       "col": "P5"
     },
     "henry_loughton_1807": {
       "x": 1420,
-      "y": 4386,
+      "y": 4487,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P5"
     },
     "cook_blythe_chapman_1782": {
       "x": 1420,
-      "y": 4638,
+      "y": 4733,
       "direct": true,
       "tier": "standard",
       "col": "P5"
     },
     "mary_mowbray_chapman": {
       "x": 1420,
-      "y": 4760,
+      "y": 4859,
       "direct": true,
       "tier": "compact",
       "col": "P5"
     },
     "thomas_chapman_old_leake": {
       "x": 920,
-      "y": 4503,
+      "y": 4615,
       "direct": true,
       "tier": "compact",
       "col": "P6"
     },
     "jane_chapman_old_leake": {
       "x": 920,
-      "y": 4617,
+      "y": 4733,
       "direct": true,
       "tier": "compact",
       "col": "P6"
     },
     "cook_bligth_chapman_jr_1817": {
       "x": 1920,
-      "y": 5332,
+      "y": 5312,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P4"
     },
     "martha_loughton_1838": {
       "x": 2420,
-      "y": 5207,
+      "y": 5292,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P3"
     },
     "james_henry_loughton_1840": {
       "x": 2420,
-      "y": 5305,
+      "y": 5366,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P3"
     },
     "cooke_blythe_loughton_1846": {
       "x": 2420,
-      "y": 5403,
+      "y": 5440,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P3"
     },
     "john_mowbray_loughton_1847": {
       "x": 2420,
-      "y": 5501,
+      "y": 5514,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P3"
     },
     "mary_conder_loughton": {
       "x": 2420,
-      "y": 4663,
+      "y": 4816,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P3"
     },
     "harriett_jebbett_loughton": {
       "x": 2920,
-      "y": 2637,
+      "y": 3229,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "frederick_james_loughton": {
       "x": 3420,
-      "y": 3511,
+      "y": 3597,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P1"
     },
     "phillippa_johnson_linnell": {
       "x": 1920,
       "y": 2452,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P4"
     },
     "alice_butlin_linnell": {
       "x": 2420,
-      "y": 2709,
+      "y": 2760,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P3"
     },
     "charles_harris_nuneaton": {
       "x": 2920,
       "y": 1653,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "thomas_willars_nuneaton": {
       "x": 2920,
       "y": 2523,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "george_murcott_nz": {
       "x": 1920,
-      "y": 2200,
+      "y": 2220,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P4"
     },
     "thomas_redgrave_1809": {
       "x": 1420,
       "y": 3575,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P5"
     },
     "thomas_whitmell_crick": {
       "x": 920,
-      "y": 3315,
+      "y": 3555,
       "direct": true,
       "tier": "compact",
       "col": "P6"
     },
     "mary_whitmell_crick": {
       "x": 920,
-      "y": 3429,
+      "y": 3437,
       "direct": true,
       "tier": "compact",
       "col": "P6"
@@ -3239,16 +3239,16 @@ window.HERITAGE_LAYOUT = {
     },
     "mary_pearcy_litchborough": {
       "x": 420,
-      "y": 4371,
+      "y": 4375,
       "direct": true,
       "tier": "compact",
       "col": "P7"
     },
     "sarah_wells_daventry_1750": {
       "x": 920,
-      "y": 3787,
+      "y": 4017,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P6"
     },
     "mrs_linnell_milliner_1780": {
@@ -3267,182 +3267,182 @@ window.HERITAGE_LAYOUT = {
     },
     "thomas_watkins_hellidon_1874": {
       "x": 2420,
-      "y": 4007,
+      "y": 4062,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P3"
     },
     "edward_newitt_perkins_1874": {
       "x": 1920,
       "y": 5070,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P4"
     },
     "joan_lynell_1516": {
       "x": 420,
       "y": 3329,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P7"
     },
     "john_lynell_1520": {
       "x": 420,
       "y": 3443,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P7"
     },
     "rev_john_lynell_1531": {
       "x": 420,
       "y": 3671,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P7"
     },
     "henry_lunell_1579": {
       "x": 420,
       "y": 3785,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P7"
     },
     "nathaniel_lynell_1625": {
       "x": 420,
       "y": 3899,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P7"
     },
     "richard_lynell_1625": {
       "x": 420,
       "y": 4013,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P7"
     },
     "robert_linnell_barnstable_1638": {
       "x": 420,
       "y": 4135,
       "direct": false,
-      "tier": "standard",
+      "tier": "mini",
       "col": "P7"
     },
     "shilton_spouse_thomas_loughton": {
       "x": 3420,
       "y": 4037,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P1"
     },
     "frank_clay_1908": {
       "x": 3420,
       "y": 4281,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P1"
     },
     "john_parkinson_1908": {
       "x": 3420,
       "y": 4395,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P1"
     },
     "henry_mowbray_1819": {
       "x": 1420,
-      "y": 4874,
+      "y": 4963,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P5"
     },
     "roger_lynell_1654": {
       "x": 420,
       "y": 3557,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P7"
     },
     "constable_george_linnell_1788": {
       "x": 920,
       "y": 2590,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P6"
     },
     "edward_whitmell_maidford_1611": {
       "x": 420,
-      "y": 4615,
+      "y": 4627,
       "direct": false,
       "tier": "compact",
       "col": "P7"
     },
     "john_whitmell_crick_1822": {
       "x": 920,
-      "y": 3673,
+      "y": 3927,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P6"
     },
     "ann_thomas_perkins_1626": {
       "x": 920,
-      "y": 4145,
+      "y": 4331,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P6"
     },
     "ann_perkins_1626": {
       "x": 920,
-      "y": 4259,
+      "y": 4421,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P6"
     },
     "adlard_welby_1564": {
       "x": 420,
-      "y": 4729,
+      "y": 4731,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P7"
     },
     "hovell_cartwright_husband": {
       "x": 7680,
       "y": 5069,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M4"
     },
     "george_hayver_1915": {
       "x": 6680,
       "y": 7453,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M2"
     },
     "john_linnell_painter_1792": {
       "x": 8680,
       "y": 2705,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M6"
     },
     "robert_furze_brettingham": {
       "x": 8180,
-      "y": 1965,
+      "y": 1997,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M5"
     },
     "philip_linnell_node": {
       "x": 5680,
-      "y": 4226,
+      "y": 4345,
       "direct": true,
       "tier": "featured",
       "col": "M0"
     },
     "kristian_linnell_node": {
       "x": 3920,
-      "y": 2938,
+      "y": 2961,
       "direct": true,
       "tier": "featured",
       "col": "P0"
@@ -3456,7 +3456,7 @@ window.HERITAGE_LAYOUT = {
     },
     "nicholas_meredith_bond_st": {
       "x": 8680,
-      "y": 2252,
+      "y": 2394,
       "direct": true,
       "tier": "compact",
       "col": "M6"
@@ -3470,7 +3470,7 @@ window.HERITAGE_LAYOUT = {
     },
     "rev_thomas_hitchen": {
       "x": 8180,
-      "y": 2299,
+      "y": 2303,
       "direct": true,
       "tier": "compact",
       "col": "M5"
@@ -3479,224 +3479,224 @@ window.HERITAGE_LAYOUT = {
       "x": 9180,
       "y": 1600,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M7"
     },
     "elizabeth_foster_sowerby": {
       "x": 9180,
       "y": 1844,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M7"
     },
     "reginald_thompson_croydon": {
       "x": 6180,
-      "y": 4855,
+      "y": 5214,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M1"
     },
     "charles_joshua_bossey": {
       "x": 6680,
-      "y": 3583,
+      "y": 3601,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M2"
     },
     "david_ogilvie_grandson_1915": {
       "x": 6180,
-      "y": 6219,
+      "y": 6243,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M1"
     },
     "mrs_gormley_ogilvie_1915": {
       "x": 6680,
       "y": 6031,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M2"
     },
     "david_johnson_ogilvie_1915": {
       "x": 6680,
       "y": 6145,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M2"
     },
     "george_scott_ogilvie_1915": {
       "x": 6680,
       "y": 7225,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M2"
     },
     "mrs_dance_westwood_1915": {
       "x": 7180,
-      "y": 6322,
+      "y": 6381,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M3"
     },
     "mrs_parker_consett_1915": {
       "x": 7180,
-      "y": 6436,
+      "y": 6471,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M3"
     },
     "mrs_lee_ogilvie_1915": {
       "x": 7180,
-      "y": 6550,
+      "y": 6561,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M3"
     },
     "warin_le_calfhirde_1269": {
       "x": 9180,
-      "y": 2738,
+      "y": 2793,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M7"
     },
     "william_calvehird_1297": {
       "x": 9180,
-      "y": 2852,
+      "y": 2883,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "M7"
     },
     "barbara_green_linnell": {
       "x": 3420,
-      "y": 2821,
+      "y": 2943,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P1"
     },
     "cissie_m_linnell": {
       "x": 3420,
-      "y": 3363,
+      "y": 3473,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P1"
     },
     "charles_harris_jr_1934": {
       "x": 3420,
-      "y": 1999,
+      "y": 2066,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P1"
     },
     "mrs_goff_linnell_1934": {
       "x": 3420,
       "y": 1771,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P1"
     },
     "mr_goff_linnell_1934": {
       "x": 3420,
       "y": 1885,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P1"
     },
     "mrs_levi_watkins_1934": {
       "x": 2920,
-      "y": 4473,
+      "y": 5041,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "siss_watkins_1934": {
       "x": 2920,
-      "y": 4587,
+      "y": 5131,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "jeannie_watkins_1934": {
       "x": 2920,
-      "y": 4701,
+      "y": 5221,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "alice_watkins_1934": {
       "x": 2920,
-      "y": 4815,
+      "y": 5311,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "will_watkins_1934": {
       "x": 2920,
-      "y": 4929,
+      "y": 5401,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "jack_watkins_1934": {
       "x": 2920,
-      "y": 5043,
+      "y": 5491,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P2"
     },
     "natasha_richardson_1963": {
       "x": 2420,
-      "y": 4811,
+      "y": 4940,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P3"
     },
     "joely_richardson_1965": {
       "x": 2420,
-      "y": 4909,
+      "y": 5014,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P3"
     },
     "william_kay_cobhouse_1346": {
       "x": 420,
       "y": 4843,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P7"
     },
     "roger_kay_cobhouse_1346": {
       "x": 420,
       "y": 4957,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P7"
     },
     "walter_lunel_1181": {
       "x": 420,
       "y": 2743,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P7"
     },
     "robert_lunel_1198": {
       "x": 420,
       "y": 2857,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P7"
     },
     "hugh_lunel_1254": {
       "x": 420,
       "y": 2971,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P7"
     },
     "philip_lunel_1406": {
       "x": 420,
       "y": 3215,
       "direct": false,
-      "tier": "compact",
+      "tier": "mini",
       "col": "P7"
     }
   },

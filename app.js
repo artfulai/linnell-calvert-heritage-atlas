@@ -75,18 +75,20 @@
     if (id === 'CENTER_GEOFF' || id === 'CENTER_TESSA') return 182;
     const pos = LAYOUT[id];
     const t = pos ? pos.tier : 'standard';
-    if (t === 'featured') return 121;
-    if (t === 'compact') return 102;
-    return 112;
+    if (t === 'featured') return 128;
+    if (t === 'mini') return 78;
+    if (t === 'compact') return 103;
+    return 118;
   }
 
   function cardHalfHeight(id) {
     if (id === 'CENTER_GEOFF' || id === 'CENTER_TESSA') return 66;
     const pos = LAYOUT[id];
     const t = pos ? pos.tier : 'standard';
-    if (t === 'featured') return 47;
-    if (t === 'compact') return 34;
-    return 41;
+    if (t === 'featured') return 50;
+    if (t === 'mini') return 23;
+    if (t === 'compact') return 36;
+    return 44;
   }
 
   // Build crisp 90-degree orthogonal SVG path with subtle 7px corner fillets

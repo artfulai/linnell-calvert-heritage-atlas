@@ -613,9 +613,10 @@ body {
 }
 
 .node-rel {
-  font-size: 10.6px;
+  font-size: 12.6px;
   font-style: italic;
-  line-height: 1.15;
+  font-weight: 500;
+  line-height: 1.2;
   color: var(--ink-soft);
   margin-top: 1px;
   white-space: nowrap;
@@ -1384,7 +1385,7 @@ body {
    3-TIER HEIRLOOM CARD HIERARCHY (FEATURED / STANDARD / COMPACT)
    ============================================================================ */
 .tree-node.tier-featured {
-  width: 242px;
+  width: 256px;
   padding: 9px 11px;
   background: linear-gradient(180deg, rgba(255, 252, 242, 0.99), rgba(246, 236, 211, 0.98));
   border: 2px solid #9f7935;
@@ -1394,9 +1395,12 @@ body {
 .tree-node.tier-featured.branch-maternal { border-top: 4px solid #7e2629; }
 .tree-node.tier-featured .node-name {
   font-weight: 700;
-  font-size: 13.6px;
+  font-size: 13.8px;
   color: #1c1208;
   letter-spacing: 0.01em;
+}
+.tree-node.tier-featured .node-rel {
+  font-size: 12.8px;
 }
 .tree-node.tier-featured .node-avatar {
   width: 42px;
@@ -1410,31 +1414,71 @@ body {
 }
 
 .tree-node.tier-standard {
-  width: 224px;
+  width: 236px;
   padding: 7px 10px;
+}
+.tree-node.tier-standard .node-rel {
+  font-size: 12.4px;
 }
 
 .tree-node.tier-compact {
-  width: 204px;
+  width: 206px;
   padding: 5px 8px;
-  background: rgba(253, 249, 239, 0.91);
+  background: rgba(253, 249, 239, 0.92);
   border-color: rgba(150, 120, 74, 0.55);
   box-shadow: 0 2px 7px rgba(42, 26, 12, 0.12);
 }
 .tree-node.tier-compact .node-avatar {
-  width: 28px;
-  height: 28px;
+  width: 26px;
+  height: 26px;
   font-size: 10px;
 }
 .tree-node.tier-compact .node-name {
-  font-size: 11.8px;
+  font-size: 12px;
   font-weight: 600;
 }
 .tree-node.tier-compact .node-rel {
-  font-size: 10px;
+  font-size: 11.8px;
 }
 .tree-node.tier-compact .node-meta {
   font-size: 9.8px;
+}
+
+/* ~50% smaller sleek mini-boxes for 1-sentence brief relatives */
+.tree-node.tier-mini,
+.tree-node.is-collateral.tier-mini {
+  width: 156px;
+  padding: 3px 6px;
+  gap: 5px;
+  border-top-width: 2px;
+  border-radius: 5px;
+  background: rgba(253, 249, 239, 0.88);
+  border-color: rgba(150, 120, 74, 0.48);
+  box-shadow: 0 1px 4px rgba(42, 26, 12, 0.10);
+}
+.tree-node.tier-mini .node-avatar {
+  width: 20px;
+  height: 20px;
+  font-size: 8.5px;
+  flex-shrink: 0;
+}
+.tree-node.tier-mini .node-name {
+  font-size: 10.6px;
+  font-weight: 600;
+  line-height: 1.12;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.tree-node.tier-mini .node-rel {
+  font-size: 10.4px;
+  line-height: 1.12;
+  margin-top: 0;
+}
+.tree-node.tier-mini .node-meta {
+  font-size: 8.8px;
+  line-height: 1.1;
+  margin-top: 0;
 }
 
 .mode-link {

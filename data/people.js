@@ -6651,7 +6651,7 @@ window.HERITAGE_PEOPLE = [
     "gen": 0,
     "branch": "maternal",
     "direct": false,
-    "tier": "compact",
+    "tier": "mini",
     "dates": "20th–21st c.",
     "roleShort": "Tessa's Paternal First Cousin",
     "relation": "Tessa's paternal 1st cousin",
@@ -6676,7 +6676,7 @@ window.HERITAGE_PEOPLE = [
     "gen": 0,
     "branch": "maternal",
     "direct": false,
-    "tier": "compact",
+    "tier": "mini",
     "dates": "20th c.",
     "roleShort": "Tessa's Paternal First Cousin",
     "relation": "Tessa's paternal 1st cousin",
@@ -6701,7 +6701,7 @@ window.HERITAGE_PEOPLE = [
     "gen": 0,
     "branch": "maternal",
     "direct": false,
-    "tier": "compact",
+    "tier": "mini",
     "dates": "b. c.1881",
     "roleShort": "Hill Top Sister",
     "relation": "Tessa's maternal great-aunt",
@@ -6913,7 +6913,7 @@ window.HERITAGE_PEOPLE = [
     "gen": 0,
     "branch": "maternal",
     "direct": false,
-    "tier": "compact",
+    "tier": "mini",
     "dates": "bap. 31 Aug 1817",
     "roleShort": "Dundee Namesake Aunt",
     "relation": "Tessa's maternal 3× great-aunt",
@@ -6968,7 +6968,7 @@ window.HERITAGE_PEOPLE = [
     "gen": 0,
     "branch": "maternal",
     "direct": false,
-    "tier": "compact",
+    "tier": "mini",
     "dates": "b. 1808, Scotland",
     "roleShort": "Ogilvie Sisters",
     "relation": "Tessa's maternal 3× great-aunts",
@@ -7114,7 +7114,7 @@ window.HERITAGE_PEOPLE = [
     "gen": 0,
     "branch": "maternal",
     "direct": false,
-    "tier": "compact",
+    "tier": "mini",
     "dates": "c.1846 – Mar 1869",
     "roleShort": "Chelsea Brother",
     "relation": "Tessa's 2× great-uncle",
@@ -7231,7 +7231,7 @@ window.HERITAGE_PEOPLE = [
     "gen": 0,
     "branch": "maternal",
     "direct": false,
-    "tier": "compact",
+    "tier": "mini",
     "dates": "b. c.1871",
     "roleShort": "Fontenay Lodge Daughter",
     "relation": "Tessa's half-great-aunt",
@@ -7327,7 +7327,7 @@ window.HERITAGE_PEOPLE = [
     "gen": 0,
     "branch": "maternal",
     "direct": false,
-    "tier": "compact",
+    "tier": "mini",
     "dates": "b. Q4 1912",
     "roleShort": "25 Camden Square Granddaughter",
     "relation": "Tessa's 1st cousin once removed",
@@ -7561,7 +7561,7 @@ window.HERITAGE_PEOPLE = [
     "gen": 0,
     "branch": "paternal",
     "direct": false,
-    "tier": "compact",
+    "tier": "mini",
     "dates": "b. 1883",
     "roleShort": "Dressmaker · 32 Stewart Street",
     "relation": "Geoff's great-aunt",
@@ -7589,7 +7589,7 @@ window.HERITAGE_PEOPLE = [
     "gen": 0,
     "branch": "paternal",
     "direct": false,
-    "tier": "compact",
+    "tier": "mini",
     "dates": "b. 1887",
     "roleShort": "Harry Charles's Youngest Sister",
     "relation": "Geoff's great-aunt",
@@ -7672,7 +7672,7 @@ window.HERITAGE_PEOPLE = [
     "gen": 0,
     "branch": "paternal",
     "direct": false,
-    "tier": "compact",
+    "tier": "mini",
     "dates": "b. c.1860",
     "roleShort": "Brother of Henry Linnell",
     "relation": "Geoff's 2× great-uncle",
@@ -7730,7 +7730,7 @@ window.HERITAGE_PEOPLE = [
     "gen": 0,
     "branch": "paternal",
     "direct": false,
-    "tier": "compact",
+    "tier": "mini",
     "dates": "b. 1829, Daventry",
     "roleShort": "Elder Daughters of 10 Market Place",
     "relation": "Geoff's 3× great-aunts",
@@ -7797,7 +7797,7 @@ window.HERITAGE_PEOPLE = [
     "gen": 0,
     "branch": "paternal",
     "direct": false,
-    "tier": "compact",
+    "tier": "mini",
     "dates": "1839 – 1840",
     "roleShort": "Sons of Charles & Ann",
     "relation": "Geoff's 3× great-uncles",
@@ -7892,7 +7892,7 @@ window.HERITAGE_PEOPLE = [
     "gen": 0,
     "branch": "paternal",
     "direct": false,
-    "tier": "compact",
+    "tier": "mini",
     "dates": "bap. 1791, Daventry",
     "roleShort": "Siblings of Charles Linnell",
     "relation": "Geoff's 4× great-aunts & uncles",
@@ -8271,7 +8271,7 @@ window.HERITAGE_PEOPLE = [
     "gen": 0,
     "branch": "paternal",
     "direct": false,
-    "tier": "compact",
+    "tier": "mini",
     "dates": "1626 – 1711",
     "roleShort": "Early Stuart Parish Root",
     "relation": "Geoff's 1600s Hellidon forebears",
@@ -8294,7 +8294,7 @@ window.HERITAGE_PEOPLE = [
     "gen": 0,
     "branch": "paternal",
     "direct": false,
-    "tier": "standard",
+    "tier": "mini",
     "dates": "1560 – 1633",
     "roleShort": "South Lincolnshire Elloe Marshlands",
     "relation": "Geoff's 1500s–1600s Fenland forebears",
@@ -8320,7 +8320,7 @@ window.HERITAGE_PEOPLE = [
     "gen": 0,
     "branch": "paternal",
     "direct": false,
-    "tier": "standard",
+    "tier": "mini",
     "dates": "1598 – 1760",
     "roleShort": "Lancashire Yeomen & Clothiers",
     "relation": "Geoff's 1500s–1600s Lancashire forebears",
@@ -8686,7 +8686,7 @@ window.HERITAGE_PEOPLE = [
     "gen": -1,
     "branch": "paternal",
     "direct": false,
-    "tier": "compact",
+    "tier": "mini",
     "dates": "bap. 12 Aug 1962",
     "roleShort": "Son of Clifton & Annette Kay",
     "relation": "Son of Frank Clifton Kay & Annette Pavey",
@@ -8735,7 +8735,7 @@ window.HERITAGE_PEOPLE = [
     "gen": 0,
     "branch": "paternal",
     "direct": false,
-    "tier": "compact",
+    "tier": "mini",
     "dates": "20th century (Nuneaton)",
     "roleShort": "Son of Uncle Bob Kay",
     "relation": "Son of Robert Nicholas Hilton Kay & Sarah Helen Holland",
@@ -9534,7 +9534,7 @@ window.HERITAGE_PEOPLE = [
     "gen": 0,
     "branch": "maternal",
     "direct": false,
-    "tier": "compact",
+    "tier": "mini",
     "dates": "Living 1951 (Maroubra, Sydney)",
     "roleShort": "Children of 'Rat of Tobruk' John Keith Sowerby",
     "relation": "Children of Driver John Keith Sowerby & Pearl",
@@ -9561,7 +9561,7 @@ window.HERITAGE_PEOPLE = [
     "gen": -1,
     "branch": "maternal",
     "direct": false,
-    "tier": "compact",
+    "tier": "mini",
     "dates": "Modern Generation (NSW)",
     "roleShort": "Daughters of Brett Sowerby Jr. & Jackie",
     "relation": "Daughters of Brett Sowerby Jr. (d. Oct 2024)",
@@ -10088,7 +10088,7 @@ window.HERITAGE_PEOPLE = [
     "gen": -1,
     "branch": "paternal",
     "direct": false,
-    "tier": "standard",
+    "tier": "mini",
     "dates": "b. 1974",
     "roleShort": "Daughters of Garth Kay",
     "relation": "Daughters of Garth Kay & Coole",
@@ -10314,7 +10314,7 @@ window.HERITAGE_PEOPLE = [
     "gen": 1,
     "branch": "maternal",
     "direct": false,
-    "tier": "compact",
+    "tier": "mini",
     "dates": "b. 1897",
     "roleShort": "Three Older/Younger Daughters of Stamp King John Wallace",
     "relation": "Daughters of John Alfred Grace Wallace & Clara Middleton",
@@ -10512,7 +10512,7 @@ window.HERITAGE_PEOPLE = [
     "gen": 2,
     "branch": "paternal",
     "direct": false,
-    "tier": "compact",
+    "tier": "mini",
     "dates": "b. 1892, Daventry",
     "roleShort": "3 Sons of Wheelwright Charles Linnell & Alice",
     "relation": "Sons of Charles Linnell (b. 1863/64) & Alice",
@@ -11373,7 +11373,7 @@ window.HERITAGE_PEOPLE = [
       "ann_whitmell"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 3× great-aunts"
   },
   {
@@ -11400,7 +11400,7 @@ window.HERITAGE_PEOPLE = [
       "ann_whitmell"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 3× great-aunts"
   },
   {
@@ -11427,7 +11427,7 @@ window.HERITAGE_PEOPLE = [
       "ann_whitmell"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 3× great-aunts"
   },
   {
@@ -11454,7 +11454,7 @@ window.HERITAGE_PEOPLE = [
       "ann_whitmell"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 3× great-aunts"
   },
   {
@@ -11481,7 +11481,7 @@ window.HERITAGE_PEOPLE = [
       "ann_whitmell"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 3× great-aunts"
   },
   {
@@ -11508,7 +11508,7 @@ window.HERITAGE_PEOPLE = [
       "ann_whitmell"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 3× great-aunts"
   },
   {
@@ -11534,7 +11534,7 @@ window.HERITAGE_PEOPLE = [
       "ann_whitmell"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 3× great-uncles"
   },
   {
@@ -11560,7 +11560,7 @@ window.HERITAGE_PEOPLE = [
       "emma_piercy_linnell"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 4× great-uncles"
   },
   {
@@ -11586,7 +11586,7 @@ window.HERITAGE_PEOPLE = [
       "emma_piercy_linnell"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 4× great-uncles"
   },
   {
@@ -11612,7 +11612,7 @@ window.HERITAGE_PEOPLE = [
       "emma_piercy_linnell"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 4× great-aunts & uncles"
   },
   {
@@ -11638,7 +11638,7 @@ window.HERITAGE_PEOPLE = [
       "emma_piercy_linnell"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 4× great-aunts & uncles"
   },
   {
@@ -11664,7 +11664,7 @@ window.HERITAGE_PEOPLE = [
       "emma_piercy_linnell"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 4× great-aunts & uncles"
   },
   {
@@ -11700,7 +11700,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.prestoncapes-genealogy.org/assets/ABC-PDFs/L.pdf"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 4× great-uncles & aunt"
   },
   {
@@ -11733,7 +11733,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.ancestry.co.uk/search/collections/7572/records/16852638"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 3× great-uncles"
   },
   {
@@ -11766,7 +11766,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.ancestry.co.uk/search/collections/7572/records/16848529"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 2× great-uncles & aunt"
   },
   {
@@ -11799,7 +11799,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.ancestry.co.uk/search/collections/7572/records/16848529"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 2× great-uncles & aunt"
   },
   {
@@ -11825,7 +11825,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1871%2F0016875032"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 1st cousins 3× removed"
   },
   {
@@ -11851,7 +11851,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1871%2F0016875032"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 1st cousins 3× removed"
   },
   {
@@ -11877,7 +11877,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1871%2F0016875032"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 1st cousins 3× removed"
   },
   {
@@ -11903,7 +11903,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1871%2F0016875032"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 1st cousins 3× removed"
   },
   {
@@ -11931,7 +11931,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1901%2F0018107552"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 1st cousins 2× removed"
   },
   {
@@ -11959,7 +11959,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1901%2F0018107552"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 1st cousins 2× removed"
   },
   {
@@ -11987,7 +11987,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1901%2F0018107552"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 1st cousins 2× removed"
   },
   {
@@ -12013,7 +12013,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1921%2FRG15%2F07683%2F0591%2F01"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 1st cousins 2× removed"
   },
   {
@@ -12039,7 +12039,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1921%2FRG15%2F07683%2F0591%2F01"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 1st cousins 2× removed"
   },
   {
@@ -12067,7 +12067,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1921%2FRG15%2F14456%2F0413%2F02"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's paternal 1st cousins once removed"
   },
   {
@@ -12095,7 +12095,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1921%2FRG15%2F14456%2F0413%2F02"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's paternal 1st cousins once removed"
   },
   {
@@ -12123,7 +12123,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1921%2FRG15%2F14456%2F0413%2F02"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's paternal 1st cousins once removed"
   },
   {
@@ -12151,7 +12151,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1921%2FRG15%2F14456%2F0413%2F02"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's paternal 1st cousins once removed"
   },
   {
@@ -12183,7 +12183,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1975%2F3%2FAZ%2F000866%2F107"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Philip & Kristian's paternal 1st cousins"
   },
   {
@@ -12215,7 +12215,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1956%2F4%2FAZ%2F000786%2F082"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's paternal 1st cousins"
   },
   {
@@ -12242,7 +12242,7 @@ window.HERITAGE_PEOPLE = [
       "ann_perkins_watkins"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 2× great-uncles"
   },
   {
@@ -12274,7 +12274,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1911%2FRG14%2F18453%2F0001%2F1"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 1st cousins 2× removed"
   },
   {
@@ -12306,7 +12306,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1911%2FRG14%2F18453%2F0001%2F1"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 1st cousins 2× removed"
   },
   {
@@ -12338,7 +12338,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1911%2FRG14%2F18453%2F0001%2F1"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 1st cousins 2× removed"
   },
   {
@@ -12370,7 +12370,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1911%2FRG14%2F18453%2F0001%2F1"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 1st cousins 2× removed"
   },
   {
@@ -12402,7 +12402,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1911%2FRG14%2F18453%2F0001%2F1"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 1st cousins 2× removed"
   },
   {
@@ -12430,7 +12430,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000769%2F19520528&page=0003&article=040"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 1st cousins 2× removed"
   },
   {
@@ -12458,7 +12458,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000769%2F19520528&page=0003&article=040"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 1st cousins 2× removed"
   },
   {
@@ -12486,7 +12486,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000769%2F19520528&page=0003&article=040"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 1st cousins 2× removed"
   },
   {
@@ -12509,7 +12509,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 3× great-grandparents"
   },
   {
@@ -12544,7 +12544,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.kenphillips.org.uk/FamHistData2-o/p541.htm"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's great-uncles & aunt"
   },
   {
@@ -12579,7 +12579,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.kenphillips.org.uk/FamHistData2-o/p541.htm"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's great-uncles & aunt"
   },
   {
@@ -12605,7 +12605,7 @@ window.HERITAGE_PEOPLE = [
       "mary_ann_bosworth"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's great-aunts & uncles"
   },
   {
@@ -12631,7 +12631,7 @@ window.HERITAGE_PEOPLE = [
       "mary_ann_bosworth"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's great-aunts & uncles"
   },
   {
@@ -12663,7 +12663,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0002055%2F18821230&page=0008&article=071"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's paternal great-uncles"
   },
   {
@@ -12689,7 +12689,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0003334%2F19000921&page=0003&article=051"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's paternal great-uncles"
   },
   {
@@ -12721,7 +12721,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1920%2F4%2FAZ%2F000917%2F085"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's paternal 1st cousins once removed"
   },
   {
@@ -12753,7 +12753,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1920%2F4%2FAZ%2F000917%2F085"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's paternal 1st cousins once removed"
   },
   {
@@ -12785,7 +12785,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1920%2F4%2FAZ%2F000917%2F085"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's paternal 1st cousins once removed"
   },
   {
@@ -12816,7 +12816,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.lan-opc.org.uk/Bury/Heywood/stjames/burials_1860-1864.html"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's great-uncles & great-aunts (d. young, Heywood)"
   },
   {
@@ -12847,7 +12847,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.lan-opc.org.uk/Bury/Heywood/stjames/burials_1860-1864.html"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's great-uncles & great-aunts (d. young, Heywood)"
   },
   {
@@ -12878,7 +12878,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.lan-opc.org.uk/Bury/Heywood/stjames/burials_1860-1864.html"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's great-uncles & great-aunts (d. young, Heywood)"
   },
   {
@@ -12915,7 +12915,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://probatesearch.service.gov.uk/"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 1st cousins twice removed ('The Rochdalians')"
   },
   {
@@ -12952,7 +12952,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://probatesearch.service.gov.uk/"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 1st cousins twice removed ('The Rochdalians')"
   },
   {
@@ -12986,7 +12986,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 1st cousins once removed (Winifred's London cousins)"
   },
   {
@@ -13020,7 +13020,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 1st cousins once removed (Winifred's London cousins)"
   },
   {
@@ -13055,7 +13055,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://probatesearch.service.gov.uk/"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 2× great-aunts & 2× great-uncles (Philip's 3× great-aunts/uncles)"
   },
   {
@@ -13090,7 +13090,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://probatesearch.service.gov.uk/"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 2× great-aunts & 2× great-uncles (Philip's 3× great-aunts/uncles)"
   },
   {
@@ -13121,7 +13121,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://probatesearch.service.gov.uk/"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 1st cousins twice removed (Burch & Latham cousins)"
   },
   {
@@ -13152,7 +13152,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://probatesearch.service.gov.uk/"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 1st cousins twice removed (Burch & Latham cousins)"
   },
   {
@@ -13175,7 +13175,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Philip & Kristian's 2nd cousins (Geoff's 1C1R)"
   },
   {
@@ -13198,7 +13198,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Philip & Kristian's 2nd cousins (Geoff's 1C1R)"
   },
   {
@@ -13226,7 +13226,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1944%2F2%2FAZ%2F000318%2F117"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's paternal-maternal Kay/Cure cousins"
   },
   {
@@ -13258,7 +13258,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1976%2F2%2FAZ%2F000758%2F058"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Philip & Kristian's maternal-paternal 2nd cousins (Geoff's 1C1R)"
   },
   {
@@ -13288,7 +13288,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1960%2F1%2FAZ%2F000854%2F055"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Philip & Kristian's paternal 2nd cousins"
   },
   {
@@ -13318,7 +13318,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1960%2F1%2FAZ%2F000854%2F055"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Philip & Kristian's paternal 2nd cousins"
   },
   {
@@ -13341,7 +13341,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's maternal 2nd cousins"
   },
   {
@@ -13364,7 +13364,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's maternal 2nd cousins"
   },
   {
@@ -13387,7 +13387,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 2nd cousins 3× removed"
   },
   {
@@ -13410,7 +13410,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 2nd cousins 3× removed"
   },
   {
@@ -13433,7 +13433,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 2nd cousins 3× removed"
   },
   {
@@ -13456,7 +13456,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 3rd cousins 2× removed"
   },
   {
@@ -13482,7 +13482,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://historicengland.org.uk/listing/the-list/list-entry/1343018"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's Crick Whitmell collateral cousins"
   },
   {
@@ -13508,7 +13508,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://historicengland.org.uk/listing/the-list/list-entry/1343018"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's Crick Whitmell collateral cousins"
   },
   {
@@ -13534,7 +13534,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://historicengland.org.uk/listing/the-list/list-entry/1343018"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's Crick Whitmell collateral cousins"
   },
   {
@@ -13581,7 +13581,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://discovery.nationalarchives.gov.uk/details/r/fd18b383-9cc4-46cc-8f9c-132b5f522778"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 1700s Linnell kin"
   },
   {
@@ -13624,7 +13624,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://pssauk.org/public-sculpture-of-britain/biography/de-carle-robert-brettingham/"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's 5×–6× great-kin (Holkham)"
   },
   {
@@ -13667,7 +13667,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://pssauk.org/public-sculpture-of-britain/biography/de-carle-robert-brettingham/"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's 5×–6× great-kin (Holkham)"
   },
   {
@@ -13696,7 +13696,7 @@ window.HERITAGE_PEOPLE = [
       "christian_donaldson"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's 3× great-uncles"
   },
   {
@@ -13724,7 +13724,7 @@ window.HERITAGE_PEOPLE = [
       "christian_donaldson"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's 3× great-aunts"
   },
   {
@@ -13752,7 +13752,7 @@ window.HERITAGE_PEOPLE = [
       "christian_donaldson"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's 3× great-aunts"
   },
   {
@@ -13776,7 +13776,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's 4× great-grandparents"
   },
   {
@@ -13809,7 +13809,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.freebmd.org.uk/"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's great-aunts"
   },
   {
@@ -13839,7 +13839,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1930%2F4%2FAZ%2F000752%2F005"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's maternal 1st cousins once removed"
   },
   {
@@ -13867,7 +13867,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FM%2F1955%2F4%2FAZ%2F000765%2F104"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Philip & Kristian's maternal 2nd cousins (Tessa's 1C1R)"
   },
   {
@@ -13895,7 +13895,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FM%2F1955%2F4%2FAZ%2F000765%2F104"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Philip & Kristian's maternal 2nd cousins (Tessa's 1C1R)"
   },
   {
@@ -13923,7 +13923,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FM%2F1955%2F4%2FAZ%2F000765%2F104"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Philip & Kristian's maternal 2nd cousins (Tessa's 1C1R)"
   },
   {
@@ -13951,7 +13951,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FM%2F1955%2F4%2FAZ%2F000765%2F104"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Philip & Kristian's maternal 2nd cousins (Tessa's 1C1R)"
   },
   {
@@ -13977,7 +13977,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FM%2F1969%2F4%2FAZ%2F000938%2F014"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Philip & Kristian's maternal 2nd cousins (Tessa's 1C1R)"
   },
   {
@@ -14003,7 +14003,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FM%2F1969%2F4%2FAZ%2F000938%2F014"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Philip & Kristian's maternal 2nd cousins (Tessa's 1C1R)"
   },
   {
@@ -14040,7 +14040,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.ldmax.nl/ark:/45836/e8e9fd02add54833a109672e7beee745?host=data.openluchtmuseum.nl"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's 2nd cousins once removed"
   },
   {
@@ -14066,7 +14066,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.bournemouthecho.co.uk/yoursay/letterstotheeditor/9805924.wallace-stamped-a-place-in-history/"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's 2nd cousins once removed"
   },
   {
@@ -14092,7 +14092,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's 2nd cousins once removed"
   },
   {
@@ -14118,7 +14118,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's 2nd cousins once removed"
   },
   {
@@ -14144,7 +14144,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/transcript?id=TNA%2FR39%2F0929%2F0929C%2F013%2F24"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's 3rd cousins"
   },
   {
@@ -14170,7 +14170,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.freebmd.org.uk/"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's 3rd cousins"
   },
   {
@@ -14196,7 +14196,7 @@ window.HERITAGE_PEOPLE = [
       "eudolphine_john_calvert"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's 2nd cousins once removed"
   },
   {
@@ -14222,7 +14222,7 @@ window.HERITAGE_PEOPLE = [
       "albert_frederick_calvert"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's 2nd cousins once removed"
   },
   {
@@ -14248,7 +14248,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.freebmd.org.uk/"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's maternal 3rd cousins (Philip & Kristian's 3C1R)"
   },
   {
@@ -14274,7 +14274,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.freebmd.org.uk/"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's maternal 3rd cousins"
   },
   {
@@ -14295,7 +14295,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Philip & Kristian's 2nd cousins (Tessa's 1C1R)"
   },
   {
@@ -14321,7 +14321,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://trove.nla.gov.au/newspaper/page/1046776"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's half-1st cousins once removed"
   },
   {
@@ -14347,7 +14347,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://trove.nla.gov.au/newspaper/page/1046776"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's half-1st cousins once removed"
   },
   {
@@ -14373,7 +14373,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://trove.nla.gov.au/newspaper/page/1046776"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's half-1st cousins once removed"
   },
   {
@@ -14399,7 +14399,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://trove.nla.gov.au/newspaper/page/1046776"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's half-2nd cousins"
   },
   {
@@ -14425,7 +14425,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.as.edu.au/wp-content/uploads/2024/11/The-Armidale-School-Binghi-Magazine-2024.pdf"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Philip & Kristian's Australian Sowerby cousins"
   },
   {
@@ -14453,7 +14453,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://en.wikipedia.org/wiki/Sowerby_family"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's 4× great-uncle & 1C4R"
   },
   {
@@ -14479,7 +14479,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://en.wikipedia.org/wiki/Sowerby_family"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's 3× great-uncle & 3× great-aunt"
   },
   {
@@ -14502,7 +14502,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's 3rd cousins 2× removed"
   },
   {
@@ -14523,7 +14523,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's 3rd cousins 2× removed"
   },
   {
@@ -14625,7 +14625,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's 2× great-uncle (by marriage)"
   },
   {
@@ -14705,7 +14705,7 @@ window.HERITAGE_PEOPLE = [
       "thomas_baker_aris"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's 1st cousin once removed"
   },
   {
@@ -14759,7 +14759,7 @@ window.HERITAGE_PEOPLE = [
       "thomas_baker_aris"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's 1st cousin once removed"
   },
   {
@@ -14786,7 +14786,7 @@ window.HERITAGE_PEOPLE = [
       "thomas_baker_aris"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's 1st cousin once removed"
   },
   {
@@ -14813,7 +14813,7 @@ window.HERITAGE_PEOPLE = [
       "thomas_baker_aris"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's 1st cousin once removed"
   },
   {
@@ -14852,7 +14852,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/transcript?id=TNA%2FR39%2F2448%2F2448A%2F022%2F01"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's great-uncle (by marriage)"
   },
   {
@@ -14891,7 +14891,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/transcript?id=TNA%2FR39%2F2448%2F2448A%2F022%2F01"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's great-uncle (by marriage)"
   },
   {
@@ -14979,7 +14979,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.thomasgirtin.com/collection/biographies/2765"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "St Winnow Calvert matriarch"
   },
   {
@@ -15017,7 +15017,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.emelbourne.net.au/biogs/EM00231b.htm"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "St Winnow collateral"
   },
   {
@@ -15043,7 +15043,7 @@ window.HERITAGE_PEOPLE = [
       "mary_bennell_calvert"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "St Winnow collateral cousin"
   },
   {
@@ -15069,7 +15069,7 @@ window.HERITAGE_PEOPLE = [
       "mary_bennell_calvert"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "St Winnow collateral cousin"
   },
   {
@@ -15123,7 +15123,7 @@ window.HERITAGE_PEOPLE = [
       "maria_robson_easley"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's 2× great-aunt"
   },
   {
@@ -15149,7 +15149,7 @@ window.HERITAGE_PEOPLE = [
       "maria_robson_easley"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's 2× great-aunt"
   },
   {
@@ -15274,7 +15274,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000687%2F19230418&page=0008&article=175&stringtohighlight=calvert+xenia+jewels"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's 1st cousin twice removed (by marriage)"
   },
   {
@@ -15302,7 +15302,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://trove.nla.gov.au/"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's aunt (by marriage)"
   },
   {
@@ -15341,7 +15341,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.davidmoore.org.uk/Assets/Printed_documents/my_reprints/1996_WebsterMoore_Ainsworths-Brief-Biographies-British-Mycologists.pdf"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Sowerby branch (by marriage)"
   },
   {
@@ -15369,7 +15369,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://en.wikipedia.org/wiki/Craspedacusta_sowerbii"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Sowerby branch (by marriage)"
   },
   {
@@ -15392,7 +15392,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Sowerby branch (by marriage)"
   },
   {
@@ -15451,7 +15451,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://archive.cloud.cwgc.org/archive/doc/doc3434850.JPG"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's stepfather"
   },
   {
@@ -15487,7 +15487,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/image-viewer?issue=BL%2F0001758%2F19150501&page=0004&article=082"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's great-great-aunt (by marriage)"
   },
   {
@@ -15514,7 +15514,7 @@ window.HERITAGE_PEOPLE = [
       "annie_daglish_ogilvie"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's 1st cousin twice removed"
   },
   {
@@ -15541,7 +15541,7 @@ window.HERITAGE_PEOPLE = [
       "annie_daglish_ogilvie"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's 1st cousin twice removed"
   },
   {
@@ -15568,7 +15568,7 @@ window.HERITAGE_PEOPLE = [
       "annie_daglish_ogilvie"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's 1st cousin twice removed"
   },
   {
@@ -15595,7 +15595,7 @@ window.HERITAGE_PEOPLE = [
       "annie_daglish_ogilvie"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's 1st cousin twice removed"
   },
   {
@@ -15620,7 +15620,7 @@ window.HERITAGE_PEOPLE = [
       "mrs_george_hayver_ogilvie"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Ogilvie–Hayver cousin"
   },
   {
@@ -15643,7 +15643,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Ogilvie medical cousin"
   },
   {
@@ -15689,7 +15689,7 @@ window.HERITAGE_PEOPLE = [
       "george_ogilvie_1808"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Candidate Dundee Ogilvie sister"
   },
   {
@@ -15713,7 +15713,7 @@ window.HERITAGE_PEOPLE = [
       "janet_bell_1750"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's 3× great-aunt"
   },
   {
@@ -15737,7 +15737,7 @@ window.HERITAGE_PEOPLE = [
       "janet_bell_1750"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's 3× great-aunt"
   },
   {
@@ -15758,7 +15758,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Blairgowrie Ogilvie kin"
   },
   {
@@ -15793,7 +15793,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/transcript?id=GBM%2FADM339%2F30591"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's great-aunt (by marriage)"
   },
   {
@@ -15829,7 +15829,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.corbitts.com/coin-auctions/auction29/british_medals-page1.html"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's great-aunt (by marriage)"
   },
   {
@@ -15853,7 +15853,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Scottish Macklam patriarch"
   },
   {
@@ -15919,7 +15919,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.lan-opc.org.uk/Bury/Bury/stmary/marriages_1813-1815.html"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 2× great-step-grandmother"
   },
   {
@@ -15972,7 +15972,7 @@ window.HERITAGE_PEOPLE = [
       "ann_dawson_kay"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's great-great-uncle"
   },
   {
@@ -15996,7 +15996,7 @@ window.HERITAGE_PEOPLE = [
       "ann_dawson_kay"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's great-great-uncle"
   },
   {
@@ -16044,7 +16044,7 @@ window.HERITAGE_PEOPLE = [
       "mary_ann_burch_kay"
     ],
     "sources": [],
-    "tier": "standard",
+    "tier": "mini",
     "kinship": "Geoff's great-aunt"
   },
   {
@@ -16074,7 +16074,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's great-great-aunt (by marriage)"
   },
   {
@@ -16205,7 +16205,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Curnock step-grandson"
   },
   {
@@ -16258,7 +16258,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0003335%2F19400726&page=0003&article=060"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's cousin (by marriage)"
   },
   {
@@ -16295,7 +16295,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000272%2F19571004&page=0009&article=009"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's uncle (by marriage)"
   },
   {
@@ -16329,7 +16329,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.altrinchamheritage.com/wp-content/uploads/2020/11/Altrincham-The-Official-Guide-Altrincham-Urban-District-Council-1933-34.pdf"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's uncle (by marriage)"
   },
   {
@@ -16360,7 +16360,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0004594%2F19391208&page=0005&article=161"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's aunt (by marriage)"
   },
   {
@@ -16396,7 +16396,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000619%2F19281124&page=0006&article=006&stringtohighlight=donovan+shopfitters"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's great-aunt (by marriage)"
   },
   {
@@ -16420,7 +16420,7 @@ window.HERITAGE_PEOPLE = [
       "elizabeth_smith_donnaven"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's great-aunt"
   },
   {
@@ -16444,7 +16444,7 @@ window.HERITAGE_PEOPLE = [
       "elizabeth_smith_donnaven"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's great-aunt"
   },
   {
@@ -16470,7 +16470,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.genealogy.com/ftm/k/a/y/Keith-Kaye-Lancashire/WEBSITE-0001/UHP-0385.html"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's great-uncle (by marriage)"
   },
   {
@@ -16498,7 +16498,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.genealogy.com/ftm/k/a/y/Keith-Kaye-Lancashire/WEBSITE-0001/UHP-0440.html"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 1st cousin once removed (by marriage)"
   },
   {
@@ -16519,7 +16519,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Early Heywood Kay kin"
   },
   {
@@ -16597,7 +16597,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Early Gedney/Fleet Loughton kin"
   },
   {
@@ -16715,7 +16715,7 @@ window.HERITAGE_PEOPLE = [
       "mary_mowbray_chapman"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 2× great-uncle"
   },
   {
@@ -16742,7 +16742,7 @@ window.HERITAGE_PEOPLE = [
       "martha_mowbray_chapman"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's great-great-uncle/aunt"
   },
   {
@@ -16769,7 +16769,7 @@ window.HERITAGE_PEOPLE = [
       "martha_mowbray_chapman"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's great-great-uncle/aunt"
   },
   {
@@ -16796,7 +16796,7 @@ window.HERITAGE_PEOPLE = [
       "martha_mowbray_chapman"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's great-great-uncle/aunt"
   },
   {
@@ -16823,7 +16823,7 @@ window.HERITAGE_PEOPLE = [
       "martha_mowbray_chapman"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's great-great-uncle/aunt"
   },
   {
@@ -16869,7 +16869,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.ancestry.co.uk/search/collections/7572/records/22938245"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "James Adlard's 1st wife"
   },
   {
@@ -16902,7 +16902,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.kenphillips.org.uk/FamHistData2-o/p541.htm"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's great-aunt (by marriage)"
   },
   {
@@ -16928,7 +16928,7 @@ window.HERITAGE_PEOPLE = [
       "harriett_jebbett_loughton"
     ],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 1st cousin once removed"
   },
   {
@@ -16958,7 +16958,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.ancestry.co.uk/search/collections/7572/records/16852638"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 2× great-aunt (by marriage)"
   },
   {
@@ -16989,7 +16989,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.ancestry.co.uk/search/collections/7572/records/16848529"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's great-great-aunt (by marriage)"
   },
   {
@@ -17014,7 +17014,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's great-uncle (by marriage)"
   },
   {
@@ -17038,7 +17038,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's great-uncle (by marriage)"
   },
   {
@@ -17066,7 +17066,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.prestoncapes-genealogy.org/assets/ABC-PDFs/M.pdf"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Daventry–NZ pioneer kin"
   },
   {
@@ -17092,7 +17092,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.wikitree.com/wiki/Whitmell-26"
       }
     ],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Whitmell–Redgrave kin"
   },
   {
@@ -17199,7 +17199,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Early Daventry Wells kin"
   },
   {
@@ -17262,7 +17262,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Hellidon Watkins kin"
   },
   {
@@ -17283,7 +17283,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Hellidon Perkins kin"
   },
   {
@@ -17304,7 +17304,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tudor / Stuart Northamptonshire Linnell"
   },
   {
@@ -17325,7 +17325,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tudor / Stuart Northamptonshire Linnell"
   },
   {
@@ -17346,7 +17346,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tudor / Stuart Northamptonshire Linnell"
   },
   {
@@ -17367,7 +17367,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tudor / Stuart Northamptonshire Linnell"
   },
   {
@@ -17388,7 +17388,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tudor / Stuart Northamptonshire Linnell"
   },
   {
@@ -17409,7 +17409,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tudor / Stuart Northamptonshire Linnell"
   },
   {
@@ -17430,7 +17430,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "standard",
+    "tier": "mini",
     "kinship": "Tudor / Stuart Northamptonshire Linnell"
   },
   {
@@ -17451,7 +17451,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's great-aunt (by marriage)"
   },
   {
@@ -17472,7 +17472,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's great-uncle (by marriage)"
   },
   {
@@ -17493,7 +17493,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's great-uncle (by marriage)"
   },
   {
@@ -17514,7 +17514,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Lincolnshire Mowbray kin"
   },
   {
@@ -17535,7 +17535,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Stuart Whilton Linnell"
   },
   {
@@ -17556,7 +17556,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Pattishall Linnell kin"
   },
   {
@@ -17598,7 +17598,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Crick Whitmell yeoman"
   },
   {
@@ -17619,7 +17619,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Early Hellidon Perkins line"
   },
   {
@@ -17640,7 +17640,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Early Hellidon Perkins line"
   },
   {
@@ -17661,7 +17661,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Historical Gedney namesake"
   },
   {
@@ -17682,7 +17682,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Ogilvie branch (by marriage)"
   },
   {
@@ -17703,7 +17703,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Ogilvie branch (by marriage)"
   },
   {
@@ -17724,7 +17724,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Uncanny surname foreshadowing (separate branch)"
   },
   {
@@ -17745,7 +17745,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Brettingham architectural kin"
   },
   {
@@ -17898,7 +17898,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Probable 6× great-grandfather"
   },
   {
@@ -17919,7 +17919,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Probable 6× great-grandmother"
   },
   {
@@ -17940,7 +17940,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Tessa's uncle (by marriage)"
   },
   {
@@ -17961,7 +17961,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Bossey family patriarch"
   },
   {
@@ -17982,7 +17982,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Ogilvie branch cousin"
   },
   {
@@ -18003,7 +18003,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Ogilvie branch niece"
   },
   {
@@ -18024,7 +18024,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Ogilvie branch nephew"
   },
   {
@@ -18045,7 +18045,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Ogilvie branch nephew"
   },
   {
@@ -18066,7 +18066,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Ogilvie branch cousin"
   },
   {
@@ -18087,7 +18087,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Ogilvie branch cousin"
   },
   {
@@ -18108,7 +18108,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Ogilvie branch cousin"
   },
   {
@@ -18129,7 +18129,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Medieval Yorkshire surname origin"
   },
   {
@@ -18150,7 +18150,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Medieval Yorkshire surname origin"
   },
   {
@@ -18171,7 +18171,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's aunt (by marriage)"
   },
   {
@@ -18192,7 +18192,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's aunt (by marriage)"
   },
   {
@@ -18213,7 +18213,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 1st cousin once removed"
   },
   {
@@ -18234,7 +18234,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Geoff's 1st cousin once removed"
   },
   {
@@ -18255,7 +18255,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Linnell branch (by marriage)"
   },
   {
@@ -18276,7 +18276,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Hellidon–Nuneaton Watkins"
   },
   {
@@ -18297,7 +18297,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Hellidon–Nuneaton Watkins"
   },
   {
@@ -18318,7 +18318,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Hellidon–Nuneaton Watkins"
   },
   {
@@ -18339,7 +18339,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Hellidon–Nuneaton Watkins"
   },
   {
@@ -18360,7 +18360,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Hellidon–Nuneaton Watkins"
   },
   {
@@ -18381,7 +18381,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Hellidon–Nuneaton Watkins"
   },
   {
@@ -18402,7 +18402,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Whitmell–Redgrave acting kin"
   },
   {
@@ -18423,7 +18423,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Whitmell–Redgrave acting kin"
   },
   {
@@ -18444,7 +18444,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Medieval Bury Kay origin"
   },
   {
@@ -18465,7 +18465,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Medieval Bury Kay origin"
   },
   {
@@ -18486,7 +18486,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Medieval Lunel ancestor"
   },
   {
@@ -18507,7 +18507,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Medieval Normandy Lunel"
   },
   {
@@ -18528,7 +18528,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Medieval Lunel heir"
   },
   {
@@ -18549,7 +18549,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "tier": "compact",
+    "tier": "mini",
     "kinship": "Medieval Lunel namesake"
   }
 ];
