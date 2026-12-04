@@ -1,7 +1,7 @@
 /* ============================================================================
    THE LINNELL & CALVERT GRAND FAMILY TREE (TRADITIONAL PARCHMENT EDITION)
    - Center: Geoffrey Frank Linnell & Tessa Mary Ogilvie Calvert (Kristian & Philip)
-   - 255 Individually Placed Nodes (1520–Present, incl. 300-Year Dawson Fold Line, Betty Dawson, Eliza Ann Curnock, Rochdale & London Kays, Richard & Sarah Burch & 100+ siblings)
+   - 525 Individually Placed Nodes (1520–Present, incl. 300-Year Dawson Fold Line, Betty Dawson, Eliza Ann Curnock, Rochdale & London Kays, Richard & Sarah Burch & 100+ siblings)
    - 3 Visual Tiers: Featured (double gilded border), Standard, Compact
    - Elderly-Parent-Friendly Navigation: Drag anywhere + gentle zoom (zero clutter!)
    - Shared Walking World Map Tab (422 verified pins + gold Lunel glass markers + clickable relative links)

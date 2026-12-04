@@ -318,13 +318,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "de_carle_brettingham",
-    "name": "Lancelot Brettingham (c.1664–1727), Matthew Brettingham & the Norwich de Carles",
-    "shortName": "Brettingham & de Carle",
+    "name": "Matthew Brettingham the Elder (1699–1769)",
+    "shortName": "Matthew Brettingham",
     "gen": 1,
     "branch": "maternal",
     "direct": true,
-    "dates": "1565 – 1796",
-    "roleShort": "Palladian Architects & Masons",
+    "dates": "1699 – 1769, Norwich",
+    "roleShort": "Architect of Holkham Hall",
     "relation": "6×–8× Great-Grandparents (Maternal Sowerby Line)",
     "tagline": "Norwich stonemasons, Huguenot carvers, and the Palladian architect of Holkham Hall — bequeathing the name 'Brettingham' to five generations of Sowerbys.",
     "photos": [
@@ -422,7 +422,7 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "rowland_edward_calvert",
-    "name": "Capt. Rowland Edward Calvert alias Crouch & Catherine Rider",
+    "name": "Capt. Rowland Edward Calvert alias Crouch (c.1762–1813)",
     "shortName": "Capt. Rowland Calvert",
     "gen": 1,
     "branch": "maternal",
@@ -470,7 +470,7 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "thomas_easley_staines",
-    "name": "Thomas Easley & Sarah Rutter (Staines)",
+    "name": "Thomas Easley (m. 1803, Staines)",
     "shortName": "Thomas Easley",
     "gen": 1,
     "branch": "maternal",
@@ -1302,8 +1302,8 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "thomas_aris",
-    "name": "Thomas Aris (b. c.1833, Sandwich) & Sarah A. Aris",
-    "shortName": "Thomas Aris",
+    "name": "Thomas Aris Jr. (b. 1832, Sandwich) — Customs Gauger",
+    "shortName": "Thomas Aris Jr.",
     "gen": 3,
     "branch": "maternal",
     "direct": true,
@@ -2109,8 +2109,8 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "jessie_sowerby_lacey",
-    "name": "Jessie Sowerby / Lacey (b. c.1869) & Dr. Margaret Sowerby Lacey (1893–1992)",
-    "shortName": "Jessie & Dr. Margaret Lacey",
+    "name": "Jessie (Sowerby) Lacey (b. c.1869)",
+    "shortName": "Jessie Sowerby Lacey",
     "gen": 4,
     "branch": "maternal",
     "direct": false,
@@ -2785,7 +2785,7 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "iris_clara_calvert",
-    "name": "Iris Clara Calvert / Bossey (1908–post-1992) & Charles George Bossey",
+    "name": "Iris Clara (Calvert) Bossey (1908–post-1992)",
     "shortName": "Iris Calvert & Charles Bossey",
     "gen": 5,
     "branch": "maternal",
@@ -2934,7 +2934,7 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "albert_cyril_calvert",
-    "name": "Capt. Albert Cyril Holcombe Calvert, M.C. (1896–1965) & Brothers",
+    "name": "Capt. Albert Cyril Holcombe Calvert, M.C. (1896–1965)",
     "shortName": "Capt. Cyril Calvert MC & Bros.",
     "gen": 5,
     "branch": "maternal",
@@ -2983,7 +2983,7 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "roy_austin_sowerby",
-    "name": "Roy Austin Sowerby (1908–1970) & Matron Elizabeth Kiernan (1904–1997)",
+    "name": "Roy Austin Sowerby (1908–1970, PNG)",
     "shortName": "Roy & Matron Elizabeth Sowerby",
     "gen": 5,
     "branch": "maternal",
@@ -3232,13 +3232,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "abraham_older_elisha_linnell",
-    "name": "Abraham (1748), Older Elisha of Maidford (fl. 1762–1806), Amos & Christian Linnell",
-    "shortName": "Old Testament Linnell Cluster",
+    "name": "Older Elisha Linnell of Maidford (fl. 1762–1806)",
+    "shortName": "Older Elisha (Maidford)",
     "gen": 1,
     "branch": "paternal",
     "direct": false,
     "dashedParent": true,
-    "dates": "1748 – 1858",
+    "dates": "fl. 1762 – 1806",
     "roleShort": "Pattishall · Maidford · Bugbrooke",
     "relation": "18th-Century Patriarchal & Sibling Cluster around Elisha Sr.",
     "tagline": "Untangling four overlapping Elisha Linnells, uncovering 1748 Pattishall freeholder Abraham Linnel, Bugbrooke servant Amos Linnell (1777), and Abbey End draper Christian Linnell (1789).",
@@ -3650,13 +3650,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "edward_linnell_1803",
-    "name": "Edward (1803), John (1793) & Catherine Linnell (1795 → NZ)",
-    "shortName": "Edward, John & Catherine Linnell",
+    "name": "Edward Linnell (b. 1803) — High Street Glazier",
+    "shortName": "Edward Linnell (1803)",
     "gen": 2,
     "branch": "paternal",
     "direct": false,
-    "dates": "1793 – 1861+",
-    "roleShort": "Daventry Trades & NZ Pioneers",
+    "dates": "b. 1803, Daventry",
+    "roleShort": "High Street Glazier",
     "relation": "3× Great-Uncles & Aunt (Siblings of Charles Linnell)",
     "tagline": "Edward sheltered widowed mother Emma on High Street, John founded a Preston Capes/Daventry teaching & business line, and Catherine's daughter sailed to Nelson, New Zealand in 1856.",
     "photos": [],
@@ -4820,8 +4820,8 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "albert_nicholas_donovan",
-    "name": "Albert Nicholas Donovan (1877–1938) & Ada Maud Gallagher (→ Sierra Leone)",
-    "shortName": "Albert Donovan & Ada Gallagher",
+    "name": "Albert Nicholas Donovan (1877–1938) — Slough Shopfitters",
+    "shortName": "Albert N. Donovan",
     "gen": 4,
     "branch": "paternal",
     "direct": false,
@@ -5135,7 +5135,7 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "frank_kay_uncle_frank",
-    "name": "Frank ('Uncle Frank') Kay (1895–post-1960) & Elsie Gregory (1902–1945)",
+    "name": "Frank ('Uncle Frank') Kay (1895–post-1960)",
     "shortName": "Uncle Frank Kay ('OUR FRANK')",
     "gen": 5,
     "branch": "paternal",
@@ -5278,8 +5278,8 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "marion_kay_perry",
-    "name": "Marion Elizabeth Kay / Perry (1890–1959) & James W. ('Fred') Perry (d. 1953)",
-    "shortName": "Marion & Fred Perry",
+    "name": "Marion Elizabeth ('Aunt Marion') Kay / Perry (1890–1959)",
+    "shortName": "Marion Kay Perry",
     "gen": 5,
     "branch": "paternal",
     "direct": false,
@@ -5374,8 +5374,8 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "mary_irene_kay",
-    "name": "Mary Irene ('Aunt Queen') Kay / Wilkinson (1901–1981) & Edward ('Paddy') Wilkinson",
-    "shortName": "Aunt Queen & Paddy Wilkinson",
+    "name": "Mary Irene ('Aunt Queen') Kay / Wilkinson (1901–1981)",
+    "shortName": "Aunt Queen Wilkinson",
     "gen": 5,
     "branch": "paternal",
     "direct": false,
@@ -5484,8 +5484,8 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "robert_kay_uncle_bob",
-    "name": "Robert Nicholas Hilton ('Uncle Bob') Kay (1893–1965) & Sarah Helen Holland",
-    "shortName": "Uncle Bob Kay (Nuneaton)",
+    "name": "Robert Nicholas Hilton ('Uncle Bob') Kay (1893–1965)",
+    "shortName": "Uncle Bob Kay",
     "gen": 5,
     "branch": "paternal",
     "direct": false,
@@ -5531,7 +5531,7 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "beatrice_kay_cure",
-    "name": "Beatrice Kay / Cure (1897–1969) & Charles Cure (1895–1954)",
+    "name": "Beatrice ('Dolly') Kay / Cure (1897–1969)",
     "shortName": "Beatrice & Charles Cure",
     "gen": 5,
     "branch": "paternal",
@@ -5868,13 +5868,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "joseph_john_edward_linnell",
-    "name": "Edward (1831, Clerk) & Joseph John Linnell (1835–1875, Plumber)",
-    "shortName": "Edward & Joseph John Linnell",
+    "name": "Joseph John Linnell (1835–1875) — Cross Guns Inn",
+    "shortName": "Joseph John Linnell",
     "gen": 3,
     "branch": "paternal",
     "direct": false,
-    "dates": "1831 – Q1 1875",
-    "roleShort": "Copying Clerk & Glazier",
+    "dates": "1835 – 1875",
+    "roleShort": "Glazier & Innkeeper",
     "relation": "Great-Great-Uncles (Brothers of Elisha Linnell Jr.)",
     "tagline": "Charles and Ann's younger sons: Edward made a white-collar leap to copying clerk (dying tragically at 24 in 1854), while Joseph John carried on the plumbing trade until dying aged 39.",
     "photos": [
@@ -5920,13 +5920,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "edward_george_charles_linnell",
-    "name": "Edward George (1854), Charles (1863–1932) & Mary E. Linnell (1865–1879)",
-    "shortName": "Elisha Jr.'s Other Children",
+    "name": "Edward George Linnell (b. 1854, Rugby)",
+    "shortName": "Edward George Linnell",
     "gen": 4,
     "branch": "paternal",
     "direct": false,
-    "dates": "1854 – 1932",
-    "roleShort": "Daventry Painters & Wheelwright",
+    "dates": "b. Q2 1854, Rugby",
+    "roleShort": "Painter & Paperhanger",
     "relation": "Great-Great-Uncles & Aunt (Siblings of Henry Linnell)",
     "tagline": "Orphaned within two years of each other (1878–1881): 13-year-old Mary died months after her father, while teenage wheelwright Charles moved in with newlywed Henry and Annie.",
     "photos": [
@@ -5960,13 +5960,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "frederick_martha_loughton",
-    "name": "Frederick (1882–1955), Thomas Henry (1884–1964) & Martha Mowbray Loughton (1888)",
-    "shortName": "Frederick & Martha Loughton",
+    "name": "Frederick Loughton (1882–1955) — Bricklayer",
+    "shortName": "Frederick Loughton",
     "gen": 4,
     "branch": "paternal",
     "direct": false,
-    "dates": "1882 – 1964",
-    "roleShort": "Nuneaton Bricklayer & Siblings",
+    "dates": "1882 – 1955",
+    "roleShort": "Nuneaton Bricklayer",
     "relation": "Paternal Great-Great-Uncles & Aunt (Sarah Ann's Siblings)",
     "tagline": "Bricklayer Frederick Loughton of Aston Road almost certainly introduced sister Sarah Ann to fellow bricklayer Harry Charles Linnell — while 16-year-old Martha Mowbray witnessed their 1904 wedding.",
     "photos": [],
@@ -6091,8 +6091,8 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "edith_mary_eliza_macklam",
-    "name": "Edith Annie (1883–1969) & Mary Eliza Macklam (1887–1952)",
-    "shortName": "Edith & Mary Eliza Macklam",
+    "name": "Edith Annie ('Edie') Macklam (1883–1969)",
+    "shortName": "Edith Annie Macklam",
     "gen": 4,
     "branch": "maternal",
     "direct": false,
@@ -6125,13 +6125,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "herbert_albert_wallace",
-    "name": "Herbert John (b. 1901) & Albert Alfred Wallace — H. & A. Wallace",
-    "shortName": "H. & A. Wallace (Philatector)",
+    "name": "Herbert John Wallace (b. 1901) — H. & A. Wallace",
+    "shortName": "Herbert John Wallace",
     "gen": 5,
     "branch": "maternal",
     "direct": false,
-    "dates": "1901 – 1960s",
-    "roleShort": "94 Old Broad St · Philatector",
+    "dates": "b. 1901",
+    "roleShort": "Philatelist (London Wall)",
     "relation": "Second Cousins (Sons of Stamp King John Wallace)",
     "tagline": "Turned 94 Old Broad Street into a legendary City of London stamp emporium and made the Bakelite electric watermark detector 'The Philatector' (UK Patent GB522018A) famous worldwide.",
     "photos": [
@@ -6934,13 +6934,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "william_george_ogilvie_druggists",
-    "name": "William (1810–74) & George P. K. Ogilvie (1819–76)",
-    "shortName": "Druggists William & George",
+    "name": "William Ogilvie (1810–1874, Falkirk)",
+    "shortName": "William Ogilvie (1810)",
     "gen": 0,
     "branch": "maternal",
     "direct": false,
     "tier": "compact",
-    "dates": "1810–1874 & 1819–1876",
+    "dates": "1810 – 1874",
     "roleShort": "Dundee & Arbroath Druggists",
     "relation": "Tessa's maternal 3× great-uncles",
     "tagline": "Two apothecary-druggist brothers of David Aitken Ogilvie who lived together at 43 Todburn Lane, Dundee in 1851 and practiced at 2 Millgate Loan, Arbroath.",
@@ -6963,13 +6963,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "margaret_elizabeth_jane_ogilvie",
-    "name": "Margaret (1808), Elizabeth (1816–99) & Jane (1820–1901)",
-    "shortName": "Margaret, Elizabeth & Jane",
+    "name": "Margaret Ogilvie (b. 1808)",
+    "shortName": "Margaret Ogilvie",
     "gen": 0,
     "branch": "maternal",
     "direct": false,
     "tier": "compact",
-    "dates": "1808 – 1901",
+    "dates": "b. 1808, Scotland",
     "roleShort": "Ogilvie Sisters",
     "relation": "Tessa's maternal 3× great-aunts",
     "tagline": "Three sisters of David Aitken Ogilvie: Margaret (b. 1808 Coupar Angus), Elizabeth (1816–1899), and Jane (c.1820–1901, married shipwright Stewart Robertson next door at 43 Todburn Lane).",
@@ -7016,8 +7016,8 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "william_elizabeth_caselaw",
-    "name": "William & Elizabeth Caselaw (fl. 1793, Newburn)",
-    "shortName": "Wm. & Elizabeth Caselaw",
+    "name": "William Caselaw (fl. 1793, Newburn)",
+    "shortName": "William Caselaw",
     "gen": 0,
     "branch": "maternal",
     "direct": true,
@@ -7251,14 +7251,14 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "albert_calvert_younger_sons",
-    "name": "Twins Roderick ('Rodrigo', Daffodil Breeder) & Paul John Calvert (1907–1963)",
-    "shortName": "Twins Roderick (Daffodils) & Paul Calvert",
+    "name": "Roderick ('Rodrigo') Frank Calvert (1907–1953) — RHS Daffodil Breeder",
+    "shortName": "Roderick Calvert",
     "gen": 0,
     "branch": "maternal",
     "direct": false,
     "tier": "compact",
-    "dates": "b. 31 Aug 1907 (Honiton) – 1953 / 1963",
-    "roleShort": "Albert F. Calvert's Younger Sons",
+    "dates": "31 Aug 1907 – 1953",
+    "roleShort": "Cornish Daffodil Breeder",
     "relation": "Tessa's 2nd cousins once removed",
     "tagline": "Astonishing twins: Roderick ('Rodrigo') became a famous Cornish RHS daffodil hybridizer at Coverack (m. in Durham 1942!), while twin Paul served with WWII Admiralty Scientific Research in Slough (son David 1941)!",
     "photos": [
@@ -7296,14 +7296,14 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "dolphe_daughters_calvert",
-    "name": "Grace Bernardine (d. 1932) & Evelyn M. Calvert (b. 1899)",
-    "shortName": "Grace & Evelyn Calvert",
+    "name": "Evelyn Mary Calvert (b. 1899) — Actress & Last of 25 Cintra Park",
+    "shortName": "Evelyn Mary Calvert",
     "gen": 0,
     "branch": "maternal",
     "direct": false,
     "tier": "compact",
-    "dates": "1899 – post-1939",
-    "roleShort": "Dolphe Calvert's Daughters",
+    "dates": "b. 1899",
+    "roleShort": "Actress (25 Cintra Park)",
     "relation": "Tessa's 2nd cousins once removed",
     "tagline": "Daughters of boat-builder Eudolphine ('Dolphe') Calvert and Australian wife Bernardine Haugh: Australia-born Grace Bernardine and retired actress Evelyn.",
     "photos": [],
@@ -7644,8 +7644,8 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "edward_hannah_wells",
-    "name": "Edward & Hannah Wells (fl. 1827, Daventry)",
-    "shortName": "Edward & Hannah Wells",
+    "name": "Edward Wells (fl. 1827, Daventry)",
+    "shortName": "Edward Wells",
     "gen": 0,
     "branch": "paternal",
     "direct": true,
@@ -7725,13 +7725,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "emily_elizabeth_jane_maria_linnell",
-    "name": "Emily (1829), Elizabeth Ann (1832), Jane (1834) & Maria (1837)",
-    "shortName": "Emily, Elizabeth, Jane & Maria",
+    "name": "Emily Linnell (b. 1829)",
+    "shortName": "Emily Linnell",
     "gen": 0,
     "branch": "paternal",
     "direct": false,
     "tier": "compact",
-    "dates": "1829 – 1837+",
+    "dates": "b. 1829, Daventry",
     "roleShort": "Elder Daughters of 10 Market Place",
     "relation": "Geoff's 3× great-aunts",
     "tagline": "Four Daventry daughters of Charles Linnell & Ann Whitmell baptized at Holy Cross between 1829 and 1837.",
@@ -7741,7 +7741,7 @@ window.HERITAGE_PEOPLE = [
       "mid_holy_cross_daventry"
     ],
     "bio": [
-      "Baptized at Holy Cross, Daventry to plumber-glazier [[charles_linnell|Charles Linnell]] and [[ann_whitmell|Ann Whitmell]]: Emily (5 Jan 1829), Elizabeth Ann (25 Sep 1832), Jane (6 Mar 1834), and Maria (26 Dec 1837) — helping fill the bustling household above the workshop at 10 Market Place."
+      "Daughter of [[charles_linnell|Charles Linnell]] & [[ann_whitmell|Ann Whitmell]], enumerated at 10 Market Place, Daventry in the 1851 Census."
     ],
     "parents": [
       "charles_linnell",
@@ -7752,13 +7752,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "selina_harriet_frances_eliza_linnell",
-    "name": "Selina (c.1842), Harriet (c.1844), Frances (1846–55) & Eliza (1849)",
-    "shortName": "Selina, Harriet, Frances & Eliza",
+    "name": "Selina Linnell (b. c.1842)",
+    "shortName": "Selina Linnell",
     "gen": 0,
     "branch": "paternal",
     "direct": false,
     "tier": "compact",
-    "dates": "c.1842 – 1855+",
+    "dates": "b. c.1842, Daventry",
     "roleShort": "Younger Daughters of 10 Market Place",
     "relation": "Geoff's 3× great-aunts",
     "tagline": "Four youngest daughters of Charles Linnell & Ann Whitmell — including Selina (c.1842) and Harriet (c.1844) baptized together on 19 June 1844, and little Frances buried aged 9 in 1855.",
@@ -7781,7 +7781,7 @@ window.HERITAGE_PEOPLE = [
       "mid_holy_cross_daventry"
     ],
     "bio": [
-      "Youngest four girls of [[charles_linnell|Charles Linnell]] and [[ann_whitmell|Ann Whitmell]] at 10 Market Place, Daventry: sisters Selina (c.1842) and Harriet (c.1844) (both baptized 19 June 1844), Frances (bap. 26 Jan 1848, buried 14 July 1855 aged 9), and youngest child Eliza (bap. 19 March 1849)."
+      "Younger daughter of [[charles_linnell|Charles Linnell]] & [[ann_whitmell|Ann Whitmell]], raised at 10 Market Place, Daventry."
     ],
     "parents": [
       "charles_linnell",
@@ -7792,13 +7792,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "john_linnell_1839_1841",
-    "name": "John I (1839–40) & John II Linnell (1841)",
-    "shortName": "Johns I & II (1839, 1841)",
+    "name": "John Linnell I (1839–1840)",
+    "shortName": "John Linnell (1839)",
     "gen": 0,
     "branch": "paternal",
     "direct": false,
     "tier": "compact",
-    "dates": "1839–1840 & bap. 25 Feb 1841",
+    "dates": "1839 – 1840",
     "roleShort": "Sons of Charles & Ann",
     "relation": "Geoff's 3× great-uncles",
     "tagline": "Two sons named John baptized at Holy Cross, Daventry: the first buried aged 15 months in July 1840, and his younger namesake baptized seven months later.",
@@ -7807,7 +7807,7 @@ window.HERITAGE_PEOPLE = [
       "mid_holy_cross_daventry"
     ],
     "bio": [
-      "Poignant testimony to Victorian childhood in [[charles_linnell|Charles Linnell]] and [[ann_whitmell|Ann Whitmell]]'s large Daventry family: baby John (bap. 29 July 1839) died aged 15 months on 23 July 1840, and his parents bestowed his name again upon a baby brother baptized on 25 February 1841."
+      "Infant son of [[charles_linnell|Charles Linnell]] & [[ann_whitmell|Ann Whitmell]], died in infancy in Daventry."
     ],
     "parents": [
       "charles_linnell",
@@ -7856,13 +7856,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "elisha_sr_elder_sons",
-    "name": "George (1785), Thomas (1787) & Richard Linnell (1789)",
-    "shortName": "George, Thomas & Richard",
+    "name": "George Linnell (bap. 1785)",
+    "shortName": "George Linnell",
     "gen": 0,
     "branch": "paternal",
     "direct": false,
     "tier": "compact",
-    "dates": "1785 – 1789+",
+    "dates": "bap. 1785, Daventry",
     "roleShort": "Elder Sons of Elisha Sr.",
     "relation": "Geoff's 4× great-uncles",
     "tagline": "First three sons of Elisha Linnell Sr. and Emma Piercy born in Daventry before brother Charles.",
@@ -7876,7 +7876,7 @@ window.HERITAGE_PEOPLE = [
       "mid_holy_cross_daventry"
     ],
     "bio": [
-      "The three eldest sons born in Daventry to horsekeeper [[elisha_linnell_sr|Elisha Linnell Sr.]] and [[emma_piercy_linnell|Emma Piercy]]: George (b. 10 Jan 1785), Thomas (b. 8 Jan 1787), and Richard (b. 16 Mar 1789)."
+      "Eldest son of [[elisha_linnell_sr|Elisha Linnell Sr.]] & [[emma_piercy_linnell|Emma Piercy]], baptized at Holy Cross, Daventry."
     ],
     "parents": [
       "elisha_linnell_sr",
@@ -7887,13 +7887,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "elisha_sr_daughters_elishas",
-    "name": "Ann (1791), Sarah (1797) & Elishas (1801–04, 1806)",
-    "shortName": "Ann, Sarah & Young Elishas",
+    "name": "Ann Linnell (bap. 1791)",
+    "shortName": "Ann Linnell",
     "gen": 0,
     "branch": "paternal",
     "direct": false,
     "tier": "compact",
-    "dates": "1791 – 1806+",
+    "dates": "bap. 1791, Daventry",
     "roleShort": "Siblings of Charles Linnell",
     "relation": "Geoff's 4× great-aunts & uncles",
     "tagline": "Four more children of Elisha Sr. and Emma Piercy in Daventry, alongside brothers John (1793), Edward (1803), and sister Catherine (1795).",
@@ -7902,7 +7902,7 @@ window.HERITAGE_PEOPLE = [
       "mid_holy_cross_daventry"
     ],
     "bio": [
-      "Born in Daventry to [[elisha_linnell_sr|Elisha Linnell Sr.]] and [[emma_piercy_linnell|Emma Piercy]]: Ann (b. 5 Jun 1791), Sarah (b. 27 Apr 1797), infant Elisha (b. 6 Jul 1801, buried Jan 1804 aged 2), and youngest son Elisha (b. 22 Mar 1806)."
+      "Daughter of [[elisha_linnell_sr|Elisha Linnell Sr.]] & [[emma_piercy_linnell|Emma Piercy]], baptized at Holy Cross, Daventry."
     ],
     "parents": [
       "elisha_linnell_sr",
@@ -7943,14 +7943,14 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "andrew_charles_watkins",
-    "name": "Andrew (1853, Carpenter) & Charles Watkins Jr. (1851)",
-    "shortName": "Andrew & Charles Watkins",
+    "name": "Andrew Watkins (b. 1853, Hellidon)",
+    "shortName": "Andrew Watkins",
     "gen": 0,
     "branch": "paternal",
     "direct": false,
     "tier": "featured",
-    "dates": "b. 1851 & 1853",
-    "roleShort": "Brothers of Annie & Levi Watkins",
+    "dates": "b. 1853, Hellidon",
+    "roleShort": "Hellidon Carpenter",
     "relation": "Geoff's 2× great-uncles",
     "tagline": "Hellidon builder who moved to Nuneaton (d. Dec 1930, £1,414) — father of Nuneaton Borough F.C. Chairman Harry Watkins, Sir Seymour Hicks stage star 'Nina Vivienne', and Chief Goods Foreman Levi Charles Watkins!",
     "photos": [
@@ -8040,13 +8040,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "loughton_younger_siblings",
-    "name": "William Adlard (1879–82), James (1887), Priscilla (1890) & Adlard (1892–93) Loughton",
-    "shortName": "William, James, Priscilla & Adlard",
+    "name": "James Loughton (b. 1887, Great Alne)",
+    "shortName": "James Loughton (1887)",
     "gen": 0,
     "branch": "paternal",
     "direct": false,
     "tier": "compact",
-    "dates": "1879 – 1900s",
+    "dates": "b. 1887, Great Alne",
     "roleShort": "Nuneaton Loughton Siblings",
     "relation": "Geoff's great-aunts & uncles",
     "tagline": "Four further children of James Adlard Loughton and Mary Ann Bosworth alongside Frederick, Thomas Henry, Sarah Ann, Martha Mowbray, and Harry Blythe.",
@@ -8451,8 +8451,8 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "amy_annie_may_watkins",
-    "name": "Amy Moore, Annie Adeline, May & William Watkins",
-    "shortName": "Amy, Annie, May & Wm. Watkins",
+    "name": "Amy Moore Watkins",
+    "shortName": "Amy Moore Watkins",
     "gen": 2,
     "branch": "paternal",
     "direct": false,
@@ -8567,13 +8567,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "rodney_patrick_cure",
-    "name": "Rodney H. (b. 1946) & Patrick C. Cure (b. 1950)",
-    "shortName": "Rodney & Patrick Cure",
+    "name": "Rodney H. Cure (b. 1946)",
+    "shortName": "Rodney H. Cure",
     "gen": -1,
     "branch": "paternal",
     "direct": false,
     "tier": "compact",
-    "dates": "b. 1946 & 1950",
+    "dates": "b. 1946",
     "roleShort": "Sons of Pte. Charles F. H. Cure",
     "relation": "Children of Charles Frank Hilton Cure & Josephine Hart",
     "kinship": "Philip & Kristian's 2nd cousins (Geoff's 1C1R)",
@@ -8589,13 +8589,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "stephanie_jennifer_cure",
-    "name": "Stephanie J. (b. 1950) & Jennifer E. Cure (b. 1954)",
-    "shortName": "Stephanie & Jennifer Cure",
+    "name": "Stephanie J. Cure (b. 1950)",
+    "shortName": "Stephanie J. Cure",
     "gen": -1,
     "branch": "paternal",
     "direct": false,
     "tier": "compact",
-    "dates": "b. 1950 & 1954",
+    "dates": "b. 1950",
     "roleShort": "Daughters of Robert William Cure",
     "relation": "Children of Robert William Cure & Jean Campbell",
     "kinship": "Philip & Kristian's 2nd cousins (Geoff's 1C1R)",
@@ -8801,8 +8801,8 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "ada_maud_donnaven_gallagher",
-    "name": "Ada Maud Donnaven (b. 1873) & James Richard Gallagher",
-    "shortName": "Ada Maud Donnaven Gallagher",
+    "name": "Ada Maud (Donnaven) Gallagher (b. 1873)",
+    "shortName": "Ada Maud Gallagher",
     "gen": 2,
     "branch": "paternal",
     "direct": false,
@@ -8833,8 +8833,8 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "james_albert_bert_gallagher",
-    "name": "James Albert ('Bert') Gallagher & Pat Dill (Sierra Leone)",
-    "shortName": "Bert Gallagher (Sierra Leone)",
+    "name": "James Albert ('Bert') Gallagher (Sierra Leone)",
+    "shortName": "Bert Gallagher",
     "gen": 1,
     "branch": "paternal",
     "direct": false,
@@ -8870,13 +8870,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "anthony_brian_peter_gallagher",
-    "name": "Anthony (1929–2001), Brian & Peter C. J. Gallagher",
-    "shortName": "Anthony, Brian & Peter Gallagher",
+    "name": "Anthony Gallagher (1929–2001)",
+    "shortName": "Anthony Gallagher",
     "gen": 0,
     "branch": "paternal",
     "direct": false,
     "tier": "compact",
-    "dates": "1929 – 2001+",
+    "dates": "1929 – 2001",
     "roleShort": "Three Elder Sierra Leone Gallagher Sons",
     "relation": "Sons of Bert Gallagher & Pat Dill",
     "kinship": "Geoff's maternal 2nd cousins",
@@ -8930,13 +8930,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "james_william_loughton_1882",
-    "name": "James (d. 1882) & William Adlard Loughton (1879–1882)",
-    "shortName": "James & Wm. Loughton (1882)",
+    "name": "James Loughton (c.1875–Jul 1882)",
+    "shortName": "James Loughton (d.1882)",
     "gen": 2,
     "branch": "paternal",
     "direct": false,
     "tier": "compact",
-    "dates": "d. July & Dec 1882 (Oversley Mill)",
+    "dates": "c.1875 – Jul 1882",
     "roleShort": "Twin Oversley Mill Tragedies",
     "relation": "Young sons of James Adlard Loughton",
     "kinship": "Geoff's paternal great-uncles",
@@ -8951,7 +8951,7 @@ window.HERITAGE_PEOPLE = [
       "mid_oversley_mill_alcester"
     ],
     "bio": [
-      "Victorian newspapers uncovered a double bereavement endured by [[james_adlard_loughton|James Adlard Loughton]] while running Oversley Mill near Alcester, Warwickshire: in June/July 1882 his seven-year-old son James drowned in the River Arrow yards from the mill (*Leamington Spa Courier*, 1 July 1882), and just six months later, on 27 December 1882, three-year-old William Adlard Loughton (b. Q4 1879 Leicester, MMN Bosworth) also passed away at Oversley Mill (*Alcester Chronicle*, 30 Dec 1882)."
+      "Seven-year-old son of [[james_adlard_loughton|James Adlard Loughton]] who tragically drowned in the River Arrow at Oversley Mill, Alcester in July 1882."
     ],
     "sources": [
       {
@@ -8966,8 +8966,8 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "thomas_loughton_hinckley",
-    "name": "Thomas Loughton jun. & Joseph Laughton (b. 1872)",
-    "shortName": "Thomas & Joseph Loughton",
+    "name": "Thomas Loughton Jr. (Hinckley)",
+    "shortName": "Thomas Loughton Jr.",
     "gen": 2,
     "branch": "paternal",
     "direct": false,
@@ -9053,8 +9053,8 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "mary_ann_faulkner_murcott",
-    "name": "Mary Ann Faulkner (1827–c.1866) & George Murcott (NZ 1856)",
-    "shortName": "Mary Ann Faulkner (NZ 1856)",
+    "name": "Mary Ann (Faulkner) Murcott (1827–c.1866, NZ)",
+    "shortName": "Mary Ann Faulkner",
     "gen": 4,
     "branch": "paternal",
     "direct": false,
@@ -9086,13 +9086,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "thomas_lucy_murcott_nz",
-    "name": "Thomas (1851–85), William, Mary Ann & Lucy Anna Murcott",
-    "shortName": "Murcott Children (Nelson, NZ)",
+    "name": "Thomas Murcott (1851–1885, NZ)",
+    "shortName": "Thomas Murcott",
     "gen": 3,
     "branch": "paternal",
     "direct": false,
     "tier": "compact",
-    "dates": "1851 – 1935 (Nelson, NZ)",
+    "dates": "1851 – 1885, NZ",
     "roleShort": "Second-Generation NZ Pioneers",
     "relation": "Children of Mary Ann Faulkner & George Murcott",
     "kinship": "Geoff's 2nd cousins 3× removed",
@@ -9146,13 +9146,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "annie_murcott_russ_nz",
-    "name": "Annie (Murcott) Russ (1886–1967) & James Faulkner Murcott",
-    "shortName": "Annie Russ & J. F. Murcott (NZ)",
+    "name": "Annie (Murcott) Russ (1886–1967, NZ)",
+    "shortName": "Annie Murcott Russ",
     "gen": 2,
     "branch": "paternal",
     "direct": false,
     "tier": "compact",
-    "dates": "1881 – 1967 (Nelson, NZ)",
+    "dates": "1886 – 1967, NZ",
     "roleShort": "Nelson–Tasman Cousins (Incl. Verdun Russ)",
     "relation": "Grandchildren of Mary Ann Faulkner & George Murcott",
     "kinship": "Geoff's 3rd cousins 2× removed",
@@ -9205,14 +9205,14 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "redgrave_acting_dynasty",
-    "name": "Sir Michael (1908–85), Vanessa, Corin & Lynn Redgrave",
-    "shortName": "The Redgrave Acting Dynasty",
+    "name": "Sir Michael Redgrave (1908–1985)",
+    "shortName": "Sir Michael Redgrave",
     "gen": 4,
     "branch": "paternal",
     "direct": false,
     "tier": "featured",
-    "dates": "1824 – Present",
-    "roleShort": "Britain's Foremost Theatrical Dynasty",
+    "dates": "1908 – 1985",
+    "roleShort": "Stage & Screen Actor",
     "relation": "Descendants of Mary Whitmell & Thomas Redgrave",
     "kinship": "Geoff's Crick Whitmell collateral cousins",
     "tagline": "From Crick-born Cornelius Redgrave (1824) through silent-film actor Roy Redgrave to Sir Michael Redgrave, Oscar-winner Vanessa Redgrave, Corin, Lynn, Natasha & Joely Richardson.",
@@ -9286,13 +9286,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "neil_adele_mears",
-    "name": "Neil H. J. (b. 1969) & Adele G. C. Mears (b. 1974)",
-    "shortName": "Neil & Adele Mears",
+    "name": "Neil H. J. Mears (b. 1969)",
+    "shortName": "Neil H. J. Mears",
     "gen": -1,
     "branch": "maternal",
     "direct": false,
     "tier": "compact",
-    "dates": "b. 1969 & 1974 (Surrey)",
+    "dates": "b. 1969",
     "roleShort": "Children of Elaina (Bossey) Mears",
     "relation": "Children of Elaina C. Bossey & Mears",
     "kinship": "Philip & Kristian's 2nd cousins (Tessa's 1C1R)",
@@ -9376,14 +9376,14 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "william_bernadine_wallace",
-    "name": "William Wallace & Bernadine Clara (Wallace) Mepham",
-    "shortName": "William & Bernadine Wallace",
+    "name": "William H. Wallace (b. 1910, Bournemouth)",
+    "shortName": "William H. Wallace",
     "gen": 1,
     "branch": "maternal",
     "direct": false,
     "tier": "compact",
-    "dates": "c.1900s – 1954+",
-    "roleShort": "Wallace Bros. Bournemouth & Co-Executrix (£21,165)",
+    "dates": "b. 1910",
+    "roleShort": "Bournemouth Stamp Dealer",
     "relation": "Children of John Alfred Grace Wallace",
     "kinship": "Tessa's 2nd cousins once removed",
     "tagline": "William continued the philatelic house as Wallace Bros. in Bournemouth; sister Bernadine Clara Mepham co-executed their father's £21,165 estate in September 1954.",
@@ -9502,8 +9502,8 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "rosemary_marcia_joy_jim_sowerby",
-    "name": "Rosemary, Marcia, Joy & Jim Sowerby (Sydney)",
-    "shortName": "Rosemary, Marcia, Joy & Jim",
+    "name": "Rosemary Sowerby (Sydney, NSW)",
+    "shortName": "Rosemary Sowerby",
     "gen": 1,
     "branch": "maternal",
     "direct": false,
@@ -9529,8 +9529,8 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "ann_john_sowerby_au",
-    "name": "Ann & John Sowerby (Maroubra, NSW)",
-    "shortName": "Ann & John Sowerby (NSW)",
+    "name": "Ann Sowerby (Maroubra, NSW)",
+    "shortName": "Ann Sowerby",
     "gen": 0,
     "branch": "maternal",
     "direct": false,
@@ -9556,8 +9556,8 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "kate_cassie_sowerby_au",
-    "name": "Kate & Cassie Sowerby (NSW, Australia)",
-    "shortName": "Kate & Cassie Sowerby (AU)",
+    "name": "Kate Sowerby (NSW, Australia)",
+    "shortName": "Kate Sowerby",
     "gen": -1,
     "branch": "maternal",
     "direct": false,
@@ -9677,13 +9677,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "charles_edward_sowerby",
-    "name": "Charles Edward (1795–1842) & John Edward Sowerby (1825–70)",
-    "shortName": "Charles E. & John E. Sowerby",
+    "name": "Charles Edward Sowerby (1795–1842)",
+    "shortName": "Charles E. Sowerby",
     "gen": 5,
     "branch": "maternal",
     "direct": false,
     "tier": "compact",
-    "dates": "1795 – 1870",
+    "dates": "1795 – 1842",
     "roleShort": "Botanical Publishers · Ferns of Great Britain",
     "relation": "Youngest son & grandson of James Sowerby",
     "kinship": "Tessa's 4× great-uncle & 1C4R",
@@ -9704,14 +9704,14 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "henry_charlotte_sowerby",
-    "name": "Henry (1825–91, Melbourne) & Charlotte Sowerby (1820–65)",
-    "shortName": "Henry (Melb. 1854) & Charlotte",
+    "name": "Henry Sowerby (1825–1891, Melbourne)",
+    "shortName": "Henry Sowerby",
     "gen": 4,
     "branch": "maternal",
     "direct": false,
     "tier": "standard",
-    "dates": "1820 – 1891 (London & Melbourne)",
-    "roleShort": "1854 Melbourne Gold Miner & Botanical Painter",
+    "dates": "1825 – 1891, Melbourne",
+    "roleShort": "Popular Mineralogy / Burke & Wills Applicant",
     "relation": "Younger siblings of G. B. Sowerby II",
     "kinship": "Tessa's 3× great-uncle & 3× great-aunt",
     "tagline": "Henry Sowerby (Linnean Society curator & author of Popular Mineralogy) emigrated to Melbourne in 1854 — 46 years before GBS IV! Sister Charlotte illustrated The Illustrated Bouquet.",
@@ -9740,8 +9740,8 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "william_sowerby_jellyfish",
-    "name": "William Sowerby (1827–1906) & Sarah Salter",
-    "shortName": "Wm. Sowerby (Jellyfish) & Sarah",
+    "name": "William Sowerby (1827–1906) — Jellyfish Discoverer",
+    "shortName": "William Sowerby",
     "gen": 4,
     "branch": "maternal",
     "direct": false,
@@ -9772,8 +9772,8 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "joseph_sowerby_grace_seguier",
-    "name": "Joseph Sowerby (c.1829–70) & Grace Séguier",
-    "shortName": "Joseph Sowerby & Grace Séguier",
+    "name": "Joseph Sowerby (c.1829–1870)",
+    "shortName": "Joseph Sowerby",
     "gen": 4,
     "branch": "maternal",
     "direct": false,
@@ -9831,8 +9831,8 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "florence_sowerby_drake",
-    "name": "Florence (Sowerby) Drake (1857–1939) & Rev. S. B. Drake",
-    "shortName": "Florence Sowerby Drake (China)",
+    "name": "Florence (Sowerby) Drake (1857–1939, China)",
+    "shortName": "Florence Sowerby Drake",
     "gen": 3,
     "branch": "maternal",
     "direct": false,
@@ -9902,13 +9902,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "flora_grace_sowerby_mccoy",
-    "name": "Flora Grace (Sowerby) McCoy (1884–1975) & Edward S. Sowerby",
-    "shortName": "Flora McCoy & Edward Sowerby",
+    "name": "Flora Grace (Sowerby) McCoy (1884–1975)",
+    "shortName": "Flora G. Sowerby McCoy",
     "gen": 2,
     "branch": "maternal",
     "direct": false,
     "tier": "compact",
-    "dates": "1884 – 1975 (China · CA · SA)",
+    "dates": "1884 – 1975",
     "roleShort": "Siblings of Arthur de Carle Sowerby",
     "relation": "Children of Rev. Arthur Sowerby & Louisa Clayton",
     "kinship": "Tessa's 3rd cousins 2× removed",
@@ -9962,14 +9962,14 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "henry_burgess_drake",
-    "name": "Henry Burgess Drake (1894–1963) & Eric Sowerby Drake",
-    "shortName": "H. B. Drake (Lovecraft) & Eric",
+    "name": "Henry Burgess Drake (1894–1963) — Novelist",
+    "shortName": "Henry Burgess Drake",
     "gen": 2,
     "branch": "maternal",
     "direct": false,
     "tier": "standard",
-    "dates": "1894 – 1988 (Seoul · UK · Sydney)",
-    "roleShort": "Novelist Praised by H. P. Lovecraft & Sydney Master",
+    "dates": "1894 – 1963",
+    "roleShort": "Lovecraft-Praised Author",
     "relation": "Sons of Florence Sowerby & Rev. Samuel Bingham Drake",
     "kinship": "Tessa's 3rd cousins 2× removed",
     "tagline": "Henry taught in Seoul (Keijo) and wrote the occult classic The Shadowy Thing, praised by H. P. Lovecraft (and later illustrated by Mervyn Peake); brother Eric taught at The King's School, Parramatta.",
@@ -10021,13 +10021,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "matthew_rebecca_linnell",
-    "name": "Matthew Peter D. (b. 1973) & Rebecca Elizabeth Linnell (b. 1975)",
-    "shortName": "Matthew & Rebecca Linnell",
+    "name": "Matthew Peter D. Linnell (b. 1973)",
+    "shortName": "Matthew Linnell",
     "gen": -1,
     "branch": "paternal",
     "direct": false,
     "tier": "standard",
-    "dates": "b. 1973 & 1975 (Manchester)",
+    "dates": "b. 1973",
     "roleShort": "Children of Uncle Don & Patricia Linnell",
     "relation": "Children of Harry Donovan ('Don') Linnell & Patricia A. Chamberlain",
     "kinship": "Philip & Kristian's paternal 1st cousins",
@@ -10052,13 +10052,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "suzanne_christine_linnell",
-    "name": "Suzanne F. (b. 1952) & Christine L. Linnell (b. 1956)",
-    "shortName": "Suzanne & Christine Linnell",
+    "name": "Suzanne F. Linnell (b. 1952)",
+    "shortName": "Suzanne Linnell",
     "gen": 0,
     "branch": "paternal",
     "direct": false,
     "tier": "standard",
-    "dates": "b. 1952 & 1956 (Derby)",
+    "dates": "b. 1952",
     "roleShort": "Daughters of Uncle Neville Charles Linnell",
     "relation": "Daughters of Neville Charles Linnell & Barbara L. Green",
     "kinship": "Geoff's paternal 1st cousins",
@@ -10083,13 +10083,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "anne_mary_louise_kay",
-    "name": "Anne Stephanie (b. 1974) & Mary Louise Kay (b. 1976)",
-    "shortName": "Anne & Mary Louise Kay",
+    "name": "Anne Stephanie Kay (b. 1974)",
+    "shortName": "Anne Stephanie Kay",
     "gen": -1,
     "branch": "paternal",
     "direct": false,
     "tier": "standard",
-    "dates": "b. 1974 & 1976 (Bracknell)",
+    "dates": "b. 1974",
     "roleShort": "Daughters of Garth Kay",
     "relation": "Daughters of Garth Kay & Coole",
     "kinship": "Philip & Kristian's maternal-paternal 2nd cousins (Geoff's 1C1R)",
@@ -10114,13 +10114,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "charley_dan_fred_watkins",
-    "name": "Charley Harry (1875), Dan, Fred, Esther, Thomas & Frank Watkins",
-    "shortName": "Charley, Dan, Fred & Frank Watkins",
+    "name": "Charley Harry Watkins (b. 1875)",
+    "shortName": "Charley Watkins",
     "gen": 2,
     "branch": "paternal",
     "direct": false,
     "tier": "compact",
-    "dates": "1875 – 1920s (Hellidon → Nuneaton)",
+    "dates": "b. 1875, Hellidon",
     "roleShort": "Andrew Watkins's 15-Child Household",
     "relation": "Children of Andrew Watkins & Esther Goode (1881–1911 Censuses)",
     "kinship": "Geoff's 1st cousins 2× removed",
@@ -10145,8 +10145,8 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "james_macklam_5_children",
-    "name": "Janice, Sarah, Clive, Kathleen & Jacqueline Macklam",
-    "shortName": "Janice, Sarah, Clive, Kathleen & Jacqueline",
+    "name": "Janice Macklam",
+    "shortName": "Janice Macklam",
     "gen": -1,
     "branch": "maternal",
     "direct": false,
@@ -10172,13 +10172,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "isobel_macklam_mitchell_children",
-    "name": "Christopher (1971), Peter (1973) & Stephanie Mitchell (1976)",
-    "shortName": "Christopher, Peter & Stephanie Mitchell",
+    "name": "Christopher Mitchell (b. 1971)",
+    "shortName": "Christopher Mitchell",
     "gen": -1,
     "branch": "maternal",
     "direct": false,
     "tier": "standard",
-    "dates": "b. 1971 – 1976 (Newcastle & Kent)",
+    "dates": "b. 1971",
     "roleShort": "3 Children of Isobel Macklam & Robert Mitchell",
     "relation": "Children of Isobel M. Macklam (b. 1949 Leeds) & Robert Mitchell",
     "kinship": "Philip & Kristian's maternal 2nd cousins (Tessa's 1C1R)",
@@ -10228,13 +10228,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "pamela_neil_calvert",
-    "name": "Pamela V. (b. 1940) & Neil H. Calvert (b. 1947)",
-    "shortName": "Pamela & Neil Calvert",
+    "name": "Pamela V. Calvert (b. 1940)",
+    "shortName": "Pamela V. Calvert",
     "gen": 0,
     "branch": "maternal",
     "direct": false,
     "tier": "compact",
-    "dates": "b. 1940 (Notts) & 1947 (Cheshire)",
+    "dates": "b. 1940",
     "roleShort": "Children of Capt. Albert Cyril Calvert MC",
     "relation": "Children of Capt. Albert Cyril Holcombe Calvert MC & Vera Stokes",
     "kinship": "Tessa's maternal 3rd cousins (Philip & Kristian's 3C1R)",
@@ -10255,13 +10255,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "christopher_ann_calvert",
-    "name": "Christopher M. (b. 1933) & Ann V. Calvert (b. 1938)",
-    "shortName": "Christopher & Ann Calvert",
+    "name": "Christopher M. Calvert (b. 1933)",
+    "shortName": "Christopher M. Calvert",
     "gen": 0,
     "branch": "maternal",
     "direct": false,
     "tier": "compact",
-    "dates": "b. 1933 (Hendon) & 1938 (Uxbridge)",
+    "dates": "b. 1933",
     "roleShort": "Children of Leonard E. L. Calvert (Bank of England)",
     "relation": "Children of Leonard Edward Lawrence Calvert & Phyllis Mary Newnham",
     "kinship": "Tessa's maternal 3rd cousins",
@@ -10309,13 +10309,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "mabel_lilian_myron_wallace",
-    "name": "Mabel (1897), Lilian (1899) & Myron Annie Wallace (1908–78)",
-    "shortName": "Mabel, Lilian & Myron Wallace",
+    "name": "Mabel Wallace (b. 1897)",
+    "shortName": "Mabel Wallace",
     "gen": 1,
     "branch": "maternal",
     "direct": false,
     "tier": "compact",
-    "dates": "1897 – 1978 (London & Penge)",
+    "dates": "b. 1897",
     "roleShort": "Three Older/Younger Daughters of Stamp King John Wallace",
     "relation": "Daughters of John Alfred Grace Wallace & Clara Middleton",
     "kinship": "Tessa's 2nd cousins once removed",
@@ -10336,13 +10336,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "clive_jean_wallace",
-    "name": "Clive T. (b. 1932) & Jean P. Wallace (b. 1931)",
-    "shortName": "Clive & Jean Wallace",
+    "name": "Clive T. Wallace (b. 1932)",
+    "shortName": "Clive T. Wallace",
     "gen": 0,
     "branch": "maternal",
     "direct": false,
     "tier": "compact",
-    "dates": "b. 1931 (Brentford) & 1932 (Epsom)",
+    "dates": "b. 1932",
     "roleShort": "Children of H. & A. Wallace Partners Herbert & Albert",
     "relation": "Son of Herbert & Doris Wallace; daughter of Albert & Harriet Wallace",
     "kinship": "Tessa's 3rd cousins",
@@ -10363,13 +10363,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "ann_john_mepham",
-    "name": "Ann C. (b. 1932) & John R. Mepham (b. 1936)",
-    "shortName": "Ann & John Mepham",
+    "name": "Ann C. Mepham (b. 1932)",
+    "shortName": "Ann C. Mepham",
     "gen": 0,
     "branch": "maternal",
     "direct": false,
     "tier": "compact",
-    "dates": "b. 1932 (Croydon) & 1936 (Surrey)",
+    "dates": "b. 1932",
     "roleShort": "Children of Bernadine Clara Wallace & Robert Mepham",
     "relation": "Children of Bernadine Clara (Wallace) Mepham & Robert C. Mepham",
     "kinship": "Tessa's 3rd cousins",
@@ -10417,13 +10417,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "edwin_gordon_ogilvie_macklam",
-    "name": "Edwin O. (b. 1917) & Gordon O. Macklam (b. 1930)",
-    "shortName": "Edwin & Gordon Ogilvie Macklam",
+    "name": "Edwin Ogilvie Macklam Jr. (b. 1917)",
+    "shortName": "Edwin O. Macklam Jr.",
     "gen": 1,
     "branch": "maternal",
     "direct": false,
     "tier": "compact",
-    "dates": "b. 1917 & 1930 (Houghton-le-Spring)",
+    "dates": "b. 1917",
     "roleShort": "Sons of Edwin Ogilvie Macklam & Gertrude Blanckley",
     "relation": "Sons of AB Edwin Ogilvie Macklam & Gertrude Blanckley",
     "kinship": "Tessa's maternal 1st cousins once removed",
@@ -10448,13 +10448,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "braunston_linnell_children",
-    "name": "Anne (1864), Rosa, Hannah, Lucy & Joseph Linnell (Braunston)",
-    "shortName": "Anne, Rosa, Hannah, Lucy & Joseph",
+    "name": "Anne Linnell (b. 1864, Braunston)",
+    "shortName": "Anne Linnell (1864)",
     "gen": 3,
     "branch": "paternal",
     "direct": false,
     "tier": "compact",
-    "dates": "1864 – 1881+ (Cross Guns Inn, Braunston)",
+    "dates": "b. 1864, Braunston",
     "roleShort": "5 Children of Joseph John Linnell & Phillippa Johnson",
     "relation": "Children of Joseph John Linnell (1835–75) & Phillippa Johnson",
     "kinship": "Geoff's 1st cousins 3× removed",
@@ -10480,13 +10480,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "edward_george_4_children",
-    "name": "Louisa (1889), Edward G. (1892–1968), Ethel & Hannah Linnell",
-    "shortName": "Louisa, Edward G., Ethel & Hannah",
+    "name": "Louisa Linnell (b. 1889)",
+    "shortName": "Louisa Linnell",
     "gen": 2,
     "branch": "paternal",
     "direct": false,
     "tier": "compact",
-    "dates": "1889 – 1968 (Daventry → Nuneaton)",
+    "dates": "b. 1889, Daventry",
     "roleShort": "4 Children of Edward George Linnell & Hannah Cox",
     "relation": "Children of Edward George Linnell (b. 1854) & Hannah Cox",
     "kinship": "Geoff's 1st cousins 2× removed",
@@ -10507,13 +10507,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "charles_alice_linnell_3_sons",
-    "name": "Fred (1892), Cecil (1894) & Harry Linnell (1897, Daventry)",
-    "shortName": "Fred, Cecil & Harry Linnell",
+    "name": "Fred Linnell (b. 1892, Daventry)",
+    "shortName": "Fred Linnell",
     "gen": 2,
     "branch": "paternal",
     "direct": false,
     "tier": "compact",
-    "dates": "1892 – 1921+ (20 Warwick St, Daventry)",
+    "dates": "b. 1892, Daventry",
     "roleShort": "3 Sons of Wheelwright Charles Linnell & Alice",
     "relation": "Sons of Charles Linnell (b. 1863/64) & Alice",
     "kinship": "Geoff's 1st cousins 2× removed",
@@ -10534,13 +10534,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "harris_willars_linnell_cousins",
-    "name": "Dorothy (1904), Sidney (1905) & Marjorie Harris (1913) + Thomas & Dennis Willars",
-    "shortName": "Harris & Willars Cousins (Nuneaton)",
+    "name": "Dorothy Harris (b. 1904, Nuneaton)",
+    "shortName": "Dorothy Harris",
     "gen": 1,
     "branch": "paternal",
     "direct": false,
     "tier": "standard",
-    "dates": "1904 – 1921+ (Stewart St, Nuneaton)",
+    "dates": "b. 1904, Nuneaton",
     "roleShort": "5 Grandchildren of Henry Linnell via Sisters Annie & Margaret",
     "relation": "Children of Annie Eliza Harris (3) & Margaret A. Willars (2)",
     "kinship": "Geoff's paternal 1st cousins once removed",
@@ -10561,13 +10561,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "marilyn_coton_julie_deborah_kay",
-    "name": "Marilyn Coton (1955), Julie M. (1960) & Deborah J. Kay (1961)",
-    "shortName": "Marilyn Coton, Julie & Deborah Kay",
+    "name": "Marilyn Coton (b. 1955)",
+    "shortName": "Marilyn Coton",
     "gen": -1,
     "branch": "paternal",
     "direct": false,
     "tier": "compact",
-    "dates": "b. 1955 – 1961 (Nuneaton & Birmingham)",
+    "dates": "b. 1955",
     "roleShort": "3 Granddaughters of Uncle Bob Kay",
     "relation": "Daughter of Winifred G. Coton; daughters of Edward Hilton & Doreen Kay",
     "kinship": "Philip & Kristian's paternal 2nd cousins",
@@ -10592,13 +10592,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "gillian_jeanette_cure_1944",
-    "name": "Gillian & Jeanette Cure (Twins, b. Q2 1944)",
-    "shortName": "Gillian & Jeanette Cure (Twins)",
+    "name": "Gillian Cure (Twin, b. Q2 1944)",
+    "shortName": "Gillian Cure",
     "gen": 0,
     "branch": "paternal",
     "direct": false,
     "tier": "compact",
-    "dates": "b. Q2 1944 (Nuneaton, MMN Kay)",
+    "dates": "b. Q2 1944",
     "roleShort": "Wartime Cure–Kay Twin Daughters",
     "relation": "Twin Cure births (MMN Kay, Nuneaton Q2 1944)",
     "kinship": "Geoff's paternal-maternal Kay/Cure cousins",
@@ -10619,13 +10619,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "edna_vera_norma_loughton",
-    "name": "Edna (1914), Vera (1915) & Norma Loughton (1922) + Phyllis Powell (1909)",
-    "shortName": "Edna, Vera & Norma Loughton + Phyllis",
+    "name": "Edna Loughton (b. 1914)",
+    "shortName": "Edna Loughton",
     "gen": 1,
     "branch": "paternal",
     "direct": false,
     "tier": "compact",
-    "dates": "1909 – 1922+ (Atherstone & Hinckley)",
+    "dates": "b. 1914",
     "roleShort": "Sisters of WWII POW Norman T. Loughton & Martha's Daughter",
     "relation": "Daughters of Thomas Henry Loughton & Clara Shilton; dau. of Martha Mowbray Powell",
     "kinship": "Geoff's paternal 1st cousins once removed",
@@ -10682,8 +10682,8 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "george_john_ogilvie_winlaton",
-    "name": "George John Ogilvie (bap. 1843) & Annie Daglish (Winlaton/Blaydon)",
-    "shortName": "George John Ogilvie (Winlaton, 5 kids)",
+    "name": "George John Ogilvie (bap. 1843–Apr 1915, Winlaton)",
+    "shortName": "George John Ogilvie",
     "gen": 3,
     "branch": "maternal",
     "direct": false,
@@ -10729,7 +10729,7 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "richard_burch_1837",
-    "name": "Richard Burch & Wife (née Hope)",
+    "name": "Richard Burch (c.1800–1870) — Three-Patent Inventor",
     "shortName": "Richard Burch",
     "branch": "paternal",
     "direct": true,
@@ -10790,14 +10790,14 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "burch_aunts_latham",
-    "name": "Sarah Burch, Jane Elizabeth Latham & Brothers",
-    "shortName": "Sarah & Jane Burch",
+    "name": "Sarah Burch (c.1830–1900, Ardwick)",
+    "shortName": "Sarah Burch",
     "branch": "paternal",
     "direct": false,
     "tier": "standard",
     "gen": 3,
-    "dates": "1830 – 1912",
-    "roleShort": "'re Burch decd' Estate & Brothers",
+    "dates": "c.1830 – 14 Jan 1900",
+    "roleShort": "£1,193 Estate Aunt",
     "relation": "Geoff's 2× Great-Aunts & Uncles (Siblings of Mary Ann Burch)",
     "kinship": "Geoff's 2× great-aunts & 2× great-uncles (Philip's 3× great-aunts/uncles)",
     "tagline": "Aunt Sarah Burch ('re Burch decd', £1,193 intestate, 1900), administratrix Jane Elizabeth Latham (£2,453, mother of Vicar of Worsthorne), & four Heywood brothers",
@@ -11082,8 +11082,8 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "william_kay_elizabeth_spencer",
-    "name": "William Kay (b. 1828) & Elizabeth Spencer (d. 1886)",
-    "shortName": "William Kay & E. Spencer",
+    "name": "William Kay (b. 1828, Heywood)",
+    "shortName": "William Kay (1828)",
     "branch": "paternal",
     "direct": false,
     "tier": "standard",
@@ -11123,13 +11123,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "rochdale_kay_cousins",
-    "name": "The 'Rochdalians': James Spencer (1863–1923), Sarah Esther (1865–1917) & Louisa Kay (1866)",
-    "shortName": "Rochdale Kay Cousins",
+    "name": "James Spencer Kay (1863–1923)",
+    "shortName": "James Spencer Kay",
     "branch": "paternal",
     "direct": false,
     "tier": "standard",
     "gen": 2,
-    "dates": "1863 – 1923 (Middleton & Buxton)",
+    "dates": "1863 – 1923, Rochdale",
     "roleShort": "Alfred's 1st Cousins · 'The Rochdalians'",
     "relation": "Children of William Kay & Elizabeth Spencer (Geoff's 1st Cousins Twice Removed)",
     "kinship": "Geoff's 1st cousins twice removed ('The Rochdalians')",
@@ -11223,13 +11223,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "hilton_kay_heywood_children",
-    "name": "John Hilton (1854–56), Emmeline (1856–61), Mary (1859–61) & Sarah Ann Kay (1861–67)",
-    "shortName": "4 Young Heywood Kays",
+    "name": "John Hilton Kay Jr. (1854–1856)",
+    "shortName": "John Hilton Kay (1854)",
     "branch": "paternal",
     "direct": false,
     "tier": "compact",
     "gen": 2,
-    "dates": "1854 – 1867 (Heywood)",
+    "dates": "1854 – 1856",
     "roleShort": "Alfred's 4 Young Siblings",
     "relation": "Deceased Children of Hilton Kay & Mary Ann Burch (Geoff's Great-Uncles & Great-Aunts)",
     "kinship": "Geoff's great-uncles & great-aunts (d. young, Heywood)",
@@ -11261,14 +11261,14 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "robert_london_kay_children",
-    "name": "Eleanor 'Nellie' (1880, Actress), Hilton (1882–1943) & Ida Louisa Kay (1883)",
-    "shortName": "Nellie, Hilton & Ida Kay",
+    "name": "Eleanor 'Nellie' Kay (b. 1880) — Actress",
+    "shortName": "Eleanor 'Nellie' Kay",
     "branch": "paternal",
     "direct": false,
     "tier": "standard",
     "gen": 1,
-    "dates": "1880 – 1943 (London)",
-    "roleShort": "Robert & Emily's London Children",
+    "dates": "b. 1880",
+    "roleShort": "London Actress",
     "relation": "Children of Robert Dawson Kay & Emily Coulter (Geoff's 1st Cousins Once Removed)",
     "kinship": "Geoff's 1st cousins once removed (Winifred's London cousins)",
     "tagline": "Winifred & Marion's theatrical and motor-engineering London cousins at Lewisham, Hammersmith & 54 Chesterton Road W10",
@@ -11305,14 +11305,14 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "burch_latham_cousins_1900",
-    "name": "Rev. John Alfred Latham (1865), Walter Burch & Miss H. Burch",
-    "shortName": "Latham & Hyde Burch Cousins",
+    "name": "Rev. John Alfred Latham (b. 1865) — Vicar of Worsthorne",
+    "shortName": "Rev. John A. Latham",
     "branch": "paternal",
     "direct": false,
     "tier": "standard",
     "gen": 2,
-    "dates": "fl. 1865 – 1912 (Burnley & Hyde)",
-    "roleShort": "1900 Sarah Burch Estate Cousins",
+    "dates": "b. 1865",
+    "roleShort": "Vicar of Worsthorne",
     "relation": "1st Cousins of Alfred & Robert Kay (Geoff's 1st Cousins Twice Removed)",
     "kinship": "Geoff's 1st cousins twice removed (Burch & Latham cousins)",
     "tagline": "Vicar of Worsthorne (Rev. J. A. Latham) & Hyde cousins Walter and Miss H. Burch who shared Aunt Sarah Burch's £1,193 estate with Alfred in 1901",
@@ -11348,5 +11348,7208 @@ window.HERITAGE_PEOPLE = [
         "url": "https://probatesearch.service.gov.uk/"
       }
     ]
+  },
+  {
+    "id": "elizabeth_ann_linnell_1832",
+    "name": "Elizabeth Ann Linnell (b. 1832)",
+    "shortName": "Elizabeth Ann Linnell",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. 1832, Daventry",
+    "roleShort": "Elder Daughters of 10 Market Place",
+    "relation": "Geoff's 3× great-aunts",
+    "tagline": "Daughter of [[charles_linnell|Charles Linnell]] & [[ann_whitmell|Ann Whitmell]], enumerated at 10 Market Place, Daventry (1851 Census).",
+    "photos": [],
+    "locations": [
+      "mid_10_market_place",
+      "mid_holy_cross_daventry"
+    ],
+    "bio": [
+      "Daughter of [[charles_linnell|Charles Linnell]] & [[ann_whitmell|Ann Whitmell]], enumerated at 10 Market Place, Daventry (1851 Census)."
+    ],
+    "parents": [
+      "charles_linnell",
+      "ann_whitmell"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's 3× great-aunts"
+  },
+  {
+    "id": "jane_linnell_1834",
+    "name": "Jane Linnell (b. 1834)",
+    "shortName": "Jane Linnell",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. 1834, Daventry",
+    "roleShort": "Elder Daughters of 10 Market Place",
+    "relation": "Geoff's 3× great-aunts",
+    "tagline": "Daughter of [[charles_linnell|Charles Linnell]] & [[ann_whitmell|Ann Whitmell]], raised at 10 Market Place, Daventry.",
+    "photos": [],
+    "locations": [
+      "mid_10_market_place",
+      "mid_holy_cross_daventry"
+    ],
+    "bio": [
+      "Daughter of [[charles_linnell|Charles Linnell]] & [[ann_whitmell|Ann Whitmell]], raised at 10 Market Place, Daventry."
+    ],
+    "parents": [
+      "charles_linnell",
+      "ann_whitmell"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's 3× great-aunts"
+  },
+  {
+    "id": "maria_linnell_1837",
+    "name": "Maria Linnell (b. 1837)",
+    "shortName": "Maria Linnell",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. 1837, Daventry",
+    "roleShort": "Elder Daughters of 10 Market Place",
+    "relation": "Geoff's 3× great-aunts",
+    "tagline": "Daughter of [[charles_linnell|Charles Linnell]] & [[ann_whitmell|Ann Whitmell]], enumerated at 10 Market Place, Daventry (1851 Census).",
+    "photos": [],
+    "locations": [
+      "mid_10_market_place",
+      "mid_holy_cross_daventry"
+    ],
+    "bio": [
+      "Daughter of [[charles_linnell|Charles Linnell]] & [[ann_whitmell|Ann Whitmell]], enumerated at 10 Market Place, Daventry (1851 Census)."
+    ],
+    "parents": [
+      "charles_linnell",
+      "ann_whitmell"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's 3× great-aunts"
+  },
+  {
+    "id": "harriet_linnell_1844",
+    "name": "Harriet Linnell (b. c.1844)",
+    "shortName": "Harriet Linnell",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. c.1844, Daventry",
+    "roleShort": "Younger Daughters of 10 Market Place",
+    "relation": "Geoff's 3× great-aunts",
+    "tagline": "Daughter of [[charles_linnell|Charles Linnell]] & [[ann_whitmell|Ann Whitmell]], raised at 10 Market Place, Daventry.",
+    "photos": [],
+    "locations": [
+      "mid_10_market_place",
+      "mid_holy_cross_daventry"
+    ],
+    "bio": [
+      "Daughter of [[charles_linnell|Charles Linnell]] & [[ann_whitmell|Ann Whitmell]], raised at 10 Market Place, Daventry."
+    ],
+    "parents": [
+      "charles_linnell",
+      "ann_whitmell"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's 3× great-aunts"
+  },
+  {
+    "id": "frances_linnell_1846",
+    "name": "Frances Linnell (1846–1855)",
+    "shortName": "Frances Linnell",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "1846 – 1855, Daventry",
+    "roleShort": "Younger Daughters of 10 Market Place",
+    "relation": "Geoff's 3× great-aunts",
+    "tagline": "Daughter of [[charles_linnell|Charles Linnell]] & [[ann_whitmell|Ann Whitmell]]; died aged 9 in Daventry.",
+    "photos": [],
+    "locations": [
+      "mid_10_market_place",
+      "mid_holy_cross_daventry"
+    ],
+    "bio": [
+      "Daughter of [[charles_linnell|Charles Linnell]] & [[ann_whitmell|Ann Whitmell]]; died aged 9 in Daventry."
+    ],
+    "parents": [
+      "charles_linnell",
+      "ann_whitmell"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's 3× great-aunts"
+  },
+  {
+    "id": "eliza_linnell_1849",
+    "name": "Eliza Linnell (b. 1849)",
+    "shortName": "Eliza Linnell",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. 1849, Daventry",
+    "roleShort": "Younger Daughters of 10 Market Place",
+    "relation": "Geoff's 3× great-aunts",
+    "tagline": "Youngest daughter of [[charles_linnell|Charles Linnell]] & [[ann_whitmell|Ann Whitmell]], raised at 10 Market Place, Daventry.",
+    "photos": [],
+    "locations": [
+      "mid_10_market_place",
+      "mid_holy_cross_daventry"
+    ],
+    "bio": [
+      "Youngest daughter of [[charles_linnell|Charles Linnell]] & [[ann_whitmell|Ann Whitmell]], raised at 10 Market Place, Daventry."
+    ],
+    "parents": [
+      "charles_linnell",
+      "ann_whitmell"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's 3× great-aunts"
+  },
+  {
+    "id": "john_linnell_1841",
+    "name": "John Linnell II (d. Mar 1841)",
+    "shortName": "John Linnell (1841)",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "d. Mar 1841",
+    "roleShort": "Sons of Charles & Ann",
+    "relation": "Geoff's 3× great-uncles",
+    "tagline": "Second infant son named John born to [[charles_linnell|Charles Linnell]] & [[ann_whitmell|Ann Whitmell]], dying in Abbey End in March 1841.",
+    "photos": [],
+    "locations": [
+      "mid_holy_cross_daventry"
+    ],
+    "bio": [
+      "Second infant son named John born to [[charles_linnell|Charles Linnell]] & [[ann_whitmell|Ann Whitmell]], dying in Abbey End in March 1841."
+    ],
+    "parents": [
+      "charles_linnell",
+      "ann_whitmell"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's 3× great-uncles"
+  },
+  {
+    "id": "thomas_linnell_1787",
+    "name": "Thomas Linnell (bap. 1787)",
+    "shortName": "Thomas Linnell",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "bap. 1787, Daventry",
+    "roleShort": "Elder Sons of Elisha Sr.",
+    "relation": "Geoff's 4× great-uncles",
+    "tagline": "Son of [[elisha_linnell_sr|Elisha Linnell Sr.]] & [[emma_piercy_linnell|Emma Piercy]], baptized at Holy Cross, Daventry.",
+    "photos": [],
+    "locations": [
+      "mid_holy_cross_daventry"
+    ],
+    "bio": [
+      "Son of [[elisha_linnell_sr|Elisha Linnell Sr.]] & [[emma_piercy_linnell|Emma Piercy]], baptized at Holy Cross, Daventry."
+    ],
+    "parents": [
+      "elisha_linnell_sr",
+      "emma_piercy_linnell"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's 4× great-uncles"
+  },
+  {
+    "id": "richard_linnell_1789",
+    "name": "Richard Linnell (bap. 1789)",
+    "shortName": "Richard Linnell",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "bap. 1789, Daventry",
+    "roleShort": "Elder Sons of Elisha Sr.",
+    "relation": "Geoff's 4× great-uncles",
+    "tagline": "Son of [[elisha_linnell_sr|Elisha Linnell Sr.]] & [[emma_piercy_linnell|Emma Piercy]], baptized at Holy Cross, Daventry.",
+    "photos": [],
+    "locations": [
+      "mid_holy_cross_daventry"
+    ],
+    "bio": [
+      "Son of [[elisha_linnell_sr|Elisha Linnell Sr.]] & [[emma_piercy_linnell|Emma Piercy]], baptized at Holy Cross, Daventry."
+    ],
+    "parents": [
+      "elisha_linnell_sr",
+      "emma_piercy_linnell"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's 4× great-uncles"
+  },
+  {
+    "id": "sarah_linnell_1797",
+    "name": "Sarah Linnell (bap. 1797)",
+    "shortName": "Sarah Linnell",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "bap. 1797, Daventry",
+    "roleShort": "Siblings of Charles Linnell",
+    "relation": "Geoff's 4× great-aunts & uncles",
+    "tagline": "Daughter of [[elisha_linnell_sr|Elisha Linnell Sr.]] & [[emma_piercy_linnell|Emma Piercy]], baptized at Holy Cross, Daventry.",
+    "photos": [],
+    "locations": [
+      "mid_holy_cross_daventry"
+    ],
+    "bio": [
+      "Daughter of [[elisha_linnell_sr|Elisha Linnell Sr.]] & [[emma_piercy_linnell|Emma Piercy]], baptized at Holy Cross, Daventry."
+    ],
+    "parents": [
+      "elisha_linnell_sr",
+      "emma_piercy_linnell"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's 4× great-aunts & uncles"
+  },
+  {
+    "id": "elisha_linnell_1801",
+    "name": "Elisha Linnell (1801–1804)",
+    "shortName": "Elisha Linnell (1801)",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "1801 – 1804, Daventry",
+    "roleShort": "Siblings of Charles Linnell",
+    "relation": "Geoff's 4× great-aunts & uncles",
+    "tagline": "Infant son of [[elisha_linnell_sr|Elisha Linnell Sr.]] & [[emma_piercy_linnell|Emma Piercy]], buried at Holy Cross, Daventry aged 3.",
+    "photos": [],
+    "locations": [
+      "mid_holy_cross_daventry"
+    ],
+    "bio": [
+      "Infant son of [[elisha_linnell_sr|Elisha Linnell Sr.]] & [[emma_piercy_linnell|Emma Piercy]], buried at Holy Cross, Daventry aged 3."
+    ],
+    "parents": [
+      "elisha_linnell_sr",
+      "emma_piercy_linnell"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's 4× great-aunts & uncles"
+  },
+  {
+    "id": "elisha_linnell_1806",
+    "name": "Elisha Linnell (bap. 1806)",
+    "shortName": "Elisha Linnell (1806)",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "bap. 1806, Daventry",
+    "roleShort": "Siblings of Charles Linnell",
+    "relation": "Geoff's 4× great-aunts & uncles",
+    "tagline": "Youngest son of [[elisha_linnell_sr|Elisha Linnell Sr.]] & [[emma_piercy_linnell|Emma Piercy]], baptized at Holy Cross, Daventry.",
+    "photos": [],
+    "locations": [
+      "mid_holy_cross_daventry"
+    ],
+    "bio": [
+      "Youngest son of [[elisha_linnell_sr|Elisha Linnell Sr.]] & [[emma_piercy_linnell|Emma Piercy]], baptized at Holy Cross, Daventry."
+    ],
+    "parents": [
+      "elisha_linnell_sr",
+      "emma_piercy_linnell"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's 4× great-aunts & uncles"
+  },
+  {
+    "id": "john_linnell_1793",
+    "name": "John Linnell (bap. 1793)",
+    "shortName": "John Linnell (1793)",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "bap. 1793, Daventry",
+    "roleShort": "High Street Glazier",
+    "relation": "3× Great-Uncles & Aunt (Siblings of Charles Linnell)",
+    "tagline": "Son of [[elisha_linnell_sr|Elisha Linnell Sr.]] & [[emma_piercy_linnell|Emma Piercy]], baptized at Holy Cross, Daventry.",
+    "photos": [],
+    "locations": [
+      "mid_holy_cross_daventry",
+      "anz_nelson_nz",
+      "mid_59_high_st_daventry"
+    ],
+    "bio": [
+      "Son of [[elisha_linnell_sr|Elisha Linnell Sr.]] & [[emma_piercy_linnell|Emma Piercy]], baptized at Holy Cross, Daventry."
+    ],
+    "parents": [
+      "elisha_linnell_sr"
+    ],
+    "sources": [
+      {
+        "label": "London Gazette 21292 (Edward Linnell, 1852)",
+        "url": "https://www.thegazette.co.uk/London/issue/21292/page/499"
+      },
+      {
+        "label": "Preston Capes Genealogy: Linnell PDF",
+        "url": "https://www.prestoncapes-genealogy.org/assets/ABC-PDFs/L.pdf"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's 4× great-uncles & aunt"
+  },
+  {
+    "id": "edward_linnell_1831",
+    "name": "Edward Linnell (1831–1854) — Copying Clerk",
+    "shortName": "Edward Linnell (1831)",
+    "gen": 3,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "1831 – 1854",
+    "roleShort": "Copying Clerk",
+    "relation": "Great-Great-Uncles (Brothers of Elisha Linnell Jr.)",
+    "tagline": "Son of [[charles_linnell|Charles Linnell]] & [[ann_whitmell|Ann Whitmell]]; made a white-collar leap as a 19-year-old copying clerk on the 1851 Census at 10 Market Place, Daventry before dying aged 24 in 1854.",
+    "photos": [],
+    "locations": [
+      "mid_10_market_place",
+      "mid_abbey_end_daventry",
+      "mid_braunston"
+    ],
+    "bio": [
+      "Son of [[charles_linnell|Charles Linnell]] & [[ann_whitmell|Ann Whitmell]]; made a white-collar leap as a 19-year-old copying clerk on the 1851 Census at 10 Market Place, Daventry before dying aged 24 in 1854."
+    ],
+    "parents": [
+      "charles_linnell",
+      "ann_whitmell"
+    ],
+    "sources": [
+      {
+        "label": "1881 Census: Phillippa Linnell, Braunston Innkeeper",
+        "url": "https://www.ancestry.co.uk/search/collections/7572/records/16852638"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's 3× great-uncles"
+  },
+  {
+    "id": "charles_linnell_1863",
+    "name": "Charles Linnell (1863–1932) — Wheelwright",
+    "shortName": "Charles Linnell (1863)",
+    "gen": 4,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "1863 – 1932, Daventry",
+    "roleShort": "Daventry Wheelwright",
+    "relation": "Great-Great-Uncles & Aunt (Siblings of Henry Linnell)",
+    "tagline": "Younger brother of [[henry_linnell|Henry Linnell]]; lived as a teenage wheelwright with newlywed Henry & Annie at 10 Church Lane in 1881, married Alice Butlin (1888), and raised three sons in Daventry.",
+    "photos": [],
+    "locations": [
+      "mid_rugby",
+      "mid_drayton_daventry",
+      "mid_10_church_walk",
+      "mid_16_warwick_st_daventry"
+    ],
+    "bio": [
+      "Younger brother of [[henry_linnell|Henry Linnell]]; lived as a teenage wheelwright with newlywed Henry & Annie at 10 Church Lane in 1881, married Alice Butlin (1888), and raised three sons in Daventry."
+    ],
+    "parents": [
+      "elisha_linnell_jr"
+    ],
+    "sources": [
+      {
+        "label": "1881 Census: Charles Linnell at 10 Church Walk",
+        "url": "https://www.ancestry.co.uk/search/collections/7572/records/16848529"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's 2× great-uncles & aunt"
+  },
+  {
+    "id": "mary_elizabeth_linnell_1865",
+    "name": "Mary Elizabeth Linnell (1865–1879)",
+    "shortName": "Mary E. Linnell",
+    "gen": 4,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "1865 – 1879, Daventry",
+    "roleShort": "Died Aged 13",
+    "relation": "Great-Great-Uncles & Aunt (Siblings of Henry Linnell)",
+    "tagline": "Youngest child of [[elisha_linnell_jr|Elisha Linnell Jr.]] & [[eliza_wells_linnell|Eliza Wells]]; died aged 13 in Q3 1879, months after her father.",
+    "photos": [],
+    "locations": [
+      "mid_rugby",
+      "mid_drayton_daventry",
+      "mid_10_church_walk",
+      "mid_16_warwick_st_daventry"
+    ],
+    "bio": [
+      "Youngest child of [[elisha_linnell_jr|Elisha Linnell Jr.]] & [[eliza_wells_linnell|Eliza Wells]]; died aged 13 in Q3 1879, months after her father."
+    ],
+    "parents": [
+      "elisha_linnell_jr"
+    ],
+    "sources": [
+      {
+        "label": "1881 Census: Charles Linnell at 10 Church Walk",
+        "url": "https://www.ancestry.co.uk/search/collections/7572/records/16848529"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's 2× great-uncles & aunt"
+  },
+  {
+    "id": "rosa_linnell_braunston",
+    "name": "Rosa Linnell (Braunston)",
+    "shortName": "Rosa Linnell",
+    "gen": 3,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1870s–80s",
+    "roleShort": "5 Children of Joseph John Linnell & Phillippa Johnson",
+    "relation": "Children of Joseph John Linnell (1835–75) & Phillippa Johnson",
+    "tagline": "Daughter of [[joseph_john_edward_linnell|Joseph John Linnell]] & Phillippa Johnson of The Cross Guns Inn, Braunston.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Daughter of [[joseph_john_edward_linnell|Joseph John Linnell]] & Phillippa Johnson of The Cross Guns Inn, Braunston."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "1871 Census — Cross Guns, Braunston",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1871%2F0016875032"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's 1st cousins 3× removed"
+  },
+  {
+    "id": "hannah_linnell_braunston",
+    "name": "Hannah Linnell (b. c.1869, Braunston)",
+    "shortName": "Hannah Linnell",
+    "gen": 3,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. c.1869, Braunston",
+    "roleShort": "5 Children of Joseph John Linnell & Phillippa Johnson",
+    "relation": "Children of Joseph John Linnell (1835–75) & Phillippa Johnson",
+    "tagline": "Daughter of [[joseph_john_edward_linnell|Joseph John Linnell]] & Phillippa Johnson, aged 12 at The Cross Guns Inn in 1881.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Daughter of [[joseph_john_edward_linnell|Joseph John Linnell]] & Phillippa Johnson, aged 12 at The Cross Guns Inn in 1881."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "1871 Census — Cross Guns, Braunston",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1871%2F0016875032"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's 1st cousins 3× removed"
+  },
+  {
+    "id": "lucy_linnell_braunston",
+    "name": "Lucy Linnell (Braunston)",
+    "shortName": "Lucy Linnell",
+    "gen": 3,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1870s–80s",
+    "roleShort": "5 Children of Joseph John Linnell & Phillippa Johnson",
+    "relation": "Children of Joseph John Linnell (1835–75) & Phillippa Johnson",
+    "tagline": "Daughter of [[joseph_john_edward_linnell|Joseph John Linnell]] & Phillippa Johnson of The Cross Guns Inn, Braunston.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Daughter of [[joseph_john_edward_linnell|Joseph John Linnell]] & Phillippa Johnson of The Cross Guns Inn, Braunston."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "1871 Census — Cross Guns, Braunston",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1871%2F0016875032"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's 1st cousins 3× removed"
+  },
+  {
+    "id": "joseph_linnell_braunston",
+    "name": "Joseph Linnell (b. c.1875, Braunston)",
+    "shortName": "Joseph Linnell (1875)",
+    "gen": 3,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. c.1875, Braunston",
+    "roleShort": "5 Children of Joseph John Linnell & Phillippa Johnson",
+    "relation": "Children of Joseph John Linnell (1835–75) & Phillippa Johnson",
+    "tagline": "Posthumous son of [[joseph_john_edward_linnell|Joseph John Linnell]] & Phillippa Johnson, aged 5 at The Cross Guns Inn in 1881.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Posthumous son of [[joseph_john_edward_linnell|Joseph John Linnell]] & Phillippa Johnson, aged 5 at The Cross Guns Inn in 1881."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "1871 Census — Cross Guns, Braunston",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1871%2F0016875032"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's 1st cousins 3× removed"
+  },
+  {
+    "id": "edward_g_linnell_1892",
+    "name": "Edward G. Linnell (1892–1968)",
+    "shortName": "Edward G. Linnell",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "1892 – 1968, Nuneaton",
+    "roleShort": "4 Children of Edward George Linnell & Hannah Cox",
+    "relation": "Children of Edward George Linnell (b. 1854) & Hannah Cox",
+    "tagline": "Son of [[edward_george_charles_linnell|Edward George Linnell]] (b. 1854); moved from Daventry to Nuneaton where he died aged 76 in 1968.",
+    "photos": [],
+    "locations": [
+      "mid_34_stewart_st"
+    ],
+    "bio": [
+      "Son of [[edward_george_charles_linnell|Edward George Linnell]] (b. 1854); moved from Daventry to Nuneaton where he died aged 76 in 1968."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "1901 Census — Upper Park St, Attleborough, Nuneaton",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1901%2F0018107552"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's 1st cousins 2× removed"
+  },
+  {
+    "id": "ethel_linnell_1890s",
+    "name": "Ethel Linnell (Daventry)",
+    "shortName": "Ethel Linnell",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. 1890s, Daventry",
+    "roleShort": "4 Children of Edward George Linnell & Hannah Cox",
+    "relation": "Children of Edward George Linnell (b. 1854) & Hannah Cox",
+    "tagline": "Daughter of [[edward_george_charles_linnell|Edward George Linnell]] of Drayton, Daventry.",
+    "photos": [],
+    "locations": [
+      "mid_34_stewart_st"
+    ],
+    "bio": [
+      "Daughter of [[edward_george_charles_linnell|Edward George Linnell]] of Drayton, Daventry."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "1901 Census — Upper Park St, Attleborough, Nuneaton",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1901%2F0018107552"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's 1st cousins 2× removed"
+  },
+  {
+    "id": "hannah_linnell_1890s",
+    "name": "Hannah Linnell (Daventry)",
+    "shortName": "Hannah Linnell",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. 1890s, Daventry",
+    "roleShort": "4 Children of Edward George Linnell & Hannah Cox",
+    "relation": "Children of Edward George Linnell (b. 1854) & Hannah Cox",
+    "tagline": "Daughter of [[edward_george_charles_linnell|Edward George Linnell]] of Drayton, Daventry.",
+    "photos": [],
+    "locations": [
+      "mid_34_stewart_st"
+    ],
+    "bio": [
+      "Daughter of [[edward_george_charles_linnell|Edward George Linnell]] of Drayton, Daventry."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "1901 Census — Upper Park St, Attleborough, Nuneaton",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1901%2F0018107552"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's 1st cousins 2× removed"
+  },
+  {
+    "id": "cecil_linnell_1894",
+    "name": "Cecil Linnell (b. 1894, Daventry)",
+    "shortName": "Cecil Linnell",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. 1894, Daventry",
+    "roleShort": "3 Sons of Wheelwright Charles Linnell & Alice",
+    "relation": "Sons of Charles Linnell (b. 1863/64) & Alice",
+    "tagline": "Son of Daventry wheelwright [[charles_linnell_1863|Charles Linnell]] & Alice Butlin.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Son of Daventry wheelwright [[charles_linnell_1863|Charles Linnell]] & Alice Butlin."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "1921 Census — 20 Warwick St, Daventry",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1921%2FRG15%2F07683%2F0591%2F01"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's 1st cousins 2× removed"
+  },
+  {
+    "id": "harry_linnell_1897",
+    "name": "Harry Linnell (b. 1897, Daventry)",
+    "shortName": "Harry Linnell (1897)",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. 1897, Daventry",
+    "roleShort": "3 Sons of Wheelwright Charles Linnell & Alice",
+    "relation": "Sons of Charles Linnell (b. 1863/64) & Alice",
+    "tagline": "Youngest son of Daventry wheelwright [[charles_linnell_1863|Charles Linnell]] & Alice Butlin.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Youngest son of Daventry wheelwright [[charles_linnell_1863|Charles Linnell]] & Alice Butlin."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "1921 Census — 20 Warwick St, Daventry",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1921%2FRG15%2F07683%2F0591%2F01"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's 1st cousins 2× removed"
+  },
+  {
+    "id": "sidney_harris_1905",
+    "name": "Sidney Harris (b. 1905, Nuneaton)",
+    "shortName": "Sidney Harris",
+    "gen": 1,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. 1905, Nuneaton",
+    "roleShort": "5 Grandchildren of Henry Linnell via Sisters Annie & Margaret",
+    "relation": "Children of Annie Eliza Harris (3) & Margaret A. Willars (2)",
+    "tagline": "Son of [[annie_e_linnell_harris|Annie Eliza (Linnell) Harris]] & Charles Harris of 32 Stewart Street, Nuneaton.",
+    "photos": [],
+    "locations": [
+      "mid_34_stewart_st"
+    ],
+    "bio": [
+      "Son of [[annie_e_linnell_harris|Annie Eliza (Linnell) Harris]] & Charles Harris of 32 Stewart Street, Nuneaton."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "1921 Census — 32 Stewart St, Chilvers Coton",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1921%2FRG15%2F14456%2F0413%2F02"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's paternal 1st cousins once removed"
+  },
+  {
+    "id": "marjorie_harris_1913",
+    "name": "Marjorie Harris (b. 1913, Nuneaton)",
+    "shortName": "Marjorie Harris",
+    "gen": 1,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. 1913, Nuneaton",
+    "roleShort": "5 Grandchildren of Henry Linnell via Sisters Annie & Margaret",
+    "relation": "Children of Annie Eliza Harris (3) & Margaret A. Willars (2)",
+    "tagline": "Daughter of [[annie_e_linnell_harris|Annie Eliza (Linnell) Harris]] & Charles Harris; attended grandfather Henry Linnell's Feb 1934 funeral.",
+    "photos": [],
+    "locations": [
+      "mid_34_stewart_st"
+    ],
+    "bio": [
+      "Daughter of [[annie_e_linnell_harris|Annie Eliza (Linnell) Harris]] & Charles Harris; attended grandfather Henry Linnell's Feb 1934 funeral."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "1921 Census — 32 Stewart St, Chilvers Coton",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1921%2FRG15%2F14456%2F0413%2F02"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's paternal 1st cousins once removed"
+  },
+  {
+    "id": "thomas_willars_jr",
+    "name": "Thomas Willars Jr. (Nuneaton)",
+    "shortName": "Thomas Willars Jr.",
+    "gen": 1,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1910s–30s",
+    "roleShort": "5 Grandchildren of Henry Linnell via Sisters Annie & Margaret",
+    "relation": "Children of Annie Eliza Harris (3) & Margaret A. Willars (2)",
+    "tagline": "Son of [[margaret_linnell_1887|Margaret A. (Linnell) Willars]] & Thomas Willars; mourned grandfather Henry Linnell in Feb 1934.",
+    "photos": [],
+    "locations": [
+      "mid_34_stewart_st"
+    ],
+    "bio": [
+      "Son of [[margaret_linnell_1887|Margaret A. (Linnell) Willars]] & Thomas Willars; mourned grandfather Henry Linnell in Feb 1934."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "1921 Census — 32 Stewart St, Chilvers Coton",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1921%2FRG15%2F14456%2F0413%2F02"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's paternal 1st cousins once removed"
+  },
+  {
+    "id": "dennis_willars",
+    "name": "Dennis Willars (Nuneaton)",
+    "shortName": "Dennis Willars",
+    "gen": 1,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1910s–30s",
+    "roleShort": "5 Grandchildren of Henry Linnell via Sisters Annie & Margaret",
+    "relation": "Children of Annie Eliza Harris (3) & Margaret A. Willars (2)",
+    "tagline": "Son of [[margaret_linnell_1887|Margaret A. (Linnell) Willars]] & Thomas Willars of Nuneaton.",
+    "photos": [],
+    "locations": [
+      "mid_34_stewart_st"
+    ],
+    "bio": [
+      "Son of [[margaret_linnell_1887|Margaret A. (Linnell) Willars]] & Thomas Willars of Nuneaton."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "1921 Census — 32 Stewart St, Chilvers Coton",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1921%2FRG15%2F14456%2F0413%2F02"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's paternal 1st cousins once removed"
+  },
+  {
+    "id": "rebecca_elizabeth_linnell_1975",
+    "name": "Rebecca Elizabeth Linnell (b. 1975)",
+    "shortName": "Rebecca Linnell",
+    "gen": -1,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. 1975",
+    "roleShort": "Children of Uncle Don & Patricia Linnell",
+    "relation": "Children of Harry Donovan ('Don') Linnell & Patricia A. Chamberlain",
+    "tagline": "Daughter of [[harry_donovan_linnell|Harry Donovan ('Don') Linnell]]; Philip & Kristian's first cousin.",
+    "photos": [],
+    "locations": [
+      "nw_st_thomas_mellor"
+    ],
+    "bio": [
+      "Daughter of [[harry_donovan_linnell|Harry Donovan ('Don') Linnell]]; Philip & Kristian's first cousin."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Findmypast Births — Matthew (1973)",
+        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1973%2F2%2FAZ%2F000904%2F036"
+      },
+      {
+        "label": "Findmypast Births — Rebecca (1975)",
+        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1975%2F3%2FAZ%2F000866%2F107"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Philip & Kristian's paternal 1st cousins"
+  },
+  {
+    "id": "christine_l_linnell_1956",
+    "name": "Christine L. Linnell (b. 1956)",
+    "shortName": "Christine Linnell",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. 1956",
+    "roleShort": "Daughters of Uncle Neville Charles Linnell",
+    "relation": "Daughters of Neville Charles Linnell & Barbara L. Green",
+    "tagline": "Daughter of [[neville_charles_linnell|Neville Charles Linnell]]; Geoff's first cousin.",
+    "photos": [],
+    "locations": [
+      "mid_75_greenmoor_rd"
+    ],
+    "bio": [
+      "Daughter of [[neville_charles_linnell|Neville Charles Linnell]]; Geoff's first cousin."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Findmypast Births — Suzanne (1952)",
+        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1952%2F2%2FAZ%2F000793%2F015"
+      },
+      {
+        "label": "Findmypast Births — Christine (1956)",
+        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1956%2F4%2FAZ%2F000786%2F082"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's paternal 1st cousins"
+  },
+  {
+    "id": "charles_watkins_jr_1851",
+    "name": "Charles Watkins Jr. (b. 1851, Hellidon)",
+    "shortName": "Charles Watkins Jr.",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. 1851, Hellidon",
+    "roleShort": "Hellidon Carpenter",
+    "relation": "Geoff's 2× great-uncles",
+    "tagline": "Elder brother of [[annie_perkins_watkins|Annie Perkins Watkins]]; son of [[charles_watkins|Charles Watkins]] & [[ann_perkins_watkins|Ann Perkins]] of Hellidon.",
+    "photos": [],
+    "locations": [
+      "mid_hellidon",
+      "mid_33_warwick_st_daventry"
+    ],
+    "bio": [
+      "Elder brother of [[annie_perkins_watkins|Annie Perkins Watkins]]; son of [[charles_watkins|Charles Watkins]] & [[ann_perkins_watkins|Ann Perkins]] of Hellidon."
+    ],
+    "parents": [
+      "charles_watkins",
+      "ann_perkins_watkins"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's 2× great-uncles"
+  },
+  {
+    "id": "dan_watkins",
+    "name": "Dan Watkins (Hellidon)",
+    "shortName": "Dan Watkins",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. c.1870s–80s",
+    "roleShort": "Andrew Watkins's 15-Child Household",
+    "relation": "Children of Andrew Watkins & Esther Goode (1881–1911 Censuses)",
+    "tagline": "Son of Hellidon carpenter [[andrew_charles_watkins|Andrew Watkins]] / Watkins branch.",
+    "photos": [],
+    "locations": [
+      "mid_hellidon"
+    ],
+    "bio": [
+      "Son of Hellidon carpenter [[andrew_charles_watkins|Andrew Watkins]] / Watkins branch."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "1891 Census — 8 Brook St Daventry (10 children)",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1891%2F0009062993"
+      },
+      {
+        "label": "1911 Census — 70 Riversley Rd Nuneaton (15 born alive)",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1911%2FRG14%2F18453%2F0001%2F1"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's 1st cousins 2× removed"
+  },
+  {
+    "id": "fred_watkins",
+    "name": "Fred Watkins (Hellidon)",
+    "shortName": "Fred Watkins",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. c.1870s–80s",
+    "roleShort": "Andrew Watkins's 15-Child Household",
+    "relation": "Children of Andrew Watkins & Esther Goode (1881–1911 Censuses)",
+    "tagline": "Watkins cousin from Hellidon / Nuneaton corridor.",
+    "photos": [],
+    "locations": [
+      "mid_hellidon"
+    ],
+    "bio": [
+      "Watkins cousin from Hellidon / Nuneaton corridor."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "1891 Census — 8 Brook St Daventry (10 children)",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1891%2F0009062993"
+      },
+      {
+        "label": "1911 Census — 70 Riversley Rd Nuneaton (15 born alive)",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1911%2FRG14%2F18453%2F0001%2F1"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's 1st cousins 2× removed"
+  },
+  {
+    "id": "esther_watkins",
+    "name": "Esther Watkins (Hellidon)",
+    "shortName": "Esther Watkins",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. c.1870s–80s",
+    "roleShort": "Andrew Watkins's 15-Child Household",
+    "relation": "Children of Andrew Watkins & Esther Goode (1881–1911 Censuses)",
+    "tagline": "Watkins cousin from Hellidon / Nuneaton corridor.",
+    "photos": [],
+    "locations": [
+      "mid_hellidon"
+    ],
+    "bio": [
+      "Watkins cousin from Hellidon / Nuneaton corridor."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "1891 Census — 8 Brook St Daventry (10 children)",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1891%2F0009062993"
+      },
+      {
+        "label": "1911 Census — 70 Riversley Rd Nuneaton (15 born alive)",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1911%2FRG14%2F18453%2F0001%2F1"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's 1st cousins 2× removed"
+  },
+  {
+    "id": "thomas_watkins_cousin",
+    "name": "Thomas Watkins (Hellidon)",
+    "shortName": "Thomas Watkins",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. c.1870s–80s",
+    "roleShort": "Andrew Watkins's 15-Child Household",
+    "relation": "Children of Andrew Watkins & Esther Goode (1881–1911 Censuses)",
+    "tagline": "Watkins cousin from Hellidon / Nuneaton corridor.",
+    "photos": [],
+    "locations": [
+      "mid_hellidon"
+    ],
+    "bio": [
+      "Watkins cousin from Hellidon / Nuneaton corridor."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "1891 Census — 8 Brook St Daventry (10 children)",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1891%2F0009062993"
+      },
+      {
+        "label": "1911 Census — 70 Riversley Rd Nuneaton (15 born alive)",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1911%2FRG14%2F18453%2F0001%2F1"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's 1st cousins 2× removed"
+  },
+  {
+    "id": "frank_watkins",
+    "name": "Frank Watkins (Hellidon)",
+    "shortName": "Frank Watkins",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. c.1880s",
+    "roleShort": "Andrew Watkins's 15-Child Household",
+    "relation": "Children of Andrew Watkins & Esther Goode (1881–1911 Censuses)",
+    "tagline": "Watkins cousin from Hellidon / Nuneaton corridor.",
+    "photos": [],
+    "locations": [
+      "mid_hellidon"
+    ],
+    "bio": [
+      "Watkins cousin from Hellidon / Nuneaton corridor."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "1891 Census — 8 Brook St Daventry (10 children)",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1891%2F0009062993"
+      },
+      {
+        "label": "1911 Census — 70 Riversley Rd Nuneaton (15 born alive)",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1911%2FRG14%2F18453%2F0001%2F1"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's 1st cousins 2× removed"
+  },
+  {
+    "id": "annie_adeline_watkins",
+    "name": "Annie Adeline Watkins",
+    "shortName": "Annie Adeline Watkins",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "1880s – 1950s",
+    "roleShort": "Hellidon & Nuneaton Watkins Siblings",
+    "relation": "Children of Andrew Watkins & Esther Goode",
+    "tagline": "Watkins cousin of the Hellidon–Nuneaton branch.",
+    "photos": [],
+    "locations": [
+      "mid_hellidon"
+    ],
+    "bio": [
+      "Watkins cousin of the Hellidon–Nuneaton branch."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Coventry Evening Telegraph (28 May 1952)",
+        "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000769%2F19520528&page=0003&article=040"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's 1st cousins 2× removed"
+  },
+  {
+    "id": "may_watkins",
+    "name": "May Watkins",
+    "shortName": "May Watkins",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "1880s – 1950s",
+    "roleShort": "Hellidon & Nuneaton Watkins Siblings",
+    "relation": "Children of Andrew Watkins & Esther Goode",
+    "tagline": "Watkins cousin of the Hellidon–Nuneaton branch.",
+    "photos": [],
+    "locations": [
+      "mid_hellidon"
+    ],
+    "bio": [
+      "Watkins cousin of the Hellidon–Nuneaton branch."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Coventry Evening Telegraph (28 May 1952)",
+        "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000769%2F19520528&page=0003&article=040"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's 1st cousins 2× removed"
+  },
+  {
+    "id": "william_watkins_cousin",
+    "name": "William Watkins",
+    "shortName": "William Watkins",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "1880s – 1950s",
+    "roleShort": "Hellidon & Nuneaton Watkins Siblings",
+    "relation": "Children of Andrew Watkins & Esther Goode",
+    "tagline": "Watkins cousin of the Hellidon–Nuneaton branch.",
+    "photos": [],
+    "locations": [
+      "mid_hellidon"
+    ],
+    "bio": [
+      "Watkins cousin of the Hellidon–Nuneaton branch."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Coventry Evening Telegraph (28 May 1952)",
+        "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000769%2F19520528&page=0003&article=040"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's 1st cousins 2× removed"
+  },
+  {
+    "id": "hannah_wells_daventry",
+    "name": "Hannah Wells (fl. 1827, Daventry)",
+    "shortName": "Hannah Wells",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1827",
+    "roleShort": "Daventry Labourer & Wife",
+    "relation": "Geoff's 3× great-grandparents",
+    "tagline": "Mother of [[eliza_wells_linnell|Eliza Wells]] (1827–1881) in Daventry.",
+    "photos": [],
+    "locations": [
+      "mid_holy_cross_daventry"
+    ],
+    "bio": [
+      "Mother of [[eliza_wells_linnell|Eliza Wells]] (1827–1881) in Daventry."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's 3× great-grandparents"
+  },
+  {
+    "id": "thomas_henry_loughton_1884",
+    "name": "Thomas Henry Loughton (1884–1964)",
+    "shortName": "Thomas H. Loughton",
+    "gen": 4,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "1884 – 1964",
+    "roleShort": "Great-Great-Uncle",
+    "relation": "Paternal Great-Great-Uncles & Aunt (Sarah Ann's Siblings)",
+    "tagline": "Brother of [[sarah_ann_loughton|Sarah Ann Loughton]]; married into the Shilton family (1913).",
+    "photos": [],
+    "locations": [
+      "mid_great_alne_alcester",
+      "mid_53_aston_rd",
+      "mid_all_saints_coton",
+      "mid_51_aston_rd",
+      "mid_52_graham_st",
+      "mid_48_jodrell_st"
+    ],
+    "bio": [
+      "Brother of [[sarah_ann_loughton|Sarah Ann Loughton]]; married into the Shilton family (1913)."
+    ],
+    "parents": [
+      "james_adlard_loughton"
+    ],
+    "sources": [
+      {
+        "label": "Ken Phillips Genealogy: Frederick Loughton",
+        "url": "https://www.kenphillips.org.uk/FamHistData2-o/p541.htm"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's great-uncles & aunt"
+  },
+  {
+    "id": "martha_mowbray_loughton_1888",
+    "name": "Martha Mowbray Loughton (b. 1888)",
+    "shortName": "Martha M. Loughton",
+    "gen": 4,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. Q3 1888, Alcester",
+    "roleShort": "1904 Wedding Witness",
+    "relation": "Paternal Great-Great-Uncles & Aunt (Sarah Ann's Siblings)",
+    "tagline": "Younger sister of [[sarah_ann_loughton|Sarah Ann Loughton]]; stood aged 16 as witness at Sarah Ann & Harry Charles Linnell's 1904 wedding before marrying in Hinckley RD (1909).",
+    "photos": [],
+    "locations": [
+      "mid_great_alne_alcester",
+      "mid_53_aston_rd",
+      "mid_all_saints_coton",
+      "mid_51_aston_rd",
+      "mid_52_graham_st",
+      "mid_48_jodrell_st"
+    ],
+    "bio": [
+      "Younger sister of [[sarah_ann_loughton|Sarah Ann Loughton]]; stood aged 16 as witness at Sarah Ann & Harry Charles Linnell's 1904 wedding before marrying in Hinckley RD (1909)."
+    ],
+    "parents": [
+      "james_adlard_loughton"
+    ],
+    "sources": [
+      {
+        "label": "Ken Phillips Genealogy: Frederick Loughton",
+        "url": "https://www.kenphillips.org.uk/FamHistData2-o/p541.htm"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's great-uncles & aunt"
+  },
+  {
+    "id": "priscilla_loughton_1890",
+    "name": "Priscilla Loughton (b. 1890, Nuneaton)",
+    "shortName": "Priscilla Loughton",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. 1890, Nuneaton",
+    "roleShort": "Nuneaton Loughton Siblings",
+    "relation": "Geoff's great-aunts & uncles",
+    "tagline": "Daughter of [[james_adlard_loughton|James Adlard Loughton]] & [[mary_ann_bosworth|Mary Ann Bosworth]], born at 53 Aston Road, Nuneaton.",
+    "photos": [],
+    "locations": [
+      "mid_53_aston_rd"
+    ],
+    "bio": [
+      "Daughter of [[james_adlard_loughton|James Adlard Loughton]] & [[mary_ann_bosworth|Mary Ann Bosworth]], born at 53 Aston Road, Nuneaton."
+    ],
+    "parents": [
+      "james_adlard_loughton",
+      "mary_ann_bosworth"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's great-aunts & uncles"
+  },
+  {
+    "id": "adlard_loughton_1892",
+    "name": "Adlard Loughton (1892–1893)",
+    "shortName": "Adlard Loughton",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "1892 – 1893, Nuneaton",
+    "roleShort": "Nuneaton Loughton Siblings",
+    "relation": "Geoff's great-aunts & uncles",
+    "tagline": "Infant son of [[james_adlard_loughton|James Adlard Loughton]] & [[mary_ann_bosworth|Mary Ann Bosworth]], died aged 1 in Nuneaton.",
+    "photos": [],
+    "locations": [
+      "mid_53_aston_rd"
+    ],
+    "bio": [
+      "Infant son of [[james_adlard_loughton|James Adlard Loughton]] & [[mary_ann_bosworth|Mary Ann Bosworth]], died aged 1 in Nuneaton."
+    ],
+    "parents": [
+      "james_adlard_loughton",
+      "mary_ann_bosworth"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's great-aunts & uncles"
+  },
+  {
+    "id": "william_adlard_loughton_1879",
+    "name": "William Adlard Loughton (1879–27 Dec 1882)",
+    "shortName": "William A. Loughton",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "1879 – 27 Dec 1882",
+    "roleShort": "Twin Oversley Mill Tragedies",
+    "relation": "Young sons of James Adlard Loughton",
+    "tagline": "Three-year-old son of [[james_adlard_loughton|James Adlard Loughton]] & [[mary_ann_bosworth|Mary Ann Bosworth]], born in Leicester and died at Oversley Mill, Alcester on 27 December 1882.",
+    "photos": [],
+    "locations": [
+      "mid_oversley_mill_alcester"
+    ],
+    "bio": [
+      "Three-year-old son of [[james_adlard_loughton|James Adlard Loughton]] & [[mary_ann_bosworth|Mary Ann Bosworth]], born in Leicester and died at Oversley Mill, Alcester on 27 December 1882."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Leamington Spa Courier (1 Jul 1882, p. 8)",
+        "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000319%2F18820701&page=0008&article=043"
+      },
+      {
+        "label": "Alcester Chronicle (30 Dec 1882, p. 8)",
+        "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0002055%2F18821230&page=0008&article=071"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's paternal great-uncles"
+  },
+  {
+    "id": "joseph_laughton_1872",
+    "name": "Joseph Laughton (b. c.1872)",
+    "shortName": "Joseph Laughton",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. c.1872",
+    "roleShort": "Hinckley Bakery & First-Marriage Line",
+    "relation": "Elder sons of James Adlard Loughton",
+    "tagline": "Grandson of [[james_loughton_sr|James Loughton]] & [[martha_mowbray_chapman|Martha Mowbray Chapman]], living aged 8 with his grandparents at The Dugdale Arms, Nuneaton on the 1881 Census.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Grandson of [[james_loughton_sr|James Loughton]] & [[martha_mowbray_chapman|Martha Mowbray Chapman]], living aged 8 with his grandparents at The Dugdale Arms, Nuneaton on the 1881 Census."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Midland Counties Tribune (21 Sep 1900, p. 3)",
+        "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0003334%2F19000921&page=0003&article=051"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's paternal great-uncles"
+  },
+  {
+    "id": "vera_loughton_1915",
+    "name": "Vera Loughton (b. 1915)",
+    "shortName": "Vera Loughton",
+    "gen": 1,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. 1915",
+    "roleShort": "Sisters of WWII POW Norman T. Loughton & Martha's Daughter",
+    "relation": "Daughters of Thomas Henry Loughton & Clara Shilton; dau. of Martha Mowbray Powell",
+    "tagline": "Loughton first cousin of [[harry_wilfred_linnell|Harry Wilfred Linnell]].",
+    "photos": [],
+    "locations": [
+      "mid_53_aston_rd"
+    ],
+    "bio": [
+      "Loughton first cousin of [[harry_wilfred_linnell|Harry Wilfred Linnell]]."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "1911 Census — 17 John St Hinckley (Joseph, Martha & Phyllis)",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1911%2FRG14%2F19013%2F0335%2F1"
+      },
+      {
+        "label": "Findmypast Births — Norman T. Loughton (1920)",
+        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1920%2F4%2FAZ%2F000917%2F085"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's paternal 1st cousins once removed"
+  },
+  {
+    "id": "norma_loughton_1922",
+    "name": "Norma Loughton (b. 1922)",
+    "shortName": "Norma Loughton",
+    "gen": 1,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. 1922",
+    "roleShort": "Sisters of WWII POW Norman T. Loughton & Martha's Daughter",
+    "relation": "Daughters of Thomas Henry Loughton & Clara Shilton; dau. of Martha Mowbray Powell",
+    "tagline": "Loughton first cousin of [[harry_wilfred_linnell|Harry Wilfred Linnell]].",
+    "photos": [],
+    "locations": [
+      "mid_53_aston_rd"
+    ],
+    "bio": [
+      "Loughton first cousin of [[harry_wilfred_linnell|Harry Wilfred Linnell]]."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "1911 Census — 17 John St Hinckley (Joseph, Martha & Phyllis)",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1911%2FRG14%2F19013%2F0335%2F1"
+      },
+      {
+        "label": "Findmypast Births — Norman T. Loughton (1920)",
+        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1920%2F4%2FAZ%2F000917%2F085"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's paternal 1st cousins once removed"
+  },
+  {
+    "id": "phyllis_powell_1909",
+    "name": "Phyllis Powell (b. 1909)",
+    "shortName": "Phyllis Powell",
+    "gen": 1,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. 1909",
+    "roleShort": "Sisters of WWII POW Norman T. Loughton & Martha's Daughter",
+    "relation": "Daughters of Thomas Henry Loughton & Clara Shilton; dau. of Martha Mowbray Powell",
+    "tagline": "Loughton-branch cousin born 1909 in Warwickshire.",
+    "photos": [],
+    "locations": [
+      "mid_53_aston_rd"
+    ],
+    "bio": [
+      "Loughton-branch cousin born 1909 in Warwickshire."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "1911 Census — 17 John St Hinckley (Joseph, Martha & Phyllis)",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1911%2FRG14%2F19013%2F0335%2F1"
+      },
+      {
+        "label": "Findmypast Births — Norman T. Loughton (1920)",
+        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1920%2F4%2FAZ%2F000917%2F085"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's paternal 1st cousins once removed"
+  },
+  {
+    "id": "emmeline_kay_1856",
+    "name": "Emmeline Kay (1856–1861)",
+    "shortName": "Emmeline Kay",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "1856 – 1861",
+    "roleShort": "Alfred's 4 Young Siblings",
+    "relation": "Deceased Children of Hilton Kay & Mary Ann Burch (Geoff's Great-Uncles & Great-Aunts)",
+    "tagline": "Infant daughter of [[hilton_kay|Hilton Kay]] & [[mary_ann_burch_kay|Mary Ann Burch]], carried back to St James, Heywood for burial aged 18 months.",
+    "photos": [],
+    "locations": [
+      "nth_heywood_wrigley_brook"
+    ],
+    "bio": [
+      "Infant daughter of [[hilton_kay|Hilton Kay]] & [[mary_ann_burch_kay|Mary Ann Burch]], carried back to St James, Heywood for burial aged 18 months."
+    ],
+    "parents": [
+      "hilton_kay",
+      "mary_ann_burch_kay"
+    ],
+    "sources": [
+      {
+        "label": "LAN-OPC: St James & St Luke Heywood Burials (1856–1867)",
+        "url": "https://www.lan-opc.org.uk/Bury/Heywood/stjames/burials_1860-1864.html"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's great-uncles & great-aunts (d. young, Heywood)"
+  },
+  {
+    "id": "mary_kay_1859",
+    "name": "Mary Kay (1859–1861)",
+    "shortName": "Mary Kay (1859)",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "1859 – 1861",
+    "roleShort": "Alfred's 4 Young Siblings",
+    "relation": "Deceased Children of Hilton Kay & Mary Ann Burch (Geoff's Great-Uncles & Great-Aunts)",
+    "tagline": "Infant daughter of [[hilton_kay|Hilton Kay]] & [[mary_ann_burch_kay|Mary Ann Burch]], died in early childhood.",
+    "photos": [],
+    "locations": [
+      "nth_heywood_wrigley_brook"
+    ],
+    "bio": [
+      "Infant daughter of [[hilton_kay|Hilton Kay]] & [[mary_ann_burch_kay|Mary Ann Burch]], died in early childhood."
+    ],
+    "parents": [
+      "hilton_kay",
+      "mary_ann_burch_kay"
+    ],
+    "sources": [
+      {
+        "label": "LAN-OPC: St James & St Luke Heywood Burials (1856–1867)",
+        "url": "https://www.lan-opc.org.uk/Bury/Heywood/stjames/burials_1860-1864.html"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's great-uncles & great-aunts (d. young, Heywood)"
+  },
+  {
+    "id": "sarah_ann_kay_1861",
+    "name": "Sarah Ann Kay (1861–1867)",
+    "shortName": "Sarah Ann Kay",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "1861 – 1867",
+    "roleShort": "Alfred's 4 Young Siblings",
+    "relation": "Deceased Children of Hilton Kay & Mary Ann Burch (Geoff's Great-Uncles & Great-Aunts)",
+    "tagline": "Daughter of [[hilton_kay|Hilton Kay]] & [[mary_ann_burch_kay|Mary Ann Burch]], died in Salford aged 6 the same year as her mother.",
+    "photos": [],
+    "locations": [
+      "nth_heywood_wrigley_brook"
+    ],
+    "bio": [
+      "Daughter of [[hilton_kay|Hilton Kay]] & [[mary_ann_burch_kay|Mary Ann Burch]], died in Salford aged 6 the same year as her mother."
+    ],
+    "parents": [
+      "hilton_kay",
+      "mary_ann_burch_kay"
+    ],
+    "sources": [
+      {
+        "label": "LAN-OPC: St James & St Luke Heywood Burials (1856–1867)",
+        "url": "https://www.lan-opc.org.uk/Bury/Heywood/stjames/burials_1860-1864.html"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's great-uncles & great-aunts (d. young, Heywood)"
+  },
+  {
+    "id": "sarah_esther_kay_1865",
+    "name": "Sarah Esther ('Esther') Kay (1865–1917)",
+    "shortName": "Sarah Esther Kay",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "1865 – 1917, Rochdale",
+    "roleShort": "Alfred's 1st Cousins · 'The Rochdalians'",
+    "relation": "Children of William Kay & Elizabeth Spencer (Geoff's 1st Cousins Twice Removed)",
+    "tagline": "Daughter of [[william_kay_elizabeth_spencer|William Kay]] & Elizabeth Spencer; warmly named as 'Esther' visiting Bangor in cousin Eliza Ann Curnock's 1 September 1905 Buxton letter.",
+    "photos": [],
+    "locations": [
+      "nth_74_long_st_middleton",
+      "nth_rochdale",
+      "mid_5_mountlands_buxton",
+      "mid_ryecroft_buxton"
+    ],
+    "bio": [
+      "Daughter of [[william_kay_elizabeth_spencer|William Kay]] & Elizabeth Spencer; warmly named as 'Esther' visiting Bangor in cousin Eliza Ann Curnock's 1 September 1905 Buxton letter."
+    ],
+    "parents": [
+      "william_kay_elizabeth_spencer"
+    ],
+    "sources": [
+      {
+        "label": "1891 Middleton (RG12/3320) & Buxton Censuses (RG12/2779, RG13/3270)",
+        "url": "https://www.findmypast.co.uk/"
+      },
+      {
+        "label": "Probate Calendar (31 Jul 1923): James Spencer Kay to Herbert Cecil Kay",
+        "url": "https://probatesearch.service.gov.uk/"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's 1st cousins twice removed ('The Rochdalians')"
+  },
+  {
+    "id": "louisa_kay_1866",
+    "name": "Louisa Kay (b. 1866, Rochdale)",
+    "shortName": "Louisa Kay",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. 1866, Rochdale",
+    "roleShort": "Alfred's 1st Cousins · 'The Rochdalians'",
+    "relation": "Children of William Kay & Elizabeth Spencer (Geoff's 1st Cousins Twice Removed)",
+    "tagline": "Youngest of the 'Rochdalians' — daughter of [[william_kay_elizabeth_spencer|William Kay]] & Elizabeth Spencer.",
+    "photos": [],
+    "locations": [
+      "nth_74_long_st_middleton",
+      "nth_rochdale",
+      "mid_5_mountlands_buxton",
+      "mid_ryecroft_buxton"
+    ],
+    "bio": [
+      "Youngest of the 'Rochdalians' — daughter of [[william_kay_elizabeth_spencer|William Kay]] & Elizabeth Spencer."
+    ],
+    "parents": [
+      "william_kay_elizabeth_spencer"
+    ],
+    "sources": [
+      {
+        "label": "1891 Middleton (RG12/3320) & Buxton Censuses (RG12/2779, RG13/3270)",
+        "url": "https://www.findmypast.co.uk/"
+      },
+      {
+        "label": "Probate Calendar (31 Jul 1923): James Spencer Kay to Herbert Cecil Kay",
+        "url": "https://probatesearch.service.gov.uk/"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's 1st cousins twice removed ('The Rochdalians')"
+  },
+  {
+    "id": "hilton_kay_1882",
+    "name": "Hilton Kay (1882–1943)",
+    "shortName": "Hilton Kay (1882)",
+    "gen": 1,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "1882 – 1943",
+    "roleShort": "London Actress",
+    "relation": "Children of Robert Dawson Kay & Emily Coulter (Geoff's 1st Cousins Once Removed)",
+    "tagline": "Son of [[robert_dawson_kay|Robert Dawson Kay]] (London branch); carried the family's four-generation Hilton Kay name.",
+    "photos": [],
+    "locations": [
+      "lon_20_wyleu_street_lewisham",
+      "lon_248_goldhawk_road_hammersmith",
+      "lon_54_chesterton_road_kensington",
+      "nth_retford_victoria"
+    ],
+    "bio": [
+      "Son of [[robert_dawson_kay|Robert Dawson Kay]] (London branch); carried the family's four-generation Hilton Kay name."
+    ],
+    "parents": [
+      "robert_dawson_kay",
+      "emily_coulter_kay"
+    ],
+    "sources": [
+      {
+        "label": "1901 Lewisham, 1911 Hammersmith & 1921 Kensington Censuses (Findmypast)",
+        "url": "https://www.findmypast.co.uk/"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's 1st cousins once removed (Winifred's London cousins)"
+  },
+  {
+    "id": "ida_louisa_kay_1883",
+    "name": "Ida Louisa Kay (b. 1883)",
+    "shortName": "Ida Louisa Kay",
+    "gen": 1,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. 1883",
+    "roleShort": "London Actress",
+    "relation": "Children of Robert Dawson Kay & Emily Coulter (Geoff's 1st Cousins Once Removed)",
+    "tagline": "Daughter of [[robert_dawson_kay|Robert Dawson Kay]] (London branch).",
+    "photos": [],
+    "locations": [
+      "lon_20_wyleu_street_lewisham",
+      "lon_248_goldhawk_road_hammersmith",
+      "lon_54_chesterton_road_kensington",
+      "nth_retford_victoria"
+    ],
+    "bio": [
+      "Daughter of [[robert_dawson_kay|Robert Dawson Kay]] (London branch)."
+    ],
+    "parents": [
+      "robert_dawson_kay",
+      "emily_coulter_kay"
+    ],
+    "sources": [
+      {
+        "label": "1901 Lewisham, 1911 Hammersmith & 1921 Kensington Censuses (Findmypast)",
+        "url": "https://www.findmypast.co.uk/"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's 1st cousins once removed (Winifred's London cousins)"
+  },
+  {
+    "id": "jane_elizabeth_burch_latham",
+    "name": "Jane Elizabeth (Burch) Latham (c.1836–1912)",
+    "shortName": "Jane E. Latham",
+    "gen": 3,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "c.1836 – 1912",
+    "roleShort": "St Annes (£2,453)",
+    "relation": "Geoff's 2× Great-Aunts & Uncles (Siblings of Mary Ann Burch)",
+    "tagline": "Sister of [[mary_ann_burch_kay|Mary Ann Burch]]; wed at St Paul's, Halliwell on 22 Dec 1864 (signed by father [[richard_burch_1837|Richard Burch]]!), administered sister Sarah's 1900 estate, and left £2,453 at St Annes-on-Sea.",
+    "photos": [],
+    "locations": [
+      "nth_225_stockport_rd_ardwick",
+      "nth_heywood_gas_works_burch"
+    ],
+    "bio": [
+      "Sister of [[mary_ann_burch_kay|Mary Ann Burch]]; wed at St Paul's, Halliwell on 22 Dec 1864 (signed by father [[richard_burch_1837|Richard Burch]]!), administered sister Sarah's 1900 estate, and left £2,453 at St Annes-on-Sea."
+    ],
+    "parents": [
+      "richard_burch_1837"
+    ],
+    "sources": [
+      {
+        "label": "Manchester Probate Admin (30 Mar 1900): Sarah Burch, 225 Stockport Rd, Ardwick (£1,193 2s. 2d.)",
+        "url": "https://probatesearch.service.gov.uk/"
+      },
+      {
+        "label": "Probate Calendar (1913): Jane Elizabeth Latham, St. Annes-on-Sea (£2,453 16s. 2d.)",
+        "url": "https://probatesearch.service.gov.uk/"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's 2× great-aunts & 2× great-uncles (Philip's 3× great-aunts/uncles)"
+  },
+  {
+    "id": "alfred_burch_1841",
+    "name": "Alfred Burch (1841–1873) — Tin-Plate Worker",
+    "shortName": "Alfred Burch",
+    "gen": 3,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "1841 – 1873, Hyde",
+    "roleShort": "Hyde Tin-Plate Worker",
+    "relation": "Geoff's 2× Great-Aunts & Uncles (Siblings of Mary Ann Burch)",
+    "tagline": "Brother of [[mary_ann_burch_kay|Mary Ann Burch]], tin-plate worker in Hyde; father of Walter Burch Esq. and Miss H. Burch.",
+    "photos": [],
+    "locations": [
+      "nth_225_stockport_rd_ardwick",
+      "nth_heywood_gas_works_burch"
+    ],
+    "bio": [
+      "Brother of [[mary_ann_burch_kay|Mary Ann Burch]], tin-plate worker in Hyde; father of Walter Burch Esq. and Miss H. Burch."
+    ],
+    "parents": [
+      "richard_burch_1837"
+    ],
+    "sources": [
+      {
+        "label": "Manchester Probate Admin (30 Mar 1900): Sarah Burch, 225 Stockport Rd, Ardwick (£1,193 2s. 2d.)",
+        "url": "https://probatesearch.service.gov.uk/"
+      },
+      {
+        "label": "Probate Calendar (1913): Jane Elizabeth Latham, St. Annes-on-Sea (£2,453 16s. 2d.)",
+        "url": "https://probatesearch.service.gov.uk/"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's 2× great-aunts & 2× great-uncles (Philip's 3× great-aunts/uncles)"
+  },
+  {
+    "id": "walter_burch_esq",
+    "name": "Walter Burch, Esq. (fl. 1901)",
+    "shortName": "Walter Burch",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1901",
+    "roleShort": "Vicar of Worsthorne",
+    "relation": "1st Cousins of Alfred & Robert Kay (Geoff's 1st Cousins Twice Removed)",
+    "tagline": "Son of [[alfred_burch_1841|Alfred Burch]] (1841–73); beneficiary alongside Alfred and Robert Kay in Aunt Sarah Burch's 1901 estate account.",
+    "photos": [],
+    "locations": [
+      "nth_heywood_gas_works_burch",
+      "nth_gee_cross_hyde"
+    ],
+    "bio": [
+      "Son of [[alfred_burch_1841|Alfred Burch]] (1841–73); beneficiary alongside Alfred and Robert Kay in Aunt Sarah Burch's 1901 estate account."
+    ],
+    "parents": [
+      "burch_aunts_latham"
+    ],
+    "sources": [
+      {
+        "label": "W. Henry Todd 1901 Administratrix' Account & Probate 1912 (St. Annes-on-Sea)",
+        "url": "https://probatesearch.service.gov.uk/"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's 1st cousins twice removed (Burch & Latham cousins)"
+  },
+  {
+    "id": "miss_h_burch_1901",
+    "name": "Miss H. Burch (fl. 1901)",
+    "shortName": "Miss H. Burch",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1901",
+    "roleShort": "Vicar of Worsthorne",
+    "relation": "1st Cousins of Alfred & Robert Kay (Geoff's 1st Cousins Twice Removed)",
+    "tagline": "Daughter of [[alfred_burch_1841|Alfred Burch]] (1841–73); named alongside brother Walter in Aunt Sarah Burch's 1901 Administratrix Account.",
+    "photos": [],
+    "locations": [
+      "nth_heywood_gas_works_burch",
+      "nth_gee_cross_hyde"
+    ],
+    "bio": [
+      "Daughter of [[alfred_burch_1841|Alfred Burch]] (1841–73); named alongside brother Walter in Aunt Sarah Burch's 1901 Administratrix Account."
+    ],
+    "parents": [
+      "burch_aunts_latham"
+    ],
+    "sources": [
+      {
+        "label": "W. Henry Todd 1901 Administratrix' Account & Probate 1912 (St. Annes-on-Sea)",
+        "url": "https://probatesearch.service.gov.uk/"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's 1st cousins twice removed (Burch & Latham cousins)"
+  },
+  {
+    "id": "patrick_c_cure_1950",
+    "name": "Patrick C. Cure (b. 1950)",
+    "shortName": "Patrick C. Cure",
+    "gen": -1,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. 1950",
+    "roleShort": "Sons of Pte. Charles F. H. Cure",
+    "relation": "Children of Charles Frank Hilton Cure & Josephine Hart",
+    "tagline": "Son of WWII POW [[charles_frank_hilton_cure|Pte. Charles Frank Hilton Cure]] & Josephine Hart.",
+    "photos": [],
+    "locations": [
+      "mid_81_greenmoor_rd"
+    ],
+    "bio": [
+      "Son of WWII POW [[charles_frank_hilton_cure|Pte. Charles Frank Hilton Cure]] & Josephine Hart."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Philip & Kristian's 2nd cousins (Geoff's 1C1R)"
+  },
+  {
+    "id": "jennifer_e_cure_1954",
+    "name": "Jennifer E. Cure (b. 1954)",
+    "shortName": "Jennifer E. Cure",
+    "gen": -1,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. 1954",
+    "roleShort": "Daughters of Robert William Cure",
+    "relation": "Children of Robert William Cure & Jean Campbell",
+    "tagline": "Daughter of [[robert_william_cure|Robert William Cure]]; Geoff's first cousin once removed.",
+    "photos": [],
+    "locations": [
+      "mid_81_greenmoor_rd"
+    ],
+    "bio": [
+      "Daughter of [[robert_william_cure|Robert William Cure]]; Geoff's first cousin once removed."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Philip & Kristian's 2nd cousins (Geoff's 1C1R)"
+  },
+  {
+    "id": "jeanette_cure_1944",
+    "name": "Jeanette Cure (Twin, b. Q2 1944)",
+    "shortName": "Jeanette Cure",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. Q2 1944",
+    "roleShort": "Wartime Cure–Kay Twin Daughters",
+    "relation": "Twin Cure births (MMN Kay, Nuneaton Q2 1944)",
+    "tagline": "Twin sister of [[gillian_jeanette_cure_1944|Gillian Cure]], born Q2 1944 on the Nuneaton Cure branch.",
+    "photos": [],
+    "locations": [
+      "mid_81_greenmoor_rd"
+    ],
+    "bio": [
+      "Twin sister of [[gillian_jeanette_cure_1944|Gillian Cure]], born Q2 1944 on the Nuneaton Cure branch."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Findmypast Births — Gillian Cure (Q2 1944)",
+        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1944%2F2%2FAZ%2F000318%2F117"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's paternal-maternal Kay/Cure cousins"
+  },
+  {
+    "id": "mary_louise_kay_1976",
+    "name": "Mary Louise Kay (b. 1976)",
+    "shortName": "Mary Louise Kay",
+    "gen": -1,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. 1976",
+    "roleShort": "Daughters of Garth Kay",
+    "relation": "Daughters of Garth Kay & Coole",
+    "tagline": "Kay cousin born 1976 on Uncle Frank Kay's Stockport branch.",
+    "photos": [],
+    "locations": [
+      "se_bracknell_berks"
+    ],
+    "bio": [
+      "Kay cousin born 1976 on Uncle Frank Kay's Stockport branch."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Findmypast Births — Anne Stephanie (1974)",
+        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1974%2F2%2FAZ%2F000807%2F073"
+      },
+      {
+        "label": "Findmypast Births — Mary Louise (1976)",
+        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1976%2F2%2FAZ%2F000758%2F058"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Philip & Kristian's maternal-paternal 2nd cousins (Geoff's 1C1R)"
+  },
+  {
+    "id": "julie_m_kay_1960",
+    "name": "Julie M. Kay (b. 1960)",
+    "shortName": "Julie M. Kay",
+    "gen": -1,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. 1960",
+    "roleShort": "3 Granddaughters of Uncle Bob Kay",
+    "relation": "Daughter of Winifred G. Coton; daughters of Edward Hilton & Doreen Kay",
+    "tagline": "Daughter of [[edward_hilton_kay|Edward Hilton Kay]] (Uncle Bob Kay's Nuneaton branch).",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Daughter of [[edward_hilton_kay|Edward Hilton Kay]] (Uncle Bob Kay's Nuneaton branch)."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Findmypast Births — Marilyn Coton (1955)",
+        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1955%2F1%2FAZ%2F000266%2F062"
+      },
+      {
+        "label": "Findmypast Births — Julie M. Kay (1960)",
+        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1960%2F1%2FAZ%2F000854%2F055"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Philip & Kristian's paternal 2nd cousins"
+  },
+  {
+    "id": "deborah_j_kay_1961",
+    "name": "Deborah J. Kay (b. 1961)",
+    "shortName": "Deborah J. Kay",
+    "gen": -1,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. 1961",
+    "roleShort": "3 Granddaughters of Uncle Bob Kay",
+    "relation": "Daughter of Winifred G. Coton; daughters of Edward Hilton & Doreen Kay",
+    "tagline": "Daughter of [[edward_hilton_kay|Edward Hilton Kay]] (Uncle Bob Kay's Nuneaton branch).",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Daughter of [[edward_hilton_kay|Edward Hilton Kay]] (Uncle Bob Kay's Nuneaton branch)."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Findmypast Births — Marilyn Coton (1955)",
+        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1955%2F1%2FAZ%2F000266%2F062"
+      },
+      {
+        "label": "Findmypast Births — Julie M. Kay (1960)",
+        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1960%2F1%2FAZ%2F000854%2F055"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Philip & Kristian's paternal 2nd cousins"
+  },
+  {
+    "id": "brian_gallagher",
+    "name": "Brian Gallagher (Sierra Leone / UK)",
+    "shortName": "Brian Gallagher",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. 1930s",
+    "roleShort": "Three Elder Sierra Leone Gallagher Sons",
+    "relation": "Sons of Bert Gallagher & Pat Dill",
+    "tagline": "Second son of [[james_albert_bert_gallagher|Bert Gallagher]] & Pat Dill (Freetown, Sierra Leone).",
+    "photos": [],
+    "locations": [
+      "afr_freetown_kambia_sierra_leone"
+    ],
+    "bio": [
+      "Second son of [[james_albert_bert_gallagher|Bert Gallagher]] & Pat Dill (Freetown, Sierra Leone)."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's maternal 2nd cousins"
+  },
+  {
+    "id": "peter_c_j_gallagher",
+    "name": "Peter C. J. Gallagher (Sierra Leone / UK)",
+    "shortName": "Peter Gallagher",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. 1930s",
+    "roleShort": "Three Elder Sierra Leone Gallagher Sons",
+    "relation": "Sons of Bert Gallagher & Pat Dill",
+    "tagline": "Third son of [[james_albert_bert_gallagher|Bert Gallagher]] & Pat Dill; brother of 2026 York Minster PhD graduate Dr. Arthur Robin Gallagher.",
+    "photos": [],
+    "locations": [
+      "afr_freetown_kambia_sierra_leone"
+    ],
+    "bio": [
+      "Third son of [[james_albert_bert_gallagher|Bert Gallagher]] & Pat Dill; brother of 2026 York Minster PhD graduate Dr. Arthur Robin Gallagher."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's maternal 2nd cousins"
+  },
+  {
+    "id": "william_murcott_nz",
+    "name": "William Murcott (Nelson, NZ)",
+    "shortName": "William Murcott",
+    "gen": 3,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1856–1900, NZ",
+    "roleShort": "Second-Generation NZ Pioneers",
+    "relation": "Children of Mary Ann Faulkner & George Murcott",
+    "tagline": "Son of [[mary_ann_faulkner_murcott|Mary Ann Faulkner]] & George Murcott, Brightwater, Nelson, New Zealand.",
+    "photos": [],
+    "locations": [
+      "anz_brightwater_wakefield_nz"
+    ],
+    "bio": [
+      "Son of [[mary_ann_faulkner_murcott|Mary Ann Faulkner]] & George Murcott, Brightwater, Nelson, New Zealand."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's 2nd cousins 3× removed"
+  },
+  {
+    "id": "mary_ann_murcott_nz",
+    "name": "Mary Ann Murcott (Nelson, NZ)",
+    "shortName": "Mary Ann Murcott",
+    "gen": 3,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1856–1900, NZ",
+    "roleShort": "Second-Generation NZ Pioneers",
+    "relation": "Children of Mary Ann Faulkner & George Murcott",
+    "tagline": "Daughter of [[mary_ann_faulkner_murcott|Mary Ann Faulkner]] & George Murcott, Brightwater, Nelson, New Zealand.",
+    "photos": [],
+    "locations": [
+      "anz_brightwater_wakefield_nz"
+    ],
+    "bio": [
+      "Daughter of [[mary_ann_faulkner_murcott|Mary Ann Faulkner]] & George Murcott, Brightwater, Nelson, New Zealand."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's 2nd cousins 3× removed"
+  },
+  {
+    "id": "lucy_anna_murcott_nz",
+    "name": "Lucy Anna Murcott (Nelson, NZ)",
+    "shortName": "Lucy Anna Murcott",
+    "gen": 3,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1856–1900, NZ",
+    "roleShort": "Second-Generation NZ Pioneers",
+    "relation": "Children of Mary Ann Faulkner & George Murcott",
+    "tagline": "Daughter of [[mary_ann_faulkner_murcott|Mary Ann Faulkner]] & George Murcott, Brightwater, Nelson, New Zealand.",
+    "photos": [],
+    "locations": [
+      "anz_brightwater_wakefield_nz"
+    ],
+    "bio": [
+      "Daughter of [[mary_ann_faulkner_murcott|Mary Ann Faulkner]] & George Murcott, Brightwater, Nelson, New Zealand."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's 2nd cousins 3× removed"
+  },
+  {
+    "id": "james_faulkner_murcott_nz",
+    "name": "James Faulkner Murcott (Nelson, NZ)",
+    "shortName": "James F. Murcott",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1880s–1940s, NZ",
+    "roleShort": "Nelson–Tasman Cousins (Incl. Verdun Russ)",
+    "relation": "Grandchildren of Mary Ann Faulkner & George Murcott",
+    "tagline": "New Zealand Linnell–Faulkner–Murcott cousin carrying the Faulkner maiden name.",
+    "photos": [],
+    "locations": [
+      "anz_brightwater_wakefield_nz"
+    ],
+    "bio": [
+      "New Zealand Linnell–Faulkner–Murcott cousin carrying the Faulkner maiden name."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's 3rd cousins 2× removed"
+  },
+  {
+    "id": "vanessa_redgrave",
+    "name": "Vanessa Redgrave (b. 1937)",
+    "shortName": "Vanessa Redgrave",
+    "gen": 4,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. 1937",
+    "roleShort": "Oscar-Winning Actress",
+    "relation": "Descendants of Mary Whitmell & Thomas Redgrave",
+    "tagline": "Descendant of Crick's [[mary_whitmell_redgrave|Mary (Whitmell) Redgrave]] (1793–1870), sharing Crick Whitmell yeoman ancestry with Ann Whitmell Linnell.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Descendant of Crick's [[mary_whitmell_redgrave|Mary (Whitmell) Redgrave]] (1793–1870), sharing Crick Whitmell yeoman ancestry with Ann Whitmell Linnell."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Historic England — The Malting, Crick (1692 T.W.P.)",
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1343018"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's Crick Whitmell collateral cousins"
+  },
+  {
+    "id": "corin_redgrave",
+    "name": "Corin Redgrave (1939–2010)",
+    "shortName": "Corin Redgrave",
+    "gen": 4,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "1939 – 2010",
+    "roleShort": "Actor & Activist",
+    "relation": "Descendants of Mary Whitmell & Thomas Redgrave",
+    "tagline": "Son of Sir Michael Redgrave; descendant of Crick's [[mary_whitmell_redgrave|Mary (Whitmell) Redgrave]].",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Son of Sir Michael Redgrave; descendant of Crick's [[mary_whitmell_redgrave|Mary (Whitmell) Redgrave]]."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Historic England — The Malting, Crick (1692 T.W.P.)",
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1343018"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's Crick Whitmell collateral cousins"
+  },
+  {
+    "id": "lynn_redgrave",
+    "name": "Lynn Redgrave (1943–2010)",
+    "shortName": "Lynn Redgrave",
+    "gen": 4,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "1943 – 2010",
+    "roleShort": "Actress",
+    "relation": "Descendants of Mary Whitmell & Thomas Redgrave",
+    "tagline": "Daughter of Sir Michael Redgrave; descendant of Crick's [[mary_whitmell_redgrave|Mary (Whitmell) Redgrave]].",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Daughter of Sir Michael Redgrave; descendant of Crick's [[mary_whitmell_redgrave|Mary (Whitmell) Redgrave]]."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Historic England — The Malting, Crick (1692 T.W.P.)",
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1343018"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's Crick Whitmell collateral cousins"
+  },
+  {
+    "id": "abraham_linnell_1748",
+    "name": "Abraham Linnell (fl. 1748)",
+    "shortName": "Abraham Linnell",
+    "gen": 1,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1748, Northants",
+    "roleShort": "Pattishall · Maidford · Bugbrooke",
+    "relation": "18th-Century Patriarchal & Sibling Cluster around Elisha Sr.",
+    "tagline": "Eighteenth-century Northamptonshire Linnell kinsman documented alongside Older Elisha of Maidford and Amos of Bugbrooke.",
+    "photos": [],
+    "locations": [
+      "mid_eastcote_pattishall",
+      "mid_maidford",
+      "mid_canons_ashby",
+      "mid_crockwell_eydon",
+      "mid_bugbrooke",
+      "mid_abbey_end_daventry"
+    ],
+    "bio": [
+      "Eighteenth-century Northamptonshire Linnell kinsman documented alongside Older Elisha of Maidford and Amos of Bugbrooke."
+    ],
+    "parents": [
+      "ancient_linnell"
+    ],
+    "sources": [
+      {
+        "label": "1777 Northamptonshire Militia Lists (NRS Vol. 25 PDF)",
+        "url": "https://www.northamptonshirerecordsociety.org.uk/pdf/volume-25/vol-25-militia-lists.pdf"
+      },
+      {
+        "label": "Northampton Mercury (15 Mar 1806: Crockwell Farm)",
+        "url": "https://web.archive.org/web/20071122025740/http://freepages.genealogy.rootsweb.com:80/~dutillieul/ZOtherPapers/NMMar151806.html"
+      },
+      {
+        "label": "TNA PROB 11/1556/406 (Christian Linnell, 1814)",
+        "url": "https://discovery.nationalarchives.gov.uk/details/r/D215534"
+      },
+      {
+        "label": "TNA Dryden Lease D(CA)/752 (Elisha, 1797)",
+        "url": "https://discovery.nationalarchives.gov.uk/details/r/fd18b383-9cc4-46cc-8f9c-132b5f522778"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's 1700s Linnell kin"
+  },
+  {
+    "id": "lancelot_brettingham_1664",
+    "name": "Lancelot Brettingham (c.1664–1727)",
+    "shortName": "Lancelot Brettingham",
+    "gen": 1,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "c.1664 – 1727, Norwich",
+    "roleShort": "Norwich Master Mason",
+    "relation": "6×–8× Great-Grandparents (Maternal Sowerby Line)",
+    "tagline": "Father of Palladian architect Matthew Brettingham the Elder (1699–1769) and great-grandfather of [[anne_brettingham_de_carle|Anne Brettingham de Carle]].",
+    "photos": [],
+    "locations": [
+      "se_norwich",
+      "se_holkham_hall",
+      "se_norwich_walloon_church",
+      "se_9_st_augustines_norwich",
+      "lon_coade_manufactory_lambeth",
+      "se_sandwich_kent"
+    ],
+    "bio": [
+      "Father of Palladian architect Matthew Brettingham the Elder (1699–1769) and great-grandfather of [[anne_brettingham_de_carle|Anne Brettingham de Carle]]."
+    ],
+    "parents": [
+      "ancient_sowerby_ogilvie_macklam"
+    ],
+    "sources": [
+      {
+        "label": "Oxford DNB: Matthew Brettingham",
+        "url": "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-3354"
+      },
+      {
+        "label": "Historic England: Holkham Hall (Grade I)",
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1373659"
+      },
+      {
+        "label": "Public Sculpture of Britain: de Carle",
+        "url": "https://pssauk.org/public-sculpture-of-britain/biography/de-carle-robert-brettingham/"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Tessa's 5×–6× great-kin (Holkham)"
+  },
+  {
+    "id": "robert_de_carle_sr_1796",
+    "name": "Robert De Carle Sr. (c.1724–30 Nov 1796)",
+    "shortName": "Robert De Carle Sr.",
+    "gen": 1,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "c.1724 – 30 Nov 1796",
+    "roleShort": "Norwich Stone-Mason",
+    "relation": "6×–8× Great-Grandparents (Maternal Sowerby Line)",
+    "tagline": "Heigham, Norwich master mason & sculptor (death reported in Norfolk Chronicle Dec 1796); father of [[anne_brettingham_de_carle|Anne Brettingham de Carle]] and Coade-stone modeller Robert De Carle Jr.",
+    "photos": [],
+    "locations": [
+      "se_norwich",
+      "se_holkham_hall",
+      "se_norwich_walloon_church",
+      "se_9_st_augustines_norwich",
+      "lon_coade_manufactory_lambeth",
+      "se_sandwich_kent"
+    ],
+    "bio": [
+      "Heigham, Norwich master mason & sculptor (death reported in Norfolk Chronicle Dec 1796); father of [[anne_brettingham_de_carle|Anne Brettingham de Carle]] and Coade-stone modeller Robert De Carle Jr."
+    ],
+    "parents": [
+      "ancient_sowerby_ogilvie_macklam"
+    ],
+    "sources": [
+      {
+        "label": "Oxford DNB: Matthew Brettingham",
+        "url": "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-3354"
+      },
+      {
+        "label": "Historic England: Holkham Hall (Grade I)",
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1373659"
+      },
+      {
+        "label": "Public Sculpture of Britain: de Carle",
+        "url": "https://pssauk.org/public-sculpture-of-britain/biography/de-carle-robert-brettingham/"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Tessa's 5×–6× great-kin (Holkham)"
+  },
+  {
+    "id": "george_p_k_ogilvie_1819",
+    "name": "George P. K. Ogilvie (1819–1876)",
+    "shortName": "George P. K. Ogilvie",
+    "gen": 0,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "1819 – 1876",
+    "roleShort": "Scottish Druggist",
+    "relation": "Tessa's maternal 3× great-uncles",
+    "tagline": "Younger brother of [[david_aitken_ogilvie|David Aitken Ogilvie]]; son of [[george_ogilvie_1808|George Ogilvie]] & [[christian_donaldson|Christian Donaldson]].",
+    "photos": [],
+    "locations": [
+      "scot_falkirk_stirlingshire",
+      "scot_43_todburn_lane_dundee",
+      "scot_2_millgate_loan_arbroath",
+      "scot_arbroath_abbey"
+    ],
+    "bio": [
+      "Younger brother of [[david_aitken_ogilvie|David Aitken Ogilvie]]; son of [[george_ogilvie_1808|George Ogilvie]] & [[christian_donaldson|Christian Donaldson]]."
+    ],
+    "parents": [
+      "george_ogilvie_1808",
+      "christian_donaldson"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Tessa's 3× great-uncles"
+  },
+  {
+    "id": "elizabeth_ogilvie_1816",
+    "name": "Elizabeth Ogilvie (1816–1899)",
+    "shortName": "Elizabeth Ogilvie",
+    "gen": 0,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "1816 – 1899",
+    "roleShort": "Ogilvie Sisters",
+    "relation": "Tessa's maternal 3× great-aunts",
+    "tagline": "Sister of [[david_aitken_ogilvie|David Aitken Ogilvie]]; daughter of [[george_ogilvie_1808|George Ogilvie]] & [[christian_donaldson|Christian Donaldson]].",
+    "photos": [],
+    "locations": [
+      "scot_coupar_angus",
+      "scot_43_todburn_lane_dundee",
+      "scot_arbroath_abbey"
+    ],
+    "bio": [
+      "Sister of [[david_aitken_ogilvie|David Aitken Ogilvie]]; daughter of [[george_ogilvie_1808|George Ogilvie]] & [[christian_donaldson|Christian Donaldson]]."
+    ],
+    "parents": [
+      "george_ogilvie_1808",
+      "christian_donaldson"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Tessa's 3× great-aunts"
+  },
+  {
+    "id": "jane_ogilvie_1820",
+    "name": "Jane Ogilvie (1820–1901)",
+    "shortName": "Jane Ogilvie",
+    "gen": 0,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "1820 – 1901",
+    "roleShort": "Ogilvie Sisters",
+    "relation": "Tessa's maternal 3× great-aunts",
+    "tagline": "Youngest sister of [[david_aitken_ogilvie|David Aitken Ogilvie]]; daughter of [[george_ogilvie_1808|George Ogilvie]] & [[christian_donaldson|Christian Donaldson]].",
+    "photos": [],
+    "locations": [
+      "scot_coupar_angus",
+      "scot_43_todburn_lane_dundee",
+      "scot_arbroath_abbey"
+    ],
+    "bio": [
+      "Youngest sister of [[david_aitken_ogilvie|David Aitken Ogilvie]]; daughter of [[george_ogilvie_1808|George Ogilvie]] & [[christian_donaldson|Christian Donaldson]]."
+    ],
+    "parents": [
+      "george_ogilvie_1808",
+      "christian_donaldson"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Tessa's 3× great-aunts"
+  },
+  {
+    "id": "elizabeth_caselaw_1793",
+    "name": "Elizabeth Caselaw (fl. 1793, Newburn)",
+    "shortName": "Elizabeth Caselaw",
+    "gen": 0,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "fl. 1793",
+    "roleShort": "Newburn Forebears",
+    "relation": "Tessa's maternal 4× great-grandparents",
+    "tagline": "Mother of [[john_caselaw_newburn|John Caselaw]] (bap. 31 March 1793 at Newburn, Northumberland).",
+    "photos": [],
+    "locations": [
+      "nth_newburn_caselaw",
+      "nth_chester_le_street"
+    ],
+    "bio": [
+      "Mother of [[john_caselaw_newburn|John Caselaw]] (bap. 31 March 1793 at Newburn, Northumberland)."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Tessa's 4× great-grandparents"
+  },
+  {
+    "id": "mary_eliza_macklam_1887",
+    "name": "Mary Eliza Macklam (1887–1952)",
+    "shortName": "Mary Eliza Macklam",
+    "gen": 4,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "1887 – 1952",
+    "roleShort": "St Godric's RC School, Durham",
+    "relation": "Maternal Great-Great-Aunts (Aunts of Mary Macklam)",
+    "tagline": "Daughter of [[anthony_macklam|Anthony Macklam]] & [[sarah_livingston_ogilvie|Sarah Livingston Ogilvie]] of Hill Top, Ushaw.",
+    "photos": [],
+    "locations": [
+      "nth_hill_top_esh",
+      "nth_durham_holly_st",
+      "nth_st_godrics_durham"
+    ],
+    "bio": [
+      "Daughter of [[anthony_macklam|Anthony Macklam]] & [[sarah_livingston_ogilvie|Sarah Livingston Ogilvie]] of Hill Top, Ushaw."
+    ],
+    "parents": [
+      "anthony_macklam",
+      "sarah_livingston_ogilvie"
+    ],
+    "sources": [
+      {
+        "label": "FreeBMD Index: Durham City Deaths",
+        "url": "https://www.freebmd.org.uk/"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Tessa's great-aunts"
+  },
+  {
+    "id": "gordon_ogilvie_macklam_1930",
+    "name": "Gordon Ogilvie Macklam (b. 1930)",
+    "shortName": "Gordon O. Macklam",
+    "gen": 1,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "b. 1930",
+    "roleShort": "Sons of Edwin Ogilvie Macklam & Gertrude Blanckley",
+    "relation": "Sons of AB Edwin Ogilvie Macklam & Gertrude Blanckley",
+    "tagline": "Son of [[edwin_ogilvie_macklam|AB Edwin Ogilvie Macklam]] & Gertrude Blanckley; one of the six Macklam bearers of the 'Ogilvie' middle name.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Son of [[edwin_ogilvie_macklam|AB Edwin Ogilvie Macklam]] & Gertrude Blanckley; one of the six Macklam bearers of the 'Ogilvie' middle name."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Findmypast Births — Edwin O. (1917)",
+        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1917%2F4%2FAZ%2F000733%2F111"
+      },
+      {
+        "label": "Findmypast Births — Gordon O. (1930)",
+        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1930%2F4%2FAZ%2F000752%2F005"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Tessa's maternal 1st cousins once removed"
+  },
+  {
+    "id": "sarah_macklam_child",
+    "name": "Sarah Macklam",
+    "shortName": "Sarah Macklam",
+    "gen": -1,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "b. 1956 – 1964 (Christchurch & Bournemouth)",
+    "roleShort": "5 Children of James G. Macklam & Gladys Adams",
+    "relation": "Children of James G. Macklam (b. 1935 Leeds) & Gladys I. Adams",
+    "tagline": "Daughter of [[james_g_macklam_1935|James G. Macklam]]; Tessa's first cousin once removed.",
+    "photos": [],
+    "locations": [
+      "se_christchurch_new_forest"
+    ],
+    "bio": [
+      "Daughter of [[james_g_macklam_1935|James G. Macklam]]; Tessa's first cousin once removed."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Findmypast Marriage — James G. Macklam & Gladys Adams (1955)",
+        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FM%2F1955%2F4%2FAZ%2F000765%2F104"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Philip & Kristian's maternal 2nd cousins (Tessa's 1C1R)"
+  },
+  {
+    "id": "clive_macklam_child",
+    "name": "Clive Macklam",
+    "shortName": "Clive Macklam",
+    "gen": -1,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "b. 1956 – 1964 (Christchurch & Bournemouth)",
+    "roleShort": "5 Children of James G. Macklam & Gladys Adams",
+    "relation": "Children of James G. Macklam (b. 1935 Leeds) & Gladys I. Adams",
+    "tagline": "Son of [[james_g_macklam_1935|James G. Macklam]]; Tessa's first cousin once removed.",
+    "photos": [],
+    "locations": [
+      "se_christchurch_new_forest"
+    ],
+    "bio": [
+      "Son of [[james_g_macklam_1935|James G. Macklam]]; Tessa's first cousin once removed."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Findmypast Marriage — James G. Macklam & Gladys Adams (1955)",
+        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FM%2F1955%2F4%2FAZ%2F000765%2F104"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Philip & Kristian's maternal 2nd cousins (Tessa's 1C1R)"
+  },
+  {
+    "id": "kathleen_macklam_child",
+    "name": "Kathleen Macklam",
+    "shortName": "Kathleen Macklam",
+    "gen": -1,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "b. 1956 – 1964 (Christchurch & Bournemouth)",
+    "roleShort": "5 Children of James G. Macklam & Gladys Adams",
+    "relation": "Children of James G. Macklam (b. 1935 Leeds) & Gladys I. Adams",
+    "tagline": "Daughter of [[james_g_macklam_1935|James G. Macklam]]; Tessa's first cousin once removed.",
+    "photos": [],
+    "locations": [
+      "se_christchurch_new_forest"
+    ],
+    "bio": [
+      "Daughter of [[james_g_macklam_1935|James G. Macklam]]; Tessa's first cousin once removed."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Findmypast Marriage — James G. Macklam & Gladys Adams (1955)",
+        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FM%2F1955%2F4%2FAZ%2F000765%2F104"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Philip & Kristian's maternal 2nd cousins (Tessa's 1C1R)"
+  },
+  {
+    "id": "jacqueline_macklam_child",
+    "name": "Jacqueline Macklam",
+    "shortName": "Jacqueline Macklam",
+    "gen": -1,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "b. 1956 – 1964 (Christchurch & Bournemouth)",
+    "roleShort": "5 Children of James G. Macklam & Gladys Adams",
+    "relation": "Children of James G. Macklam (b. 1935 Leeds) & Gladys I. Adams",
+    "tagline": "Daughter of [[james_g_macklam_1935|James G. Macklam]]; Tessa's first cousin once removed.",
+    "photos": [],
+    "locations": [
+      "se_christchurch_new_forest"
+    ],
+    "bio": [
+      "Daughter of [[james_g_macklam_1935|James G. Macklam]]; Tessa's first cousin once removed."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Findmypast Marriage — James G. Macklam & Gladys Adams (1955)",
+        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FM%2F1955%2F4%2FAZ%2F000765%2F104"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Philip & Kristian's maternal 2nd cousins (Tessa's 1C1R)"
+  },
+  {
+    "id": "peter_mitchell_1973",
+    "name": "Peter Mitchell (b. 1973)",
+    "shortName": "Peter Mitchell",
+    "gen": -1,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "b. 1973",
+    "roleShort": "3 Children of Isobel Macklam & Robert Mitchell",
+    "relation": "Children of Isobel M. Macklam (b. 1949 Leeds) & Robert Mitchell",
+    "tagline": "Son of [[isobel_m_macklam_1949|Isobel M. (Macklam) Mitchell]]; Philip & Kristian's second cousin.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Son of [[isobel_m_macklam_1949|Isobel M. (Macklam) Mitchell]]; Philip & Kristian's second cousin."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Findmypast Marriage — Isobel M. Macklam & Robert Mitchell (1969)",
+        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FM%2F1969%2F4%2FAZ%2F000938%2F014"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Philip & Kristian's maternal 2nd cousins (Tessa's 1C1R)"
+  },
+  {
+    "id": "stephanie_mitchell_1976",
+    "name": "Stephanie Mitchell (b. 1976)",
+    "shortName": "Stephanie Mitchell",
+    "gen": -1,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "b. 1976",
+    "roleShort": "3 Children of Isobel Macklam & Robert Mitchell",
+    "relation": "Children of Isobel M. Macklam (b. 1949 Leeds) & Robert Mitchell",
+    "tagline": "Daughter of [[isobel_m_macklam_1949|Isobel M. (Macklam) Mitchell]]; Philip & Kristian's second cousin.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Daughter of [[isobel_m_macklam_1949|Isobel M. (Macklam) Mitchell]]; Philip & Kristian's second cousin."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Findmypast Marriage — Isobel M. Macklam & Robert Mitchell (1969)",
+        "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FM%2F1969%2F4%2FAZ%2F000938%2F014"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Philip & Kristian's maternal 2nd cousins (Tessa's 1C1R)"
+  },
+  {
+    "id": "albert_alfred_wallace_1903",
+    "name": "Albert Alfred Wallace (b. 1903) — H. & A. Wallace",
+    "shortName": "Albert A. Wallace",
+    "gen": 5,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "b. 1903",
+    "roleShort": "Philatelist (Old Broad St)",
+    "relation": "Second Cousins (Sons of Stamp King John Wallace)",
+    "tagline": "Co-founder with elder brother [[herbert_albert_wallace|Herbert John Wallace]] of H. & A. Wallace Ltd. (58 London Wall & 94 Old Broad Street), global marketers of The Philatector electric watermark detector.",
+    "photos": [],
+    "locations": [
+      "lon_94_old_broad_st",
+      "lon_chancery_lane",
+      "lon_83_anerley_rd_penge",
+      "se_10_mckinley_rd"
+    ],
+    "bio": [
+      "Co-founder with elder brother [[herbert_albert_wallace|Herbert John Wallace]] of H. & A. Wallace Ltd. (58 London Wall & 94 Old Broad Street), global marketers of The Philatector electric watermark detector."
+    ],
+    "parents": [
+      "john_alfred_wallace"
+    ],
+    "sources": [
+      {
+        "label": "Google Patents: GB522018A (The Philatector)",
+        "url": "https://patents.google.com/patent/GB522018A/en"
+      },
+      {
+        "label": "Netherlands Open Air Museum: Philatector",
+        "url": "https://www.ldmax.nl/ark:/45836/e8e9fd02add54833a109672e7beee745?host=data.openluchtmuseum.nl"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Tessa's 2nd cousins once removed"
+  },
+  {
+    "id": "bernardine_clare_wallace_mepham",
+    "name": "Bernardine Clare (Wallace) Mepham (b. c.1906)",
+    "shortName": "Bernardine C. Mepham",
+    "gen": 1,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "b. c.1906",
+    "roleShort": "Co-Executor (1954)",
+    "relation": "Children of John Alfred Grace Wallace",
+    "tagline": "Daughter of Stamp King [[john_alfred_wallace|John Alfred Wallace]] (named after Aunt Bernardine Calvert!); married at St Normans, Anerley (Mitcham Advertiser, 8 Jul 1926) and co-executed her father's £21,165 estate in 1954.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Daughter of Stamp King [[john_alfred_wallace|John Alfred Wallace]] (named after Aunt Bernardine Calvert!); married at St Normans, Anerley (Mitcham Advertiser, 8 Jul 1926) and co-executed her father's £21,165 estate in 1954."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Bournemouth Echo — Wallace Stamp History",
+        "url": "https://www.bournemouthecho.co.uk/yoursay/letterstotheeditor/9805924.wallace-stamped-a-place-in-history/"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Tessa's 2nd cousins once removed"
+  },
+  {
+    "id": "lilian_wallace_1899",
+    "name": "Lilian Wallace (b. 1899)",
+    "shortName": "Lilian Wallace",
+    "gen": 1,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "b. 1899",
+    "roleShort": "Three Older/Younger Daughters of Stamp King John Wallace",
+    "relation": "Daughters of John Alfred Grace Wallace & Clara Middleton",
+    "tagline": "Daughter of Stamp King [[john_alfred_wallace|John Alfred Wallace]] & Clara Wallace.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Daughter of Stamp King [[john_alfred_wallace|John Alfred Wallace]] & Clara Wallace."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "1921 Census — 83 Anerley Road, Penge (RG15/03520)",
+        "url": "https://www.findmypast.co.uk/"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Tessa's 2nd cousins once removed"
+  },
+  {
+    "id": "myron_annie_wallace_1908",
+    "name": "Myron Annie Wallace (1908–1978)",
+    "shortName": "Myron Annie Wallace",
+    "gen": 1,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "1908 – 1978",
+    "roleShort": "Three Older/Younger Daughters of Stamp King John Wallace",
+    "relation": "Daughters of John Alfred Grace Wallace & Clara Middleton",
+    "tagline": "Younger daughter of Stamp King [[john_alfred_wallace|John Alfred Wallace]] & Clara Wallace.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Younger daughter of Stamp King [[john_alfred_wallace|John Alfred Wallace]] & Clara Wallace."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "1921 Census — 83 Anerley Road, Penge (RG15/03520)",
+        "url": "https://www.findmypast.co.uk/"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Tessa's 2nd cousins once removed"
+  },
+  {
+    "id": "jean_p_wallace_1931",
+    "name": "Jean P. Wallace (b. 1931)",
+    "shortName": "Jean P. Wallace",
+    "gen": 0,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "b. 1931",
+    "roleShort": "Children of H. & A. Wallace Partners Herbert & Albert",
+    "relation": "Son of Herbert & Doris Wallace; daughter of Albert & Harriet Wallace",
+    "tagline": "Wallace philatelic cousin born 1931 (H. & A. Wallace generation).",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Wallace philatelic cousin born 1931 (H. & A. Wallace generation)."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "1939 Register — 30 Cambridge Park Ct Twickenham",
+        "url": "https://www.findmypast.co.uk/transcript?id=TNA%2FR39%2F0929%2F0929C%2F013%2F24"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Tessa's 3rd cousins"
+  },
+  {
+    "id": "john_r_mepham_1936",
+    "name": "John R. Mepham (b. 1936)",
+    "shortName": "John R. Mepham",
+    "gen": 0,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "b. 1936",
+    "roleShort": "Children of Bernadine Clara Wallace & Robert Mepham",
+    "relation": "Children of Bernadine Clara (Wallace) Mepham & Robert C. Mepham",
+    "tagline": "Son of [[bernardine_clare_wallace_mepham|Bernardine Clare (Wallace) Mepham]]; grandson of Stamp King John Alfred Wallace.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Son of [[bernardine_clare_wallace_mepham|Bernardine Clare (Wallace) Mepham]]; grandson of Stamp King John Alfred Wallace."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "FreeBMD Births 1932 & 1936 (MMN Wallace)",
+        "url": "https://www.freebmd.org.uk/"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Tessa's 3rd cousins"
+  },
+  {
+    "id": "grace_bernardine_easley_calvert",
+    "name": "Grace Bernardine Easley Calvert (d. 1932)",
+    "shortName": "Grace B. E. Calvert",
+    "gen": 0,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "d. 1932",
+    "roleShort": "Actress (25 Cintra Park)",
+    "relation": "Tessa's 2nd cousins once removed",
+    "tagline": "Daughter of [[eudolphine_john_calvert|Eudolphine John ('Dolphe') Calvert]] & Bernardine Bridget Haugh, honouring grandmother Grace Henrietta Easley in her middle names.",
+    "photos": [],
+    "locations": [
+      "lon_83_anerley_rd_penge",
+      "lon_23_cintra_park"
+    ],
+    "bio": [
+      "Daughter of [[eudolphine_john_calvert|Eudolphine John ('Dolphe') Calvert]] & Bernardine Bridget Haugh, honouring grandmother Grace Henrietta Easley in her middle names."
+    ],
+    "parents": [
+      "eudolphine_john_calvert"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Tessa's 2nd cousins once removed"
+  },
+  {
+    "id": "paul_john_calvert_1907",
+    "name": "Paul John Calvert (1907–1963) — Admiralty Research",
+    "shortName": "Paul John Calvert",
+    "gen": 0,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "31 Aug 1907 – 1963",
+    "roleShort": "Admiralty Scientist",
+    "relation": "Tessa's 2nd cousins once removed",
+    "tagline": "Twin brother of [[albert_calvert_younger_sons|Roderick Calvert]], son of [[albert_frederick_calvert|Albert Frederick Calvert]]; Faraday House engineer (AMIEE/AMIMechE), wronged creditor in Scotland Yard file MEPO 3/1551 (1933), and WWII Admiralty Scientific Research Department engineer at Ditton Park, Slough.",
+    "photos": [],
+    "locations": [
+      "lon_47_broadhurst_gdns",
+      "lon_56_eton_ave"
+    ],
+    "bio": [
+      "Twin brother of [[albert_calvert_younger_sons|Roderick Calvert]], son of [[albert_frederick_calvert|Albert Frederick Calvert]]; Faraday House engineer (AMIEE/AMIMechE), wronged creditor in Scotland Yard file MEPO 3/1551 (1933), and WWII Admiralty Scientific Research Department engineer at Ditton Park, Slough."
+    ],
+    "parents": [
+      "albert_frederick_calvert"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Tessa's 2nd cousins once removed"
+  },
+  {
+    "id": "neil_h_calvert_1947",
+    "name": "Neil H. Calvert (b. 1947)",
+    "shortName": "Neil H. Calvert",
+    "gen": 0,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "b. 1947",
+    "roleShort": "Children of Capt. Albert Cyril Calvert MC",
+    "relation": "Children of Capt. Albert Cyril Holcombe Calvert MC & Vera Stokes",
+    "tagline": "Son of [[albert_cyril_calvert|Capt. Albert Cyril Holcombe Calvert, M.C.]]; grandson of Albert Frederick Calvert.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Son of [[albert_cyril_calvert|Capt. Albert Cyril Holcombe Calvert, M.C.]]; grandson of Albert Frederick Calvert."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "FreeBMD Births 1940 & 1947 (MMN Stokes)",
+        "url": "https://www.freebmd.org.uk/"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Tessa's maternal 3rd cousins (Philip & Kristian's 3C1R)"
+  },
+  {
+    "id": "ann_v_calvert_1938",
+    "name": "Ann V. Calvert (b. 1938)",
+    "shortName": "Ann V. Calvert",
+    "gen": 0,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "b. 1938",
+    "roleShort": "Children of Leonard E. L. Calvert (Bank of England)",
+    "relation": "Children of Leonard Edward Lawrence Calvert & Phyllis Mary Newnham",
+    "tagline": "Daughter of Bank of England officer [[leonard_edward_lawrence_calvert|Leonard E. L. Calvert]].",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Daughter of Bank of England officer [[leonard_edward_lawrence_calvert|Leonard E. L. Calvert]]."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "FreeBMD Births 1933 & 1938 (MMN Newnham)",
+        "url": "https://www.freebmd.org.uk/"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Tessa's maternal 3rd cousins"
+  },
+  {
+    "id": "adele_g_c_mears_1974",
+    "name": "Adele G. C. Mears (b. 1974)",
+    "shortName": "Adele G. C. Mears",
+    "gen": -1,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "b. 1974",
+    "roleShort": "Children of Elaina (Bossey) Mears",
+    "relation": "Children of Elaina C. Bossey & Mears",
+    "tagline": "Maternal second cousin on the Bossey–Calvert branch.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Maternal second cousin on the Bossey–Calvert branch."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Philip & Kristian's 2nd cousins (Tessa's 1C1R)"
+  },
+  {
+    "id": "marcia_sowerby_au",
+    "name": "Marcia Sowerby (Sydney, NSW)",
+    "shortName": "Marcia Sowerby",
+    "gen": 1,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "Confirmed living April 1951 (NSW)",
+    "roleShort": "Four Younger Children of G. B. Sowerby IV",
+    "relation": "Children of G. B. Sowerby IV (Collaroy, NSW)",
+    "tagline": "Daughter of Sydney dentist [[gb_sowerby_4|G. B. Sowerby IV]]; Australian Sowerby cousin.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Daughter of Sydney dentist [[gb_sowerby_4|G. B. Sowerby IV]]; Australian Sowerby cousin."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Trove — Sydney Morning Herald (18 Apr 1951, p. 30)",
+        "url": "https://trove.nla.gov.au/newspaper/page/1046776"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Tessa's half-1st cousins once removed"
+  },
+  {
+    "id": "joy_sowerby_au",
+    "name": "Joy Sowerby (Sydney, NSW)",
+    "shortName": "Joy Sowerby",
+    "gen": 1,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "Confirmed living April 1951 (NSW)",
+    "roleShort": "Four Younger Children of G. B. Sowerby IV",
+    "relation": "Children of G. B. Sowerby IV (Collaroy, NSW)",
+    "tagline": "Daughter of Sydney dentist [[gb_sowerby_4|G. B. Sowerby IV]]; Australian Sowerby cousin.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Daughter of Sydney dentist [[gb_sowerby_4|G. B. Sowerby IV]]; Australian Sowerby cousin."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Trove — Sydney Morning Herald (18 Apr 1951, p. 30)",
+        "url": "https://trove.nla.gov.au/newspaper/page/1046776"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Tessa's half-1st cousins once removed"
+  },
+  {
+    "id": "jim_sowerby_au",
+    "name": "Jim Sowerby (Sydney, NSW)",
+    "shortName": "Jim Sowerby",
+    "gen": 1,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "Confirmed living April 1951 (NSW)",
+    "roleShort": "Four Younger Children of G. B. Sowerby IV",
+    "relation": "Children of G. B. Sowerby IV (Collaroy, NSW)",
+    "tagline": "Son of Sydney dentist [[gb_sowerby_4|G. B. Sowerby IV]]; Australian Sowerby cousin.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Son of Sydney dentist [[gb_sowerby_4|G. B. Sowerby IV]]; Australian Sowerby cousin."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Trove — Sydney Morning Herald (18 Apr 1951, p. 30)",
+        "url": "https://trove.nla.gov.au/newspaper/page/1046776"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Tessa's half-1st cousins once removed"
+  },
+  {
+    "id": "john_sowerby_au_maroubra",
+    "name": "John Sowerby (Maroubra, NSW)",
+    "shortName": "John Sowerby (NSW)",
+    "gen": 0,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "Living 1951 (Maroubra, Sydney)",
+    "roleShort": "Children of 'Rat of Tobruk' John Keith Sowerby",
+    "relation": "Children of Driver John Keith Sowerby & Pearl",
+    "tagline": "Son of 9th Div. AIF 'Rat of Tobruk' [[john_keith_sowerby_aif|Driver John Keith Sowerby]] (Maroubra, NSW).",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Son of 9th Div. AIF 'Rat of Tobruk' [[john_keith_sowerby_aif|Driver John Keith Sowerby]] (Maroubra, NSW)."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Trove — SMH (18 Apr 1951, p. 30)",
+        "url": "https://trove.nla.gov.au/newspaper/page/1046776"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Tessa's half-2nd cousins"
+  },
+  {
+    "id": "cassie_sowerby_au",
+    "name": "Cassie Sowerby (NSW, Australia)",
+    "shortName": "Cassie Sowerby",
+    "gen": -1,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "Modern Generation (NSW)",
+    "roleShort": "Daughters of Brett Sowerby Jr. & Jackie",
+    "relation": "Daughters of Brett Sowerby Jr. (d. Oct 2024)",
+    "tagline": "Daughter of Buckle Coupe racer & chemist [[brett_sowerby_jr|Brett Sowerby Jr.]] (d. 2024), NSW, Australia.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Daughter of Buckle Coupe racer & chemist [[brett_sowerby_jr|Brett Sowerby Jr.]] (d. 2024), NSW, Australia."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "The Armidale School Binghi Magazine (2024)",
+        "url": "https://www.as.edu.au/wp-content/uploads/2024/11/The-Armidale-School-Binghi-Magazine-2024.pdf"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Philip & Kristian's Australian Sowerby cousins"
+  },
+  {
+    "id": "john_edward_sowerby_1825",
+    "name": "John Edward Sowerby (1825–1870) — Botanical Artist",
+    "shortName": "John E. Sowerby",
+    "gen": 5,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "1825 – 1870",
+    "roleShort": "Botanical Illustrator",
+    "relation": "Youngest son & grandson of James Sowerby",
+    "tagline": "Son of [[charles_edward_sowerby|Charles Edward Sowerby]]; renowned botanical illustrator of British Wild Flowers and Ferns of Great Britain.",
+    "photos": [],
+    "locations": [
+      "lon_2_mead_place"
+    ],
+    "bio": [
+      "Son of [[charles_edward_sowerby|Charles Edward Sowerby]]; renowned botanical illustrator of British Wild Flowers and Ferns of Great Britain."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Wikipedia — Sowerby Family",
+        "url": "https://en.wikipedia.org/wiki/Sowerby_family"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Tessa's 4× great-uncle & 1C4R"
+  },
+  {
+    "id": "charlotte_sowerby_1820",
+    "name": "Charlotte Caroline Sowerby (1820–1865)",
+    "shortName": "Charlotte Sowerby",
+    "gen": 4,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "1820 – 1865",
+    "roleShort": "Natural History Artist",
+    "relation": "Younger siblings of G. B. Sowerby II",
+    "tagline": "Daughter of [[gb_sowerby_1|G. B. Sowerby I]]; skilled botanical and conchological artist alongside brothers G. B. Sowerby II and Henry.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Daughter of [[gb_sowerby_1|G. B. Sowerby I]]; skilled botanical and conchological artist alongside brothers G. B. Sowerby II and Henry."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Wikipedia — Sowerby Family",
+        "url": "https://en.wikipedia.org/wiki/Sowerby_family"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Tessa's 3× great-uncle & 3× great-aunt"
+  },
+  {
+    "id": "edward_s_sowerby_china",
+    "name": "Edward S. Sowerby (China)",
+    "shortName": "Edward S. Sowerby",
+    "gen": 2,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "fl. 1880s–1930s",
+    "roleShort": "Siblings of Arthur de Carle Sowerby",
+    "relation": "Children of Rev. Arthur Sowerby & Louisa Clayton",
+    "tagline": "Son of Shanxi missionary [[rev_arthur_sowerby_china|Rev. Arthur Sowerby]]; brother of Smithsonian explorer Arthur de Carle Sowerby.",
+    "photos": [],
+    "locations": [
+      "asia_taiyuan_shanxi_china"
+    ],
+    "bio": [
+      "Son of Shanxi missionary [[rev_arthur_sowerby_china|Rev. Arthur Sowerby]]; brother of Smithsonian explorer Arthur de Carle Sowerby."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Tessa's 3rd cousins 2× removed"
+  },
+  {
+    "id": "eric_sowerby_drake_1898",
+    "name": "Eric Sowerby Drake (1898–1988) — Sydney Educator",
+    "shortName": "Eric Sowerby Drake",
+    "gen": 2,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "1898 – 1988",
+    "roleShort": "The King's School Sydney",
+    "relation": "Sons of Florence Sowerby & Rev. Samuel Bingham Drake",
+    "tagline": "Youngest son of [[florence_sowerby_drake|Florence Sowerby]] & Rev. S. B. Drake; celebrated English master shaping generations of Australian writers at The King's School, Sydney.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Youngest son of [[florence_sowerby_drake|Florence Sowerby]] & Rev. S. B. Drake; celebrated English master shaping generations of Australian writers at The King's School, Sydney."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Tessa's 3rd cousins 2× removed"
+  },
+  {
+    "id": "emily_hall_aris",
+    "name": "Emily (Hall) Aris — Matron of Sandwich Gaol",
+    "shortName": "Emily (Hall) Aris",
+    "gen": 0,
+    "branch": "maternal",
+    "direct": true,
+    "dates": "m. 2 Jul 1832, Sandwich",
+    "roleShort": "Matron of Sandwich Gaol",
+    "relation": "3× Great-Grandmother (Maternal Aris Line)",
+    "tagline": "Married [[thomas_aris_sr_sandwich|Thomas Aris Sr.]] at St Clement, Sandwich on 2 July 1832. The Kent Herald (18 October 1855, p. 3) confirms that 'Mrs. Aris' served officially alongside her husband as Matron of Sandwich Gaol, Kent.",
+    "photos": [],
+    "locations": [
+      "se_sandwich_kent",
+      "se_sandwich_gaol_guildhall",
+      "se_st_clements_sandwich"
+    ],
+    "bio": [
+      "Married [[thomas_aris_sr_sandwich|Thomas Aris Sr.]] at St Clement, Sandwich on 2 July 1832. The Kent Herald (18 October 1855, p. 3) confirms that 'Mrs. Aris' served officially alongside her husband as Matron of Sandwich Gaol, Kent."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Tessa's 3× great-grandmother"
+  },
+  {
+    "id": "sarah_a_aris",
+    "name": "Sarah A. Aris (b. c.1836, Limehouse)",
+    "shortName": "Sarah A. Aris",
+    "gen": 3,
+    "branch": "maternal",
+    "direct": true,
+    "dates": "b. c.1836, Limehouse",
+    "roleShort": "Bow Matriarch",
+    "relation": "2× Great-Grandmother (Maternal Aris Line)",
+    "tagline": "Born c.1836 in Limehouse, East London; married Sandwich-born Customs Gauger [[thomas_aris|Thomas Aris Jr.]] and raised daughters [[stella_bedford|Alice ('Stella Bedford')]], Sarah, Celia, and Julia Emily at 52 Lyal Road, Mile End Old Town / Bow (1881 Census RG11/484/119/35).",
+    "photos": [],
+    "locations": [
+      "lon_52_lyal_rd_bow"
+    ],
+    "bio": [
+      "Born c.1836 in Limehouse, East London; married Sandwich-born Customs Gauger [[thomas_aris|Thomas Aris Jr.]] and raised daughters [[stella_bedford|Alice ('Stella Bedford')]], Sarah, Celia, and Julia Emily at 52 Lyal Road, Mile End Old Town / Bow (1881 Census RG11/484/119/35)."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Findmypast 1881: 52 Lyal Road, Mile End",
+        "url": "https://www.findmypast.co.uk/"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Tessa's 2× great-grandmother"
+  },
+  {
+    "id": "celia_aris_baker",
+    "name": "Celia (Aris) Baker (b. c.1865, Bow)",
+    "shortName": "Celia (Aris) Baker",
+    "gen": 3,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "b. c.1865, Bow",
+    "roleShort": "Sister of Stella Bedford",
+    "relation": "2× Great-Aunt (Alice/Stella Bedford's Sister)",
+    "tagline": "Sister of [[stella_bedford|Alice Aris / 'Stella Bedford']]; enumerated aged 16 at 52 Lyal Road, Bow in 1881 (RG11/484/119/35), married [[thomas_baker_aris|Thomas Baker]] in Q3 1891 (Poplar), and raised five children across West Ham and Mile End Old Town — sending daughter Celia D. Baker to live with Aunt Stella at 25 Camden Square in 1901.",
+    "photos": [],
+    "locations": [
+      "lon_52_lyal_rd_bow"
+    ],
+    "bio": [
+      "Sister of [[stella_bedford|Alice Aris / 'Stella Bedford']]; enumerated aged 16 at 52 Lyal Road, Bow in 1881 (RG11/484/119/35), married [[thomas_baker_aris|Thomas Baker]] in Q3 1891 (Poplar), and raised five children across West Ham and Mile End Old Town — sending daughter Celia D. Baker to live with Aunt Stella at 25 Camden Square in 1901."
+    ],
+    "parents": [
+      "thomas_aris",
+      "sarah_a_aris"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Tessa's 2× great-aunt"
+  },
+  {
+    "id": "thomas_baker_aris",
+    "name": "Thomas Baker (m. 1891, Poplar)",
+    "shortName": "Thomas Baker (m. 1891)",
+    "gen": 3,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "m. Q3 1891, Poplar",
+    "roleShort": "Brother-in-Law of Stella",
+    "relation": "Husband of Celia Aris",
+    "tagline": "Married [[celia_aris_baker|Celia Aris]] in Q3 1891 (Poplar), fathering Thomas Aris Baker (1892), Celia D. (1892/93), Dorothy Sarah J. (1894), Ida Victoria (1897), and Cyril Thomas Baker (1899).",
+    "photos": [],
+    "locations": [
+      "lon_52_lyal_rd_bow"
+    ],
+    "bio": [
+      "Married [[celia_aris_baker|Celia Aris]] in Q3 1891 (Poplar), fathering Thomas Aris Baker (1892), Celia D. (1892/93), Dorothy Sarah J. (1894), Ida Victoria (1897), and Cyril Thomas Baker (1899)."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Tessa's 2× great-uncle (by marriage)"
+  },
+  {
+    "id": "julia_emily_aris",
+    "name": "Julia Emily Aris (bap. 1873, Limehouse)",
+    "shortName": "Julia Emily Aris",
+    "gen": 3,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "bap. 1873, St Anne Limehouse",
+    "roleShort": "Sister at 25 Camden Sq",
+    "relation": "2× Great-Aunt (Alice/Stella Bedford's Sister)",
+    "tagline": "Youngest daughter of [[thomas_aris|Thomas Aris Jr.]] & [[sarah_a_aris|Sarah A. Aris]], baptized at St Anne Limehouse in 1873 from 3 Burnside Street, Grove Road, Bow. The decisive genealogical keystone: on the 1901 Census (RG13/149/82/4), 28-year-old 'Julia E. Aris (Sister)' lived directly with widow 'Stella Bedford' at 25 Camden Square, proving Stella's birth surname was Aris!",
+    "photos": [],
+    "locations": [
+      "lon_52_lyal_rd_bow",
+      "lon_25_camden_sq"
+    ],
+    "bio": [
+      "Youngest daughter of [[thomas_aris|Thomas Aris Jr.]] & [[sarah_a_aris|Sarah A. Aris]], baptized at St Anne Limehouse in 1873 from 3 Burnside Street, Grove Road, Bow. The decisive genealogical keystone: on the 1901 Census (RG13/149/82/4), 28-year-old 'Julia E. Aris (Sister)' lived directly with widow 'Stella Bedford' at 25 Camden Square, proving Stella's birth surname was Aris!"
+    ],
+    "parents": [
+      "thomas_aris",
+      "sarah_a_aris"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Tessa's 2× great-aunt"
+  },
+  {
+    "id": "sarah_aris_1863",
+    "name": "Sarah Aris (b. c.1863, Bow)",
+    "shortName": "Sarah Aris (1863)",
+    "gen": 3,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "b. c.1863, Bow",
+    "roleShort": "1881 Bow Household",
+    "relation": "1881 Census Sister (or Birth-Name Variant of Alice/Stella)",
+    "tagline": "Enumerated aged 18 (b. c.1863 Bow) as eldest daughter of [[thomas_aris|Thomas Aris Jr.]] & [[sarah_a_aris|Sarah A. Aris]] at 52 Lyal Road, Mile End Old Town in 1881 (RG11/484/119/35) — matching the exact 1863 Bow birth of sister [[stella_bedford|Alice Aris / 'Stella Bedford']] (either a twin/sibling or Alice recorded under her mother's name Sarah in 1881).",
+    "photos": [],
+    "locations": [
+      "lon_52_lyal_rd_bow"
+    ],
+    "bio": [
+      "Enumerated aged 18 (b. c.1863 Bow) as eldest daughter of [[thomas_aris|Thomas Aris Jr.]] & [[sarah_a_aris|Sarah A. Aris]] at 52 Lyal Road, Mile End Old Town in 1881 (RG11/484/119/35) — matching the exact 1863 Bow birth of sister [[stella_bedford|Alice Aris / 'Stella Bedford']] (either a twin/sibling or Alice recorded under her mother's name Sarah in 1881)."
+    ],
+    "parents": [
+      "thomas_aris",
+      "sarah_a_aris"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Aris household member (1881)"
+  },
+  {
+    "id": "thomas_aris_baker_1892",
+    "name": "Thomas Aris Baker (b. 1892, West Ham)",
+    "shortName": "Thomas Aris Baker",
+    "gen": 4,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "b. 1892, West Ham",
+    "roleShort": "Aris–Baker 1st Cousin",
+    "relation": "1st Cousin of Ideal Rose Bedford",
+    "tagline": "Eldest son of [[celia_aris_baker|Celia Aris]] & [[thomas_baker_aris|Thomas Baker]] (Q1–Q4 1892, West Ham), carrying his mother's Sandwich Gaol surname 'Aris' as his middle name.",
+    "photos": [],
+    "locations": [
+      "lon_25_camden_sq",
+      "lon_52_lyal_rd_bow"
+    ],
+    "bio": [
+      "Eldest son of [[celia_aris_baker|Celia Aris]] & [[thomas_baker_aris|Thomas Baker]] (Q1–Q4 1892, West Ham), carrying his mother's Sandwich Gaol surname 'Aris' as his middle name."
+    ],
+    "parents": [
+      "celia_aris_baker",
+      "thomas_baker_aris"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Tessa's 1st cousin once removed"
+  },
+  {
+    "id": "celia_d_baker_1893",
+    "name": "Celia D. Baker (b. c.1892/93)",
+    "shortName": "Celia D. Baker",
+    "gen": 4,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "b. c.1892/93, London",
+    "roleShort": "Aris–Baker 1st Cousin",
+    "relation": "1st Cousin of Ideal Rose Bedford",
+    "tagline": "Daughter of [[celia_aris_baker|Celia Aris]] & [[thomas_baker_aris|Thomas Baker]]; enumerated aged 8 as 'Niece' in Aunt [[stella_bedford|Stella Bedford]]'s 1901 household at 25 Camden Square beside Ideal Rose, Sweet Patience, Violet, and Aunt Julia E. Aris (RG13/149/82/4).",
+    "photos": [],
+    "locations": [
+      "lon_25_camden_sq",
+      "lon_52_lyal_rd_bow"
+    ],
+    "bio": [
+      "Daughter of [[celia_aris_baker|Celia Aris]] & [[thomas_baker_aris|Thomas Baker]]; enumerated aged 8 as 'Niece' in Aunt [[stella_bedford|Stella Bedford]]'s 1901 household at 25 Camden Square beside Ideal Rose, Sweet Patience, Violet, and Aunt Julia E. Aris (RG13/149/82/4)."
+    ],
+    "parents": [
+      "celia_aris_baker",
+      "thomas_baker_aris"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Tessa's 1st cousin once removed"
+  },
+  {
+    "id": "dorothy_sarah_j_baker_1894",
+    "name": "Dorothy Sarah J. Baker (b. 1894, West Ham)",
+    "shortName": "Dorothy S. J. Baker",
+    "gen": 4,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "b. 1894, West Ham",
+    "roleShort": "Aris–Baker 1st Cousin",
+    "relation": "1st Cousin of Ideal Rose Bedford",
+    "tagline": "Daughter of [[celia_aris_baker|Celia Aris]] & [[thomas_baker_aris|Thomas Baker]], registered in West Ham in 1894.",
+    "photos": [],
+    "locations": [
+      "lon_25_camden_sq",
+      "lon_52_lyal_rd_bow"
+    ],
+    "bio": [
+      "Daughter of [[celia_aris_baker|Celia Aris]] & [[thomas_baker_aris|Thomas Baker]], registered in West Ham in 1894."
+    ],
+    "parents": [
+      "celia_aris_baker",
+      "thomas_baker_aris"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Tessa's 1st cousin once removed"
+  },
+  {
+    "id": "ida_victoria_baker_1897",
+    "name": "Ida Victoria Baker (b. 1897, Mile End)",
+    "shortName": "Ida Victoria Baker",
+    "gen": 4,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "b. 1897, Mile End Old Town",
+    "roleShort": "Aris–Baker 1st Cousin",
+    "relation": "1st Cousin of Ideal Rose Bedford",
+    "tagline": "Daughter of [[celia_aris_baker|Celia Aris]] & [[thomas_baker_aris|Thomas Baker]], registered in Mile End Old Town in 1897.",
+    "photos": [],
+    "locations": [
+      "lon_25_camden_sq",
+      "lon_52_lyal_rd_bow"
+    ],
+    "bio": [
+      "Daughter of [[celia_aris_baker|Celia Aris]] & [[thomas_baker_aris|Thomas Baker]], registered in Mile End Old Town in 1897."
+    ],
+    "parents": [
+      "celia_aris_baker",
+      "thomas_baker_aris"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Tessa's 1st cousin once removed"
+  },
+  {
+    "id": "cyril_thomas_baker_1899",
+    "name": "Cyril Thomas Baker (b. 1899, West Ham)",
+    "shortName": "Cyril Thomas Baker",
+    "gen": 4,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "b. 1899, West Ham",
+    "roleShort": "Aris–Baker 1st Cousin",
+    "relation": "1st Cousin of Ideal Rose Bedford",
+    "tagline": "Son of [[celia_aris_baker|Celia Aris]] & [[thomas_baker_aris|Thomas Baker]], registered in West Ham in 1899.",
+    "photos": [],
+    "locations": [
+      "lon_25_camden_sq",
+      "lon_52_lyal_rd_bow"
+    ],
+    "bio": [
+      "Son of [[celia_aris_baker|Celia Aris]] & [[thomas_baker_aris|Thomas Baker]], registered in West Ham in 1899."
+    ],
+    "parents": [
+      "celia_aris_baker",
+      "thomas_baker_aris"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Tessa's 1st cousin once removed"
+  },
+  {
+    "id": "robert_b_pickworth",
+    "name": "Robert B. Pickworth (m. 1947, Brighton)",
+    "shortName": "Robert B. Pickworth",
+    "gen": 4,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "m. Q3 1947, Brighton",
+    "roleShort": "Husband of Violet Bedford",
+    "relation": "Great-Great-Aunt (Sister of Ideal Rose)",
+    "tagline": "Married [[violet_bedford|Violet Bedford]] in Q3 1947 in Brighton (GRO marriage indices).",
+    "photos": [],
+    "locations": [
+      "lon_25_camden_sq",
+      "lon_12_north_villas",
+      "se_88_montpelier_brighton",
+      "se_67_edburton_ave",
+      "lon_criterion_piccadilly",
+      "lon_39_fordwych_rd",
+      "lon_63_south_croxted_rd",
+      "se_17_clifton_rd_brighton"
+    ],
+    "bio": [
+      "Married [[violet_bedford|Violet Bedford]] in Q3 1947 in Brighton (GRO marriage indices)."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Findmypast 1921: 12 North Villas (Criterion Waitress)",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1921%2FRG15%2F00759%2F0459%2F06"
+      },
+      {
+        "label": "Findmypast 1939: 88 Montpelier Rd, Brighton",
+        "url": "https://www.findmypast.co.uk/transcript?id=TNA%2FR39%2F2448%2F2448A%2F022%2F01"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Tessa's great-uncle (by marriage)"
+  },
+  {
+    "id": "charles_george_robinson",
+    "name": "Charles George Robinson (£231,002 Estate)",
+    "shortName": "Charles G. Robinson",
+    "gen": 4,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "20th Century",
+    "roleShort": "Later Husband of Violet",
+    "relation": "Great-Great-Aunt (Sister of Ideal Rose)",
+    "tagline": "Later husband of [[violet_bedford|Violet Bedford]] (who left a £231,002 estate in Sussex/London).",
+    "photos": [],
+    "locations": [
+      "lon_25_camden_sq",
+      "lon_12_north_villas",
+      "se_88_montpelier_brighton",
+      "se_67_edburton_ave",
+      "lon_criterion_piccadilly",
+      "lon_39_fordwych_rd",
+      "lon_63_south_croxted_rd",
+      "se_17_clifton_rd_brighton"
+    ],
+    "bio": [
+      "Later husband of [[violet_bedford|Violet Bedford]] (who left a £231,002 estate in Sussex/London)."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Findmypast 1921: 12 North Villas (Criterion Waitress)",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1921%2FRG15%2F00759%2F0459%2F06"
+      },
+      {
+        "label": "Findmypast 1939: 88 Montpelier Rd, Brighton",
+        "url": "https://www.findmypast.co.uk/transcript?id=TNA%2FR39%2F2448%2F2448A%2F022%2F01"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Tessa's great-uncle (by marriage)"
+  },
+  {
+    "id": "robert_de_carle_jr",
+    "name": "Robert De Carle Jr. (d. Feb 1791) — Coade Stone Modeller",
+    "shortName": "Robert De Carle Jr.",
+    "gen": 2,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "d. Feb 1791, Lambeth",
+    "roleShort": "Coade Stone Master Modeller",
+    "relation": "Brother of Anne Brettingham de Carle",
+    "tagline": "Brother of [[anne_brettingham_de_carle|Anne Brettingham de Carle]] and creator of the 1781 stoneware harvest jug inscribed for James Sowerby now in the V&A. The Norfolk Chronicle (8 Sep 1792) reveals he was 'an eminent modeller, whose skill was unrivalled' at Coade's Artificial Stone Manufactory in Lambeth — directly explaining how Norwich-born Anne met Lambeth's James Sowerby before their 1786 wedding!",
+    "photos": [],
+    "locations": [
+      "lon_coade_manufactory_lambeth"
+    ],
+    "bio": [
+      "Brother of [[anne_brettingham_de_carle|Anne Brettingham de Carle]] and creator of the 1781 stoneware harvest jug inscribed for James Sowerby now in the V&A. The Norfolk Chronicle (8 Sep 1792) reveals he was 'an eminent modeller, whose skill was unrivalled' at Coade's Artificial Stone Manufactory in Lambeth — directly explaining how Norwich-born Anne met Lambeth's James Sowerby before their 1786 wedding!"
+    ],
+    "parents": [
+      "robert_de_carle_sr_1796"
+    ],
+    "sources": [],
+    "tier": "standard",
+    "kinship": "Tessa's 4× great-uncle"
+  },
+  {
+    "id": "matthew_brettingham_sandwich_1772",
+    "name": "Matthew Brettingham, Esq. (1725–1803) — Sandwich Customs Collector",
+    "shortName": "Matthew Brettingham Jr.",
+    "gen": 2,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "1725 – 1803",
+    "roleShort": "Sandwich Customs Collector (1772)",
+    "relation": "Son of Matthew Brettingham the Elder",
+    "tagline": "Son of Palladian architect [[de_carle_brettingham|Matthew Brettingham the Elder]] (1699–1769). On 5 September 1772 (Oxford Journal & Kentish Weekly Post), Matthew Brettingham, Esq. was appointed Collector of the Customs in the Port and Town of Sandwich, Kent — the exact Cinque Port where Tessa's unrelated maternal [[thomas_aris_sr_sandwich|Aris ancestors]] later served as Sandwich Gaol Governor & Customs Gauger!",
+    "photos": [],
+    "locations": [
+      "se_sandwich_kent"
+    ],
+    "bio": [
+      "Son of Palladian architect [[de_carle_brettingham|Matthew Brettingham the Elder]] (1699–1769). On 5 September 1772 (Oxford Journal & Kentish Weekly Post), Matthew Brettingham, Esq. was appointed Collector of the Customs in the Port and Town of Sandwich, Kent — the exact Cinque Port where Tessa's unrelated maternal [[thomas_aris_sr_sandwich|Aris ancestors]] later served as Sandwich Gaol Governor & Customs Gauger!"
+    ],
+    "parents": [
+      "de_carle_brettingham"
+    ],
+    "sources": [],
+    "tier": "standard",
+    "kinship": "Brettingham architectural kin"
+  },
+  {
+    "id": "catherine_rider_calvert",
+    "name": "Catherine (Rider) Calvert",
+    "shortName": "Catherine Rider",
+    "gen": 1,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "fl. 1790s–1813, Devon & Cornwall",
+    "roleShort": "Wife of Capt. Rowland Calvert",
+    "relation": "Key St Winnow Lead (Father of Artist Edward Calvert)",
+    "tagline": "Wife of Bideford Yeomanry commander [[rowland_edward_calvert|Capt. Rowland Edward Calvert alias Crouch]] (d. Mar 1813, Lostwithiel, Kresen Kernow will SO/W/327); mother of Blakean artist Edward Calvert.",
+    "photos": [],
+    "locations": [
+      "se_st_winnow",
+      "se_lostwithiel",
+      "se_fowey_cornwall"
+    ],
+    "bio": [
+      "Wife of Bideford Yeomanry commander [[rowland_edward_calvert|Capt. Rowland Edward Calvert alias Crouch]] (d. Mar 1813, Lostwithiel, Kresen Kernow will SO/W/327); mother of Blakean artist Edward Calvert."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Kresen Kernow Will SO/W/327 (alias Crouch)",
+        "url": "https://kresenkernow.org/SOAP/detail/566d74f8-3416-472b-aa47-501e926ef535/"
+      },
+      {
+        "label": "Cornwall OPC Burial (17 Mar 1813)",
+        "url": "https://www.cornwall-opc-database.org/search-database/more-info/?t=burials&id=4902548"
+      },
+      {
+        "label": "Thomas Girtin Archive Biography",
+        "url": "https://www.thomasgirtin.com/collection/biographies/2765"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "St Winnow Calvert matriarch"
+  },
+  {
+    "id": "mary_bennell_calvert",
+    "name": "Mary (Bennell) Calvert (m. 1824, St Winnow)",
+    "shortName": "Mary Bennell",
+    "gen": 2,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "m. 1824, St Winnow",
+    "roleShort": "Wife of Artist Edward Calvert",
+    "relation": "St Winnow Contemporary (Debunked Great-Grandfather Claim)",
+    "tagline": "Married Blakean printmaker [[edward_calvert_artist|Edward Calvert]] at St Winnow, Cornwall in 1824; mother of Melbourne stamp-engraver Samuel Calvert and torpedo co-inventor William Calvert.",
+    "photos": [],
+    "locations": [
+      "se_st_winnow",
+      "se_lostwithiel",
+      "anz_562_collins_melb"
+    ],
+    "bio": [
+      "Married Blakean printmaker [[edward_calvert_artist|Edward Calvert]] at St Winnow, Cornwall in 1824; mother of Melbourne stamp-engraver Samuel Calvert and torpedo co-inventor William Calvert."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Oxford DNB: Edward Calvert",
+        "url": "https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-4416"
+      },
+      {
+        "label": "British Map Engravers: Samuel Calvert",
+        "url": "https://britishmapengravers.net/entries/e-entries/samuel-calvert/"
+      },
+      {
+        "label": "eMelbourne: Brennan Torpedo (William Calvert)",
+        "url": "https://www.emelbourne.net.au/biogs/EM00231b.htm"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "St Winnow collateral"
+  },
+  {
+    "id": "samuel_calvert_melbourne",
+    "name": "Samuel Calvert (1828–1913) — Melbourne Stamp Engraver",
+    "shortName": "Samuel Calvert (AU)",
+    "gen": 3,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "1828 – 1913, Melbourne",
+    "roleShort": "1854 Woodblock Stamp Engraver",
+    "relation": "",
+    "tagline": "Son of Blakean artist [[edward_calvert_artist|Edward Calvert]]; engraved Victoria's iconic 1854 woodblock postage stamps in Melbourne — decades before John Wallace opened Melbourne's first retail stamp shop at 562 Collins Street.",
+    "photos": [],
+    "locations": [
+      "anz_562_collins_melb"
+    ],
+    "bio": [
+      "Son of Blakean artist [[edward_calvert_artist|Edward Calvert]]; engraved Victoria's iconic 1854 woodblock postage stamps in Melbourne — decades before John Wallace opened Melbourne's first retail stamp shop at 562 Collins Street."
+    ],
+    "parents": [
+      "edward_calvert_artist",
+      "mary_bennell_calvert"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "St Winnow collateral cousin"
+  },
+  {
+    "id": "william_calvert_torpedo",
+    "name": "William Calvert — Brennan Torpedo Co-Inventor",
+    "shortName": "William Calvert (AU)",
+    "gen": 3,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "19th Century, Melbourne",
+    "roleShort": "Brennan Torpedo Co-Inventor",
+    "relation": "",
+    "tagline": "Son of Blakean artist [[edward_calvert_artist|Edward Calvert]]; co-invented the £110,000 guided Brennan Torpedo in Melbourne alongside Louis Brennan.",
+    "photos": [],
+    "locations": [
+      "anz_562_collins_melb"
+    ],
+    "bio": [
+      "Son of Blakean artist [[edward_calvert_artist|Edward Calvert]]; co-invented the £110,000 guided Brennan Torpedo in Melbourne alongside Louis Brennan."
+    ],
+    "parents": [
+      "edward_calvert_artist",
+      "mary_bennell_calvert"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "St Winnow collateral cousin"
+  },
+  {
+    "id": "sarah_rutter_easley",
+    "name": "Sarah (Rutter) Easley (m. 1803, Staines)",
+    "shortName": "Sarah Rutter",
+    "gen": 1,
+    "branch": "maternal",
+    "direct": true,
+    "dates": "m. 1803, Staines",
+    "roleShort": "Maternal 3× Great-Grandmother",
+    "relation": "Likely 4× Great-Grandparents (Maternal Easley Line)",
+    "tagline": "Married [[thomas_easley_staines|Thomas Easley]] in Staines, Middlesex in 1803; likely mother of Southwark & Chelsea coachmaker [[joseph_easley|Joseph Easley]].",
+    "photos": [],
+    "locations": [
+      "lon_staines"
+    ],
+    "bio": [
+      "Married [[thomas_easley_staines|Thomas Easley]] in Staines, Middlesex in 1803; likely mother of Southwark & Chelsea coachmaker [[joseph_easley|Joseph Easley]]."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "FamilySearch: Easley Surname Origins",
+        "url": "https://www.familysearch.org/en/surname?surname=EASLEY"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Tessa's 3× great-grandmother"
+  },
+  {
+    "id": "maria_louisa_easley_1839",
+    "name": "Maria Louisa Easley (b. 1839)",
+    "shortName": "Maria Louisa Easley",
+    "gen": 3,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "b. 1839, London",
+    "roleShort": "Eldest Easley Sister",
+    "relation": "",
+    "tagline": "Eldest child of coachmaker [[joseph_easley|Joseph Easley]] & [[maria_robson_easley|Maria Robson]] (GRO Births 1839).",
+    "photos": [],
+    "locations": [
+      "lon_camera_square"
+    ],
+    "bio": [
+      "Eldest child of coachmaker [[joseph_easley|Joseph Easley]] & [[maria_robson_easley|Maria Robson]] (GRO Births 1839)."
+    ],
+    "parents": [
+      "joseph_easley",
+      "maria_robson_easley"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Tessa's 2× great-aunt"
+  },
+  {
+    "id": "emma_easley_1842",
+    "name": "Emma Easley (Twin, b. Sep 1842)",
+    "shortName": "Emma Easley (Twin)",
+    "gen": 3,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "b. Sep 1842, Chelsea",
+    "roleShort": "Twin of Annie Wallace",
+    "relation": "",
+    "tagline": "Twin sister of [[annie_easley_wallace|Anne ('Annie') Easley Wallace]], born September 1842 to [[joseph_easley|Joseph Easley]] & [[maria_robson_easley|Maria Robson]].",
+    "photos": [],
+    "locations": [
+      "lon_camera_square"
+    ],
+    "bio": [
+      "Twin sister of [[annie_easley_wallace|Anne ('Annie') Easley Wallace]], born September 1842 to [[joseph_easley|Joseph Easley]] & [[maria_robson_easley|Maria Robson]]."
+    ],
+    "parents": [
+      "joseph_easley",
+      "maria_robson_easley"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Tessa's 2× great-aunt"
+  },
+  {
+    "id": "clara_wallace",
+    "name": "Clara Wallace (b. c.1875)",
+    "shortName": "Clara Wallace",
+    "gen": 4,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "b. c.1875",
+    "roleShort": "Wife of Stamp King John",
+    "relation": "First Cousin & Philatelic Mentor of George Calvert",
+    "tagline": "Wife of wholesale stamp magnate [[john_alfred_wallace|John Alfred Grace Wallace]]; mistress of St. Norman's, 83 Anerley Road, Penge (where widowed Eliza Calvert stayed on 1921 Census night) and mother of Herbert, Albert, Bernardine Clare, William, Mabel, Lilian & Myron.",
+    "photos": [],
+    "locations": [
+      "lon_83_anerley_rd_penge"
+    ],
+    "bio": [
+      "Wife of wholesale stamp magnate [[john_alfred_wallace|John Alfred Grace Wallace]]; mistress of St. Norman's, 83 Anerley Road, Penge (where widowed Eliza Calvert stayed on 1921 Census night) and mother of Herbert, Albert, Bernardine Clare, William, Mabel, Lilian & Myron."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Bournemouth Echo: King of Stamp Wholesalers",
+        "url": "https://www.bournemouthecho.co.uk/yoursay/letterstotheeditor/9805924.wallace-stamped-a-place-in-history/"
+      },
+      {
+        "label": "APTA Handbook (562 Collins St Photo PDF)",
+        "url": "http://www.apta.com.au/hb14_lr.pdf"
+      },
+      {
+        "label": "Google Patents: GB522018A (The Philatector)",
+        "url": "https://patents.google.com/patent/GB522018A/en"
+      },
+      {
+        "label": "Open Air Museum: Philatector Object Photo",
+        "url": "https://www.ldmax.nl/ark:/45836/e8e9fd02add54833a109672e7beee745?host=data.openluchtmuseum.nl"
+      },
+      {
+        "label": "Daily Express (10 Jul 1954) / Edinburgh Evening News (9 Jul 1954) — John Alfred Wallace Obituary",
+        "url": "https://www.findmypast.co.uk/image-viewer?issue=BL%2F0000452%2F19540709&page=0008&article=219"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Tessa's cousin (by marriage)"
+  },
+  {
+    "id": "bernardine_bridget_haugh_calvert",
+    "name": "Bernardine Bridget (Haugh) Calvert (d. 22 Aug 1950) — Composer",
+    "shortName": "Bernardine Calvert",
+    "gen": 4,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "d. 22 Aug 1950, Upper Norwood",
+    "roleShort": "Royal Horse Guards Composer",
+    "relation": "First Cousin of George Calvert (Brother of Albert)",
+    "tagline": "Australian-born wife of [[eudolphine_john_calvert|Eudolphine John ('Dolphe') Calvert]] at 25 Cintra Park, Upper Norwood. Our Findmypast sweep revealed she was an accomplished composer whose marches were performed by the Royal Horse Guards Band (Norwood Press, 15 Apr & 9 Dec 1938)! She died 22 August 1950 — just 38 days after Dolphe (£1,024 5s. 2d., executor John Wallace).",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Australian-born wife of [[eudolphine_john_calvert|Eudolphine John ('Dolphe') Calvert]] at 25 Cintra Park, Upper Norwood. Our Findmypast sweep revealed she was an accomplished composer whose marches were performed by the Royal Horse Guards Band (Norwood Press, 15 Apr & 9 Dec 1938)! She died 22 August 1950 — just 38 days after Dolphe (£1,024 5s. 2d., executor John Wallace)."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Findmypast 1901: 80 Grand Parade, Harringay",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1901%2F0008952428"
+      },
+      {
+        "label": "Findmypast 1939: 25 Cintra Park, Penge",
+        "url": "https://www.findmypast.co.uk/transcript?id=TNA%2FR39%2F1270%2F1270B%2F010%2F42"
+      }
+    ],
+    "tier": "standard",
+    "kinship": "Tessa's 1st cousin twice removed (by marriage)"
+  },
+  {
+    "id": "florence_holcombe_calvert",
+    "name": "Florence (Holcombe) Calvert",
+    "shortName": "Florence Holcombe",
+    "gen": 4,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "m. 1893",
+    "roleShort": "Mother of Five Calvert Sons",
+    "relation": "First Cousin of George Calvert (Oxford DNB & ADB)",
+    "tagline": "Wife of Australian explorer & author [[albert_frederick_calvert|Albert Frederick Calvert]]; mother of Somme hero 2nd Lt. Cecil Calvert, Capt. Cyril Calvert MC, Leonard, and twins Roderick & Paul John Calvert.",
+    "photos": [],
+    "locations": [
+      "lon_33_caversham",
+      "lon_eton_ave_royston",
+      "anz_great_sandy_desert",
+      "anz_roebourne_wa",
+      "lon_47_broadhurst_gdns",
+      "lon_56_eton_ave",
+      "lon_royal_courts_justice",
+      "lon_180_fleet_st",
+      "lon_harrow_school",
+      "anz_separation_well_wa",
+      "anz_coolgardie_kalgoorlie_wa",
+      "anz_perth_wa"
+    ],
+    "bio": [
+      "Wife of Australian explorer & author [[albert_frederick_calvert|Albert Frederick Calvert]]; mother of Somme hero 2nd Lt. Cecil Calvert, Capt. Cyril Calvert MC, Leonard, and twins Roderick & Paul John Calvert."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Australian Dictionary of Biography 5469",
+        "url": "https://adb.anu.edu.au/biography/calvert-albert-frederick-5469"
+      },
+      {
+        "label": "NPGA: Vanity Fair 1895 Caricature",
+        "url": "https://portrait.gov.au/portraits/2002.61/westralia-mr-albert-frederick-calvert"
+      },
+      {
+        "label": "1896 Calvert Expedition (SLWA Book)",
+        "url": "https://purl.slwa.wa.gov.au/slwa_b1319300_1"
+      },
+      {
+        "label": "BNA: Grand Duchess Xenia £10k Trial (18 Apr 1923)",
+        "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000687%2F19230418&page=0008&article=175&stringtohighlight=calvert+xenia+jewels"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Tessa's 1st cousin twice removed (by marriage)"
+  },
+  {
+    "id": "ethel_margaret_calvert",
+    "name": "Ethel Margaret Calvert (1913–2003, Margate)",
+    "shortName": "Ethel Margaret Calvert",
+    "gen": 5,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "1913 – 2003, Thanet, Kent",
+    "roleShort": "Wife of Uncle Gordon",
+    "relation": "Maternal Great-Uncle (Brother of Derrick)",
+    "tagline": "Wife of Tessa's uncle [[gordon_roland_calvert|Gordon Roland Calvert]] (1912–2005); lived together in Birchington-on-Sea and Margate, Kent until her passing in 2003.",
+    "photos": [],
+    "locations": [
+      "se_margate_gordon_calvert"
+    ],
+    "bio": [
+      "Wife of Tessa's uncle [[gordon_roland_calvert|Gordon Roland Calvert]] (1912–2005); lived together in Birchington-on-Sea and Margate, Kent until her passing in 2003."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Trove: NLA Australian Newspapers",
+        "url": "https://trove.nla.gov.au/"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Tessa's aunt (by marriage)"
+  },
+  {
+    "id": "harry_lacey_1889",
+    "name": "Harry Lacey (m. 1889)",
+    "shortName": "Harry Lacey",
+    "gen": 4,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "m. 1889",
+    "roleShort": "Husband of Jessie Sowerby",
+    "relation": "Half-Sister & Half-Niece of George Calvert",
+    "tagline": "Married [[jessie_sowerby_lacey|Jessie Sowerby]] (eldest daughter of G. B. Sowerby III & Rosetta Wilkie) in 1889; father of Imperial College microbiologist Dr. Margaret Sowerby Lacey and Edith Sowerby Lacey.",
+    "photos": [],
+    "locations": [
+      "lon_palmerston_rd",
+      "lon_70_bowes_rd_southgate",
+      "lon_26_ennerdale_rd",
+      "lon_imperial_college"
+    ],
+    "bio": [
+      "Married [[jessie_sowerby_lacey|Jessie Sowerby]] (eldest daughter of G. B. Sowerby III & Rosetta Wilkie) in 1889; father of Imperial College microbiologist Dr. Margaret Sowerby Lacey and Edith Sowerby Lacey."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Findmypast 1921: 70 Bowes Rd, Southgate (Lacey)",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1921%2FRG15%2F06940%2F0341%2F02"
+      },
+      {
+        "label": "PubMed: Lacey Nature Paper (1946)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21066111/"
+      },
+      {
+        "label": "Brief Biographies of British Mycologists (PDF)",
+        "url": "https://www.davidmoore.org.uk/Assets/Printed_documents/my_reprints/1996_WebsterMoore_Ainsworths-Brief-Biographies-British-Mycologists.pdf"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Sowerby branch (by marriage)"
+  },
+  {
+    "id": "sarah_salter_sowerby",
+    "name": "Sarah (Salter) Sowerby",
+    "shortName": "Sarah Salter",
+    "gen": 4,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "19th Century, Regent's Park",
+    "roleShort": "Wife of William Sowerby",
+    "relation": "Children of James de Carle Sowerby",
+    "tagline": "Wife of Royal Botanic Society Secretary [[william_sowerby_jellyfish|William Sowerby]] (discoverer of freshwater jellyfish Craspedacusta sowerbii in 1880).",
+    "photos": [],
+    "locations": [
+      "lon_2_mead_place"
+    ],
+    "bio": [
+      "Wife of Royal Botanic Society Secretary [[william_sowerby_jellyfish|William Sowerby]] (discoverer of freshwater jellyfish Craspedacusta sowerbii in 1880)."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Wikipedia — Craspedacusta sowerbii",
+        "url": "https://en.wikipedia.org/wiki/Craspedacusta_sowerbii"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Sowerby branch (by marriage)"
+  },
+  {
+    "id": "grace_seguier_sowerby",
+    "name": "Grace (Séguier) Sowerby",
+    "shortName": "Grace Séguier",
+    "gen": 4,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "19th Century",
+    "roleShort": "Mother of China Twins",
+    "relation": "Son of James de Carle Sowerby & Mary Edwards",
+    "tagline": "Wife of [[joseph_sowerby_grace_seguier|Joseph Sowerby]]; mother of China missionary twins Rev. Arthur Sowerby and Florence (Sowerby) Drake (b. 15 Oct 1857).",
+    "photos": [],
+    "locations": [
+      "lon_2_mead_place"
+    ],
+    "bio": [
+      "Wife of [[joseph_sowerby_grace_seguier|Joseph Sowerby]]; mother of China missionary twins Rev. Arthur Sowerby and Florence (Sowerby) Drake (b. 15 Oct 1857)."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Sowerby branch (by marriage)"
+  },
+  {
+    "id": "rev_samuel_bingham_drake",
+    "name": "Rev. Samuel Bingham Drake (m. 1882, Peking)",
+    "shortName": "Rev. S. B. Drake",
+    "gen": 3,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "m. 30 Oct 1882, Peking",
+    "roleShort": "China Missionary",
+    "relation": "Twin daughter of Joseph Sowerby & Grace Séguier",
+    "tagline": "Baptist Missionary Society minister who married twin [[florence_sowerby_drake|Florence Sowerby]] inside the British Legation in Peking on 30 October 1882; father of HKU Dean Prof. Frederick Seguier Drake, novelist Henry Burgess Drake, and Eric Sowerby Drake.",
+    "photos": [],
+    "locations": [
+      "asia_taiyuan_shanxi_china"
+    ],
+    "bio": [
+      "Baptist Missionary Society minister who married twin [[florence_sowerby_drake|Florence Sowerby]] inside the British Legation in Peking on 30 October 1882; father of HKU Dean Prof. Frederick Seguier Drake, novelist Henry Burgess Drake, and Eric Sowerby Drake."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Sowerby-Drake branch"
+  },
+  {
+    "id": "alan_baker_st_albans",
+    "name": "Alan Baker (m. 1947, Kensington / St Albans)",
+    "shortName": "Alan Baker",
+    "gen": 5,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "m. 1947, Kensington",
+    "roleShort": "Mary Macklam's 2nd Husband",
+    "relation": "Maternal Grandmother",
+    "tagline": "Second husband of [[mary_macklam|Mary Macklam / Calvert]] (married 1947, Kensington); lived with Mary, Tessa, and daughter [[rosemary_anne_baker|Rosemary Anne Baker]] at 30 Bardwell Court, St Albans.",
+    "photos": [],
+    "locations": [
+      "se_30_bardwell_ct"
+    ],
+    "bio": [
+      "Second husband of [[mary_macklam|Mary Macklam / Calvert]] (married 1947, Kensington); lived with Mary, Tessa, and daughter [[rosemary_anne_baker|Rosemary Anne Baker]] at 30 Bardwell Court, St Albans."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Historic England: Derry & Toms (Grade II*)",
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1222781"
+      },
+      {
+        "label": "Alexander Fleming Laboratory Museum",
+        "url": "https://www.imperial.nhs.uk/about-us/what-we-do/fleming-museum"
+      },
+      {
+        "label": "CWGC Headstone Schedule (Mary's Inscription)",
+        "url": "https://archive.cloud.cwgc.org/archive/doc/doc3434850.JPG"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Tessa's stepfather"
+  },
+  {
+    "id": "annie_daglish_ogilvie",
+    "name": "Annie (Daglish) Ogilvie",
+    "shortName": "Annie Daglish",
+    "gen": 3,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "fl. 1868–1915, Stella & Winlaton",
+    "roleShort": "Wife of George John Ogilvie",
+    "relation": "Eldest son of David Aitken Ogilvie & Mary Caselaw (m. Annie Daglish 1864)",
+    "tagline": "Wife of Winlaton furnaceman [[george_john_ogilvie_winlaton|George John Ogilvie]]; mother of David Aitken Ogilvie Jr. (bap. 8 Mar 1868 Stella), William, George J. (Jesmond), and Mrs. George Hayver.",
+    "photos": [],
+    "locations": [
+      "ne_winlaton_blaydon_ogilvie"
+    ],
+    "bio": [
+      "Wife of Winlaton furnaceman [[george_john_ogilvie_winlaton|George John Ogilvie]]; mother of David Aitken Ogilvie Jr. (bap. 8 Mar 1868 Stella), William, George J. (Jesmond), and Mrs. George Hayver."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Findmypast 1881 Census — Bridge St, Winlaton",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1881%2F0023622675"
+      },
+      {
+        "label": "Findmypast 1891 Census — 13 Mabel St, Winlaton",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1891%2F0028747801"
+      },
+      {
+        "label": "Blaydon Courier (1 May 1915, p. 4) — Ogilvie / Macklam / Caselaw Funeral",
+        "url": "https://www.findmypast.co.uk/image-viewer?issue=BL%2F0001758%2F19150501&page=0004&article=082"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Tessa's great-great-aunt (by marriage)"
+  },
+  {
+    "id": "david_aitken_ogilvie_jr_1868",
+    "name": "David Aitken Ogilvie Jr. (bap. 8 Mar 1868, Stella)",
+    "shortName": "David A. Ogilvie Jr.",
+    "gen": 4,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "bap. 8 Mar 1868, Stella",
+    "roleShort": "Ogilvie 1st Cousin",
+    "relation": "",
+    "tagline": "Eldest son of [[george_john_ogilvie_winlaton|George John Ogilvie]] & [[annie_daglish_ogilvie|Annie Daglish]], baptized at Stella, Durham on 8 March 1868 (carrying grandfather David Aitken Ogilvie's exact full name!) and chief mourner at his father's April 1915 Blaydon Cemetery funeral (Blaydon Courier, 1 May 1915).",
+    "photos": [],
+    "locations": [
+      "ne_winlaton_blaydon_ogilvie",
+      "ne_blaydon_cemetery_ogilvie"
+    ],
+    "bio": [
+      "Eldest son of [[george_john_ogilvie_winlaton|George John Ogilvie]] & [[annie_daglish_ogilvie|Annie Daglish]], baptized at Stella, Durham on 8 March 1868 (carrying grandfather David Aitken Ogilvie's exact full name!) and chief mourner at his father's April 1915 Blaydon Cemetery funeral (Blaydon Courier, 1 May 1915)."
+    ],
+    "parents": [
+      "george_john_ogilvie_winlaton",
+      "annie_daglish_ogilvie"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Tessa's 1st cousin twice removed"
+  },
+  {
+    "id": "william_ogilvie_blaydon_1915",
+    "name": "William Ogilvie (Blaydon, fl. 1915)",
+    "shortName": "William Ogilvie (1915)",
+    "gen": 4,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "fl. 1915, Blaydon",
+    "roleShort": "Ogilvie 1st Cousin",
+    "relation": "",
+    "tagline": "Son of [[george_john_ogilvie_winlaton|George John Ogilvie]] & [[annie_daglish_ogilvie|Annie Daglish]]; listed among principal mourners ('Mr. & Mrs. W. Ogilvie') in the Blaydon Courier (1 May 1915, p. 4).",
+    "photos": [],
+    "locations": [
+      "ne_winlaton_blaydon_ogilvie",
+      "ne_blaydon_cemetery_ogilvie"
+    ],
+    "bio": [
+      "Son of [[george_john_ogilvie_winlaton|George John Ogilvie]] & [[annie_daglish_ogilvie|Annie Daglish]]; listed among principal mourners ('Mr. & Mrs. W. Ogilvie') in the Blaydon Courier (1 May 1915, p. 4)."
+    ],
+    "parents": [
+      "george_john_ogilvie_winlaton",
+      "annie_daglish_ogilvie"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Tessa's 1st cousin twice removed"
+  },
+  {
+    "id": "george_j_ogilvie_jesmond_1915",
+    "name": "George J. Ogilvie (Jesmond, fl. 1915)",
+    "shortName": "George J. Ogilvie (Jesmond)",
+    "gen": 4,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "fl. 1915, Jesmond",
+    "roleShort": "Ogilvie 1st Cousin",
+    "relation": "",
+    "tagline": "Son of [[george_john_ogilvie_winlaton|George John Ogilvie]] & [[annie_daglish_ogilvie|Annie Daglish]], residing in Jesmond, Newcastle in 1915 (Blaydon Courier, 1 May 1915).",
+    "photos": [],
+    "locations": [
+      "ne_winlaton_blaydon_ogilvie",
+      "ne_blaydon_cemetery_ogilvie"
+    ],
+    "bio": [
+      "Son of [[george_john_ogilvie_winlaton|George John Ogilvie]] & [[annie_daglish_ogilvie|Annie Daglish]], residing in Jesmond, Newcastle in 1915 (Blaydon Courier, 1 May 1915)."
+    ],
+    "parents": [
+      "george_john_ogilvie_winlaton",
+      "annie_daglish_ogilvie"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Tessa's 1st cousin twice removed"
+  },
+  {
+    "id": "mrs_george_hayver_ogilvie",
+    "name": "Mrs. George Hayver (née Ogilvie, fl. 1915)",
+    "shortName": "Mrs. George Hayver",
+    "gen": 4,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "fl. 1915, Durham",
+    "roleShort": "Ogilvie 1st Cousin",
+    "relation": "",
+    "tagline": "Daughter of [[george_john_ogilvie_winlaton|George John Ogilvie]]; listed with husband George Hayver and son John Hayver in the 1 May 1915 Blaydon Courier funeral report.",
+    "photos": [],
+    "locations": [
+      "ne_winlaton_blaydon_ogilvie",
+      "ne_blaydon_cemetery_ogilvie"
+    ],
+    "bio": [
+      "Daughter of [[george_john_ogilvie_winlaton|George John Ogilvie]]; listed with husband George Hayver and son John Hayver in the 1 May 1915 Blaydon Courier funeral report."
+    ],
+    "parents": [
+      "george_john_ogilvie_winlaton",
+      "annie_daglish_ogilvie"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Tessa's 1st cousin twice removed"
+  },
+  {
+    "id": "john_hayver_1915",
+    "name": "John Hayver (fl. 1915, Blaydon)",
+    "shortName": "John Hayver",
+    "gen": 5,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "fl. 1915, Blaydon",
+    "roleShort": "Ogilvie Grandson (1915)",
+    "relation": "",
+    "tagline": "Grandson of [[george_john_ogilvie_winlaton|George John Ogilvie]]; listed among principal mourners in the Blaydon Courier (1 May 1915, p. 4).",
+    "photos": [],
+    "locations": [
+      "ne_blaydon_cemetery_ogilvie"
+    ],
+    "bio": [
+      "Grandson of [[george_john_ogilvie_winlaton|George John Ogilvie]]; listed among principal mourners in the Blaydon Courier (1 May 1915, p. 4)."
+    ],
+    "parents": [
+      "mrs_george_hayver_ogilvie"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Ogilvie–Hayver cousin"
+  },
+  {
+    "id": "dr_j_h_ogilvie_birtley",
+    "name": "Dr. J. H. Ogilvie (Birtley, fl. 1915)",
+    "shortName": "Dr. J. H. Ogilvie",
+    "gen": 3,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "fl. 1915, Birtley, Durham",
+    "roleShort": "Birtley Physician (Cousin)",
+    "relation": "",
+    "tagline": "Listed as 'cousin Dr. J. H. Ogilvie (Birtley)' among the principal mourners at [[george_john_ogilvie_winlaton|George John Ogilvie]]'s April 1915 Blaydon Cemetery funeral (Blaydon Courier, 1 May 1915, p. 4).",
+    "photos": [],
+    "locations": [
+      "ne_blaydon_cemetery_ogilvie"
+    ],
+    "bio": [
+      "Listed as 'cousin Dr. J. H. Ogilvie (Birtley)' among the principal mourners at [[george_john_ogilvie_winlaton|George John Ogilvie]]'s April 1915 Blaydon Cemetery funeral (Blaydon Courier, 1 May 1915, p. 4)."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Ogilvie medical cousin"
+  },
+  {
+    "id": "william_caselaw_1915",
+    "name": "William Caselaw (fl. 1915, Blaydon)",
+    "shortName": "Mr. Wm. Caselaw",
+    "gen": 3,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "fl. 1915, Durham",
+    "roleShort": "Caselaw Kinsman (1915)",
+    "relation": "",
+    "tagline": "Named ('Mr. Wm. Caselaw') directly alongside brother-in-law Anthony Macklam and Dr. J. H. Ogilvie at George John Ogilvie's April 1915 funeral (Blaydon Courier, 1 May 1915, p. 4) — uniting all three North East maternal surnames in one report!",
+    "photos": [],
+    "locations": [
+      "ne_blaydon_cemetery_ogilvie"
+    ],
+    "bio": [
+      "Named ('Mr. Wm. Caselaw') directly alongside brother-in-law Anthony Macklam and Dr. J. H. Ogilvie at George John Ogilvie's April 1915 funeral (Blaydon Courier, 1 May 1915, p. 4) — uniting all three North East maternal surnames in one report!"
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Caselaw branch kinsman"
+  },
+  {
+    "id": "lilias_ogilvie_dundee_1817",
+    "name": "Lilias Ogilvie (c.1799–17 Feb 1817, Dundee)",
+    "shortName": "Lilias Ogilvie (1817)",
+    "gen": 2,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "c.1799 – 17 Feb 1817, Dundee",
+    "roleShort": "Dundee Ogilvie Kinswoman",
+    "relation": "",
+    "tagline": "Recorded in early Dundee press notices (Batch 5) as dying 17 February 1817 aged 18, daughter of George Ogilvie in Dundee.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Recorded in early Dundee press notices (Batch 5) as dying 17 February 1817 aged 18, daughter of George Ogilvie in Dundee."
+    ],
+    "parents": [
+      "george_ogilvie_1808"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Candidate Dundee Ogilvie sister"
+  },
+  {
+    "id": "sophia_donaldson_coupar",
+    "name": "Sophia Donaldson (b. c.1791, Coupar Angus)",
+    "shortName": "Sophia Donaldson",
+    "gen": 1,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "b. c.1791, Coupar Angus",
+    "roleShort": "Great-Aunt (Barlatch St)",
+    "relation": "",
+    "tagline": "Widowed sister of [[christian_donaldson|Christian Donaldson Ogilvie]], aged 70 living two doors from nieces Sarah & Jessie Ogilvie on Barlatch Street, Coupar Angus on the 1861 Census.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Widowed sister of [[christian_donaldson|Christian Donaldson Ogilvie]], aged 70 living two doors from nieces Sarah & Jessie Ogilvie on Barlatch Street, Coupar Angus on the 1861 Census."
+    ],
+    "parents": [
+      "william_donaldson_1777",
+      "janet_bell_1750"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Tessa's 3× great-aunt"
+  },
+  {
+    "id": "sarah_donaldson_coupar",
+    "name": "Sarah Donaldson (b. c.1799, Coupar Angus)",
+    "shortName": "Sarah Donaldson",
+    "gen": 1,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "b. c.1799, Coupar Angus",
+    "roleShort": "Great-Aunt (Barlatch St)",
+    "relation": "",
+    "tagline": "Unmarried sister of [[christian_donaldson|Christian Donaldson Ogilvie]], aged 62 living two doors from nieces Sarah & Jessie Ogilvie on Barlatch Street, Coupar Angus on the 1861 Census.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Unmarried sister of [[christian_donaldson|Christian Donaldson Ogilvie]], aged 62 living two doors from nieces Sarah & Jessie Ogilvie on Barlatch Street, Coupar Angus on the 1861 Census."
+    ],
+    "parents": [
+      "william_donaldson_1777",
+      "janet_bell_1750"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Tessa's 3× great-aunt"
+  },
+  {
+    "id": "james_ogilvie_blairgowrie_1855",
+    "name": "James Ogilvie (Grocer, Bridge Lane, Blairgowrie 1855)",
+    "shortName": "James Ogilvie (1855)",
+    "gen": 2,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "fl. 1855, Blairgowrie",
+    "roleShort": "Bridge Lane Neighbour/Kin",
+    "relation": "",
+    "tagline": "Blairgowrie grocer recorded on the 1855–56 Valuation Roll (VR011300001/166) immediately next door to widowed 'Mrs David Ogilvie, innkeeper' on Bridge Lane, Blairgowrie.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Blairgowrie grocer recorded on the 1855–56 Valuation Roll (VR011300001/166) immediately next door to widowed 'Mrs David Ogilvie, innkeeper' on Bridge Lane, Blairgowrie."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Blairgowrie Ogilvie kin"
+  },
+  {
+    "id": "florence_kendall_macklam",
+    "name": "Florence (Kendall) Macklam (m. 1919)",
+    "shortName": "Florence Kendall",
+    "gen": 4,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "m. 1919",
+    "roleShort": "Wife of Anthony J. Macklam",
+    "relation": "Maternal Great-Great-Uncle (Brother of James Macklam)",
+    "tagline": "Married Boer War & WWI Royal Naval Division veteran [[anthony_john_macklam|Anthony John Macklam]] in 1919; mother of Ronald Ogilvie Macklam (b. 1924).",
+    "photos": [],
+    "locations": [
+      "nth_hill_top_esh",
+      "nth_ushaw_college",
+      "nth_penshaw",
+      "nth_2_lambton_terr_penshaw"
+    ],
+    "bio": [
+      "Married Boer War & WWI Royal Naval Division veteran [[anthony_john_macklam|Anthony John Macklam]] in 1919; mother of Ronald Ogilvie Macklam (b. 1924)."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Findmypast: 1902 Boer War Yeomanry (WO 128/148)",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBM%2FWO128%2F0148%2F052_001%2F2854"
+      },
+      {
+        "label": "Findmypast: WWI RNVR Record (ADM 339)",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBM%2FADM339%2F30591"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Tessa's great-aunt (by marriage)"
+  },
+  {
+    "id": "gertrude_blanckley_macklam",
+    "name": "Gertrude (Blanckley) Macklam (m. 1913)",
+    "shortName": "Gertrude Blanckley",
+    "gen": 4,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "m. 1913",
+    "roleShort": "Wife of AB Edwin Macklam",
+    "relation": "Maternal Great-Great-Uncle (Uncle of Mary Macklam)",
+    "tagline": "Married WWI 63rd (Royal Naval) Division veteran [[edwin_ogilvie_macklam|AB Edwin Ogilvie Macklam]] in 1913; mother of Catherine Ogilvie Dack, Edwin O. and Gordon O. Macklam.",
+    "photos": [],
+    "locations": [
+      "nth_hill_top_esh",
+      "nth_penshaw",
+      "nth_49_inverness_sunderland",
+      "nth_seaham",
+      "nth_2_lambton_terr_penshaw"
+    ],
+    "bio": [
+      "Married WWI 63rd (Royal Naval) Division veteran [[edwin_ogilvie_macklam|AB Edwin Ogilvie Macklam]] in 1913; mother of Catherine Ogilvie Dack, Edwin O. and Gordon O. Macklam."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "NLS Weekly Casualty List No. 37 (Apr 1918 PDF)",
+        "url": "https://deriv.nls.uk/dcn23/1941/4421/194144213.23.pdf"
+      },
+      {
+        "label": "Corbitts Auction Sale 29 (E. O. Macklam Medals)",
+        "url": "https://www.corbitts.com/coin-auctions/auction29/british_medals-page1.html"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Tessa's great-aunt (by marriage)"
+  },
+  {
+    "id": "duncan_macklam_catrine",
+    "name": "Duncan Macklam (c.1769–1859, Catrine & Drymen)",
+    "shortName": "Duncan Macklam",
+    "gen": 1,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "c.1769 – 1859 (age 90)",
+    "roleShort": "Scottish Stone-Mason",
+    "relation": "",
+    "tagline": "Drymen-born Scottish stone-mason who settled on Bridge Street, Catrine, Ayrshire (contemporary of Robert Burns in neighbouring Mauchline!) and lived to age 90 (1859 Scottish Death Register 613/25).",
+    "photos": [],
+    "locations": [
+      "scot_catrine_bridge_st",
+      "scot_sorn_ayrshire_macklam"
+    ],
+    "bio": [
+      "Drymen-born Scottish stone-mason who settled on Bridge Street, Catrine, Ayrshire (contemporary of Robert Burns in neighbouring Mauchline!) and lived to age 90 (1859 Scottish Death Register 613/25)."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Scottish Macklam patriarch"
+  },
+  {
+    "id": "mary_hilton_kay",
+    "name": "Mary (Hilton) Kay (b. c.1759, Middleton)",
+    "shortName": "Mary Hilton",
+    "gen": 1,
+    "branch": "paternal",
+    "direct": true,
+    "dates": "b. c.1759, m. 17 Dec 1783",
+    "roleShort": "Origin of 'Hilton Kay'",
+    "relation": "3× Great-Grandmother (Paternal Kay Line)",
+    "tagline": "Spinster of Middleton (aged 24 on her 17 December 1783 Cheshire Marriage Licence Bond with [[james_kay_heap|James Kay of Heap]]); her maiden surname forged the four-generation 'Hilton Kay' naming tradition.",
+    "photos": [],
+    "locations": [
+      "nth_heywood_wrigley_brook"
+    ],
+    "bio": [
+      "Spinster of Middleton (aged 24 on her 17 December 1783 Cheshire Marriage Licence Bond with [[james_kay_heap|James Kay of Heap]]); her maiden surname forged the four-generation 'Hilton Kay' naming tradition."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "LAN-OPC: St Mary Bury Baptisms (1758)",
+        "url": "https://www.lan-opc.org.uk/Bury/Bury/stmary/baptisms_1757-1759.html"
+      },
+      {
+        "label": "Heywood History: Mills & Early Spinners",
+        "url": "https://www.heywoodhistory.org/2018/01/mills-f-h.html"
+      }
+    ],
+    "tier": "standard",
+    "kinship": "Geoff's 3× great-grandmother"
+  },
+  {
+    "id": "jannet_cocker_kay",
+    "name": "Jannet (Cocker) Kay (m. 1834, Heywood)",
+    "shortName": "Jannet Cocker",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "m. 1834",
+    "roleShort": "2nd Wife of John Hilton Kay",
+    "relation": "Geoff's 2× Great-Grandfather",
+    "tagline": "Second wife of Heywood Hall cotton master [[john_hilton_kay|John Hilton Kay]], married in 1834 two years after the death of Ann Dawson Kay.",
+    "photos": [],
+    "locations": [
+      "nth_heywood_wrigley_brook",
+      "nth_heywood_hall",
+      "nth_wrigley_brook_mill"
+    ],
+    "bio": [
+      "Second wife of Heywood Hall cotton master [[john_hilton_kay|John Hilton Kay]], married in 1834 two years after the death of Ann Dawson Kay."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Findmypast: Heywood Advertiser (26 Dec 1884)",
+        "url": "https://www.findmypast.co.uk/image-viewer?issue=BL%2F0002441%2F18841226&page=9&article=113&stringtohighlight=john+hilton+kay+heywood"
+      },
+      {
+        "label": "LAN-OPC: Bury Marriage to Ann Dawson (1815)",
+        "url": "https://www.lan-opc.org.uk/Bury/Bury/stmary/marriages_1813-1815.html"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's 2× great-step-grandmother"
+  },
+  {
+    "id": "james_kay_heywood_1836",
+    "name": "James Kay (d. Oct 1836, Heywood Hall)",
+    "shortName": "James Kay (d. 1836)",
+    "gen": 3,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "d. Oct 1836, Heywood Hall",
+    "roleShort": "Heywood Hall Tragedy (1836)",
+    "relation": "Son of John Hilton Kay (Elder Brother of Hilton Kay)",
+    "tagline": "Son of [[john_hilton_kay|John Hilton Kay, Esq.]] of Heywood Hall. Batch 2 newspaper sweeps solved a 140-year mistake: the London Evening Standard (15 Oct 1836, p. 2, citing the Manchester Guardian) proves it was son James Kay who tragically took his life in his bedroom at Heywood Hall in October 1836 — NOT his father John Hilton Kay (formally cleared by the Heywood Advertiser's 9 Jan 1885 retraction).",
+    "photos": [
+      {
+        "src": "photos/clippings/fmp_sweep_1836_james_kay_heywood_suicide.jpg",
+        "caption": "PRIMARY CLIPPING · London Evening Standard (15 Oct 1836, p. 2): Report of James Kay's death at Heywood Hall — the true tragedy mistakenly attributed to his father in 1884 and retracted 9 Jan 1885."
+      }
+    ],
+    "locations": [],
+    "bio": [
+      "Son of [[john_hilton_kay|John Hilton Kay, Esq.]] of Heywood Hall. Batch 2 newspaper sweeps solved a 140-year mistake: the London Evening Standard (15 Oct 1836, p. 2, citing the Manchester Guardian) proves it was son James Kay who tragically took his life in his bedroom at Heywood Hall in October 1836 — NOT his father John Hilton Kay (formally cleared by the Heywood Advertiser's 9 Jan 1885 retraction)."
+    ],
+    "parents": [
+      "john_hilton_kay",
+      "ann_dawson_kay"
+    ],
+    "sources": [],
+    "tier": "standard",
+    "kinship": "Geoff's great-great-uncle"
+  },
+  {
+    "id": "samuel_kay_1831",
+    "name": "Samuel Kay I (c.1826–May 1831)",
+    "shortName": "Samuel Kay I (1831)",
+    "gen": 3,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "c.1826 – May 1831 (age 5)",
+    "roleShort": "Died Aged 5 (Heywood)",
+    "relation": "",
+    "tagline": "Five-year-old son of [[john_hilton_kay|John Hilton Kay]] & [[ann_dawson_kay|Ann Dawson]], buried at Heywood in May 1831.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Five-year-old son of [[john_hilton_kay|John Hilton Kay]] & [[ann_dawson_kay|Ann Dawson]], buried at Heywood in May 1831."
+    ],
+    "parents": [
+      "john_hilton_kay",
+      "ann_dawson_kay"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's great-great-uncle"
+  },
+  {
+    "id": "samuel_kay_1832",
+    "name": "Samuel Kay II (1831–Feb 1832)",
+    "shortName": "Samuel Kay II (1832)",
+    "gen": 3,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "1831 – Feb 1832 (age 5m)",
+    "roleShort": "Died Aged 5 Months",
+    "relation": "",
+    "tagline": "Five-month-old son of [[john_hilton_kay|John Hilton Kay]] & [[ann_dawson_kay|Ann Dawson]], dying in February 1832 barely four weeks before his heartbroken mother.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Five-month-old son of [[john_hilton_kay|John Hilton Kay]] & [[ann_dawson_kay|Ann Dawson]], dying in February 1832 barely four weeks before his heartbroken mother."
+    ],
+    "parents": [
+      "john_hilton_kay",
+      "ann_dawson_kay"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's great-great-uncle"
+  },
+  {
+    "id": "robert_kay_heywood_1851",
+    "name": "Robert Kay (fl. 1848–1851, Heywood)",
+    "shortName": "Robert Kay (1851)",
+    "gen": 3,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1848 – 1851, Heywood",
+    "roleShort": "Cotton Mill Partner",
+    "relation": "",
+    "tagline": "Brother of [[hilton_kay|Hilton Kay]] & [[william_kay_elizabeth_spencer|William Kay]]; seated beside Hilton and Jacob Bright Jr. at Heywood Mechanics' Institution (8 Jan 1848) and named partner in the three-brother July 1851 bankruptcy ('Hilton, Robert & William Kay', 5s. 8¾d. dividend).",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Brother of [[hilton_kay|Hilton Kay]] & [[william_kay_elizabeth_spencer|William Kay]]; seated beside Hilton and Jacob Bright Jr. at Heywood Mechanics' Institution (8 Jan 1848) and named partner in the three-brother July 1851 bankruptcy ('Hilton, Robert & William Kay', 5s. 8¾d. dividend)."
+    ],
+    "parents": [
+      "john_hilton_kay",
+      "ann_dawson_kay"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's great-great-uncle"
+  },
+  {
+    "id": "annie_kay_1854_1868",
+    "name": "Annie Kay (c.1854–4 Nov 1868, Aged 14)",
+    "shortName": "Annie Kay (d. 1868)",
+    "gen": 4,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "c.1854 – 4 Nov 1868",
+    "roleShort": "Hilton Kay's 'Only Daughter'",
+    "relation": "",
+    "tagline": "Previously unknown daughter of [[hilton_kay|Hilton Kay]] & [[mary_ann_burch_kay|Mary Ann Burch]], uncovered by our Batch 2 Findmypast sweep in the Manchester Courier (7 Nov 1868): died 4 November 1868 aged 14, mourned as Hilton Kay's 'only [surviving] daughter' barely one year after losing her mother and weeks after Hilton's Lower Broughton composition!",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Previously unknown daughter of [[hilton_kay|Hilton Kay]] & [[mary_ann_burch_kay|Mary Ann Burch]], uncovered by our Batch 2 Findmypast sweep in the Manchester Courier (7 Nov 1868): died 4 November 1868 aged 14, mourned as Hilton Kay's 'only [surviving] daughter' barely one year after losing her mother and weeks after Hilton's Lower Broughton composition!"
+    ],
+    "parents": [
+      "hilton_kay",
+      "mary_ann_burch_kay"
+    ],
+    "sources": [],
+    "tier": "standard",
+    "kinship": "Geoff's great-aunt"
+  },
+  {
+    "id": "elizabeth_spencer_kay",
+    "name": "Elizabeth (Spencer) Kay (d. 1886)",
+    "shortName": "Elizabeth Spencer",
+    "gen": 3,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "d. 1886, Rochdale",
+    "roleShort": "Mother of the 'Rochdalians'",
+    "relation": "Younger Brother of Hilton Kay (Geoff's 2× Great-Uncle)",
+    "tagline": "Wife of [[william_kay_elizabeth_spencer|William Kay]] (b. 1828); mother of the 'Rochdalians' — James Spencer Kay, Sarah Esther ('Esther') Kay, and Louisa Kay.",
+    "photos": [],
+    "locations": [
+      "nth_rochdale",
+      "nth_heywood_wrigley_brook",
+      "nth_dawson_fold_heywood_land"
+    ],
+    "bio": [
+      "Wife of [[william_kay_elizabeth_spencer|William Kay]] (b. 1828); mother of the 'Rochdalians' — James Spencer Kay, Sarah Esther ('Esther') Kay, and Louisa Kay."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "1881 Census (RG11/4107/53/1, 153 Drake St, Rochdale) & St Chad Marriage 1860",
+        "url": "https://www.findmypast.co.uk/"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's great-great-aunt (by marriage)"
+  },
+  {
+    "id": "mrs_burch_hope_1827",
+    "name": "Mrs. Burch (née Hope, m. 1827)",
+    "shortName": "Mrs. Burch (née Hope)",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": true,
+    "dates": "m. 1827, Ashton-under-Lyne",
+    "roleShort": "2× Great-Grandmother",
+    "relation": "Geoff's 2× Great-Grandfather (Philip's 3× Great-Grandfather)",
+    "tagline": "Married Heywood Gas Works manager and three-patent inventor [[richard_burch_1837|Richard Burch]] in 1827 at Ashton-under-Lyne; mother of seven children including Mary Ann Burch Kay, Sarah Burch, Jane Elizabeth Latham, and Alfred Burch.",
+    "photos": [],
+    "locations": [
+      "nth_heywood_gas_works_burch",
+      "nth_225_stockport_rd_ardwick"
+    ],
+    "bio": [
+      "Married Heywood Gas Works manager and three-patent inventor [[richard_burch_1837|Richard Burch]] in 1827 at Ashton-under-Lyne; mother of seven children including Mary Ann Burch Kay, Sarah Burch, Jane Elizabeth Latham, and Alfred Burch."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "British Patent No. 7301 (1837): Burch Oscillating-Cylinder Steam Locomotive",
+        "url": "http://www.douglas-self.com/MUSEUM/LOCOLOCO/balance/balance.htm"
+      },
+      {
+        "label": "St Paul's Halliwell Marriage Register (22 Dec 1864): Richard Burch, Gas Engineer",
+        "url": "https://www.lan-opc.org.uk/"
+      },
+      {
+        "label": "Ashton-under-Lyne Parish Register (1827): Richard Burch & ... Hope",
+        "url": "https://www.lan-opc.org.uk/"
+      },
+      {
+        "label": "Morning Advertiser (2 Mar 1837, p. 3) — Locomotive Patent",
+        "url": "https://www.findmypast.co.uk/image-viewer?issue=BL%2F0001427%2F18370302&page=3&article=030"
+      },
+      {
+        "label": "Nottingham Journal (8 Aug 1851, p. 7) — Platt & Burch Loom Patent",
+        "url": "https://www.findmypast.co.uk/image-viewer?issue=BL%2F0002131%2F18510808&page=7&article=078"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's 2× great-grandmother"
+  },
+  {
+    "id": "rev_george_curnock",
+    "name": "Rev. George Curnock (d. 20 Jul 1887, St Albans)",
+    "shortName": "Rev. George Curnock",
+    "gen": 3,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "d. 20 Jul 1887",
+    "roleShort": "Wesleyan Minister & Precentor",
+    "relation": "Hilton Kay's First Cousin (Geoff's 1st Cousin 3× Removed)",
+    "tagline": "Wesleyan Methodist minister at Marlborough Road Chapel, St Albans for four years until May 1887 and Precentor of the Wesleyan Conference; mourned in the Herts Advertiser (23 Jul 1887, p. 5) as 'a man of great Christian courtesy, and much beloved by all who knew him.'",
+    "photos": [],
+    "locations": [
+      "se_st_albans_wesleyan_curnock"
+    ],
+    "bio": [
+      "Wesleyan Methodist minister at Marlborough Road Chapel, St Albans for four years until May 1887 and Precentor of the Wesleyan Conference; mourned in the Herts Advertiser (23 Jul 1887, p. 5) as 'a man of great Christian courtesy, and much beloved by all who knew him.'"
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Probate Calendar (7 Sep 1887): Rev. George Curnock, Middletown (£1,035 3s. 4d.)",
+        "url": "https://probatesearch.service.gov.uk/"
+      },
+      {
+        "label": "Probate Calendar (1917): Eliza Ann Curnock, Ryecroft, Buxton (£7,376 9s.)",
+        "url": "https://probatesearch.service.gov.uk/"
+      },
+      {
+        "label": "Buxton Herald (17 Oct 1917, p. 4) — Death of Mrs. Curnock",
+        "url": "https://www.findmypast.co.uk/image-viewer?issue=BL%2F0001676%2F19171017&page=4&article=054"
+      },
+      {
+        "label": "Herts Advertiser (23 Jul 1887, p. 5) — Rev. George Curnock Obituary",
+        "url": "https://www.findmypast.co.uk/image-viewer?issue=BL%2F0000415%2F18870723&page=5&article=074"
+      }
+    ],
+    "tier": "standard",
+    "kinship": "Cousin Mrs. Curnock's husband"
+  },
+  {
+    "id": "mary_curnock_epping",
+    "name": "Mary Curnock (Kendalcroft, Epping, fl. 1920)",
+    "shortName": "Mary Curnock (Epping)",
+    "gen": 4,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1920, Epping, Essex",
+    "roleShort": "1920 Legacy Correspondent",
+    "relation": "",
+    "tagline": "Step-daughter / kinswoman of [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]]; wrote from Kendalcroft, Epping on 12 August 1920 enclosing Alfred Hilton Kay's £25 7s. 2d. legacy cheque (Winifred's Handbag archive).",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Step-daughter / kinswoman of [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]]; wrote from Kendalcroft, Epping on 12 August 1920 enclosing Alfred Hilton Kay's £25 7s. 2d. legacy cheque (Winifred's Handbag archive)."
+    ],
+    "parents": [
+      "rev_george_curnock"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Curnock family kin"
+  },
+  {
+    "id": "rev_eric_waterhouse",
+    "name": "Rev. Eric Waterhouse, M.A., B.D. (fl. 1917)",
+    "shortName": "Rev. Eric Waterhouse",
+    "gen": 5,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1917",
+    "roleShort": "Step-Grandson & Minister",
+    "relation": "",
+    "tagline": "Step-grandson of [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]] who co-conducted her 18 October 1917 burial service at Heywood Cemetery (Buxton Herald, 17 Oct 1917, p. 4).",
+    "photos": [],
+    "locations": [
+      "nth_heywood_cemetery"
+    ],
+    "bio": [
+      "Step-grandson of [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]] who co-conducted her 18 October 1917 burial service at Heywood Cemetery (Buxton Herald, 17 Oct 1917, p. 4)."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Curnock step-grandson"
+  },
+  {
+    "id": "charles_cure_undertaker_1858",
+    "name": "Charles Cure Sr. (1858–1925) — Summers & Sons Undertakers",
+    "shortName": "Charles Cure Sr.",
+    "gen": 4,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "1858 – 1925, Nuneaton",
+    "roleShort": "Partner, Summers & Sons",
+    "relation": "",
+    "tagline": "Co-partner ('C. Cure & Wm. Summers') in Summers & Sons Undertakers, 107 Attleborough Road, Nuneaton — the very firm that conducted Alfred Hilton Kay's £12 13s. 0d. funeral in April 1924 (Dose 14 handbag bill) — and father of Beatrice Kay's husband [[charles_cure_sr|Charles Cure Jr.]] (109 Attleborough Rd).",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Co-partner ('C. Cure & Wm. Summers') in Summers & Sons Undertakers, 107 Attleborough Road, Nuneaton — the very firm that conducted Alfred Hilton Kay's £12 13s. 0d. funeral in April 1924 (Dose 14 handbag bill) — and father of Beatrice Kay's husband [[charles_cure_sr|Charles Cure Jr.]] (109 Attleborough Rd)."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "standard",
+    "kinship": "Beatrice Cure's father-in-law"
+  },
+  {
+    "id": "josephine_hart_cure",
+    "name": "Josephine (Hart) Cure",
+    "shortName": "Josephine Hart",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "20th Century, Nuneaton",
+    "roleShort": "Wife of WWII POW Charles Cure",
+    "relation": "Elder son of Beatrice Kay & Charles Cure",
+    "tagline": "Married WWII German Stalag POW survivor [[charles_frank_hilton_cure|Pte. Charles Frank Hilton Cure]]; mother of Rodney H. (1946) and Patrick C. Cure (1950).",
+    "photos": [],
+    "locations": [
+      "mid_81_greenmoor_rd"
+    ],
+    "bio": [
+      "Married WWII German Stalag POW survivor [[charles_frank_hilton_cure|Pte. Charles Frank Hilton Cure]]; mother of Rodney H. (1946) and Patrick C. Cure (1950)."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Nuneaton Chronicle — Stalag POW (19 Jul 1940, p. 5)",
+        "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0004594%2F19400719&page=0005&article=089"
+      },
+      {
+        "label": "Midland Counties Tribune (26 Jul 1940, p. 3)",
+        "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0003335%2F19400726&page=0003&article=060"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's cousin (by marriage)"
+  },
+  {
+    "id": "james_w_fred_perry",
+    "name": "James W. ('Fred') Perry (d. 1953)",
+    "shortName": "James W. ('Fred') Perry",
+    "gen": 5,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "m. 1932 – d. 1953",
+    "roleShort": "Husband of Aunt Marion",
+    "relation": "Geoff's Maternal Aunt",
+    "tagline": "Married eldest Kay sister [[marion_kay_perry|Marion Elizabeth Kay]] in 1932; lived at Townfield Hall / Groombridge House, Altrincham, Cheshire.",
+    "photos": [],
+    "locations": [
+      "mid_8_attleborough_rd",
+      "nth_112_sale_rd_manchester",
+      "nth_townfield_altrincham",
+      "nth_groombridge_altrincham",
+      "mid_53_victoria_st_nuneaton",
+      "nth_56_hatfield_st_harpurhey"
+    ],
+    "bio": [
+      "Married eldest Kay sister [[marion_kay_perry|Marion Elizabeth Kay]] in 1932; lived at Townfield Hall / Groombridge House, Altrincham, Cheshire."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "BNA: Marion's In Memoriam for Fred (25 Jul 1958)",
+        "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000272%2F19580725&page=0013&article=332"
+      },
+      {
+        "label": "BNA: Groombridge House Engineering Ad (4 Oct 1957)",
+        "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000272%2F19571004&page=0009&article=009"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's uncle (by marriage)"
+  },
+  {
+    "id": "edward_paddy_wilkinson",
+    "name": "Edward ('Paddy') Wilkinson (1891–1974)",
+    "shortName": "Edward 'Paddy' Wilkinson",
+    "gen": 5,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "1891 – 1974, Coventry",
+    "roleShort": "Husband of Aunt Queen",
+    "relation": "Geoff's Maternal Aunt",
+    "tagline": "Beloved husband of [[mary_irene_kay|Mary Irene ('Aunt Queen') Kay]] at 47 Beacon Road, Holbrooks, Coventry.",
+    "photos": [],
+    "locations": [
+      "nth_retford_victoria",
+      "mid_8_attleborough_rd",
+      "mid_47_beacon_rd_coventry",
+      "nth_townfield_altrincham",
+      "nth_36_willow_tree_altrincham",
+      "eur_zurich_grossmunster",
+      "eur_interlaken_grindelwald"
+    ],
+    "bio": [
+      "Beloved husband of [[mary_irene_kay|Mary Irene ('Aunt Queen') Kay]] at 47 Beacon Road, Holbrooks, Coventry."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Altrincham Official Guide 1933–34 (Townfield Hall PDF)",
+        "url": "https://www.altrinchamheritage.com/wp-content/uploads/2020/11/Altrincham-The-Official-Guide-Altrincham-Urban-District-Council-1933-34.pdf"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's uncle (by marriage)"
+  },
+  {
+    "id": "sarah_helen_holland_kay",
+    "name": "Sarah Helen (Holland) Kay",
+    "shortName": "Sarah Helen Holland",
+    "gen": 5,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "20th Century, Nuneaton",
+    "roleShort": "Wife of Uncle Bob Kay",
+    "relation": "Geoff's Maternal Uncle",
+    "tagline": "Wife of [[robert_kay_uncle_bob|Uncle Bob Kay]] at 91 Waverley Avenue, Nuneaton; mother of Winifred Gladys Coton and Edward Hilton Kay.",
+    "photos": [],
+    "locations": [
+      "mid_8_attleborough_rd",
+      "mid_91_waverley_ave",
+      "mid_stanleys_colliery",
+      "mid_132_corporation_st"
+    ],
+    "bio": [
+      "Wife of [[robert_kay_uncle_bob|Uncle Bob Kay]] at 91 Waverley Avenue, Nuneaton; mother of Winifred Gladys Coton and Edward Hilton Kay."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "BNA: Nuneaton Chronicle (8 Dec 1939)",
+        "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0004594%2F19391208&page=0005&article=161"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's aunt (by marriage)"
+  },
+  {
+    "id": "christina_caren_donovan",
+    "name": "Christina (Caren) Donovan",
+    "shortName": "Christina Caren",
+    "gen": 4,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "m. Liverpool",
+    "roleShort": "Wife of Albert Donovan",
+    "relation": "Geoff's Maternal Great-Uncle",
+    "tagline": "Liverpool-wed wife of Slough Trading Estate shopfitting pioneer [[albert_nicholas_donovan|Albert Nicholas Donovan]] (inherited £3,875 13s. 6d. in 1938).",
+    "photos": [],
+    "locations": [
+      "nth_15_george_leigh_st",
+      "se_slough_trading",
+      "afr_freetown",
+      "afr_kambia",
+      "se_9_ledgers_rd_slough"
+    ],
+    "bio": [
+      "Liverpool-wed wife of Slough Trading Estate shopfitting pioneer [[albert_nicholas_donovan|Albert Nicholas Donovan]] (inherited £3,875 13s. 6d. in 1938)."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Slough History Online: Donovan Shopfitters (1929)",
+        "url": "https://www.sloughhistoryonline.org.uk/ixbin/hixclient.exe?a=query&p=slough&f=generic_objectrecord_postsearch.htm&_IXFIRST_=5002&_IXMAXHITS_=1&m=quick_sform&tc1=e&partner=slough"
+      },
+      {
+        "label": "BNA: Birmingham Daily Post Slough Advert (1928)",
+        "url": "https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000619%2F19281124&page=0006&article=006&stringtohighlight=donovan+shopfitters"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's great-aunt (by marriage)"
+  },
+  {
+    "id": "lily_smith_donnaven_clay",
+    "name": "Lily Smith (Donnaven) Clay (m. 1908)",
+    "shortName": "Lily Donnaven Clay",
+    "gen": 4,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "m. 1908, Manchester",
+    "roleShort": "Sister of Eliza Ann Kay",
+    "relation": "",
+    "tagline": "Daughter of Dublin roller-skate patentee [[james_nicholas_donnaven|James Nicholas Donnaven]] & [[elizabeth_smith_donnaven|Elizabeth Smith]]; married Frank Clay in 1908.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Daughter of Dublin roller-skate patentee [[james_nicholas_donnaven|James Nicholas Donnaven]] & [[elizabeth_smith_donnaven|Elizabeth Smith]]; married Frank Clay in 1908."
+    ],
+    "parents": [
+      "james_nicholas_donnaven",
+      "elizabeth_smith_donnaven"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's great-aunt"
+  },
+  {
+    "id": "florence_hill_donnaven_parkinson",
+    "name": "Florence Hill (Donnaven) Parkinson (b. 1882)",
+    "shortName": "Florence Donnaven",
+    "gen": 4,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. 1882, m. 1908",
+    "roleShort": "Sister of Eliza Ann Kay",
+    "relation": "",
+    "tagline": "Youngest daughter of [[james_nicholas_donnaven|James Nicholas Donnaven]] & [[elizabeth_smith_donnaven|Elizabeth Smith]]; married John Parkinson in 1908.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Youngest daughter of [[james_nicholas_donnaven|James Nicholas Donnaven]] & [[elizabeth_smith_donnaven|Elizabeth Smith]]; married John Parkinson in 1908."
+    ],
+    "parents": [
+      "james_nicholas_donnaven",
+      "elizabeth_smith_donnaven"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's great-aunt"
+  },
+  {
+    "id": "james_richard_gallagher",
+    "name": "James Richard Gallagher (Ancoats Restaurateur)",
+    "shortName": "James R. Gallagher",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1890s–1920s, Manchester",
+    "roleShort": "Ancoats Restaurateur",
+    "relation": "Daughter of James Nicholas Donnaven & Elizabeth Smith",
+    "tagline": "Calico-printer salesman and Manchester restaurateur who married [[ada_maud_donnaven_gallagher|Ada Maud Donnaven]]; father of Sierra Leone pioneer Bert Gallagher.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Calico-printer salesman and Manchester restaurateur who married [[ada_maud_donnaven_gallagher|Ada Maud Donnaven]]; father of Sierra Leone pioneer Bert Gallagher."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Keith-Kaye Lancashire Genealogy Archive",
+        "url": "https://www.genealogy.com/ftm/k/a/y/Keith-Kaye-Lancashire/WEBSITE-0001/UHP-0385.html"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's great-uncle (by marriage)"
+  },
+  {
+    "id": "winifred_mary_pat_dill",
+    "name": "Winifred Mary ('Pat') Dill (m. 1928, Sierra Leone)",
+    "shortName": "Pat Dill Gallagher",
+    "gen": 1,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "m. Apr 1928, Kambia",
+    "roleShort": "17 Years in Freetown",
+    "relation": "Son of Ada Maud Donnaven & James Richard Gallagher",
+    "tagline": "Married [[james_albert_bert_gallagher|Bert Gallagher]] at Kambia, Sierra Leone in April 1928; spent 17 years in Freetown and raised four sons including Dr. Arthur Robin Gallagher.",
+    "photos": [],
+    "locations": [
+      "afr_freetown_kambia_sierra_leone"
+    ],
+    "bio": [
+      "Married [[james_albert_bert_gallagher|Bert Gallagher]] at Kambia, Sierra Leone in April 1928; spent 17 years in Freetown and raised four sons including Dr. Arthur Robin Gallagher."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Sierra Leone Gallagher Family Record",
+        "url": "https://www.genealogy.com/ftm/k/a/y/Keith-Kaye-Lancashire/WEBSITE-0001/UHP-0440.html"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's 1st cousin once removed (by marriage)"
+  },
+  {
+    "id": "robert_kay_wrigley_brook_1807",
+    "name": "Robert Kay of Wrigley Brook (fl. 1807)",
+    "shortName": "Robert Kay (1807)",
+    "gen": 1,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1807, Wrigley Brook",
+    "roleShort": "Fustian Manufacturer",
+    "relation": "",
+    "tagline": "Documented in Batch 6 press notices (28 April 1807): partnership dissolution and bankruptcy of 'Robert Holt and Robert Kay, fustian-manufacturers, of Wrigley Brook, near Heywood' — the exact pioneer mill of James Kay!",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Documented in Batch 6 press notices (28 April 1807): partnership dissolution and bankruptcy of 'Robert Holt and Robert Kay, fustian-manufacturers, of Wrigley Brook, near Heywood' — the exact pioneer mill of James Kay!"
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Early Heywood Kay kin"
+  },
+  {
+    "id": "william_loughton_1807",
+    "name": "William Loughton (fl. 1807–1816, Rose & Crown, Gedney Dike)",
+    "shortName": "William Loughton (1807)",
+    "gen": 1,
+    "branch": "paternal",
+    "direct": true,
+    "dates": "fl. 1807 – m. 22 Jan 1816",
+    "roleShort": "Innkeeper, Rose & Crown",
+    "relation": "3× Great-Grandfather (Paternal Loughton Line)",
+    "tagline": "Married [[ann_tomlisson_loughton|Ann Tomlisson]] at Gedney on 22 January 1816 (father of James Loughton, bap. 28 Aug 1818). The Stamford Mercury (6 Nov 1807, p. 4) places William Loughton keeping 'the Rose and Crown, at Gedney Dike' — launching the Loughton innkeeping tradition sixty years before The Dugdale Arms!",
+    "photos": [
+      {
+        "src": "photos/clippings/fmp_sweep_1807_william_loughton_rose_crown.jpg",
+        "caption": "PRIMARY CLIPPING · Stamford Mercury (6 Nov 1807, p. 4): 'the House of William Loughton, called the Rose and Crown, at Gedney Dike' beside Mr. Henry Loughton."
+      }
+    ],
+    "locations": [
+      "nth_gedney_dyke",
+      "nth_gedney"
+    ],
+    "bio": [
+      "Married [[ann_tomlisson_loughton|Ann Tomlisson]] at Gedney on 22 January 1816 (father of James Loughton, bap. 28 Aug 1818). The Stamford Mercury (6 Nov 1807, p. 4) places William Loughton keeping 'the Rose and Crown, at Gedney Dike' — launching the Loughton innkeeping tradition sixty years before The Dugdale Arms!"
+    ],
+    "parents": [
+      "fenland_adlard_chapman_1700"
+    ],
+    "sources": [],
+    "tier": "standard",
+    "kinship": "Geoff's 3× great-grandfather"
+  },
+  {
+    "id": "ann_tomlisson_loughton",
+    "name": "Ann (Tomlisson) Loughton (m. 22 Jan 1816, Gedney)",
+    "shortName": "Ann Tomlisson",
+    "gen": 1,
+    "branch": "paternal",
+    "direct": true,
+    "dates": "m. 22 Jan 1816, Gedney",
+    "roleShort": "3× Great-Grandmother",
+    "relation": "3× Great-Grandfather (Paternal Loughton Line)",
+    "tagline": "Married [[william_loughton_1807|William Loughton]] at St Mary Magdalene, Gedney on 22 January 1816; mother of Dugdale Arms founder [[james_loughton_sr|James Loughton]] (bap. 28 Aug 1818).",
+    "photos": [],
+    "locations": [
+      "nth_gedney"
+    ],
+    "bio": [
+      "Married [[william_loughton_1807|William Loughton]] at St Mary Magdalene, Gedney on 22 January 1816; mother of Dugdale Arms founder [[james_loughton_sr|James Loughton]] (bap. 28 Aug 1818)."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's 3× great-grandmother"
+  },
+  {
+    "id": "henry_loughton_1807",
+    "name": "Henry Loughton (fl. 1807, Fleet & Fosdyke Fen)",
+    "shortName": "Henry Loughton (1807)",
+    "gen": 1,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1807, Lincolnshire",
+    "roleShort": "Fenland Grocer & Wheelwright",
+    "relation": "",
+    "tagline": "Named alongside William Loughton of the Rose & Crown in the Stamford Mercury (6 Nov 1807, p. 4) occupying Fleet fenland and operating a grocer, bakehouse, and wheelwright business at Fosdyke Fen.",
+    "photos": [],
+    "locations": [
+      "nth_gedney_dyke",
+      "nth_fleet_lincs"
+    ],
+    "bio": [
+      "Named alongside William Loughton of the Rose & Crown in the Stamford Mercury (6 Nov 1807, p. 4) occupying Fleet fenland and operating a grocer, bakehouse, and wheelwright business at Fosdyke Fen."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Early Gedney/Fleet Loughton kin"
+  },
+  {
+    "id": "cook_blythe_chapman_1782",
+    "name": "Cook Blythe Chapman (bap. 20 Mar 1782, Old Leake)",
+    "shortName": "Cook Blythe Chapman",
+    "gen": 1,
+    "branch": "paternal",
+    "direct": true,
+    "dates": "bap. 20 Mar 1782 – fl. 1849",
+    "roleShort": "Gedney Farmer (m. 1805)",
+    "relation": "3× Great-Grandfather (Chapman–Mowbray Line)",
+    "tagline": "Baptized 20 March 1782 at St Mary's, Old Leake (son of Thomas & Jane Chapman), married [[mary_mowbray_chapman|Mary Mowbray]] by licence in 1805 at Benington (MB 1805/759–760), witnessed a 30 June 1819 Fleet wedding beside Henry Mowbray, and appears in a 7 Feb 1849 Lincolnshire Chronicle Gedney farmer assignment. Father of [[martha_mowbray_chapman|Martha Mowbray Chapman]]!",
+    "photos": [],
+    "locations": [
+      "nth_gedney",
+      "nth_fleet_lincs"
+    ],
+    "bio": [
+      "Baptized 20 March 1782 at St Mary's, Old Leake (son of Thomas & Jane Chapman), married [[mary_mowbray_chapman|Mary Mowbray]] by licence in 1805 at Benington (MB 1805/759–760), witnessed a 30 June 1819 Fleet wedding beside Henry Mowbray, and appears in a 7 Feb 1849 Lincolnshire Chronicle Gedney farmer assignment. Father of [[martha_mowbray_chapman|Martha Mowbray Chapman]]!"
+    ],
+    "parents": [
+      "thomas_chapman_old_leake",
+      "jane_chapman_old_leake"
+    ],
+    "sources": [],
+    "tier": "standard",
+    "kinship": "Geoff's 3× great-grandfather"
+  },
+  {
+    "id": "mary_mowbray_chapman",
+    "name": "Mary (Mowbray) Chapman (m. 1805, Benington)",
+    "shortName": "Mary Mowbray",
+    "gen": 1,
+    "branch": "paternal",
+    "direct": true,
+    "dates": "m. 1805, Benington",
+    "roleShort": "Origin of 'Mowbray' Name",
+    "relation": "3× Great-Grandfather (Chapman–Mowbray Line)",
+    "tagline": "Married [[cook_blythe_chapman_1782|Cook Blythe Chapman]] by licence at Benington in 1805; her maiden surname passed straight down to daughter Martha Mowbray Chapman and granddaughter Martha Mowbray Loughton.",
+    "photos": [],
+    "locations": [
+      "nth_gedney"
+    ],
+    "bio": [
+      "Married [[cook_blythe_chapman_1782|Cook Blythe Chapman]] by licence at Benington in 1805; her maiden surname passed straight down to daughter Martha Mowbray Chapman and granddaughter Martha Mowbray Loughton."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's 3× great-grandmother"
+  },
+  {
+    "id": "thomas_chapman_old_leake",
+    "name": "Thomas Chapman (fl. 1782, Old Leake)",
+    "shortName": "Thomas Chapman",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": true,
+    "dates": "fl. 1782, Old Leake",
+    "roleShort": "4× Great-Grandfather",
+    "relation": "",
+    "tagline": "Father of [[cook_blythe_chapman_1782|Cook Blythe Chapman]] (bap. 20 March 1782, St Mary's, Old Leake, Lincolnshire).",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Father of [[cook_blythe_chapman_1782|Cook Blythe Chapman]] (bap. 20 March 1782, St Mary's, Old Leake, Lincolnshire)."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's 4× great-grandfather"
+  },
+  {
+    "id": "jane_chapman_old_leake",
+    "name": "Jane Chapman (fl. 1782, Old Leake)",
+    "shortName": "Jane Chapman",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": true,
+    "dates": "fl. 1782, Old Leake",
+    "roleShort": "4× Great-Grandmother",
+    "relation": "",
+    "tagline": "Mother of [[cook_blythe_chapman_1782|Cook Blythe Chapman]] (bap. 20 March 1782, St Mary's, Old Leake).",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Mother of [[cook_blythe_chapman_1782|Cook Blythe Chapman]] (bap. 20 March 1782, St Mary's, Old Leake)."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's 4× great-grandmother"
+  },
+  {
+    "id": "cook_bligth_chapman_jr_1817",
+    "name": "Cook Blythe Chapman Jr. (bap. 16 Jun 1817, Gedney)",
+    "shortName": "Cook B. Chapman Jr.",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "bap. 16 Jun 1817, Gedney",
+    "roleShort": "Brother of Martha Chapman",
+    "relation": "",
+    "tagline": "Elder brother of [[martha_mowbray_chapman|Martha Mowbray Chapman]]; baptized 16 June 1817 at Gedney (Lincolnshire Archives p. 25, parents Cook Bligth & Mary Chapman).",
+    "photos": [],
+    "locations": [
+      "nth_gedney"
+    ],
+    "bio": [
+      "Elder brother of [[martha_mowbray_chapman|Martha Mowbray Chapman]]; baptized 16 June 1817 at Gedney (Lincolnshire Archives p. 25, parents Cook Bligth & Mary Chapman)."
+    ],
+    "parents": [
+      "cook_blythe_chapman_1782",
+      "mary_mowbray_chapman"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's 2× great-uncle"
+  },
+  {
+    "id": "martha_loughton_1838",
+    "name": "Martha Loughton (b. 1838, Holbeach RD)",
+    "shortName": "Martha Loughton (1838)",
+    "gen": 3,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. 1838, Lincs",
+    "roleShort": "Fenland Loughton Sibling",
+    "relation": "",
+    "tagline": "Confirmed GRO Holbeach RD sibling of [[james_adlard_loughton|James Adlard Loughton]] (MMN Chapman), child of [[james_loughton_sr|James Loughton]] & [[martha_mowbray_chapman|Martha Mowbray Chapman]].",
+    "photos": [],
+    "locations": [
+      "nth_holbeach",
+      "nth_gedney"
+    ],
+    "bio": [
+      "Confirmed GRO Holbeach RD sibling of [[james_adlard_loughton|James Adlard Loughton]] (MMN Chapman), child of [[james_loughton_sr|James Loughton]] & [[martha_mowbray_chapman|Martha Mowbray Chapman]]."
+    ],
+    "parents": [
+      "james_loughton_sr",
+      "martha_mowbray_chapman"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's great-great-uncle/aunt"
+  },
+  {
+    "id": "james_henry_loughton_1840",
+    "name": "James Henry Loughton (b. 1840, Holbeach RD)",
+    "shortName": "James H. Loughton",
+    "gen": 3,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. 1840, Lincs",
+    "roleShort": "Fenland Loughton Sibling",
+    "relation": "",
+    "tagline": "Confirmed GRO Holbeach RD sibling of [[james_adlard_loughton|James Adlard Loughton]] (MMN Chapman), child of [[james_loughton_sr|James Loughton]] & [[martha_mowbray_chapman|Martha Mowbray Chapman]].",
+    "photos": [],
+    "locations": [
+      "nth_holbeach",
+      "nth_gedney"
+    ],
+    "bio": [
+      "Confirmed GRO Holbeach RD sibling of [[james_adlard_loughton|James Adlard Loughton]] (MMN Chapman), child of [[james_loughton_sr|James Loughton]] & [[martha_mowbray_chapman|Martha Mowbray Chapman]]."
+    ],
+    "parents": [
+      "james_loughton_sr",
+      "martha_mowbray_chapman"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's great-great-uncle/aunt"
+  },
+  {
+    "id": "cooke_blythe_loughton_1846",
+    "name": "Cooke Blythe Loughton (b. 1846, Holbeach RD)",
+    "shortName": "Cooke Blythe Loughton",
+    "gen": 3,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. 1846, Lincs",
+    "roleShort": "Fenland Loughton Sibling",
+    "relation": "",
+    "tagline": "Confirmed GRO Holbeach RD sibling of [[james_adlard_loughton|James Adlard Loughton]] (MMN Chapman), child of [[james_loughton_sr|James Loughton]] & [[martha_mowbray_chapman|Martha Mowbray Chapman]].",
+    "photos": [],
+    "locations": [
+      "nth_holbeach",
+      "nth_gedney"
+    ],
+    "bio": [
+      "Confirmed GRO Holbeach RD sibling of [[james_adlard_loughton|James Adlard Loughton]] (MMN Chapman), child of [[james_loughton_sr|James Loughton]] & [[martha_mowbray_chapman|Martha Mowbray Chapman]]."
+    ],
+    "parents": [
+      "james_loughton_sr",
+      "martha_mowbray_chapman"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's great-great-uncle/aunt"
+  },
+  {
+    "id": "john_mowbray_loughton_1847",
+    "name": "John Mowbray Loughton (b. 1847, Holbeach RD)",
+    "shortName": "John Mowbray Loughton",
+    "gen": 3,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. 1847, Lincs",
+    "roleShort": "Fenland Loughton Sibling",
+    "relation": "",
+    "tagline": "Confirmed GRO Holbeach RD sibling of [[james_adlard_loughton|James Adlard Loughton]] (MMN Chapman), child of [[james_loughton_sr|James Loughton]] & [[martha_mowbray_chapman|Martha Mowbray Chapman]].",
+    "photos": [],
+    "locations": [
+      "nth_holbeach",
+      "nth_gedney"
+    ],
+    "bio": [
+      "Confirmed GRO Holbeach RD sibling of [[james_adlard_loughton|James Adlard Loughton]] (MMN Chapman), child of [[james_loughton_sr|James Loughton]] & [[martha_mowbray_chapman|Martha Mowbray Chapman]]."
+    ],
+    "parents": [
+      "james_loughton_sr",
+      "martha_mowbray_chapman"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's great-great-uncle/aunt"
+  },
+  {
+    "id": "mary_conder_loughton",
+    "name": "Mary (Conder) Loughton (m. 1871 – d. 2 Oct 1878)",
+    "shortName": "Mary Conder",
+    "gen": 3,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "m. 5 Jan 1871 – d. 2 Oct 1878",
+    "roleShort": "1st Wife (Neston / Swan's Mill)",
+    "relation": "Geoff's Paternal Great-Grandfather",
+    "tagline": "Neston, Cheshire farmer's daughter who married Willaston miller [[james_adlard_loughton|James Adlard Loughton]] on 5 January 1871 at Neston; died 2 October 1878 at Swan's Mill, Leicester (Batch 4 press find).",
+    "photos": [],
+    "locations": [
+      "nth_gedney_dyke",
+      "nth_holbeach",
+      "nth_neston_willaston_cheshire",
+      "mid_leamington_queens_arms",
+      "nth_leicester",
+      "mid_great_alne_alcester",
+      "mid_53_aston_rd",
+      "mid_all_saints_coton",
+      "mid_st_marys_nuneaton",
+      "mid_51_aston_rd",
+      "mid_alne_hills"
+    ],
+    "bio": [
+      "Neston, Cheshire farmer's daughter who married Willaston miller [[james_adlard_loughton|James Adlard Loughton]] on 5 January 1871 at Neston; died 2 October 1878 at Swan's Mill, Leicester (Batch 4 press find)."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Findmypast: 1871 Neston Marriage (Mary Conder)",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBPRS%2FM%2F770160740%2F1"
+      },
+      {
+        "label": "Findmypast: 1878 London Gazette 24571 (Leamington)",
+        "url": "https://search.findmypast.co.uk/record?id=GBOR%2FLONDON-GAZETTE%2F1878%2F04-12_24571_0052&parentid=GBOR%2FLONDON-GAZ%2F1%2F08142320"
+      },
+      {
+        "label": "1881 Census: Corn Miller, Alne Hills, Great Alne",
+        "url": "https://www.ancestry.co.uk/search/collections/7572/records/22938245"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "James Adlard's 1st wife"
+  },
+  {
+    "id": "harriett_jebbett_loughton",
+    "name": "Harriett Elizabeth (Jebbett) Loughton (m. 1903)",
+    "shortName": "Harriett Jebbett",
+    "gen": 4,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "m. 1903, Nuneaton",
+    "roleShort": "Wife of Frederick Loughton",
+    "relation": "Paternal Great-Great-Uncles & Aunt (Sarah Ann's Siblings)",
+    "tagline": "Married Nuneaton bricklayer [[frederick_martha_loughton|Frederick Loughton]] in 1903; mother of Frederick James Loughton (51 Aston Rd, Nuneaton).",
+    "photos": [],
+    "locations": [
+      "mid_great_alne_alcester",
+      "mid_53_aston_rd",
+      "mid_all_saints_coton",
+      "mid_51_aston_rd",
+      "mid_52_graham_st",
+      "mid_48_jodrell_st"
+    ],
+    "bio": [
+      "Married Nuneaton bricklayer [[frederick_martha_loughton|Frederick Loughton]] in 1903; mother of Frederick James Loughton (51 Aston Rd, Nuneaton)."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Ken Phillips Genealogy: Frederick Loughton",
+        "url": "https://www.kenphillips.org.uk/FamHistData2-o/p541.htm"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's great-aunt (by marriage)"
+  },
+  {
+    "id": "frederick_james_loughton",
+    "name": "Frederick James Loughton (51 Aston Rd, 1921)",
+    "shortName": "Frederick J. Loughton",
+    "gen": 5,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1921, Nuneaton",
+    "roleShort": "Next-Door Loughton Cousin",
+    "relation": "",
+    "tagline": "Son of bricklayer [[frederick_martha_loughton|Frederick Loughton]] & [[harriett_jebbett_loughton|Harriett Jebbett]], living right next door to his grandparents at 51 Aston Road, Nuneaton on the 1921 Census.",
+    "photos": [],
+    "locations": [
+      "mid_53_aston_rd"
+    ],
+    "bio": [
+      "Son of bricklayer [[frederick_martha_loughton|Frederick Loughton]] & [[harriett_jebbett_loughton|Harriett Jebbett]], living right next door to his grandparents at 51 Aston Road, Nuneaton on the 1921 Census."
+    ],
+    "parents": [
+      "frederick_martha_loughton",
+      "harriett_jebbett_loughton"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's 1st cousin once removed"
+  },
+  {
+    "id": "phillippa_johnson_linnell",
+    "name": "Phillippa (Johnson) Linnell (Cross Guns Inn)",
+    "shortName": "Phillippa Johnson",
+    "gen": 3,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "m. 1862 – fl. 1881, Braunston",
+    "roleShort": "Landlady, Cross Guns Inn",
+    "relation": "Great-Great-Uncles (Brothers of Elisha Linnell Jr.)",
+    "tagline": "Daughter of Daventry's Swan Inn landlord; married [[joseph_john_edward_linnell|Joseph John Linnell]] in 1862 and ran Braunston's Cross Guns Inn single-handedly after his 1875 death, raising five children.",
+    "photos": [],
+    "locations": [
+      "mid_10_market_place",
+      "mid_abbey_end_daventry",
+      "mid_braunston"
+    ],
+    "bio": [
+      "Daughter of Daventry's Swan Inn landlord; married [[joseph_john_edward_linnell|Joseph John Linnell]] in 1862 and ran Braunston's Cross Guns Inn single-handedly after his 1875 death, raising five children."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "1881 Census: Phillippa Linnell, Braunston Innkeeper",
+        "url": "https://www.ancestry.co.uk/search/collections/7572/records/16852638"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's 2× great-aunt (by marriage)"
+  },
+  {
+    "id": "alice_butlin_linnell",
+    "name": "Alice (Butlin) Linnell (m. 1888, Daventry)",
+    "shortName": "Alice Butlin",
+    "gen": 4,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "m. 1888, Daventry",
+    "roleShort": "Wife of Wheelwright Charles",
+    "relation": "Great-Great-Uncles & Aunt (Siblings of Henry Linnell)",
+    "tagline": "Married Daventry wheelwright [[charles_linnell_1863|Charles Linnell]] in 1888; mother of Fred (1892), Cecil (1894), and Harry Linnell (1897).",
+    "photos": [],
+    "locations": [
+      "mid_rugby",
+      "mid_drayton_daventry",
+      "mid_10_church_walk",
+      "mid_16_warwick_st_daventry"
+    ],
+    "bio": [
+      "Married Daventry wheelwright [[charles_linnell_1863|Charles Linnell]] in 1888; mother of Fred (1892), Cecil (1894), and Harry Linnell (1897)."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "1881 Census: Charles Linnell at 10 Church Walk",
+        "url": "https://www.ancestry.co.uk/search/collections/7572/records/16848529"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Geoff's great-great-aunt (by marriage)"
+  },
+  {
+    "id": "charles_harris_nuneaton",
+    "name": "Charles Harris (32 Stewart St, Nuneaton)",
+    "shortName": "Charles Harris",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1904–1934, Nuneaton",
+    "roleShort": "Husband of Annie E. Linnell",
+    "relation": "Geoff's great-aunt",
+    "tagline": "Married [[annie_e_linnell_harris|Annie Eliza Linnell]] and lived right next door to father-in-law Henry Linnell at 32 Stewart Street, Nuneaton; father of Dorothy, Sidney, and Marjorie Harris.",
+    "photos": [],
+    "locations": [
+      "mid_10_church_walk",
+      "mid_34_stewart_st",
+      "mid_32_stewart_st"
+    ],
+    "bio": [
+      "Married [[annie_e_linnell_harris|Annie Eliza Linnell]] and lived right next door to father-in-law Henry Linnell at 32 Stewart Street, Nuneaton; father of Dorothy, Sidney, and Marjorie Harris."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's great-uncle (by marriage)"
+  },
+  {
+    "id": "thomas_willars_nuneaton",
+    "name": "Thomas Willars (m. 1911, Nuneaton)",
+    "shortName": "Thomas Willars",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "m. 1911 – fl. 1934, Nuneaton",
+    "roleShort": "Husband of Margaret Linnell",
+    "relation": "Geoff's great-aunt",
+    "tagline": "Married [[margaret_linnell_1887|Margaret A. Linnell]] in 1911; mourned father-in-law Henry Linnell in Feb 1934 alongside sons Thomas and Dennis Willars.",
+    "photos": [],
+    "locations": [
+      "mid_10_church_walk",
+      "mid_34_stewart_st"
+    ],
+    "bio": [
+      "Married [[margaret_linnell_1887|Margaret A. Linnell]] in 1911; mourned father-in-law Henry Linnell in Feb 1934 alongside sons Thomas and Dennis Willars."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's great-uncle (by marriage)"
+  },
+  {
+    "id": "george_murcott_nz",
+    "name": "George Murcott (1856 Emma Colvin, Nelson NZ)",
+    "shortName": "George Murcott",
+    "gen": 4,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1856, Nelson, NZ",
+    "roleShort": "New Zealand Pioneer",
+    "relation": "Daughter of Catherine Linnell & William Faulkner",
+    "tagline": "Sailed with wife [[mary_ann_faulkner_murcott|Mary Ann Faulkner]] aboard the Emma Colvin in 1856 to pioneer Brightwater, Nelson, New Zealand.",
+    "photos": [],
+    "locations": [
+      "anz_brightwater_wakefield_nz"
+    ],
+    "bio": [
+      "Sailed with wife [[mary_ann_faulkner_murcott|Mary Ann Faulkner]] aboard the Emma Colvin in 1856 to pioneer Brightwater, Nelson, New Zealand."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "Preston Capes Genealogy — Murcott & Faulkner",
+        "url": "https://www.prestoncapes-genealogy.org/assets/ABC-PDFs/M.pdf"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Daventry–NZ pioneer kin"
+  },
+  {
+    "id": "thomas_redgrave_1809",
+    "name": "Thomas Redgrave (m. 1809, Crick)",
+    "shortName": "Thomas Redgrave",
+    "gen": 5,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "m. 1809",
+    "roleShort": "Redgrave Patriarch",
+    "relation": "Crick Whitmell Sister/Cousin of Ann Whitmell",
+    "tagline": "Married Crick yeoman's daughter [[mary_whitmell_redgrave|Mary Whitmell]] in 1809, founding the lineage of Britain's celebrated Redgrave acting dynasty.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Married Crick yeoman's daughter [[mary_whitmell_redgrave|Mary Whitmell]] in 1809, founding the lineage of Britain's celebrated Redgrave acting dynasty."
+    ],
+    "parents": [],
+    "sources": [
+      {
+        "label": "WikiTree — Mary Whitmell (1793–1870)",
+        "url": "https://www.wikitree.com/wiki/Whitmell-26"
+      }
+    ],
+    "tier": "compact",
+    "kinship": "Whitmell–Redgrave kin"
+  },
+  {
+    "id": "thomas_whitmell_crick",
+    "name": "Thomas Whitmell (fl. 1797, Crick)",
+    "shortName": "Thomas Whitmell",
+    "gen": 1,
+    "branch": "paternal",
+    "direct": true,
+    "dates": "fl. 1797, Crick",
+    "roleShort": "4× Great-Grandfather",
+    "relation": "",
+    "tagline": "Father of [[ann_whitmell|Ann Whitmell]] (bap. 16 October 1797 at St Margaret's, Crick, Northamptonshire).",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Father of [[ann_whitmell|Ann Whitmell]] (bap. 16 October 1797 at St Margaret's, Crick, Northamptonshire)."
+    ],
+    "parents": [
+      "edward_whitmell_1653"
+    ],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's 4× great-grandfather"
+  },
+  {
+    "id": "mary_whitmell_crick",
+    "name": "Mary Whitmell (fl. 1797, Crick)",
+    "shortName": "Mary Whitmell (1797)",
+    "gen": 1,
+    "branch": "paternal",
+    "direct": true,
+    "dates": "fl. 1797, Crick",
+    "roleShort": "4× Great-Grandmother",
+    "relation": "",
+    "tagline": "Mother of [[ann_whitmell|Ann Whitmell]] (bap. 16 October 1797 at St Margaret's, Crick).",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Mother of [[ann_whitmell|Ann Whitmell]] (bap. 16 October 1797 at St Margaret's, Crick)."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's 4× great-grandmother"
+  },
+  {
+    "id": "thomas_pearcy_litchborough",
+    "name": "Thomas Pearcy (fl. 1761, Litchborough)",
+    "shortName": "Thomas Pearcy",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": true,
+    "dates": "fl. 1761, Litchborough",
+    "roleShort": "5× Great-Grandfather",
+    "relation": "",
+    "tagline": "Father of 'Eme Pearcy' ([[emma_piercy_linnell|Emma Piercy]], bap. 16 September 1761 at St Martin's, Litchborough, Northamptonshire).",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Father of 'Eme Pearcy' ([[emma_piercy_linnell|Emma Piercy]], bap. 16 September 1761 at St Martin's, Litchborough, Northamptonshire)."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's 5× great-grandfather"
+  },
+  {
+    "id": "mary_pearcy_litchborough",
+    "name": "Mary Pearcy (fl. 1761, Litchborough)",
+    "shortName": "Mary Pearcy",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": true,
+    "dates": "fl. 1761, Litchborough",
+    "roleShort": "5× Great-Grandmother",
+    "relation": "",
+    "tagline": "Mother of [[emma_piercy_linnell|Emma Piercy]] (bap. 16 September 1761 at St Martin's, Litchborough).",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Mother of [[emma_piercy_linnell|Emma Piercy]] (bap. 16 September 1761 at St Martin's, Litchborough)."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's 5× great-grandmother"
+  },
+  {
+    "id": "sarah_wells_daventry_1750",
+    "name": "Sarah Wells (d. 1750, Daventry PCC Will)",
+    "shortName": "Sarah Wells (1750)",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "d. 1750, Daventry",
+    "roleShort": "Wells Matriarch (PROB 11/777)",
+    "relation": "",
+    "tagline": "Daventry widow whose 1750 Prerogative Court of Canterbury will (PROB 11/777/78) anchors the Daventry Wells lineage behind Eliza Wells Linnell.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Daventry widow whose 1750 Prerogative Court of Canterbury will (PROB 11/777/78) anchors the Daventry Wells lineage behind Eliza Wells Linnell."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Early Daventry Wells kin"
+  },
+  {
+    "id": "mrs_linnell_milliner_1780",
+    "name": "Mrs. Linnell, Milliner of Daventry (d. pre-Mar 1780)",
+    "shortName": "Mrs. Linnell (d. 1780)",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "d. pre-20 Mar 1780, Daventry",
+    "roleShort": "Georgian Daventry Milliner",
+    "relation": "",
+    "tagline": "Uncovered in Batch 6 (Northampton Mercury, 20 March 1780): Christian Linnell settled the estate and accounts of 'the late Mrs. Linnell, Milliner, of Daventry' — anchoring the Linnell town trades in Daventry generations before Charles Linnell.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Uncovered in Batch 6 (Northampton Mercury, 20 March 1780): Christian Linnell settled the estate and accounts of 'the late Mrs. Linnell, Milliner, of Daventry' — anchoring the Linnell town trades in Daventry generations before Charles Linnell."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Early Daventry Linnell kin"
+  },
+  {
+    "id": "john_watkins_hellidon_1874",
+    "name": "John Watkins (fl. 1874, Hellidon Pump-Maker)",
+    "shortName": "John Watkins (1874)",
+    "gen": 3,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1874, Hellidon",
+    "roleShort": "Hellidon Pump-Maker",
+    "relation": "",
+    "tagline": "Hellidon pump-maker who, with brother/partner [[thomas_watkins_hellidon_1874|Thomas Watkins]], sued relative/employer [[edward_newitt_perkins_1874|Edward Newitt Perkins]] in January 1874 (Northampton Mercury, 24 Jan 1874) over 'nasty and dangerous' well work paying '3s. a day in money and 1s. a day for beer.'",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Hellidon pump-maker who, with brother/partner [[thomas_watkins_hellidon_1874|Thomas Watkins]], sued relative/employer [[edward_newitt_perkins_1874|Edward Newitt Perkins]] in January 1874 (Northampton Mercury, 24 Jan 1874) over 'nasty and dangerous' well work paying '3s. a day in money and 1s. a day for beer.'"
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Hellidon Watkins kin"
+  },
+  {
+    "id": "thomas_watkins_hellidon_1874",
+    "name": "Thomas Watkins (fl. 1874, Hellidon Pump-Maker)",
+    "shortName": "Thomas Watkins (1874)",
+    "gen": 3,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1874, Hellidon",
+    "roleShort": "Hellidon Pump-Maker",
+    "relation": "",
+    "tagline": "Co-plaintiff with [[john_watkins_hellidon_1874|John Watkins]] in the colourful 24 January 1874 Northampton Mercury Hellidon pump-and-beer wage dispute against Edward Newitt Perkins.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Co-plaintiff with [[john_watkins_hellidon_1874|John Watkins]] in the colourful 24 January 1874 Northampton Mercury Hellidon pump-and-beer wage dispute against Edward Newitt Perkins."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Hellidon Watkins kin"
+  },
+  {
+    "id": "edward_newitt_perkins_1874",
+    "name": "Edward Newitt Perkins (fl. 1874, Hellidon)",
+    "shortName": "Edward N. Perkins",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1874, Hellidon",
+    "roleShort": "Hellidon Perkins Kinsman",
+    "relation": "",
+    "tagline": "Hellidon employer and Perkins kinsman sued by pump-makers John & Thomas Watkins on 24 January 1874 (Northampton Mercury, p. 8).",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Hellidon employer and Perkins kinsman sued by pump-makers John & Thomas Watkins on 24 January 1874 (Northampton Mercury, p. 8)."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Hellidon Perkins kin"
+  },
+  {
+    "id": "joan_lynell_1516",
+    "name": "Joan Lynnell (d. 1516) — Earliest Northants Probate",
+    "shortName": "Joan Lynnell (1516)",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "d. 1516, Northants",
+    "roleShort": "Earliest Linnell Will",
+    "relation": "",
+    "tagline": "Earliest recorded Northamptonshire Linnell probate (1516).",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Earliest recorded Northamptonshire Linnell probate (1516)."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Tudor / Stuart Northamptonshire Linnell"
+  },
+  {
+    "id": "john_lynell_1520",
+    "name": "John Lynnell of Daventry (Will 1520–26)",
+    "shortName": "John Lynnell (1520)",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "1520 – 1526, Daventry",
+    "roleShort": "Earliest Daventry Will",
+    "relation": "",
+    "tagline": "Earliest surviving Daventry Linnell will (1520–26), placing the family in Daventry 270 years before Charles Linnell.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Earliest surviving Daventry Linnell will (1520–26), placing the family in Daventry 270 years before Charles Linnell."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Tudor / Stuart Northamptonshire Linnell"
+  },
+  {
+    "id": "rev_john_lynell_1531",
+    "name": "Rev. John Lynell (Rector of Bugbrooke, 1531)",
+    "shortName": "Rev. John Lynell (1531)",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "B.A. 1523 – 1531",
+    "roleShort": "King's Coll. Cambridge",
+    "relation": "",
+    "tagline": "Native of Weedon Bec; took his B.A. at King's College, Cambridge in 1523 and became Rector of Bugbrooke in 1531 — the exact parish of Elisha Linnell Sr. 250 years later!",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Native of Weedon Bec; took his B.A. at King's College, Cambridge in 1523 and became Rector of Bugbrooke in 1531 — the exact parish of Elisha Linnell Sr. 250 years later!"
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Tudor / Stuart Northamptonshire Linnell"
+  },
+  {
+    "id": "henry_lunell_1579",
+    "name": "Henry Lunell alias Lynnell (1579, Maidford)",
+    "shortName": "Henry Lunell (1579)",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1579, Maidford",
+    "roleShort": "Chancery Spelling Bridge",
+    "relation": "",
+    "tagline": "Named in Elizabethan Chancery suit TNA C 3/217/85 (1579, Maidford) verbatim as 'Henry Lunell (otherwise Henry Lynnell)' — catching the medieval-to-modern spelling shift live!",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Named in Elizabethan Chancery suit TNA C 3/217/85 (1579, Maidford) verbatim as 'Henry Lunell (otherwise Henry Lynnell)' — catching the medieval-to-modern spelling shift live!"
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Tudor / Stuart Northamptonshire Linnell"
+  },
+  {
+    "id": "nathaniel_lynell_1625",
+    "name": "Nathaniel Lynnell (1625 Whilton Manor Buyer)",
+    "shortName": "Nathaniel Lynnell (1625)",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1625, Whilton",
+    "roleShort": "Manor Co-Purchaser",
+    "relation": "",
+    "tagline": "One of fifteen Whilton yeoman tenants who pooled their savings in August 1625 to purchase the Manor and Advowson of Whilton outright.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "One of fifteen Whilton yeoman tenants who pooled their savings in August 1625 to purchase the Manor and Advowson of Whilton outright."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Tudor / Stuart Northamptonshire Linnell"
+  },
+  {
+    "id": "richard_lynell_1625",
+    "name": "Richard Lynnell (1625 Whilton Manor Buyer)",
+    "shortName": "Richard Lynnell (1625)",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1625, Whilton",
+    "roleShort": "Manor Co-Purchaser",
+    "relation": "",
+    "tagline": "Joined kinsman Nathaniel Lynnell in the August 1625 yeoman purchase of Whilton Manor, Northamptonshire.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Joined kinsman Nathaniel Lynnell in the August 1625 yeoman purchase of Whilton Manor, Northamptonshire."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Tudor / Stuart Northamptonshire Linnell"
+  },
+  {
+    "id": "robert_linnell_barnstable_1638",
+    "name": "Mr. Robert Linnell (c.1599–1662, Barnstable MA)",
+    "shortName": "Robert Linnell (1638)",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "c.1599 – 1662, Cape Cod",
+    "roleShort": "Co-Founder, Barnstable MA",
+    "relation": "",
+    "tagline": "London Congregational deacon and brother-in-law of Rev. John Lothrop who sailed to New England in 1638 to co-found Barnstable, Massachusetts on Cape Cod — progenitor of the American Linnell branch.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "London Congregational deacon and brother-in-law of Rev. John Lothrop who sailed to New England in 1638 to co-found Barnstable, Massachusetts on Cape Cod — progenitor of the American Linnell branch."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "standard",
+    "kinship": "Tudor / Stuart Northamptonshire Linnell"
+  },
+  {
+    "id": "shilton_spouse_thomas_loughton",
+    "name": "Mrs. Thomas Henry Loughton (née Shilton, m. 1913)",
+    "shortName": "Shilton Loughton",
+    "gen": 4,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "m. 1913",
+    "roleShort": "Loughton Spouse",
+    "relation": "",
+    "tagline": "Married [[thomas_henry_loughton_1884|Thomas Henry Loughton]] in 1913 (Nuneaton/Hinckley branch).",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Married [[thomas_henry_loughton_1884|Thomas Henry Loughton]] in 1913 (Nuneaton/Hinckley branch)."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's great-aunt (by marriage)"
+  },
+  {
+    "id": "frank_clay_1908",
+    "name": "Frank Clay (m. 1908, Manchester)",
+    "shortName": "Frank Clay",
+    "gen": 4,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "m. 1908",
+    "roleShort": "Husband of Lily Donnaven",
+    "relation": "",
+    "tagline": "Married [[lily_smith_donnaven_clay|Lily Smith Donnaven]] in 1908.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Married [[lily_smith_donnaven_clay|Lily Smith Donnaven]] in 1908."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's great-uncle (by marriage)"
+  },
+  {
+    "id": "john_parkinson_1908",
+    "name": "John Parkinson (m. 1908, Manchester)",
+    "shortName": "John Parkinson",
+    "gen": 4,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "m. 1908",
+    "roleShort": "Husband of Florence Donnaven",
+    "relation": "",
+    "tagline": "Married [[florence_hill_donnaven_parkinson|Florence Hill Donnaven]] in 1908.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Married [[florence_hill_donnaven_parkinson|Florence Hill Donnaven]] in 1908."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's great-uncle (by marriage)"
+  },
+  {
+    "id": "henry_mowbray_1819",
+    "name": "Henry Mowbray (fl. 1819, Fleet, Lincs)",
+    "shortName": "Henry Mowbray",
+    "gen": 1,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1819, Fleet",
+    "roleShort": "Mowbray Kinsman",
+    "relation": "",
+    "tagline": "Witnessed the 30 June 1819 Fleet wedding directly alongside [[cook_blythe_chapman_1782|Cook Blythe Chapman]].",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Witnessed the 30 June 1819 Fleet wedding directly alongside [[cook_blythe_chapman_1782|Cook Blythe Chapman]]."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Lincolnshire Mowbray kin"
+  },
+  {
+    "id": "roger_lynell_1654",
+    "name": "Roger Lynnell of Whilton (PCC Will 1654)",
+    "shortName": "Roger Lynnell (1654)",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "d. 1654, Whilton",
+    "roleShort": "PCC Will PROB 11/236",
+    "relation": "",
+    "tagline": "Whilton yeoman whose 1654 Prerogative Court of Canterbury will (PROB 11/236) anchors the seventeenth-century Whilton Linnell freeholders.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Whilton yeoman whose 1654 Prerogative Court of Canterbury will (PROB 11/236) anchors the seventeenth-century Whilton Linnell freeholders."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Stuart Whilton Linnell"
+  },
+  {
+    "id": "constable_george_linnell_1788",
+    "name": "Constable George Linnell (d. 1788, Pattishall)",
+    "shortName": "Constable George Linnell",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "d. 1788, Eastcote/Pattishall",
+    "roleShort": "Parish Constable",
+    "relation": "",
+    "tagline": "Parish constable of Eastcote, Pattishall, Northamptonshire murdered in the line of duty in 1788 — in the exact village corridor of Emma Piercy and Elisha Linnell Sr.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Parish constable of Eastcote, Pattishall, Northamptonshire murdered in the line of duty in 1788 — in the exact village corridor of Emma Piercy and Elisha Linnell Sr."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Pattishall Linnell kin"
+  },
+  {
+    "id": "edward_whitmell_maidford_1611",
+    "name": "Edward Whitmell of Maidford (fl. 1611)",
+    "shortName": "Edward Whitmell (1611)",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1611, Maidford",
+    "roleShort": "Maidford Yeoman",
+    "relation": "",
+    "tagline": "Grandfather of Crick patriarch [[edward_whitmell_1653|Edward Whitmell]] (d. 1652, PROB 11/225/447) — proving the Whitmells originated in the exact Maidford–Bugbrooke corridor as the Linnells two centuries before Charles & Ann wed!",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Grandfather of Crick patriarch [[edward_whitmell_1653|Edward Whitmell]] (d. 1652, PROB 11/225/447) — proving the Whitmells originated in the exact Maidford–Bugbrooke corridor as the Linnells two centuries before Charles & Ann wed!"
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Crick Whitmell ancestor"
+  },
+  {
+    "id": "john_whitmell_crick_1822",
+    "name": "John Whitmell of Crick (d. 1822, Grade II Tomb)",
+    "shortName": "John Whitmell (d. 1822)",
+    "gen": 1,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "d. 1822, Crick",
+    "roleShort": "Grade II Chest Tomb",
+    "relation": "",
+    "tagline": "Crick yeoman commemorated by the Grade II-listed Whitmell chest tomb (NHLE 1057681) standing outside St Margaret's Church, Crick.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Crick yeoman commemorated by the Grade II-listed Whitmell chest tomb (NHLE 1057681) standing outside St Margaret's Church, Crick."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Crick Whitmell yeoman"
+  },
+  {
+    "id": "ann_thomas_perkins_1626",
+    "name": "Thomas Perkins of Hellidon (fl. 1626)",
+    "shortName": "Thomas Perkins (1626)",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1626, Hellidon",
+    "roleShort": "Stuart Hellidon Forebear",
+    "relation": "",
+    "tagline": "Early Stuart Hellidon patriarch recorded alongside Ann and Susanna Perkins (1626–1711).",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Early Stuart Hellidon patriarch recorded alongside Ann and Susanna Perkins (1626–1711)."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Early Hellidon Perkins line"
+  },
+  {
+    "id": "ann_perkins_1626",
+    "name": "Ann Perkins of Hellidon (fl. 1626)",
+    "shortName": "Ann Perkins (1626)",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1626, Hellidon",
+    "roleShort": "Stuart Hellidon Forebear",
+    "relation": "",
+    "tagline": "Early Stuart Hellidon matriarch recorded alongside Thomas and Susanna Perkins (1626).",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Early Stuart Hellidon matriarch recorded alongside Thomas and Susanna Perkins (1626)."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Early Hellidon Perkins line"
+  },
+  {
+    "id": "adlard_welby_1564",
+    "name": "Adlard Welby, Esq. (Gedney Manor, 1564)",
+    "shortName": "Adlard Welby (1564)",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1564, Gedney",
+    "roleShort": "Origin of 'Adlard' Name",
+    "relation": "",
+    "tagline": "Elizabethan Gedney squire who purchased Gedney Manor in 1564 — whose distinctive given name 'Adlard' echoed across South Lincolnshire parishes straight into James Adlard Loughton (1845–1914).",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Elizabethan Gedney squire who purchased Gedney Manor in 1564 — whose distinctive given name 'Adlard' echoed across South Lincolnshire parishes straight into James Adlard Loughton (1845–1914)."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Historical Gedney namesake"
+  },
+  {
+    "id": "hovell_cartwright_husband",
+    "name": "Mr. Hovell / Cartwright (Husband of Aunt Janet)",
+    "shortName": "Hovell / Cartwright",
+    "gen": 2,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "19th Century, Scotland",
+    "roleShort": "Husband of Aunt Janet",
+    "relation": "",
+    "tagline": "Married [[aunt_janet_hovell|Janet Ogilvie]] (1813–1872), the widowed Coupar Angus proprietor who sheltered nieces Sarah Livingston and Jessie Ogilvie on Barlatch Street in 1861.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Married [[aunt_janet_hovell|Janet Ogilvie]] (1813–1872), the widowed Coupar Angus proprietor who sheltered nieces Sarah Livingston and Jessie Ogilvie on Barlatch Street in 1861."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Ogilvie branch (by marriage)"
+  },
+  {
+    "id": "george_hayver_1915",
+    "name": "George Hayver (fl. 1915, Blaydon)",
+    "shortName": "George Hayver",
+    "gen": 4,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "fl. 1915, Durham",
+    "roleShort": "Son-in-Law (1915 Funeral)",
+    "relation": "",
+    "tagline": "Son-in-law of [[george_john_ogilvie_winlaton|George John Ogilvie]], listed among principal mourners in the Blaydon Courier (1 May 1915, p. 4).",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Son-in-law of [[george_john_ogilvie_winlaton|George John Ogilvie]], listed among principal mourners in the Blaydon Courier (1 May 1915, p. 4)."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Ogilvie branch (by marriage)"
+  },
+  {
+    "id": "john_linnell_painter_1792",
+    "name": "John Linnell, Painter (1792–1882) — Blake's Patron",
+    "shortName": "John Linnell (Painter)",
+    "gen": 2,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "1792 – 1882",
+    "roleShort": "Blake & Calvert's Brother",
+    "relation": "",
+    "tagline": "Bloomsbury painter (separate Buckinghamshire branch of Geoff's surname) who introduced St Winnow's [[edward_calvert_artist|Edward Calvert]] to William Blake in 1826, stood with Calvert at Blake's grave in 1827, and had Edward Calvert witness daughter Hannah Linnell's 1837 wedding to Samuel Palmer — explicitly named inside John Calvert's 26 Jan 1889 Mining Journal biography!",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Bloomsbury painter (separate Buckinghamshire branch of Geoff's surname) who introduced St Winnow's [[edward_calvert_artist|Edward Calvert]] to William Blake in 1826, stood with Calvert at Blake's grave in 1827, and had Edward Calvert witness daughter Hannah Linnell's 1837 wedding to Samuel Palmer — explicitly named inside John Calvert's 26 Jan 1889 Mining Journal biography!"
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Uncanny surname foreshadowing (separate branch)"
+  },
+  {
+    "id": "robert_furze_brettingham",
+    "name": "Robert Furze Brettingham (1750–1820) — Architect",
+    "shortName": "Robert F. Brettingham",
+    "gen": 2,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "1750 – 1820",
+    "roleShort": "Neoclassical Architect",
+    "relation": "",
+    "tagline": "Nephew of Palladian architect [[de_carle_brettingham|Matthew Brettingham the Elder]] (1699–1769); prominent neoclassical architect carrying the family building craft into the Regency era.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Nephew of Palladian architect [[de_carle_brettingham|Matthew Brettingham the Elder]] (1699–1769); prominent neoclassical architect carrying the family building craft into the Regency era."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Brettingham architectural kin"
+  },
+  {
+    "id": "philip_linnell_node",
+    "name": "Philip Lucas Calvert Linnell (b. Oct 1987)",
+    "shortName": "Philip Linnell",
+    "gen": 6,
+    "branch": "maternal",
+    "direct": true,
+    "dates": "b. Oct 1987, Camden",
+    "roleShort": "Son of Geoff & Tessa",
+    "relation": "",
+    "tagline": "Younger son of Geoffrey Frank Linnell & Tessa Mary Ogilvie Calvert-Linnell, carrying both the Calvert and Linnell family names and curating this heritage atlas and archival edition.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Younger son of Geoffrey Frank Linnell & Tessa Mary Ogilvie Calvert-Linnell, carrying both the Calvert and Linnell family names and curating this heritage atlas and archival edition."
+    ],
+    "parents": [
+      "geoffrey_frank_linnell",
+      "tessa_mary_calvert"
+    ],
+    "sources": [],
+    "tier": "featured",
+    "kinship": "Son (Atlas Curator)"
+  },
+  {
+    "id": "kristian_linnell_node",
+    "name": "Kristian Calvert Linnell (b. 1984)",
+    "shortName": "Kristian Linnell",
+    "gen": 6,
+    "branch": "paternal",
+    "direct": true,
+    "dates": "b. 1984",
+    "roleShort": "Son of Geoff & Tessa",
+    "relation": "",
+    "tagline": "Elder son of Geoffrey Frank Linnell & Tessa Mary Ogilvie Calvert-Linnell, carrying both the Calvert and Linnell family names.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Elder son of Geoffrey Frank Linnell & Tessa Mary Ogilvie Calvert-Linnell, carrying both the Calvert and Linnell family names."
+    ],
+    "parents": [
+      "geoffrey_frank_linnell",
+      "tessa_mary_calvert"
+    ],
+    "sources": [],
+    "tier": "featured",
+    "kinship": "Elder Son"
+  },
+  {
+    "id": "elizabeth_meredith_sowerby",
+    "name": "Elizabeth (Meredith) Sowerby (m. 1811)",
+    "shortName": "Elizabeth Meredith",
+    "gen": 2,
+    "branch": "maternal",
+    "direct": true,
+    "dates": "m. 1811, London",
+    "roleShort": "3× Great-Grandmother",
+    "relation": "Tessa's 3× great-grandmother",
+    "tagline": "Daughter of Bond Street scientific instrument maker [[nicholas_meredith_bond_st|Nicholas Meredith]]; married [[gb_sowerby_1|George Brettingham Sowerby I]] in 1811, mothering G. B. Sowerby II, Henry, and Charlotte Sowerby.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Daughter of Bond Street scientific instrument maker [[nicholas_meredith_bond_st|Nicholas Meredith]]; married [[gb_sowerby_1|George Brettingham Sowerby I]] in 1811, mothering G. B. Sowerby II, Henry, and Charlotte Sowerby."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "standard",
+    "kinship": "Tessa's 3× great-grandmother"
+  },
+  {
+    "id": "nicholas_meredith_bond_st",
+    "name": "Nicholas Meredith (Bond Street Instrument Maker)",
+    "shortName": "Nicholas Meredith",
+    "gen": 1,
+    "branch": "maternal",
+    "direct": true,
+    "dates": "fl. 1780s–1811, Bond St",
+    "roleShort": "Optical Instrument Maker",
+    "relation": "Tessa's 4× great-grandfather",
+    "tagline": "Renowned Bond Street mathematical & optical instrument maker; father of [[elizabeth_meredith_sowerby|Elizabeth (Meredith) Sowerby]] (m. G. B. Sowerby I in 1811).",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Renowned Bond Street mathematical & optical instrument maker; father of [[elizabeth_meredith_sowerby|Elizabeth (Meredith) Sowerby]] (m. G. B. Sowerby I in 1811)."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Tessa's 4× great-grandfather"
+  },
+  {
+    "id": "margaret_hitchen_sowerby",
+    "name": "Margaret (Hitchen) Sowerby (m. 25 Dec 1835)",
+    "shortName": "Margaret Hitchen",
+    "gen": 3,
+    "branch": "maternal",
+    "direct": true,
+    "dates": "m. 25 Dec 1835",
+    "roleShort": "2× Great-Grandmother",
+    "relation": "Tessa's 2× great-grandmother",
+    "tagline": "Daughter of [[rev_thomas_hitchen|Rev. Thomas Hitchen]]; married Darwin's illustrator [[gb_sowerby_2|George Brettingham Sowerby II]] on Christmas Day 1835, mothering colour-blind conchologist G. B. Sowerby III.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Daughter of [[rev_thomas_hitchen|Rev. Thomas Hitchen]]; married Darwin's illustrator [[gb_sowerby_2|George Brettingham Sowerby II]] on Christmas Day 1835, mothering colour-blind conchologist G. B. Sowerby III."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "standard",
+    "kinship": "Tessa's 2× great-grandmother"
+  },
+  {
+    "id": "rev_thomas_hitchen",
+    "name": "Rev. Thomas Hitchen (Father of Margaret Sowerby)",
+    "shortName": "Rev. Thomas Hitchen",
+    "gen": 2,
+    "branch": "maternal",
+    "direct": true,
+    "dates": "fl. early 1800s",
+    "roleShort": "Clergyman",
+    "relation": "Tessa's 3× great-grandfather",
+    "tagline": "Father of [[margaret_hitchen_sowerby|Margaret (Hitchen) Sowerby]], who wed G. B. Sowerby II on Christmas Day 1835.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Father of [[margaret_hitchen_sowerby|Margaret (Hitchen) Sowerby]], who wed G. B. Sowerby II on Christmas Day 1835."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Tessa's 3× great-grandfather"
+  },
+  {
+    "id": "richard_sowerby_holborn",
+    "name": "Richard Sowerby (Probable Father of John Sowerby, 1718)",
+    "shortName": "Richard Sowerby",
+    "gen": 0,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "fl. 1718, St Andrew Holborn",
+    "roleShort": "Yorkshire Border Origin",
+    "relation": "Probable 6× great-grandfather",
+    "tagline": "Probable father of Fleet Street lapidary [[john_sowerby_1718|John Sowerby]] (b. 17 Nov 1718, St Andrew Holborn), descending from 'an old Yorkshire Border family' alongside wife Elizabeth Foster.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Probable father of Fleet Street lapidary [[john_sowerby_1718|John Sowerby]] (b. 17 Nov 1718, St Andrew Holborn), descending from 'an old Yorkshire Border family' alongside wife Elizabeth Foster."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Probable 6× great-grandfather"
+  },
+  {
+    "id": "elizabeth_foster_sowerby",
+    "name": "Elizabeth (Foster) Sowerby (fl. 1718, Holborn)",
+    "shortName": "Elizabeth Foster",
+    "gen": 0,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "fl. 1718, St Andrew Holborn",
+    "roleShort": "Probable Mother of John",
+    "relation": "Probable 6× great-grandmother",
+    "tagline": "Wife of [[richard_sowerby_holborn|Richard Sowerby]]; probable mother of Fleet Street lapidary [[john_sowerby_1718|John Sowerby]] (b. 17 Nov 1718).",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Wife of [[richard_sowerby_holborn|Richard Sowerby]]; probable mother of Fleet Street lapidary [[john_sowerby_1718|John Sowerby]] (b. 17 Nov 1718)."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Probable 6× great-grandmother"
+  },
+  {
+    "id": "reginald_thompson_croydon",
+    "name": "Reginald Thompson (m. 1949, Croydon)",
+    "shortName": "Reginald Thompson",
+    "gen": 5,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "m. Q3 1949, Croydon",
+    "roleShort": "Husband of Aunt Marjorie",
+    "relation": "Tessa's uncle (by marriage)",
+    "tagline": "Married [[marjorie_joan_calvert|Marjorie Joan Calvert]] in Q3 1949 (Croydon); father of Wendy J. (Thompson) Mulley (b. 1950).",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Married [[marjorie_joan_calvert|Marjorie Joan Calvert]] in Q3 1949 (Croydon); father of Wendy J. (Thompson) Mulley (b. 1950)."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Tessa's uncle (by marriage)"
+  },
+  {
+    "id": "charles_joshua_bossey",
+    "name": "Charles Joshua Bossey — Founder, C. J. Bossey & Sons",
+    "shortName": "Charles J. Bossey",
+    "gen": 4,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "19th/20th C., Smithfield",
+    "roleShort": "Wholesale Produce Founder",
+    "relation": "Bossey family patriarch",
+    "tagline": "Founder of London wholesale catering produce house C. J. Bossey & Sons Ltd. at Smithfield & Spitalfields; grandfather of Iris Calvert's husband [[charles_george_bossey|Charles George Bossey]].",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Founder of London wholesale catering produce house C. J. Bossey & Sons Ltd. at Smithfield & Spitalfields; grandfather of Iris Calvert's husband [[charles_george_bossey|Charles George Bossey]]."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Bossey family patriarch"
+  },
+  {
+    "id": "david_ogilvie_grandson_1915",
+    "name": "David Ogilvie (Grandson, fl. 1915, Blaydon)",
+    "shortName": "David Ogilvie (1915)",
+    "gen": 5,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "fl. 1915, Blaydon",
+    "roleShort": "Ogilvie Grandson (1915)",
+    "relation": "Ogilvie branch cousin",
+    "tagline": "Listed separately as 'grandson Mr. David Ogilvie' alongside John Hayver in the 1 May 1915 Blaydon Courier funeral report for George John Ogilvie.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Listed separately as 'grandson Mr. David Ogilvie' alongside John Hayver in the 1 May 1915 Blaydon Courier funeral report for George John Ogilvie."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Ogilvie branch cousin"
+  },
+  {
+    "id": "mrs_gormley_ogilvie_1915",
+    "name": "Mrs. Gormley (Niece, 1915 Blaydon Funeral)",
+    "shortName": "Mrs. Gormley (1915)",
+    "gen": 4,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "fl. 1915, Durham",
+    "roleShort": "Ogilvie–Macklam Niece",
+    "relation": "Ogilvie branch niece",
+    "tagline": "Named as 'niece Mrs. Gormley' directly after the Macklam nieces in George John Ogilvie's 1 May 1915 Blaydon Courier funeral report.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Named as 'niece Mrs. Gormley' directly after the Macklam nieces in George John Ogilvie's 1 May 1915 Blaydon Courier funeral report."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Ogilvie branch niece"
+  },
+  {
+    "id": "david_johnson_ogilvie_1915",
+    "name": "David Johnson (Nephew, 1915 Blaydon Funeral)",
+    "shortName": "David Johnson (1915)",
+    "gen": 4,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "fl. 1915, Durham",
+    "roleShort": "Ogilvie Nephew",
+    "relation": "Ogilvie branch nephew",
+    "tagline": "Named as 'nephew Mr. David Johnson' in George John Ogilvie's 1 May 1915 Blaydon Courier funeral report.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Named as 'nephew Mr. David Johnson' in George John Ogilvie's 1 May 1915 Blaydon Courier funeral report."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Ogilvie branch nephew"
+  },
+  {
+    "id": "george_scott_ogilvie_1915",
+    "name": "George Scott (Nephew, 1915 Blaydon Funeral)",
+    "shortName": "George Scott (1915)",
+    "gen": 4,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "fl. 1915, Durham",
+    "roleShort": "Ogilvie Nephew",
+    "relation": "Ogilvie branch nephew",
+    "tagline": "Named as 'nephew Mr. George Scott' in George John Ogilvie's 1 May 1915 Blaydon Courier funeral report.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Named as 'nephew Mr. George Scott' in George John Ogilvie's 1 May 1915 Blaydon Courier funeral report."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Ogilvie branch nephew"
+  },
+  {
+    "id": "mrs_dance_westwood_1915",
+    "name": "Mrs. Dance of Westwood (Cousin, 1915 Funeral)",
+    "shortName": "Mrs. Dance (1915)",
+    "gen": 3,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "fl. 1915, Westwood",
+    "roleShort": "Ogilvie Cousin",
+    "relation": "Ogilvie branch cousin",
+    "tagline": "Named among the cousins ('Mrs. Dance (Westwood), Mrs. Parker (Consett), Mrs. Lee') in George John Ogilvie's 1 May 1915 Blaydon Courier funeral report.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Named among the cousins ('Mrs. Dance (Westwood), Mrs. Parker (Consett), Mrs. Lee') in George John Ogilvie's 1 May 1915 Blaydon Courier funeral report."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Ogilvie branch cousin"
+  },
+  {
+    "id": "mrs_parker_consett_1915",
+    "name": "Mrs. Parker of Consett (Cousin, 1915 Funeral)",
+    "shortName": "Mrs. Parker (1915)",
+    "gen": 3,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "fl. 1915, Consett",
+    "roleShort": "Ogilvie Cousin",
+    "relation": "Ogilvie branch cousin",
+    "tagline": "Named as cousin 'Mrs. Parker (Consett)' in George John Ogilvie's 1 May 1915 Blaydon Courier funeral report.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Named as cousin 'Mrs. Parker (Consett)' in George John Ogilvie's 1 May 1915 Blaydon Courier funeral report."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Ogilvie branch cousin"
+  },
+  {
+    "id": "mrs_lee_ogilvie_1915",
+    "name": "Mrs. Lee (Cousin, 1915 Blaydon Funeral)",
+    "shortName": "Mrs. Lee (1915)",
+    "gen": 3,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "fl. 1915, Durham",
+    "roleShort": "Ogilvie Cousin",
+    "relation": "Ogilvie branch cousin",
+    "tagline": "Named as cousin 'Mrs. Lee' in George John Ogilvie's 1 May 1915 Blaydon Courier funeral report.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Named as cousin 'Mrs. Lee' in George John Ogilvie's 1 May 1915 Blaydon Courier funeral report."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Ogilvie branch cousin"
+  },
+  {
+    "id": "warin_le_calfhirde_1269",
+    "name": "Warin le Calfhirde (1269 Yorkshire Feet of Fines)",
+    "shortName": "Warin le Calfhirde (1269)",
+    "gen": 0,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "fl. 1269, Yorkshire",
+    "roleShort": "Earliest Calvert Record",
+    "relation": "Medieval Yorkshire surname origin",
+    "tagline": "Taxed in the 1269 Yorkshire Feet of Fines — 62 years before Edward III invited Flemish weavers, proving English Calvert stems from Old English calf-hierde ('calf-herdsman').",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Taxed in the 1269 Yorkshire Feet of Fines — 62 years before Edward III invited Flemish weavers, proving English Calvert stems from Old English calf-hierde ('calf-herdsman')."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Medieval Yorkshire surname origin"
+  },
+  {
+    "id": "william_calvehird_1297",
+    "name": "William Calvehird (1297 Yorkshire Subsidy)",
+    "shortName": "William Calvehird (1297)",
+    "gen": 0,
+    "branch": "maternal",
+    "direct": false,
+    "dates": "fl. 1297, Yorkshire",
+    "roleShort": "Medieval Yorkshire Subsidy",
+    "relation": "Medieval Yorkshire surname origin",
+    "tagline": "Recorded in the 1297 Yorkshire Lay Subsidy Roll alongside early Old English Calvert forebears.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Recorded in the 1297 Yorkshire Lay Subsidy Roll alongside early Old English Calvert forebears."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Medieval Yorkshire surname origin"
+  },
+  {
+    "id": "barbara_green_linnell",
+    "name": "Barbara L. (Green) Linnell (m. 1950, Derby)",
+    "shortName": "Barbara L. Green",
+    "gen": 5,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "m. 1950, Derby",
+    "roleShort": "1st Wife of Uncle Neville",
+    "relation": "Geoff's aunt (by marriage)",
+    "tagline": "Married [[neville_charles_linnell|Neville Charles Linnell]] in Derby in late 1950; mother of Suzanne F. (1952) and Christine L. Linnell (1956).",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Married [[neville_charles_linnell|Neville Charles Linnell]] in Derby in late 1950; mother of Suzanne F. (1952) and Christine L. Linnell (1956)."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's aunt (by marriage)"
+  },
+  {
+    "id": "cissie_m_linnell",
+    "name": "Cissie M. Linnell (2nd Wife of Uncle Neville)",
+    "shortName": "Cissie M. Linnell",
+    "gen": 5,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "20th Century, Nuneaton",
+    "roleShort": "2nd Wife of Uncle Neville",
+    "relation": "Geoff's aunt (by marriage)",
+    "tagline": "Second wife of Geoff's uncle [[neville_charles_linnell|Neville Charles Linnell]] upon his return to Nuneaton.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Second wife of Geoff's uncle [[neville_charles_linnell|Neville Charles Linnell]] upon his return to Nuneaton."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's aunt (by marriage)"
+  },
+  {
+    "id": "charles_harris_jr_1934",
+    "name": "Charles Harris Jr. (Grandson of Henry Linnell, 1934)",
+    "shortName": "Charles Harris Jr.",
+    "gen": 5,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1934, Nuneaton",
+    "roleShort": "Harris Grandson (1934)",
+    "relation": "Geoff's 1st cousin once removed",
+    "tagline": "Named as 'Mr. Charles Harris (grandson)' in Henry Linnell's 23 Feb 1934 Midland Counties Tribune funeral report alongside sister Miss Margery Harris.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Named as 'Mr. Charles Harris (grandson)' in Henry Linnell's 23 Feb 1934 Midland Counties Tribune funeral report alongside sister Miss Margery Harris."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's 1st cousin once removed"
+  },
+  {
+    "id": "mrs_goff_linnell_1934",
+    "name": "Mrs. Goff (Granddaughter of Henry Linnell, 1934)",
+    "shortName": "Mrs. Goff (1934)",
+    "gen": 5,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1934, Nuneaton",
+    "roleShort": "Linnell Granddaughter",
+    "relation": "Geoff's 1st cousin once removed",
+    "tagline": "Listed as 'Mr. and Mrs. Goff (grandson-in-law and granddaughter)' among the principal mourners at Henry Linnell's Feb 1934 Chilvers Coton funeral (Midland Counties Tribune, 23 Feb 1934, p. 8).",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Listed as 'Mr. and Mrs. Goff (grandson-in-law and granddaughter)' among the principal mourners at Henry Linnell's Feb 1934 Chilvers Coton funeral (Midland Counties Tribune, 23 Feb 1934, p. 8)."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Geoff's 1st cousin once removed"
+  },
+  {
+    "id": "mr_goff_linnell_1934",
+    "name": "Mr. Goff (Grandson-in-Law of Henry Linnell, 1934)",
+    "shortName": "Mr. Goff (1934)",
+    "gen": 5,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1934, Nuneaton",
+    "roleShort": "Grandson-in-Law (1934)",
+    "relation": "Linnell branch (by marriage)",
+    "tagline": "Attended grandfather-in-law Henry Linnell's Feb 1934 Chilvers Coton funeral with wife Mrs. Goff.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Attended grandfather-in-law Henry Linnell's Feb 1934 Chilvers Coton funeral with wife Mrs. Goff."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Linnell branch (by marriage)"
+  },
+  {
+    "id": "mrs_levi_watkins_1934",
+    "name": "Mrs. Levi Watkins (Niece at Henry Linnell's 1934 Funeral)",
+    "shortName": "Mrs. Levi Watkins",
+    "gen": 4,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1934, Nuneaton",
+    "roleShort": "Wife of Levi Watkins",
+    "relation": "Hellidon–Nuneaton Watkins",
+    "tagline": "Attended Henry Linnell's Feb 1934 funeral at Chilvers Coton alongside husband [[levi_charles_watkins|Levi Charles Watkins]] ('Mr. and Mrs. Levi Watkins, nephew and niece').",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Attended Henry Linnell's Feb 1934 funeral at Chilvers Coton alongside husband [[levi_charles_watkins|Levi Charles Watkins]] ('Mr. and Mrs. Levi Watkins, nephew and niece')."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Hellidon–Nuneaton Watkins"
+  },
+  {
+    "id": "siss_watkins_1934",
+    "name": "Siss Watkins (Niece, 1934 Funeral Wreath)",
+    "shortName": "Siss Watkins (1934)",
+    "gen": 4,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1934",
+    "roleShort": "Watkins Niece (1934)",
+    "relation": "Hellidon–Nuneaton Watkins",
+    "tagline": "Named on the family funeral wreath ('Siss, Jeannie, Alice, Levi, Will and Jack, nephews and nieces') in Henry Linnell's 23 Feb 1934 Midland Counties Tribune obituary.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Named on the family funeral wreath ('Siss, Jeannie, Alice, Levi, Will and Jack, nephews and nieces') in Henry Linnell's 23 Feb 1934 Midland Counties Tribune obituary."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Hellidon–Nuneaton Watkins"
+  },
+  {
+    "id": "jeannie_watkins_1934",
+    "name": "Jeannie Watkins (Niece, 1934 Funeral Wreath)",
+    "shortName": "Jeannie Watkins (1934)",
+    "gen": 4,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1934",
+    "roleShort": "Watkins Niece (1934)",
+    "relation": "Hellidon–Nuneaton Watkins",
+    "tagline": "Named alongside Siss, Alice, Levi, Will, and Jack on the Watkins nephews & nieces wreath at Henry Linnell's Feb 1934 funeral.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Named alongside Siss, Alice, Levi, Will, and Jack on the Watkins nephews & nieces wreath at Henry Linnell's Feb 1934 funeral."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Hellidon–Nuneaton Watkins"
+  },
+  {
+    "id": "alice_watkins_1934",
+    "name": "Alice Watkins (Niece, 1934 Funeral Wreath)",
+    "shortName": "Alice Watkins (1934)",
+    "gen": 4,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1934",
+    "roleShort": "Watkins Niece (1934)",
+    "relation": "Hellidon–Nuneaton Watkins",
+    "tagline": "Named on the Watkins nephews & nieces wreath at Henry Linnell's Feb 1934 funeral.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Named on the Watkins nephews & nieces wreath at Henry Linnell's Feb 1934 funeral."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Hellidon–Nuneaton Watkins"
+  },
+  {
+    "id": "will_watkins_1934",
+    "name": "Will Watkins (Nephew, 1934 Funeral Wreath)",
+    "shortName": "Will Watkins (1934)",
+    "gen": 4,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1934",
+    "roleShort": "Watkins Nephew (1934)",
+    "relation": "Hellidon–Nuneaton Watkins",
+    "tagline": "Named on the Watkins nephews & nieces wreath at Henry Linnell's Feb 1934 funeral.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Named on the Watkins nephews & nieces wreath at Henry Linnell's Feb 1934 funeral."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Hellidon–Nuneaton Watkins"
+  },
+  {
+    "id": "jack_watkins_1934",
+    "name": "Jack Watkins (Nephew, 1934 Funeral Wreath)",
+    "shortName": "Jack Watkins (1934)",
+    "gen": 4,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1934",
+    "roleShort": "Watkins Nephew (1934)",
+    "relation": "Hellidon–Nuneaton Watkins",
+    "tagline": "Named on the Watkins nephews & nieces wreath at Henry Linnell's Feb 1934 funeral.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Named on the Watkins nephews & nieces wreath at Henry Linnell's Feb 1934 funeral."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Hellidon–Nuneaton Watkins"
+  },
+  {
+    "id": "natasha_richardson_1963",
+    "name": "Natasha Richardson (1963–2009)",
+    "shortName": "Natasha Richardson",
+    "gen": 3,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "1963 – 2009",
+    "roleShort": "Tony-Winning Actress",
+    "relation": "Whitmell–Redgrave acting kin",
+    "tagline": "Tony Award-winning actress, daughter of [[vanessa_redgrave|Vanessa Redgrave]] and direct descendant of Crick's [[mary_whitmell_redgrave|Mary (Whitmell) Redgrave]] (1793–1870).",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Tony Award-winning actress, daughter of [[vanessa_redgrave|Vanessa Redgrave]] and direct descendant of Crick's [[mary_whitmell_redgrave|Mary (Whitmell) Redgrave]] (1793–1870)."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Whitmell–Redgrave acting kin"
+  },
+  {
+    "id": "joely_richardson_1965",
+    "name": "Joely Richardson (b. 1965)",
+    "shortName": "Joely Richardson",
+    "gen": 3,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "b. 1965",
+    "roleShort": "Stage & Screen Actress",
+    "relation": "Whitmell–Redgrave acting kin",
+    "tagline": "Actress, daughter of [[vanessa_redgrave|Vanessa Redgrave]] and direct descendant of Crick's [[mary_whitmell_redgrave|Mary (Whitmell) Redgrave]].",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Actress, daughter of [[vanessa_redgrave|Vanessa Redgrave]] and direct descendant of Crick's [[mary_whitmell_redgrave|Mary (Whitmell) Redgrave]]."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Whitmell–Redgrave acting kin"
+  },
+  {
+    "id": "william_kay_cobhouse_1346",
+    "name": "William Kay of Cobhouse, Walmersley (1346)",
+    "shortName": "William Kay (1346)",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1346, Bury",
+    "roleShort": "Earliest Bury Kay Record",
+    "relation": "Medieval Bury Kay origin",
+    "tagline": "Recorded in the 1346 De Banco Roll as 'William son of Roger Kay of Cobhouse' in Walmersley, Bury — anchoring the Kay surname in Bury parish five centuries before Hilton Kay.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Recorded in the 1346 De Banco Roll as 'William son of Roger Kay of Cobhouse' in Walmersley, Bury — anchoring the Kay surname in Bury parish five centuries before Hilton Kay."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Medieval Bury Kay origin"
+  },
+  {
+    "id": "roger_kay_cobhouse_1346",
+    "name": "Roger Kay of Cobhouse, Walmersley (fl. 1346)",
+    "shortName": "Roger Kay (1346)",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1346, Bury",
+    "roleShort": "Medieval Bury Kay",
+    "relation": "Medieval Bury Kay origin",
+    "tagline": "Father of [[william_kay_cobhouse_1346|William Kay of Cobhouse]] (1346 De Banco Roll, Bury, Lancashire).",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Father of [[william_kay_cobhouse_1346|William Kay of Cobhouse]] (1346 De Banco Roll, Bury, Lancashire)."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Medieval Bury Kay origin"
+  },
+  {
+    "id": "walter_lunel_1181",
+    "name": "Walter Lunel (1181 Pipe Roll, Farthingstone)",
+    "shortName": "Walter Lunel (1181)",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1181, Northants",
+    "roleShort": "Anglo-Norman Knight",
+    "relation": "Medieval Lunel ancestor",
+    "tagline": "Earliest documented Northamptonshire Lunel knight (1181 Pipe Roll, PRS Vol. 31, p. 134), holding Farthingstone under Ralph de Keynes of Cahagnes, Normandy.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Earliest documented Northamptonshire Lunel knight (1181 Pipe Roll, PRS Vol. 31, p. 134), holding Farthingstone under Ralph de Keynes of Cahagnes, Normandy."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Medieval Lunel ancestor"
+  },
+  {
+    "id": "robert_lunel_1198",
+    "name": "Robert Lunel (1198 Normandy Bessin Roll)",
+    "shortName": "Robert Lunel (1198)",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1198, Bayeux, Normandy",
+    "roleShort": "1198 Norman Exchequer",
+    "relation": "Medieval Normandy Lunel",
+    "tagline": "Taxed as 'Rob[ertus] Lunel' in the 1198 Great Roll of the Exchequer of Normandy (Stapleton Vol. 2, p. 378) inside the Bessin bailiwick barely 10.5 miles from Ralph de Keynes's barony of Cahagnes!",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Taxed as 'Rob[ertus] Lunel' in the 1198 Great Roll of the Exchequer of Normandy (Stapleton Vol. 2, p. 378) inside the Bessin bailiwick barely 10.5 miles from Ralph de Keynes's barony of Cahagnes!"
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Medieval Normandy Lunel"
+  },
+  {
+    "id": "hugh_lunel_1254",
+    "name": "Hugh Lunel (d. c.1254, Ward of Lord Chancellor)",
+    "shortName": "Hugh Lunel (1254)",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "fl. 1220s–1254, Northants",
+    "roleShort": "Witness at Litchborough",
+    "relation": "Medieval Lunel heir",
+    "tagline": "Heir of [[walter_lunel_1181|Walter Lunel]], ward of Lord Chancellor Silvester de Everdon (buried Temple Church 1254), who witnessed medieval deeds in Emma Piercy's later village of Litchborough (TNA E 326/1931)!",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Heir of [[walter_lunel_1181|Walter Lunel]], ward of Lord Chancellor Silvester de Everdon (buried Temple Church 1254), who witnessed medieval deeds in Emma Piercy's later village of Litchborough (TNA E 326/1931)!"
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Medieval Lunel heir"
+  },
+  {
+    "id": "philip_lunel_1406",
+    "name": "Philip Lunel (d. 1406, Last Manorial Lord)",
+    "shortName": "Philip Lunel (d. 1406)",
+    "gen": 0,
+    "branch": "paternal",
+    "direct": false,
+    "dates": "d. 1406, Northants",
+    "roleShort": "Manorial Lunel Lord",
+    "relation": "Medieval Lunel namesake",
+    "tagline": "Last manorial male lord of the Lunel estates (d. 1406, carrying Philip's own given name!), after whom cadet Lunel/Lynnell branches spread across Maidford, Brockhall, Whilton, and Daventry.",
+    "photos": [],
+    "locations": [],
+    "bio": [
+      "Last manorial male lord of the Lunel estates (d. 1406, carrying Philip's own given name!), after whom cadet Lunel/Lynnell branches spread across Maidford, Brockhall, Whilton, and Daventry."
+    ],
+    "parents": [],
+    "sources": [],
+    "tier": "compact",
+    "kinship": "Medieval Lunel namesake"
   }
 ];
