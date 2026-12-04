@@ -12834,7 +12834,7 @@ window.HERITAGE_LOCATIONS = [
       "Eliza Ann Nuttall Curnock (Wealthy First Cousin)",
       "Alfred Hilton Kay (Geoff's grandfather)"
     ],
-    "summary": "First Buxton home of widowed cousin Eliza Ann (Nuttall) Curnock (moving here from Middleton on 8 May 1889 for the Buxton air and baths to treat her rheumatism, prior to Ryecroft, Manchester Road). From 5 Mountlands on 23 September 1890 she welcomed Alfred & his new wife back to Old England with 1/9 Saturday return rail tickets; confirmed on the 1891 Census (RG12/2779/25/44) living here with Rochdale first cousin Louisa (\"Louise\") Kay (25) and servant Susanna Milson.",
+    "summary": "First Buxton home of widowed cousin Eliza Ann (Nuttall) Curnock (moving here from Middletown (nr. Welshpool) on 8 May 1889 for the Buxton air and baths to treat her rheumatism, prior to Ryecroft, Manchester Road). From 5 Mountlands on 23 September 1890 she welcomed Alfred & his new wife back to Old England with 1/9 Saturday return rail tickets; confirmed on the 1891 Census (RG12/2779/25/44) living here with Rochdale first cousin Louisa (\"Louise\") Kay (25) and servant Susanna Milson.",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.25659,-1.91044",
     "precision": "building",
     "confidence": "[CONFIRMED]",
@@ -13034,7 +13034,7 @@ window.HERITAGE_LOCATIONS = [
       "Marion & Fred Perry (Geoff's aunt)",
       "Uncle Frank Kay ('OUR FRANK') (Geoff's uncle)"
     ],
-    "summary": "Earliest verified Nuneaton address of the Kay family — pushing their arrival from Retford back nearly two full years before baby Winifred's Dec 1905 birth! Allen's Rent Book for Small Tenements (\"Cissy Kay, Tuttle Hill, 6/- weekly, Rates paid by Landlady\") logs twenty consecutive zero-arrears Saturday payments from 19 March 1904 to 30 July 1904 collected by 15-year-old Hilda May Birt (b. 1889, 7 Edward Street) for her widowed Attleborough-born landlady mother Elizabeth Ann Birt (1901 RG13/2902/178/9).",
+    "summary": "Earliest verified Nuneaton address of the Kay family — pushing their arrival from Retford back nearly two full years before baby Winifred's Dec 1905 birth! Allen's Rent Book for Small Tenements (\"Cissy Kay, Tuttle Hill, 6/- weekly, Rates paid by Landlady\") logs twenty consecutive zero-arrears Saturday payments from 19 March 1904 to 30 July 1904 collected by 15-year-old Hilda May Birt (b. 1889, 7 Edward Street) for her widowed Attleborough-born landlady mother Elizabeth Ann Birt (1901 RG13/2902/178/9). A companion second 1904 Allen’s Rent Book (\"Alfred Kay, Tuttle Hill, 6/- weekly\", collected by E.J.S. / M.S.) extends the unbroken zero-arrears record across 14 August to 19 December 1904 — proving 39 clear 6/- weeks across virtually the entire year of 1904!",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.53001,-1.481",
     "precision": "street",
     "confidence": "[CONFIRMED]",
@@ -13079,6 +13079,94 @@ window.HERITAGE_LOCATIONS = [
         "id": "eliza_ann_donnaven",
         "name": "Eliza Ann Donnaven",
         "kinship": "Geoff's grandmother",
+        "branch": "paternal"
+      },
+      {
+        "id": "alfred_hilton_kay",
+        "name": "Alfred Hilton Kay",
+        "kinship": "Geoff's grandfather",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "wal_ivy_house_middletown_welshpool",
+    "name": "Ivy House (Grade II), Middletown, near Welshpool, Powys SY21",
+    "region": "Midlands Core (Northants, Oxon & Warwickshire)",
+    "lat": 52.70474,
+    "lon": -3.035,
+    "branch": "paternal",
+    "people": [
+      "Eliza Ann Nuttall Curnock (Wealthy First Cousin)",
+      "Alfred Hilton Kay (Geoff's grandfather)",
+      "Robert Dawson Kay (Geoff's great-great-uncle)"
+    ],
+    "summary": "Surviving Grade II-listed period house on the Welsh-Shropshire border where Wesleyan minister Rev. George Curnock died on 20 July 1887 (£1,035 estate) and from which widow Eliza Ann (Nuttall) Curnock penned her epic seven-page mourning letter of Wednesday 11 January 1888 (postmarked Welshpool 852 JA 11 88 & Stafford Station JA 12 88) begging Alfred to stop Robert selling the family's 300-year-old ancestral Heywood freehold chief rents (mortgaged £400 to Mr. Grundy at 4%) and revealing her broken dream that Rob & Alfred would build their own India-rubber factory on their own Heywood land!",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.70474,-3.035",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Postcodes.io SY21 8EL + 1887 Probate Calendar (Rev. George Curnock) + Winifred Handbag 11 Jan 1888 Letter",
+    "canonical_url": "https://www.wikidata.org/",
+    "audit_note": "Ivy House (Grade II), Middletown, nr. Welshpool, Powys SY21 8EL",
+    "people_links": [
+      {
+        "id": "eliza_ann_nuttall_curnock",
+        "name": "Eliza Ann Curnock",
+        "kinship": "Wealthy Kay first cousin",
+        "branch": "paternal"
+      },
+      {
+        "id": "alfred_hilton_kay",
+        "name": "Alfred Hilton Kay",
+        "kinship": "Geoff's grandfather",
+        "branch": "paternal"
+      },
+      {
+        "id": "robert_dawson_kay",
+        "name": "Robert Dawson Kay",
+        "kinship": "Geoff's great-great-uncle",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "nth_dawson_fold_heywood_land",
+    "name": "Dawson Fold / Ancestral Heywood Chief-Rent Estate (Pre-1588–1888), Heywood, Lancashire",
+    "region": "Northern England (Lancs, Cheshire & Yorks)",
+    "lat": 53.59512,
+    "lon": -2.21174,
+    "branch": "paternal",
+    "people": [
+      "Ann Dawson (Geoff's 2× great-grandmother)",
+      "Eliza Ann Nuttall Curnock (Wealthy First Cousin)",
+      "Hilton Kay (Geoff's great-grandfather)",
+      "Alfred Hilton Kay (Geoff's grandfather)",
+      "Robert Dawson Kay (Geoff's great-great-uncle)"
+    ],
+    "summary": "Ancestral Heywood freehold building land descending through the Dawson family of Dawson Fold (John Dawson's co-heiress daughters Ann Dawson [m. John Hilton Kay 1815] & Betty Dawson [m. Nuttall, Freeholder]) — explicitly described by Eliza Ann Curnock on 11 January 1888 as having been \"handed down from Father to Son for more than 3 hundred years\" (since before 1588!). Co-owned in undivided chief-rent shares by Eliza Ann Curnock, William Kay's Rochdale children (Spencer, Sarah Esther & Louise), and Hilton Kay's sons Robert & Alfred (whose £400 Grundy mortgage triggered Robert's 1888 push to sell, ending 300+ years of ownership ahead of their 1888–89 New York crossing).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.59512,-2.21174",
+    "precision": "town",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Postcodes.io OL10 4HN (Dawson Street / Heywood) + Winifred Handbag 11 Jan 1888 Letter + 1861 Lytham Census",
+    "canonical_url": "https://en.wikipedia.org/wiki/Heywood,_Greater_Manchester",
+    "audit_note": "Historic Dawson Fold / Dawson Street freehold area, Heywood, Lancashire OL10 4HN",
+    "people_links": [
+      {
+        "id": "ann_dawson_kay",
+        "name": "Ann Dawson",
+        "kinship": "Geoff's 2× great-grandmother",
+        "branch": "paternal"
+      },
+      {
+        "id": "eliza_ann_nuttall_curnock",
+        "name": "Eliza Ann Curnock",
+        "kinship": "Wealthy Kay first cousin",
+        "branch": "paternal"
+      },
+      {
+        "id": "hilton_kay",
+        "name": "Hilton Kay",
+        "kinship": "Geoff's great-grandfather",
         "branch": "paternal"
       },
       {
