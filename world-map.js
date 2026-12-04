@@ -1,5 +1,5 @@
 /* ============================================================================
-   SHARED WALKING-GRADE HERITAGE WORLD MAP ENGINE (411 VERIFIED LOCATIONS)
+   SHARED WALKING-GRADE HERITAGE WORLD MAP ENGINE (412 VERIFIED LOCATIONS)
    Powers BOTH standalone `map.html` AND the World Map tab inside `index.html`.
    Features:
    - Clickable ancestor hyperlinks WITH kinship anchors near the start of every entry
@@ -78,7 +78,7 @@
       });
     }
 
-    // Use MarkerCluster when loaded so 411 pins never hide under each other!
+    // Use MarkerCluster when loaded so 412 pins never hide under each other!
     const useCluster = typeof L.markerClusterGroup === 'function';
     const markerGroup = useCluster
       ? L.markerClusterGroup({

@@ -8599,7 +8599,7 @@ window.HERITAGE_LOCATIONS = [
       "Winifred Kay (Geoff's mother)",
       "Bryan Kay (Geoff's cousin)"
     ],
-    "summary": "Iconic Kay family home where the treasured Easter 1923 family garden photograph was taken and where Alfred Hilton Kay lived before his sudden death in April 1924 (and where 11-year-old Uncle Fred was recorded in 1921). Singer Sewing Machine Co. Hire Book No. 6085 (10 December 1910, Abbey St shop, £9 5s.) provides the earliest proof of the Kays residing at No. 20 — four months before the April 1911 Census — followed by Book No. 6844 (14 June 1912, Clydebank Singer Model 15K26 for \"Mrs Cissy Kay\").",
+    "summary": "Iconic Kay family home where the treasured Easter 1923 family garden photograph was taken and where Alfred Hilton Kay lived before his sudden death in April 1924 (and where 11-year-old Uncle Fred was recorded in 1921). Singer Sewing Machine Co. Hire Book No. 6085 (10 December 1910, Abbey St shop, £9 5s.) provides the earliest proof of the Kays residing at No. 20 — four months before the April 1911 Census — followed by Book No. 6844 (14 June 1912, Clydebank Singer Model 15K26 for \"Mrs Cissy Kay\"). Newly proved by Eliza Ann Kay's 3 October 1910 Central Midwives Board examination receipt (No. 11908, £1 1s. 0d.), the 1911 Census ('Occupation: Midwife'), and her Midland Counties Tribune advertisements (22 Sept & 7 Oct 1911: 'MRS. KAY, Certificated Midwife (by examination). Terms 10s. 6d. Also open to receive patients at own home pending or during accouchement'), No. 20 also operated as Eliza Ann's private maternity lying-in home.",
     "precision": "Exact Building",
     "verified_by": "ArcGIS PostalExt (score 98.43) -> CV11 4HZ, Nuneaton, England",
     "people_links": [
@@ -13292,7 +13292,7 @@ window.HERITAGE_LOCATIONS = [
   {
     "id": "mid_38_oaston_rd_nuneaton",
     "name": "38 Oaston Road, Nuneaton, Warwickshire CV11 6JZ",
-    "region": "English Midlands (Northants, Warwicks & Leics)",
+    "region": "Midlands Core (Northants, Oxon & Warwickshire)",
     "lat": 52.52461,
     "lon": -1.45765,
     "branch": "paternal",
@@ -13332,6 +13332,60 @@ window.HERITAGE_LOCATIONS = [
         "id": "winifred_kay",
         "name": "Winifred Kay / Linnell",
         "kinship": "Geoff's mother",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "mid_107_attleborough_rd_summers_cure",
+    "name": "107 & 109 Attleborough Road, Nuneaton, Warwickshire CV11 4JQ (Summers & Sons — Cure Family Wheelwrights)",
+    "region": "Midlands Core (Northants, Oxon & Warwickshire)",
+    "lat": 52.51751,
+    "lon": -1.45926,
+    "branch": "paternal",
+    "people": [
+      "Charles Cure (1895–1954) & Charles Cure Sr. (1858–1925)",
+      "Beatrice Kay / Cure (1897–1969)",
+      "Pte. Charles Frank Hilton Cure (b. 1919)",
+      "Alfred Hilton Kay (1864–1924)",
+      "Uncle Frank Kay ('OUR FRANK') (1895–1964)"
+    ],
+    "summary": "Workshop and family home of Summers & Sons, Wheelwrights, General Smiths, Waggon, Van, Cart & Lorry Builders (Partners: Charles Cure Sr. [1858–1925], living at No. 107, and William Summers [b. 1868]), just 40 doors down Attleborough Road from the Kays at No. 20. Son Charles Cure Jr. (1895–1954) apprenticed here at 16 (1911) and lived next door at 109 Attleborough Road in 1921 with wife Beatrice (Kay) Cure and baby Charles Frank Hilton Cure while working as a wheelwright for Summers & Sons. On 10 April 1924, Summers & Sons built Alfred Hilton Kay's polished elm coffin with electro-brass fittings (£6 10s.), supplied his satin-fronted shroud (10s.), and provided the horse-drawn hearse and two coaches to Nuneaton Cemetery (£12 13s. 0d. total, billed to Frank Kay and receipted 15 April 1924).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.51751,-1.45926",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Postcodes.io CV11 4JQ (107 Attleborough Rd, Nuneaton) + 1911/1921 Censuses (RG14/18462 & RG15/14463) + Winifred Handbag 10 April 1924 Summers & Sons Funeral Bill",
+    "canonical_url": "https://en.wikipedia.org/wiki/Attleborough,_Warwickshire",
+    "audit_note": "Exact building postcode CV11 4JQ (52.51751, -1.459259); 1911 & 1921 Censuses confirm Charles Cure Sr. at No. 107 and Charles Cure Jr. & Beatrice at No. 109",
+    "people_links": [
+      {
+        "id": "charles_cure_sr",
+        "name": "Charles Cure (1895–1954)",
+        "kinship": "Geoff's uncle by marriage",
+        "branch": "paternal"
+      },
+      {
+        "id": "beatrice_kay_cure",
+        "name": "Beatrice Kay / Cure",
+        "kinship": "Geoff's aunt",
+        "branch": "paternal"
+      },
+      {
+        "id": "charles_frank_hilton_cure",
+        "name": "Charles Frank Hilton Cure",
+        "kinship": "Geoff's cousin",
+        "branch": "paternal"
+      },
+      {
+        "id": "alfred_hilton_kay",
+        "name": "Alfred Hilton Kay",
+        "kinship": "Geoff's grandfather",
+        "branch": "paternal"
+      },
+      {
+        "id": "frank_kay_uncle_frank",
+        "name": "Uncle Frank Kay ('OUR FRANK')",
+        "kinship": "Geoff's uncle",
         "branch": "paternal"
       }
     ]

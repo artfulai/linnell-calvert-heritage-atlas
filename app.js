@@ -4,7 +4,7 @@
    - 255 Individually Placed Nodes (1520–Present, incl. 300-Year Dawson Fold Line, Betty Dawson, Eliza Ann Curnock, Rochdale & London Kays, Richard & Sarah Burch & 100+ siblings)
    - 3 Visual Tiers: Featured (double gilded border), Standard, Compact
    - Elderly-Parent-Friendly Navigation: Drag anywhere + gentle zoom (zero clutter!)
-   - Shared Walking World Map Tab (411 verified pins + gold Lunel glass markers + clickable relative links)
+   - Shared Walking World Map Tab (412 verified pins + gold Lunel glass markers + clickable relative links)
    ============================================================================ */
 (function () {
   const PEOPLE = window.HERITAGE_PEOPLE || [];
