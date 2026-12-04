@@ -8571,7 +8571,7 @@ window.HERITAGE_LOCATIONS = [
       "Winifred Kay (Geoff's mother)",
       "Bryan Kay (Geoff's cousin)"
     ],
-    "summary": "Iconic Kay family home where the treasured Easter 1923 family garden photograph was taken and where Alfred Hilton Kay lived before his sudden death in April 1924 (and where 11-year-old Uncle Fred was recorded in 1921). Singer Sewing Machine Co. Hire Book No. 6085 (10 December 1910, Abbey St shop, £9 5s.) provides the earliest proof of the Kays residing at No. 20 — four months before the April 1911 Census — followed by Book No. 6844 (14 June 1912, Clydebank Singer Model 15K26 for \"Mrs Lissy Kay\").",
+    "summary": "Iconic Kay family home where the treasured Easter 1923 family garden photograph was taken and where Alfred Hilton Kay lived before his sudden death in April 1924 (and where 11-year-old Uncle Fred was recorded in 1921). Singer Sewing Machine Co. Hire Book No. 6085 (10 December 1910, Abbey St shop, £9 5s.) provides the earliest proof of the Kays residing at No. 20 — four months before the April 1911 Census — followed by Book No. 6844 (14 June 1912, Clydebank Singer Model 15K26 for \"Mrs Cissy Kay\").",
     "precision": "Exact Building",
     "verified_by": "ArcGIS PostalExt (score 98.43) -> CV11 4HZ, Nuneaton, England",
     "people_links": [
@@ -12755,7 +12755,7 @@ window.HERITAGE_LOCATIONS = [
       "Marion & Fred Perry (Geoff's aunt)",
       "Winifred Kay (Geoff's mother)"
     ],
-    "summary": "Nuneaton Abbey Street branch of the Singer Sewing Machine Co., Ltd. (just doors from Horace Dudley's studio at 63 Abbey St) where Eliza Ann Kay signed two hire-purchase agreements: A/c No. 6085 (10 Dec 1910, £9 5s., earliest proof of 20 Attleborough Rd) and A/c No. 6844 (14 June 1912, £9 10s., addressed to \"Mrs Lissy Kay\", Clydebank Model 15K26 serial F 788394/1 with a Dec 1915 10% wartime payoff offer). Signed \"By L. Ward\" — confirmed via 1911/1921 Censuses (RG14PN18478 & RG15/14481/0283/01) as Clerk & Saleswoman Lois Adelaide Ward and her Singer-assistant sisters of 52 & 53 Abbey Street.",
+    "summary": "Nuneaton Abbey Street branch of the Singer Sewing Machine Co., Ltd. (just doors from Horace Dudley's studio at 63 Abbey St) where Eliza Ann Kay signed two hire-purchase agreements: A/c No. 6085 (10 Dec 1910, £9 5s., earliest proof of 20 Attleborough Rd) and A/c No. 6844 (14 June 1912, £9 10s., addressed to \"Mrs Cissy Kay\", Clydebank Model 15K26 serial F 788394/1 with a Dec 1915 10% wartime payoff offer). Signed \"By L. Ward\" — confirmed via 1911/1921 Censuses (RG14PN18478 & RG15/14481/0283/01) as Clerk & Saleswoman Lois Adelaide Ward and her Singer-assistant sisters of 52 & 53 Abbey Street.",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.52394,-1.47032",
     "precision": "street",
     "confidence": "[CONFIRMED]",
@@ -12919,6 +12919,166 @@ window.HERITAGE_LOCATIONS = [
         "id": "eliza_ann_nuttall_curnock",
         "name": "Eliza Ann Curnock",
         "kinship": "Wealthy Kay first cousin",
+        "branch": "paternal"
+      },
+      {
+        "id": "alfred_hilton_kay",
+        "name": "Alfred Hilton Kay",
+        "kinship": "Geoff's grandfather",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "mid_longbridge_austin_guard_1918",
+    "name": "Longbridge Camp & Austin Motor Co. Munitions Works (Alfred Kay Guard Duty, 1918), Birmingham",
+    "region": "Midlands Core (Northants, Oxon & Warwickshire)",
+    "lat": 52.39705,
+    "lon": -1.98616,
+    "branch": "paternal",
+    "people": [
+      "Alfred Hilton Kay (Geoff's grandfather)",
+      "Uncle Frank Kay ('OUR FRANK') (Geoff's uncle)",
+      "Eliza Ann Donnaven (Geoff's grandmother)"
+    ],
+    "summary": "Massive WWI aero-engine, aircraft, and shell munitions complex where 54-year-old Royal Defence Corps soldier Alfred Hilton Kay stood armed guard duty in August 1918! From Longbridge Camp on Saturday 10 August 1918 (postmarked Northfield 10 AU 18) — the very morning after the Midland Counties Tribune reported son Pioneer Frank Kay (334895, Royal Engineers) dangerously ill from gas poisoning in France — Alfred wrote the ONLY known letter in his own handwriting (\"Dear Mam... It was a great relief to me to hear the news... she will have to phone Austin Motor Co., Longbridge (Guard)... Yours, Dad\").",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.39705,-1.98616",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Postcodes.io B31 2TS + Winifred Handbag 10 Aug 1918 Letter in Alfred Hilton Kay's Own Hand",
+    "canonical_url": "https://en.wikipedia.org/wiki/Longbridge_plant",
+    "audit_note": "Austin Motor Co., Longbridge, Birmingham B31 2TS (WWI munitions works & guard camp)",
+    "people_links": [
+      {
+        "id": "alfred_hilton_kay",
+        "name": "Alfred Hilton Kay",
+        "kinship": "Geoff's grandfather",
+        "branch": "paternal"
+      },
+      {
+        "id": "frank_kay_uncle_frank",
+        "name": "Uncle Frank Kay",
+        "kinship": "Geoff's uncle",
+        "branch": "paternal"
+      },
+      {
+        "id": "eliza_ann_donnaven",
+        "name": "Eliza Ann Donnaven",
+        "kinship": "Geoff's grandmother",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "eur_no33_ccs_ligny_st_flochel",
+    "name": "No. 33 Casualty Clearing Station (Ligny-St-Flochel, France — Pioneer Frank Kay, Aug 1918)",
+    "region": "Continental Europe & Mediterranean",
+    "lat": 50.3585,
+    "lon": 2.3887,
+    "branch": "paternal",
+    "people": [
+      "Uncle Frank Kay ('OUR FRANK') (Geoff's uncle)"
+    ],
+    "summary": "British Expeditionary Force Casualty Clearing Station near St-Pol-sur-Ternoize, Pas-de-Calais where Pioneer Frank Kay (No. 334895, Royal Engineers Special Brigade / \"Chemists' Battalion\") lay dangerously ill in early August 1918 after being badly gassed and shell-shocked on the Western Front (Midland Counties Tribune, 9 Aug 1918; War Office Weekly Casualty List 17 Sep 1918; WO 372/11 & WO 329/0434). After the War Office refused Eliza Ann permission to travel to France, Frank pulled through and was evacuated to an English war hospital.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.3585,2.3887",
+    "precision": "village",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Midland Counties Tribune 9 Aug 1918 p.2 + WO Casualty List 17 Sep 1918 + WO 372/11 + Scarlet Finders CCS 33",
+    "canonical_url": "https://www.findmypast.co.uk/transcript?id=GBM%2FMCI%2F2208049",
+    "audit_note": "Ligny-St-Flochel, Pas-de-Calais, France (No. 33 CCS operational hub June–Sept 1918)",
+    "people_links": [
+      {
+        "id": "frank_kay_uncle_frank",
+        "name": "Uncle Frank Kay",
+        "kinship": "Geoff's uncle",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "nth_rawtenstall_calico_printers",
+    "name": "Calico Printers' Association Works (Loveclough / Rawtenstall), Rossendale, Lancashire",
+    "region": "Northern England (Lancs, Cheshire & Yorks)",
+    "lat": 53.73659,
+    "lon": -2.2844,
+    "branch": "paternal",
+    "people": [
+      "Uncle Frank Kay ('OUR FRANK') (Geoff's uncle)"
+    ],
+    "summary": "Historic Lancashire textile-printing plant (Loveclough / Rossendale Print Works, part of the Calico Printers' Association) where young Frank Kay trained as an industrial textile chemist prior to enlisting in the Royal Engineers Special Brigade (\"Chemists' Battalion\", No. 334895) — revealed by the Midland Counties Tribune of 9 August 1918!",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.73659,-2.2844",
+    "precision": "town",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Postcodes.io BB4 8RW + Midland Counties Tribune 9 Aug 1918 p.2",
+    "canonical_url": "https://www.findmypast.co.uk/image-viewer?issue=BL%2F0003335%2F19180809&page=0002&article=065",
+    "audit_note": "Rawtenstall / Loveclough Calico Printers, Rossendale BB4 8RW",
+    "people_links": [
+      {
+        "id": "frank_kay_uncle_frank",
+        "name": "Uncle Frank Kay",
+        "kinship": "Geoff's uncle",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "mid_tuttle_hill_nuneaton_1904",
+    "name": "Tuttle Hill, Nuneaton, Warwickshire (1904 Kay Home — Earliest Nuneaton Address)",
+    "region": "Midlands Core (Northants, Oxon & Warwickshire)",
+    "lat": 52.53001,
+    "lon": -1.481,
+    "branch": "paternal",
+    "people": [
+      "Alfred Hilton Kay (Geoff's grandfather)",
+      "Eliza Ann Donnaven (Geoff's grandmother)",
+      "Marion & Fred Perry (Geoff's aunt)",
+      "Uncle Frank Kay ('OUR FRANK') (Geoff's uncle)"
+    ],
+    "summary": "Earliest verified Nuneaton address of the Kay family — pushing their arrival from Retford back nearly two full years before baby Winifred's Dec 1905 birth! Allen's Rent Book for Small Tenements (\"Cissy Kay, Tuttle Hill, 6/- weekly, Rates paid by Landlady\") logs twenty consecutive zero-arrears Saturday payments from 19 March 1904 to 30 July 1904 collected by 15-year-old Hilda May Birt (b. 1889, 7 Edward Street) for her widowed Attleborough-born landlady mother Elizabeth Ann Birt (1901 RG13/2902/178/9).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.53001,-1.481",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Postcodes.io CV10 0HU + Winifred Handbag 1904 Allen's Rent Book + 1901/1911/1921 Birt Censuses",
+    "canonical_url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1901%2F0018123729",
+    "audit_note": "Tuttle Hill, Nuneaton CV10 0HU (first of four verified Nuneaton Kay homes: 1904 Tuttle Hill -> 1906 53 Victoria St -> 1910 20 Attleborough Rd -> 1925 8 Attleborough Rd)",
+    "people_links": [
+      {
+        "id": "alfred_hilton_kay",
+        "name": "Alfred Hilton Kay",
+        "kinship": "Geoff's grandfather",
+        "branch": "paternal"
+      },
+      {
+        "id": "eliza_ann_donnaven",
+        "name": "Eliza Ann Donnaven",
+        "kinship": "Geoff's grandmother",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "mid_116_carolgate_retford",
+    "name": "116 Carolgate, East Retford, Nottinghamshire (Mary Wainwright, 1911/12 Letter)",
+    "region": "Midlands Core (Northants, Oxon & Warwickshire)",
+    "lat": 53.31888,
+    "lon": -0.94053,
+    "branch": "paternal",
+    "people": [
+      "Eliza Ann Donnaven (Geoff's grandmother)",
+      "Alfred Hilton Kay (Geoff's grandfather)"
+    ],
+    "summary": "Retford home of corn traveller Joseph John Wainwright & wife Mary Wainwright (née Hewitt, b. Gringley, Notts; 1911 Census RG14PN20199), Eliza Ann Kay's close Retford friend who wrote to 20 Attleborough Road in September 1911/12 (George V Downey Head 1d scarlet stamp!) describing her brother's dramatic jump-out motorcar crash and inviting Eliza & Alfred to visit Retford or Gringley Carr.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.31888,-0.94053",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Postcodes.io DN22 6AS + 1911 Census RG14PN20199 + Winifred Handbag 116 Carolgate Letter",
+    "canonical_url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1911%2FRG14%2F20199%2F0095%2F2",
+    "audit_note": "116 Carolgate, East Retford, Nottinghamshire DN22 6AS",
+    "people_links": [
+      {
+        "id": "eliza_ann_donnaven",
+        "name": "Eliza Ann Donnaven",
+        "kinship": "Geoff's grandmother",
         "branch": "paternal"
       },
       {
