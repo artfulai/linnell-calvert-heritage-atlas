@@ -13237,7 +13237,7 @@ window.HERITAGE_LOCATIONS = [
       "Betty (Dawson) Nuttall",
       "William Kay & E. Spencer"
     ],
-    "summary": "Ancestral Heywood freehold building land descending through the Dawson family of Dawson Fold (John Dawson's co-heiress daughters Ann Dawson [m. John Hilton Kay 1815] & Betty Dawson [m. Nuttall, Freeholder]) — explicitly described by Eliza Ann Curnock on 11 January 1888 as having been \"handed down from Father to Son for more than 3 hundred years\" (since before 1588!). Co-owned in undivided chief-rent shares by Eliza Ann Curnock, William Kay's Rochdale children (Spencer, Sarah Esther & Louise), and Hilton Kay's sons Robert & Alfred (whose £400 Grundy mortgage triggered Robert's 1888 push to sell, ending 300+ years of ownership ahead of their 1888–89 New York crossing). Warrington solicitor H. J. Longton's Probate Bill (12 Jan – 25 Feb 1888) reveals the dramatic finale: on 1 February 1888, Cousin Eliza Ann Curnock telegraphed Manchester solicitors Grundy & Son that she had arranged directly with Alfred Kay to buy his share herself, keeping the Tudor estate inside the bloodline!",
+    "summary": "Ancestral Heywood freehold building land descending through the Dawson family of Dawson Fold (John Dawson's co-heiress daughters Ann Dawson [m. John Hilton Kay 1815] & Betty Dawson [m. Nuttall, Freeholder]) — explicitly described by Eliza Ann Curnock on 11 January 1888 as having been \"handed down from Father to Son for more than 3 hundred years\" (since before 1588!). Co-owned in undivided chief-rent shares by Eliza Ann Curnock, William Kay's Rochdale children (Spencer, Sarah Esther & Louise), and Hilton Kay's sons Robert & Alfred (whose £400 Grundy mortgage triggered Robert's 1888 push to sell, ending 300+ years of ownership ahead of their 1888–89 New York crossing). Warrington solicitor H. J. Longton's Probate Bill (12 Jan – 25 Feb 1888) reveals the dramatic finale: on 1 February 1888, Cousin Eliza Ann Curnock telegraphed Manchester solicitors Grundy & Son that she had arranged directly with Alfred Kay to buy his share herself, keeping the Tudor estate inside the bloodline! Eliza Ann Curnock's 21 January 1888 Ivy House letter (postmarked Retford 23 Jan 1888) locks the exact buyout price: £220 over and above Grundy's £400 mortgage (£620 total — £110 cash each to Robert and Alfred), noting 'we have not let a building plot for years now' and that Bob urgently needed cash because 'he is thinking of taking his Wife & family to America.'",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.59512,-2.21174",
     "precision": "town",
     "confidence": "[CONFIRMED]",
@@ -13285,6 +13285,53 @@ window.HERITAGE_LOCATIONS = [
         "id": "william_kay_elizabeth_spencer",
         "name": "William Kay & E. Spencer",
         "kinship": "Geoff's 2× great-uncle (Hilton Kay's brother)",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "mid_38_oaston_rd_nuneaton",
+    "name": "38 Oaston Road, Nuneaton, Warwickshire CV11 6JZ",
+    "region": "English Midlands (Northants, Warwicks & Leics)",
+    "lat": 52.52461,
+    "lon": -1.45765,
+    "branch": "paternal",
+    "people": [
+      "Alfred Hilton Kay (1864–1924)",
+      "Eliza Ann Donnaven / Kay (1868–1929)",
+      "Marion Elizabeth Kay / Perry (1890–1959)",
+      "Winifred Kay / Linnell (1905–1994)"
+    ],
+    "summary": "Newly discovered Nuneaton home of Alfred Hilton Kay and Eliza Ann Donnaven in September 1905 — proved by Cousin Eliza Ann Curnock's Edward VII 1d Scarlet envelope postmarked 'SP 05' to 'Mrs. A. H. Kay, 38 Oaston Road, Nuneaton' just three months before baby Winifred Kay was born (9 December 1905)! Bridges the Kays' 1904 Tuttle Hill cottage and their May 1906 address at 53 Victoria Street.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.52461,-1.45765",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Postcodes.io CV11 6JZ (38 Oaston Road, Nuneaton) + Winifred Handbag Archive (Sept 1905 Eliza Ann Curnock envelope)",
+    "canonical_url": "https://en.wikipedia.org/wiki/Nuneaton",
+    "audit_note": "Exact street postcode CV11 6JZ (52.524605, -1.457653)",
+    "people_links": [
+      {
+        "id": "alfred_hilton_kay",
+        "name": "Alfred Hilton Kay",
+        "kinship": "Geoff's maternal grandfather",
+        "branch": "paternal"
+      },
+      {
+        "id": "eliza_ann_donnaven",
+        "name": "Eliza Ann Donnaven",
+        "kinship": "Geoff's maternal grandmother",
+        "branch": "paternal"
+      },
+      {
+        "id": "marion_kay_perry",
+        "name": "Marion Kay / Perry",
+        "kinship": "Geoff's aunt",
+        "branch": "paternal"
+      },
+      {
+        "id": "winifred_kay",
+        "name": "Winifred Kay / Linnell",
+        "kinship": "Geoff's mother",
         "branch": "paternal"
       }
     ]
