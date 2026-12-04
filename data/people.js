@@ -335,18 +335,33 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/tournai_belfry_belgium.jpg",
         "caption": "Vintage view of the Grand-Place in Tournai, Wallonia, Belgium, dominated by the medieval Belfry (1188) and the five-towered Cathedral of Notre-Dame — the continental textile city from which French-speaking Walloon Protestant 'Strangers' fled Spanish persecution in 1565 to establish Norwich's de Carle family."
+      },
+      {
+        "src": "photos/clippings/fmp_sweep_1769_matthew_brettingham_death.jpg",
+        "caption": "PRIMARY CLIPPING · Stamford Mercury (7 Sep 1769): Death notice of Palladian architect Matthew Brettingham (1699–1769) at Norwich."
+      },
+      {
+        "src": "photos/clippings/fmp_sweep_1796_robert_de_carle_death.jpg",
+        "caption": "PRIMARY CLIPPING · Norfolk Chronicle (Dec 1796): Death notice of stone-mason and sculptor Robert De Carle (c.1724–30 Nov 1796) at Heigham, Norwich."
+      },
+      {
+        "src": "photos/clippings/fmp_sweep_1792_robert_de_carle_coade_stone.jpg",
+        "caption": "PRIMARY CLIPPING · Norfolk Chronicle (8 Sep 1792): Tribute to Robert De Carle Jr. (d. Feb 1791), master modeller at Coade's Artificial Stone Manufactory in Lambeth."
       }
     ],
     "locations": [
       "se_norwich",
       "se_holkham_hall",
       "se_norwich_walloon_church",
-      "se_9_st_augustines_norwich"
+      "se_9_st_augustines_norwich",
+      "lon_coade_manufactory_lambeth",
+      "se_sandwich_kent"
     ],
     "bio": [
       "Every time a Sowerby or Calvert carried the regal middle name 'Brettingham' — down to [[george_calvert|George Calvert]] (born George Bretenham Sowerby in 1878) — they echoed Norwich master mason Lancelot Brettingham (c.1664–1727) and his wife Elizabeth Hillwell (d. 1729), rooted in rural Norfolk back to Hempstead-near-Holt in 1565.",
       "Lancelot trained two extraordinary sons who both became Freemen of Norwich on 3 May 1719: Robert Brettingham (1695–1786), Sheriff of Norwich, and Matthew Brettingham the Elder (1699–1769), one of Georgian Britain's supreme Neo-Palladian architects, who spent thirty years building Holkham Hall in Norfolk as well as Norfolk House in St James's Square.",
-      "Meanwhile, Lancelot's daughter Elizabeth Brettingham (1692–1767) married Norwich Huguenot mason John de Carle (1692–1746). Their son Robert de Carle I (1724–1796) and wife Ann Carr raised sculptor Robert Brettingham de Carle (1748–1791) — who introduced his sister [[anne_brettingham_de_carle|Anne Brettingham de Carle]] to his Royal Academy classmate [[james_sowerby|James Sowerby]]."
+      "Meanwhile, Lancelot's daughter Elizabeth Brettingham (1692–1767) married Norwich Huguenot mason John de Carle (1692–1746). Their son Robert de Carle I (1724–1796) and wife Ann Carr raised sculptor Robert Brettingham de Carle (1748–1791) — who introduced his sister [[anne_brettingham_de_carle|Anne Brettingham de Carle]] to his Royal Academy classmate [[james_sowerby|James Sowerby]].",
+      "Eighteenth-century newspapers uncover both an astonishing cross-tree geographic coincidence and the precise Norwich-to-Lambeth bridge: on 5 September 1772 (Oxford Journal & Kentish Weekly Post), Matthew Brettingham, Esq. was appointed Collector of the Customs in the Port and Town of Sandwich, Kent — the exact Cinque Port where Tessa's unrelated maternal [[thomas_aris_sr_sandwich|Aris ancestors]] later served as Sandwich Gaol Governor, Matron, and Customs Gauger! Meanwhile, the Norfolk Chronicle (8 Sep 1792 & Dec 1796) documents Robert De Carle's death at Heigham on 30 November 1796 and celebrates his son Robert De Carle Jr. (d. Feb 1791) as 'an eminent modeller, whose skill was unrivalled' at Coade's Artificial Stone Manufactory in Lambeth."
     ],
     "parents": [
       "ancient_sowerby_ogilvie_macklam"
@@ -507,6 +522,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/brodie_castle_morayshire.jpg",
         "caption": "Brodie Castle, Morayshire — seat of the Lairds of Brodie who formed an astonishing 134-year link to our tree: James Brodie (21st Laird) sent James Sowerby the 1800 stranded whale skull (Sowerby's Beaked Whale), and Major Ian Brodie (24th Laird) bred the 1934 RHS daffodil 'Coverack Perfection' distributed by Roderick Calvert."
+      },
+      {
+        "src": "photos/clippings/fmp_sweep_1820_james_sowerby_meteorite_sword.jpg",
+        "caption": "PRIMARY CLIPPING · Royal Cornwall Gazette (29 Jan 1820): Story of James Sowerby forging a sword from South African meteoric iron for Tsar Alexander I of Russia (1814) and receiving an imperial emerald-and-diamond ring in return (May 1819)."
+      },
+      {
+        "src": "photos/clippings/fmp_sweep_1822_james_sowerby_obit.jpg",
+        "caption": "PRIMARY CLIPPING · Morning Post (28 Oct 1822): Syndicated national obituary mourning naturalist James Sowerby, F.L.S., of Mead Place, Lambeth."
       }
     ],
     "locations": [
@@ -520,7 +543,8 @@ window.HERITAGE_PEOPLE = [
     "bio": [
       "Son of Fleet Street lapidary [[john_sowerby_1718|John Sowerby]], James Sowerby trained at the Royal Academy and turned Lambeth's Mead Place into an Enlightenment powerhouse of science and art. Backed by Sir Joseph Banks, he engraved and hand-coloured 2,592 plates for the 36-volume English Botany (1790–1814), pioneered British palaeontology in Mineral Conchology, built a 3D colour-theory pyramid, and in 1804 scientifically described Sowerby's Beaked Whale (Mesoplodon bidens) from a Moray Firth stranding.",
       "In 1786 he married [[anne_brettingham_de_carle|Anne Brettingham de Carle]], uniting London natural science with Norwich's Huguenot and Palladian artistry. Their sons [[gb_sowerby_1|George Brettingham Sowerby I]] and James de Carle Sowerby (who studied chemistry beside Michael Faraday and co-founded the Royal Botanic Society in Regent's Park) carried his museum and publishing house into the Victorian age.",
-      "HISTORICAL INTERSECTION — TWO STREETS FROM WILLIAM BLAKE FOR AN ENTIRE DECADE (1790–1800): Thirty years before [[edward_calvert_artist|Edward Calvert]] and painter John Linnell joined William Blake's circle ('The Ancients'), James Sowerby lived and built his museum at 2 Mead Place, Lambeth (1786–1822) while William Blake lived two streets away at 13 Hercules Buildings, Lambeth (1790–1800) — engraving Songs of Experience and 'The Tyger' barely a four-minute walk from Sowerby's front door."
+      "HISTORICAL INTERSECTION — TWO STREETS FROM WILLIAM BLAKE FOR AN ENTIRE DECADE (1790–1800): Thirty years before [[edward_calvert_artist|Edward Calvert]] and painter John Linnell joined William Blake's circle ('The Ancients'), James Sowerby lived and built his museum at 2 Mead Place, Lambeth (1786–1822) while William Blake lived two streets away at 13 Hercules Buildings, Lambeth (1790–1800) — engraving Songs of Experience and 'The Tyger' barely a four-minute walk from Sowerby's front door.",
+      "One of the most extraordinary stories uncovered by the 1710–1855 newspaper sweep is James Sowerby's imperial meteorite sword (Royal Cornwall Gazette, 29 January 1820): in June 1814, during Tsar Alexander I of Russia's triumphal visit to London, Sowerby presented the Emperor with a sword forged from South African meteoric iron inscribed 'This iron having fallen from the heavens...' — and in May 1819 the Tsar rewarded Sowerby with a superb emerald-and-diamond ring. Following James's death on 25 October 1822, his Morning Post obituary (28 October 1822) was syndicated across eleven British newspapers."
     ],
     "parents": [
       "john_sowerby_1718"
@@ -540,6 +564,10 @@ window.HERITAGE_PEOPLE = [
       {
         "label": "National Portrait Gallery mp53262",
         "url": "https://www.npg.org.uk/collections/search/person/mp53262/james-sowerby"
+      },
+      {
+        "label": "Royal Cornwall Gazette (29 Jan 1820) — Sowerby Meteorite Sword & Tsar's Ring",
+        "url": "https://www.findmypast.co.uk/image-viewer?issue=BL%2F0000180%2F18200129"
       }
     ],
     "tier": "featured",
@@ -564,17 +592,23 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/tournai_belfry_belgium.jpg",
         "caption": "Vintage view of the Grand-Place in Tournai, Wallonia, Belgium, dominated by the medieval Belfry (1188) and the five-towered Cathedral of Notre-Dame — the continental textile city from which French-speaking Walloon Protestant 'Strangers' fled Spanish persecution in 1565 to establish Norwich's de Carle family."
+      },
+      {
+        "src": "photos/clippings/fmp_sweep_1792_robert_de_carle_coade_stone.jpg",
+        "caption": "PRIMARY CLIPPING · Norfolk Chronicle (8 Sep 1792): Reveals Anne's brother Robert De Carle Jr. (d. Feb 1791) as 'an eminent modeller, whose skill was unrivalled' at Coade's Artificial Stone Manufactory in Lambeth — bridging Norwich directly to Lambeth."
       }
     ],
     "locations": [
       "se_norwich",
       "se_holkham_hall",
       "lon_2_mead_place",
-      "se_norwich_walloon_church"
+      "se_norwich_walloon_church",
+      "lon_coade_manufactory_lambeth"
     ],
     "bio": [
       "Born in Norwich to stonemason Robert de Carle I and Ann Carr — grandniece of [[de_carle_brettingham|Matthew Brettingham the Elder]] — Anne Brettingham de Carle was introduced to [[james_sowerby|James Sowerby]] by her sculptor brother Robert Brettingham de Carle and married him in 1786.",
-      "Remarkably, art historian Neil Jeffares has flagged floral pastels exhibited in Paris in February 1783 by 'Carle' and a gouache inscribed 'les fleurs de A... de Carle' as potentially Anne's own pre-marriage work. She raised both James de Carle Sowerby and our direct ancestor [[gb_sowerby_1|G. B. Sowerby I]]."
+      "Remarkably, art historian Neil Jeffares has flagged floral pastels exhibited in Paris in February 1783 by 'Carle' and a gouache inscribed 'les fleurs de A... de Carle' as potentially Anne's own pre-marriage work. She raised both James de Carle Sowerby and our direct ancestor [[gb_sowerby_1|G. B. Sowerby I]].",
+      "A crucial 1792 press discovery (Norfolk Chronicle, 8 September 1792) finally explains how Norwich-born Anne Brettingham de Carle came into the Lambeth circle of James Sowerby before their 1786 marriage: her brother, Robert De Carle Jr. (d. February 1791), was 'an eminent modeller, whose skill was unrivalled,' employed directly at Eleanor Coade's famous Artificial Stone Manufactory on Lambeth's South Bank."
     ],
     "parents": [
       "de_carle_brettingham"
@@ -614,6 +648,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/hms_beagle_conrad_martens.jpg",
         "caption": "HMS Beagle in Tierra del Fuego (watercolour by expedition artist Conrad Martens) — the survey vessel whose South American Tertiary fossil shells Charles Darwin entrusted to G. B. Sowerby I to describe in 1846."
+      },
+      {
+        "src": "photos/clippings/fmp_sweep_1831_gb_sowerby1_assignment.jpg",
+        "caption": "PRIMARY CLIPPING · Morning Herald (30 Jun 1831, p. 1): Creditors' Assignment Indenture executed 25 June 1831 by 'GEORGE BRETTINGHAM SOWERBY, of No 156, Regent-street, Naturalist and Publisher.'"
       }
     ],
     "locations": [
@@ -630,7 +668,8 @@ window.HERITAGE_PEOPLE = [
     "bio": [
       "Second son of [[james_sowerby|James Sowerby]] and [[anne_brettingham_de_carle|Anne de Carle]], George Brettingham Sowerby I married Elizabeth Meredith (daughter of Bond Street scientific instrument maker Nicholas Meredith) in 1811 and became Britain's pre-eminent conchologist.",
       "When Charles Darwin returned from the voyage of HMS Beagle, it was G. B. Sowerby I who formally named and described Darwin's South American Tertiary fossil shells in Geological Observations on South America (1846). Even more vividly, on 2 April 1838 he testified at the Old Bailey after spotting a stolen British Museum shell in a Holborn dealer's window — identifying it on the spot by a tiny pinhole sketched in his own daughter's drawing! He rests in West Highgate Cemetery, succeeded by his son [[gb_sowerby_2|G. B. Sowerby II]].",
-      "HISTORICAL INTERSECTION — KARL MARX ACROSS THE STREET & IN HIGHGATE CEMETERY (1850–1884): From 1850 to 1875, Karl Marx spent virtually every weekday writing Das Kapital in the British Museum Reading Room on Great Russell Street — directly across the road from 50 Great Russell Street, the home and shell shop of G. B. Sowerby I, [[gb_sowerby_2|G. B. Sowerby II]], and [[gb_sowerby_3|G. B. Sowerby III]]. In March 1883 Marx was buried in Highgate Cemetery — the exact same Victorian hillside cemetery where James Sowerby (1822), G. B. Sowerby I (1854), and G. B. Sowerby II (1884, one year after Marx) lie buried."
+      "HISTORICAL INTERSECTION — KARL MARX ACROSS THE STREET & IN HIGHGATE CEMETERY (1850–1884): From 1850 to 1875, Karl Marx spent virtually every weekday writing Das Kapital in the British Museum Reading Room on Great Russell Street — directly across the road from 50 Great Russell Street, the home and shell shop of G. B. Sowerby I, [[gb_sowerby_2|G. B. Sowerby II]], and [[gb_sowerby_3|G. B. Sowerby III]]. In March 1883 Marx was buried in Highgate Cemetery — the exact same Victorian hillside cemetery where James Sowerby (1822), G. B. Sowerby I (1854), and G. B. Sowerby II (1884, one year after Marx) lie buried.",
+      "Unfiltered London newspaper sweeps reveal the financial pressures behind G. B. Sowerby I's immense publishing output: after auctioning 'about 80,000 Specimens, of about 4,000 Species' from the joint stock of George Humphrey and himself (Public Ledger, 22 May 1827, p. 1), he executed a formal Creditors' Assignment Indenture on 25 June 1831 at 156 Regent Street (Morning Herald, 30 June 1831, p. 1), placing his estate in trust with Stevens Wade Henslow, Robert James Butt, and fellow naturalist Henry Rowe Stutchbury. Upon his death in July 1854, even the Northampton Mercury (5 Aug 1854, p. 3 — the Linnells' own county paper!) carried his obituary."
     ],
     "parents": [
       "james_sowerby",
@@ -648,6 +687,10 @@ window.HERITAGE_PEOPLE = [
       {
         "label": "Petit (2009) Zootaxa 2189 Monograph",
         "url": "https://doi.org/10.11646/zootaxa.2189.1.1"
+      },
+      {
+        "label": "Morning Herald (30 Jun 1831, p. 1) — G. B. Sowerby I Assignment",
+        "url": "https://www.findmypast.co.uk/image-viewer?issue=BL%2F0002408%2F18310630&page=0001&article=052"
       }
     ],
     "tier": "featured",
@@ -708,6 +751,10 @@ window.HERITAGE_PEOPLE = [
     "tagline": "Hammered native gold from Welsh rock before Sir Roderick Murchison, fought gilded-lead and Ruskin lawsuits, and left 100,000 specimens sealed in dust for 40 years.",
     "photos": [
       {
+        "src": "photos/clippings/fmp_sweep_1889_john_calvert_portrait.jpg",
+        "caption": "PRIMARY PORTRAIT · Mining Journal (26 Jan 1889, p. 7): Engraved portrait and biography of 'No. 6. JOHN CALVERT, Esq.' — recording his 1811 St Winnow birth, his father Edward Calvert R.N.'s William Blake & John Linnell circle, his 20 March 1853 Falcon arrival in Liverpool, and his Clogau gold battles."
+      },
+      {
         "src": "photos/bossey_handwritten_calvert_pedigree_george_ideal.jpg",
         "caption": "Handwritten 1970s Bossey family pedigree scroll tracing the Calvert–Easley–George Calvert line (with critical forensic corrections noted)."
       },
@@ -754,6 +801,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/fmp_sweep_1900_museum_house_burglary.jpg",
         "caption": "PRIMARY CLIPPING · St. Pancras Chronicle (1 Sep 1900, p. 5): 'DARING BURGLARY' at John Calvert's empty Museum House, 72 Caversham Road on 27 August 1900."
+      },
+      {
+        "src": "photos/clippings/fmp_sweep_1854_wyld_v_calvert_sun.jpg",
+        "caption": "PRIMARY CLIPPING · The Sun (London, 25 Apr 1854, p. 8): 'Wyld v. Calvert' — sensational Great Globe trial revealing gilded lead nuggets by Elkington and James Wyld's proposed fake £12,000 gold robbery publicity stunt, which Calvert refused."
+      },
+      {
+        "src": "photos/clippings/fmp_sweep_1897_john_calvert_colonies_india.jpg",
+        "caption": "PRIMARY CLIPPING · Colonies and India (13 Nov 1897, p. 11): Imperial obituary praising John Calvert as an eminent mining geologist and pioneer of Australian gold discovery."
       }
     ],
     "locations": [
@@ -809,6 +864,14 @@ window.HERITAGE_PEOPLE = [
       {
         "label": "Pitt Rivers Museum Collector Record",
         "url": "https://web.prm.ox.ac.uk/rpr/index.php/people/857-c.html"
+      },
+      {
+        "label": "Mining Journal (26 Jan 1889, p. 7) — Engraved Portrait & Biography",
+        "url": "https://www.findmypast.co.uk/image-viewer?issue=BL%2F0007618%2F18890126&page=0007&article=016"
+      },
+      {
+        "label": "The Sun (25 Apr 1854, p. 8) — Wyld v. Calvert Great Globe Trial",
+        "url": "https://www.findmypast.co.uk/image-viewer?issue=BL%2F0002194%2F18540425&page=0008&article=150"
       }
     ],
     "tier": "featured",
@@ -816,12 +879,12 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "joseph_easley",
-    "name": "Joseph Easley (b. c.1805, Staines)",
+    "name": "Joseph Easley (c.1805–1872)",
     "shortName": "Joseph Easley",
     "gen": 2,
     "branch": "maternal",
     "direct": true,
-    "dates": "b. c.1805 (fl. 1833–1852)",
+    "dates": "c.1805 – Q2 1872",
     "roleShort": "Bankrupt Coach Maker",
     "relation": "3× Great-Grandparents (Maternal Easley Line)",
     "tagline": "A Southwark coach maker whose April 1836 bankruptcy sent his family to Chelsea's Camera Square — five minutes from G. B. Sowerby III's future shell shop.",
@@ -843,11 +906,13 @@ window.HERITAGE_PEOPLE = [
       "lon_staines",
       "se_stansted_mountfitchet",
       "lon_camera_square",
-      "lon_st_john_horsleydown"
+      "lon_st_john_horsleydown",
+      "lon_bridge_st_southwark_easley"
     ],
     "bio": [
       "Born c.1805 in Staines (likely son of [[thomas_easley_staines|Thomas Easley & Sarah Rutter]]), Joseph Easley married Maria Robson (c.1815–March 1872, born Stansted Mountfitchet, Essex) on 13 May 1833 at St John Horsleydown, Southwark.",
-      "Only three years later, on 6 April 1836, Joseph Easley of Bridge Street, Southwark, coach maker, was gazetted bankrupt — driving the household into cramped 39 Camera Square, Chelsea (later demolished for Chelsea Park Gardens). Their children included Maria Louisa (1839), twins [[annie_easley_wallace|Anne]] and Emma (Sept 1842), Alfred Robert (1846–1869), [[eliza_clara_easley|Eliza Clara]] (1850), and [[grace_henrietta_easley|Grace Henrietta]] (1852). That Chelsea proximity drew the three Easley sisters straight into London's natural-history orbit."
+      "Only three years later, on 6 April 1836, Joseph Easley of Bridge Street, Southwark, coach maker, was gazetted bankrupt — driving the household into cramped 39 Camera Square, Chelsea (later demolished for Chelsea Park Gardens). Their children included Maria Louisa (1839), twins [[annie_easley_wallace|Anne]] and Emma (Sept 1842), Alfred Robert (1846–1869), [[eliza_clara_easley|Eliza Clara]] (1850), and [[grace_henrietta_easley|Grace Henrietta]] (1852). That Chelsea proximity drew the three Easley sisters straight into London's natural-history orbit.",
+      "An unfiltered courts-and-press sweep across 1835–1875 clarifies Joseph's later years and clears a dangerous archival trap: contemporary London papers (The Patriot, 30 March 1836; Weekly Chronicle, 5 May 1839; London Gazette 19368/19371/19728) confirm his full 1836–1839 bankruptcy and insolvent-debtor proceedings at Bridge Street, Southwark. Crucially, direct visual inspection of Home Office criminal register HO 27/146 proves that the 'Joseph Easley' tried at the Old Bailey on 18 November 1867 was actually a mistranscribed 'Joseph Edsley' (a Woolwich fitter born c.1838) — completely unrelated to our Chelsea coachmaker. Maria died at Charing Cross Hospital and was buried at Brompton Cemetery on 26 February 1872 (TNA WORK 97/116), and Joseph died weeks later in Q2 1872 (Camberwell RD)."
     ],
     "parents": [
       "thomas_easley_staines"
@@ -916,6 +981,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/hms_beagle_conrad_martens.jpg",
         "caption": "HMS Beagle in Tierra del Fuego (watercolour by expedition artist Conrad Martens) — the survey vessel whose South American Tertiary fossil shells Charles Darwin entrusted to G. B. Sowerby I to describe in 1846."
+      },
+      {
+        "src": "photos/clippings/fmp_sweep_1884_gb_sowerby2_obit.jpg",
+        "caption": "PRIMARY CLIPPING · Herald of Wales (2 Aug 1884, p. 8): 'DEATH OF MR. G. B. SOWERBY.' — national obituary from Brettingham Cottage, Wood Green, listing his conchological masterpieces and completion of his grandfather James Sowerby's 1822 'Malacostraca.'"
       }
     ],
     "locations": [
@@ -928,7 +997,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Eldest son of [[gb_sowerby_1|G. B. Sowerby I]], George Brettingham Sowerby II married Margaret Hitchen (daughter of Rev. Thomas Hitchen) on Christmas Day 1835. He achieved scientific immortality as Charles Darwin's trusted illustrator — staying at Down House while engraving the intricate plates for Darwin's barnacle monographs (1851–54) and collaborating directly on woodcuts for The Variation of Animals and Plants under Domestication (1868).",
-      "In 1867 he described Lake Nyasa freshwater mussel Anodon subreniformis collected in the Zambezi/Shire basin opened by David Livingstone — one of the twin real historical roots behind our family's 'Livingstone connection.' His monumental Thesaurus Conchyliorum was completed by his son [[gb_sowerby_3|G. B. Sowerby III]]."
+      "In 1867 he described Lake Nyasa freshwater mussel Anodon subreniformis collected in the Zambezi/Shire basin opened by David Livingstone — one of the twin real historical roots behind our family's 'Livingstone connection.' His monumental Thesaurus Conchyliorum was completed by his son [[gb_sowerby_3|G. B. Sowerby III]].",
+      "Widespread obituaries following his July 1884 death at 'Brettingham Cottage, Wood-green' (Herald of Wales, 2 Aug 1884, p. 8; St James's Gazette, 30 Jul 1884; North London News, 9 Aug 1884) celebrated his monumental 'Thesaurus Conchyliorum' (1842–71), 'Popular Guide to the Aquarium' (1857), and his filial devotion in completing the final two parts of his grandfather [[james_sowerby|James Sowerby]] and Dr. Leach's 'Malacostraca' in 1875 — fifty-three years after James's death."
     ],
     "parents": [
       "gb_sowerby_1"
@@ -941,6 +1011,10 @@ window.HERITAGE_PEOPLE = [
       {
         "label": "BHL: Thesaurus Conchyliorum",
         "url": "https://www.biodiversitylibrary.org/bibliography/10596"
+      },
+      {
+        "label": "Herald of Wales (2 Aug 1884, p. 8) — G. B. Sowerby II Obituary",
+        "url": "https://www.findmypast.co.uk/image-viewer?issue=BL%2F0003034%2F18840802&page=0008&article=095"
       }
     ],
     "tier": "featured",
@@ -979,7 +1053,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Your biological great-great-grandfather was the third straight George Brettingham Sowerby elected Fellow of the Linnean Society (1888). Remarkably colour-blind, he bent over lithographic stones wearing a black velvet jacket, skullcap, and jeweller's eyeglass strapped to his forehead while his daughter Edith hand-coloured his plates. Co-founding Sowerby & Fulton (1897, 121 Fulham Road → Kew), he described ~720 new shell species and authored Marine Shells of South Africa and Shells of Lake Tanganyika (1890).",
-      "While continuously married to Rosetta Elizabeth Wilkie (1845–1924) at 'Fontenay Lodge', Tottenham and later 'Fontenay', 26 Ennerdale Road, Richmond — raising [[jessie_sowerby_lacey|Jessie]], Edith, and Sydney dentist [[gb_sowerby_4|G. B. Sowerby IV]] (b. 1874) — he formed a secret Kentish Town liaison with bird-naturalist [[eliza_clara_easley|Eliza Clara Easley]], fathering [[george_calvert|George Bretenham Sowerby / George Calvert]] in June 1878! He died on 31 January 1921 leaving £3,572 19s. 6d. — and exactly three months later, his unacknowledged son George Calvert sold off his world-class British stamp collection."
+      "While continuously married to Rosetta Elizabeth Wilkie (1845–1924) at 'Fontenay Lodge', Tottenham and later 'Fontenay', 26 Ennerdale Road, Richmond — raising [[jessie_sowerby_lacey|Jessie]], Edith, and Sydney dentist [[gb_sowerby_4|G. B. Sowerby IV]] (b. 1874) — he formed a secret Kentish Town liaison with bird-naturalist [[eliza_clara_easley|Eliza Clara Easley]], fathering [[george_calvert|George Bretenham Sowerby / George Calvert]] in June 1878! He died on 31 January 1921 leaving £3,572 19s. 6d. — and exactly three months later, his unacknowledged son George Calvert sold off his world-class British stamp collection.",
+      "British and colonial newspapers show the global reach of 'Messrs. Sowerby & Fulton, Kew, London' — supplying rare named shells and glass-top display cases to Belfast's Patterson Museum (Northern Whig, 10 Dec 1904, p. 16) and advising the Colonial Government of Trinidad alongside the British Museum (Natural History) on a £160 shell acquisition (Trinidad Royal Gazette, 18 Oct 1917, p. 63). Following his death in early 1921, the Richmond Herald (12 Feb 1921, p. 10) paid tribute to 'Bro. G. B. Sowerby.'"
     ],
     "parents": [
       "gb_sowerby_2"
@@ -1145,6 +1220,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/news_1897_john_frederick_calvert_death_notice.jpg",
         "caption": "PRIMARY PRESS · November 1897 Death Notice: 'On the 5th inst., at 72, Caversham-road, N.W., JOHN FREDERICK CALVERT, in his 83rd year' — proving John & John Frederick's blurred Victorian identity at 72 Caversham Road."
+      },
+      {
+        "src": "photos/clippings/fmp_sweep_1897_john_frederick_calvert_brit_aust.jpg",
+        "caption": "PRIMARY CLIPPING · British Australasian (11 Nov 1897, p. 25): Family death notice placed on John Calvert's passing, linking father John Calvert and son John Frederick Calvert."
       }
     ],
     "locations": [
@@ -1274,7 +1353,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Walter Bedford lived with [[stella_bedford|Alice Aris]] at 25 Lawford Road, Kentish Town in 1891 — barely 200 yards from Museum House on Caversham Road — working as a Commercial Traveller in Manchester Goods and naming their three daughters with Victorian poetry: [[ideal_rose_bedford|Ideal Rose]] (1889), [[sweet_patience_bedford|Sweet Patience]] (1890), and [[violet_bedford|Violet]] (1892).",
-      "By 1895 he moved the family into handsome stuccoed 25 Camden Square (on the King's College, Cambridge London estate, next door to Samuel Cousins RA's sister and DNB critic Joseph Knight), remaining in Post Office Directories through 1899. Yet zero civil death or probate exists under Walter Bedford in England & Wales — suggesting overseas death, estrangement, or an earlier alias before Alice became 'Stella Bedford, Widow' in 1901."
+      "By 1895 he moved the family into handsome stuccoed 25 Camden Square (on the King's College, Cambridge London estate, next door to Samuel Cousins RA's sister and DNB critic Joseph Knight), remaining in Post Office Directories through 1899. Yet zero civil death or probate exists under Walter Bedford in England & Wales — suggesting overseas death, estrangement, or an earlier alias before Alice became 'Stella Bedford, Widow' in 1901.",
+      "An exhaustive Findmypast civil-registration, court, inquest, and emigration sweep (1888–1925) confirms that no civil marriage was ever registered between Walter Bedford and Alice Aris / Stella Bedford: Ideal Rose's Q1 1889 birth index carries a blank mother's maiden surname, while Sweet Patience (Q4 1890) and Violet (Q3 1892) both record mother's maiden surname 'Harris' (an phonetic rendering of Aris). Zero criminal, bankruptcy, emigration, or London death hits attach to Walter Bedford — yet 'Mr Bedford' personally signed Stella's 1921 Census return at 25 Camden Square."
     ],
     "parents": [
       "ancient_sowerby_ogilvie_macklam"
@@ -1351,16 +1431,22 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/arras_april_1917_snow_wwi.jpg",
         "caption": "British infantry moving forward across freshly dug assembly trenches under freezing wintry sleet and snow on Easter Monday, 9 April 1917, opening day of the Battle of Arras — the exact morning Private Alfred Joseph Macklam (10th Battalion, Durham Light Infantry) was killed in action (Imperial War Museum, Q 5119)."
+      },
+      {
+        "src": "photos/clippings/fmp_sweep_1915_ogilvie_macklam_funeral.jpg",
+        "caption": "PRIMARY CLIPPING · Blaydon Courier (1 May 1915, p. 4): Anthony Macklam listed as 'brother-in-law' alongside children James, Edward, Edie, and Georgina at George John Ogilvie's Blaydon Cemetery funeral."
       }
     ],
     "locations": [
       "nth_hill_top_esh",
       "nth_ushaw_college",
-      "nth_esh_laude"
+      "nth_esh_laude",
+      "ne_blaydon_cemetery_ogilvie"
     ],
     "bio": [
       "Born at Hill Top, Esh to [[mary_macklam_sr|Mary Macklam]], Anthony trained as a skilled shoemaker and anchored his family for decades as bootmaker to Pugin-built Ushaw College (St Cuthbert's Seminary) while tending prize-winning celery at Hill Top village shows (1905).",
-      "In late 1875 he married Scottish Catholic [[sarah_livingston_ogilvie|Sarah Livingston Ogilvie]], raising seven children at 28 Hill Top: [[james_macklam|James]], [[anthony_john_macklam|Anthony John]], Georgina, Edith Annie, [[edwin_ogilvie_macklam|Edwin Ogilvie]], Mary Eliza, and [[alfred_joseph_macklam|Alfred Joseph]]. Three of his four sons served in WWI — forcing 70-year-old Anthony to appeal to the Lanchester Tribunal in August 1916 to keep eldest son James exempt so Ushaw College's boots could still be made. He died on 7 April 1921 and rests beside Sarah at Esh Laude."
+      "In late 1875 he married Scottish Catholic [[sarah_livingston_ogilvie|Sarah Livingston Ogilvie]], raising seven children at 28 Hill Top: [[james_macklam|James]], [[anthony_john_macklam|Anthony John]], Georgina, Edith Annie, [[edwin_ogilvie_macklam|Edwin Ogilvie]], Mary Eliza, and [[alfred_joseph_macklam|Alfred Joseph]]. Three of his four sons served in WWI — forcing 70-year-old Anthony to appeal to the Lanchester Tribunal in August 1916 to keep eldest son James exempt so Ushaw College's boots could still be made. He died on 7 April 1921 and rests beside Sarah at Esh Laude.",
+      "County Durham newspapers add two vivid family milestones: the Durham Chronicle (20 March 1903, p. 12) records his wife Sarah's death at Hill Top, Ushaw on 17 March 1903 aged 54; twelve years later, the Blaydon Courier (1 May 1915, p. 4) lists 'Mr. Anthony Macklam, brother-in-law' leading his children James, Edward, Edie, and Georgina at [[george_john_ogilvie_winlaton|George John Ogilvie]]'s funeral; and in August 1916 (Blaydon Courier, 5 Aug 1916, p. 4; Durham Chronicle, 4 Aug 1916, p. 8), Anthony — described as 'over 70 years of age' — personally appealed before the Military Tribunal for an exemption for his eldest son [[james_macklam|James Macklam]], shoemaker at Ushaw College, noting that two sons were already serving in the army and another was on Government work."
     ],
     "parents": [
       "mary_macklam_sr"
@@ -1428,7 +1514,8 @@ window.HERITAGE_PEOPLE = [
     "bio": [
       "Sarah was born 11 December 1848 and baptized 25 June 1850 to Dundee-born Master Painter [[david_aitken_ogilvie|David Aitken Ogilvie]] and his County Durham wife Mary Caselaw — who had herself been baptized as 'Maria Caselaw' at Esh Laude Roman Catholic Chapel on 4 February 1820.",
       "Sarah's middle name and orphaned childhood hold a tender family link: she was named directly after her father's younger sister Aunt Sarah Livingston Ogilvie (baptized 31 August 1817 in Dundee to [[george_ogilvie_1808|George Ogilvie & Christian Donaldson]]). And on the 1861 Census (279/4/19, Schedule 135), 12-year-old Sarah and 11-year-old Jessie appear as 'Nieces' living on Barlatch Street, Coupar Angus under the roof of their widowed aunt Janet Hovell née Ogilvie (45, Proprietor, b. Dundee) — the very street where their grandmother Christina Donaldson had died two years earlier!",
-      "That full-circle Anglo-Scottish story explains how Blairgowrie-born Sarah came to marry Ushaw bootmaker [[anthony_macklam|Anthony Macklam]] at St Michael's, Esh Laude in 1875: she came home to her own mother Mary Caselaw's native County Durham Catholic parish. Her name lives on in Tessa Mary Ogilvie Calvert-Linnell, and her passing on 17 March 1903 was mourned in the Durham Chronicle."
+      "That full-circle Anglo-Scottish story explains how Blairgowrie-born Sarah came to marry Ushaw bootmaker [[anthony_macklam|Anthony Macklam]] at St Michael's, Esh Laude in 1875: she came home to her own mother Mary Caselaw's native County Durham Catholic parish. Her name lives on in Tessa Mary Ogilvie Calvert-Linnell, and her passing on 17 March 1903 was mourned in the Durham Chronicle.",
+      "The Durham Chronicle (20 March 1903, p. 12) pins down her exact death notice: 'March 17, at Hill Top, Ushaw, aged 54, Sarah, wife of Anthony Macklam.'"
     ],
     "parents": [
       "david_aitken_ogilvie"
@@ -1742,7 +1829,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Youngest of the three Camden Square daughters, Violet led a fascinatingly independent life: in 1921 at 12 North Villas (just around the corner from [[stella_bedford|Stella]]), 'Violet Bedford' (age 27, b. St Pancras, waitress at Piccadilly Circus's glittering Criterion restaurant) was listed 'Widowed' with '1 minor dependant' — pointing directly to 7-year-old granddaughter Marjorie Stella living with Stella at 25 Camden Square (and Q4 1912 Marylebone birth Marjorie C. Bedford, MMN Bedford!).",
-      "By 1939 she served as housekeeper at 88 Montpelier Road, Brighton to retired octogenarian Aaron Freeman (listed Single). At age 55 (1947) she married 89-year-old Brighton widower Robert Broughton Pickworth (d. 1949), co-administered Stella's 1950 estate, and at age 69 (1961) married Charles George Robinson at 67 Edburton Avenue, Brighton — who after Violet's 1970 death died intestate in 1981 leaving £231,002 (over £1 million today)."
+      "By 1939 she served as housekeeper at 88 Montpelier Road, Brighton to retired octogenarian Aaron Freeman (listed Single). At age 55 (1947) she married 89-year-old Brighton widower Robert Broughton Pickworth (d. 1949), co-administered Stella's 1950 estate, and at age 69 (1961) married Charles George Robinson at 67 Edburton Avenue, Brighton — who after Violet's 1970 death died intestate in 1981 leaving £231,002 (over £1 million today).",
+      "GRO marriage indices confirm Violet Bedford married Robert B. Pickworth in Q3 1947 in Brighton."
     ],
     "parents": [
       "walter_bedford",
@@ -1982,12 +2070,14 @@ window.HERITAGE_PEOPLE = [
       "lon_chancery_lane",
       "lon_94_old_broad_st",
       "lon_83_anerley_rd_penge",
-      "se_10_mckinley_rd"
+      "se_10_mckinley_rd",
+      "lon_58_london_wall_wallace"
     ],
     "bio": [
       "Born at sea on the Southern Ocean to [[annie_easley_wallace|Annie Easley]], John sailed back to Australia at age 18 with his Calvert mining uncle and opened Melbourne's very first dedicated retail stamp shop at 562 Collins Street (an 1890s storefront photograph still survives!).",
       "Returning to London, he founded Wallace Bros., sparked a General Post Office uproar in 1897 with unauthorized Queen Victoria Diamond Jubilee 'Cinderella' labels, and earned the nickname 'King of the Stamp Wholesalers' — amassing an estimated 1 billion stamps stored in David Lloyd George's former Chancery Lane vaults (later bombed and flooded in the Blitz!). In 1901 he shared 15 Harringay Gardens with cousin [[george_calvert|George Calvert]], inspiring George's own FRPSL eminence. His sons Herbert and Albert ran famous City dealers H. & A. Wallace (94 Old Broad St), trademarking the iconic electric Bakelite watermark detector 'The Philatector' (UK Patent GB522018A). John died in Bournemouth in 1954 leaving £21,165.",
-      "Complete 7-child empire unlocked with wife **Clara Middleton** (m. Q2 1898 Pancras; d. 6 Sep 1951 Bournemouth): [[mabel_lilian_myron_wallace|Mabel (1897), Lilian (1899), Myron Annie (1908–78)]], [[herbert_albert_wallace|Herbert John (1901–76) & Albert Alfred (1902–63)]], and [[william_bernadine_wallace|Bernadine Clara Mepham (1906) & William Hamilton (1910, who spotted the 1946 'berry' stamp error & exhibited £25,000 of stamps in Bournemouth)]]. In 1933–34 John also operated **'Wallace's Daimler Hire Service'** from 83 Anerley Road, Penge! (Note: Google Patents confirms `GB522018A` was invented by H. Levy and commercially produced/marketed worldwide by H. & A. Wallace as *The Philatector*.)"
+      "Complete 7-child empire unlocked with wife **Clara Middleton** (m. Q2 1898 Pancras; d. 6 Sep 1951 Bournemouth): [[mabel_lilian_myron_wallace|Mabel (1897), Lilian (1899), Myron Annie (1908–78)]], [[herbert_albert_wallace|Herbert John (1901–76) & Albert Alfred (1902–63)]], and [[william_bernadine_wallace|Bernadine Clara Mepham (1906) & William Hamilton (1910, who spotted the 1946 'berry' stamp error & exhibited £25,000 of stamps in Bournemouth)]]. In 1933–34 John also operated **'Wallace's Daimler Hire Service'** from 83 Anerley Road, Penge! (Note: Google Patents confirms `GB522018A` was invented by H. Levy and commercially produced/marketed worldwide by H. & A. Wallace as *The Philatector*.)",
+      "National and South London press coverage crowns John Alfred Wallace's extraordinary rise from the humble Chelsea/Southwark Easley circle to philatelic royalty: on the 1921 Census at St. Norman's, 83 Anerley Road, Penge (where widowed [[eliza_clara_easley|Eliza Calvert]], 71, was visiting — and where John even named his daughter Bernardine Clare Wallace after Aunt Bernardine Calvert!), John and his sons Herbert and Albert ran 'Wallace Bros.' at 58 London Wall EC2 (South London Observer, 3 Sep 1927, p. 5; Mitcham Advertiser, 8 Jul 1926, p. 4). After acting as Executor for both [[eudolphine_john_calvert|Dolphe]] and Bernardine Calvert's 1950 wills (Streatham News, 20 Oct 1950, p. 4), John died aged 82 at McKinley Road, Bournemouth — remembered by the Daily Express (10 Jul 1954, p. 3), Edinburgh Evening News (9 Jul 1954, p. 8), and Sunday Express (26 Sep 1954, p. 7) as founder of H. & A. Wallace, Old Broad Street, 'reputed to be the world's biggest wholesale stamp dealer with a stock of over 100,000,000,' leaving an estate of £21,165."
     ],
     "parents": [
       "annie_easley_wallace"
@@ -2008,6 +2098,10 @@ window.HERITAGE_PEOPLE = [
       {
         "label": "Open Air Museum: Philatector Object Photo",
         "url": "https://www.ldmax.nl/ark:/45836/e8e9fd02add54833a109672e7beee745?host=data.openluchtmuseum.nl"
+      },
+      {
+        "label": "Daily Express (10 Jul 1954) / Edinburgh Evening News (9 Jul 1954) — John Alfred Wallace Obituary",
+        "url": "https://www.findmypast.co.uk/image-viewer?issue=BL%2F0000452%2F19540709&page=0008&article=219"
       }
     ],
     "tier": "featured",
@@ -2129,7 +2223,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Eldest son of [[anthony_macklam|Anthony Macklam]] and [[sarah_livingston_ogilvie|Sarah Livingston Ogilvie]], James began his career as a travelling North Eastern Railway Advertising Inspector (1901) before stepping back into the family workshop as shoemaker to the President of Ushaw College (exempted by the Lanchester Military Tribunal in August 1916 as the sole son left to help his 70-year-old father while his brothers served in the war).",
-      "In Q2 1908 he married Mary ('Marie') Tobin (b. 10 May 1882, Lanchester, MMN Agnew), remembered for music teaching and Durham journalism, raising [[joseph_macklam|Joseph]] (1909) and [[mary_macklam|Mary]] (1911) at 21 Hill Top, Esh and later 3 Woodside Terrace, Langley Park. James died in Durham West in late 1951; Marie followed just months later in Q2 1952 near son Joseph in Leeds (St George's Hospital, Rothwell)."
+      "In Q2 1908 he married Mary ('Marie') Tobin (b. 10 May 1882, Lanchester, MMN Agnew), remembered for music teaching and Durham journalism, raising [[joseph_macklam|Joseph]] (1909) and [[mary_macklam|Mary]] (1911) at 21 Hill Top, Esh and later 3 Woodside Terrace, Langley Park. James died in Durham West in late 1951; Marie followed just months later in Q2 1952 near son Joseph in Leeds (St George's Hospital, Rothwell).",
+      "During the First World War, the Blaydon Courier (5 August 1916, p. 4) and Durham Chronicle (4 August 1916, p. 8) reported the Military Tribunal hearing for 'James Macklam, shoemaker, Ushaw College' — described as 'the eldest of four sons, two in the army, one on Government work,' for whom his seventy-year-old father [[anthony_macklam|Anthony Macklam]] sought exemption to keep the Ushaw College workshop running."
     ],
     "parents": [
       "anthony_macklam",
@@ -2630,7 +2725,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "When [[tessa_mary_calvert|Tessa]] saw a sixth Calvert child on the 1921 Census, she had never heard of him. FreeBMD solved why: born in Edmonton RD (Q2 1911) to [[george_calvert|George]] and [[ideal_rose_bedford|Ideal Rose]] and annotated 'Not fit' at age 10 in 1921, Jack Malcolm Calvert died aged just 23 in Q2 1934 in Barnet RD — a full decade before Tessa's birth.",
-      "Death Certificate (5 June 1934, Barnet 3a/538) finally resolves why Tessa never heard of her uncle Jack: home address 8 White Hart Lane, Wood Green ('of no occupation'), Jack died aged 23 at Middlesex Colony, Shenley, Hertfordshire (Middlesex County Council's residential mental-deficiency colony opened in 1931 — matching his 1921 Census annotation 'Not fit') of Pulmonary Tuberculosis ('many months'), registered by Acting Medical Superintendent Dr. E. D. Taylor."
+      "Death Certificate (5 June 1934, Barnet 3a/538) finally resolves why Tessa never heard of her uncle Jack: home address 8 White Hart Lane, Wood Green ('of no occupation'), Jack died aged 23 at Middlesex Colony, Shenley, Hertfordshire (Middlesex County Council's residential mental-deficiency colony opened in 1931 — matching his 1921 Census annotation 'Not fit') of Pulmonary Tuberculosis ('many months'), registered by Acting Medical Superintendent Dr. E. D. Taylor.",
+      "A targeted press and inquest sweep across 1930–1935 confirms Jack Malcolm Calvert's death in Q2 1934 (Barnet RD, aged 23) attracted no inquest or newspaper report, consistent with natural illness rather than accident."
     ],
     "parents": [
       "george_calvert",
@@ -3162,7 +3258,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Pushing behind [[elisha_linnell_sr|Elisha Linnell Sr.]]'s 1784 marriage uncovers a remarkably tight 'Old Testament' Linnell kinship corridor across West Northamptonshire: freeholder Abraham Linnel voting in Pattishall in the April 1748 Poll Book (ten years before Elisha Sr.'s birth); servant Amos ('Amas') Linnell in Bugbrooke in 1777 (exact village Elisha lived in 1784!); and prosperous Daventry milliner/draper Christian Linnell (1789 Sun Fire Policy MS 11936/364/563662, will PROB 11/1556/406) insuring property on Abbey End — the exact street where [[charles_linnell|Charles Linnell]] later resided!",
-      "Best of all, Phase 4 separated the four contemporary Elisha Linnells: (1) Older Elisha Linnell of Maidford, thirdborough & farmer (m. Sarah Brown 1762; m. Ann Wilkins 1789 at Preston Capes; leased Canons Ashby 1797; retired from Crockwell Farm, Eydon in March 1806 selling 400 wool fleeces & two Maidford houses — prime uncle/cousin); (2) Younger Elisha Linnell of Crockwell House (c.1772–21 Nov 1858, age 86, likely Older Elisha's son); (3) Braunston's 1777 Militia Elisha; and (4) our direct ancestor [[elisha_linnell_sr|Elisha Linnell Sr.]] (c.1758–1829)."
+      "Best of all, Phase 4 separated the four contemporary Elisha Linnells: (1) Older Elisha Linnell of Maidford, thirdborough & farmer (m. Sarah Brown 1762; m. Ann Wilkins 1789 at Preston Capes; leased Canons Ashby 1797; retired from Crockwell Farm, Eydon in March 1806 selling 400 wool fleeces & two Maidford houses — prime uncle/cousin); (2) Younger Elisha Linnell of Crockwell House (c.1772–21 Nov 1858, age 86, likely Older Elisha's son); (3) Braunston's 1777 Militia Elisha; and (4) our direct ancestor [[elisha_linnell_sr|Elisha Linnell Sr.]] (c.1758–1829).",
+      "An early Northampton Mercury notice (20 March 1780) records Christian Linnell settling the estate and outstanding accounts of 'the late Mrs. Linnell, Milliner, of Daventry' — placing the family's Daventry town trades well before Charles Linnell's nineteenth-century plumbing business."
     ],
     "parents": [
       "ancient_linnell"
@@ -3276,7 +3373,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Elloe Wapentake, South Lincs",
     "relation": "4×–5× Great-Grandparents (South Lincolnshire Fenland Roots)",
     "tagline": "How the aristocratic-sounding middle names Adlard, Mowbray, and Blythe all converged inside a 3-mile silt-fen triangle between Gedney, Fleet, and Holbeach.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/clippings/fmp_sweep_1807_william_loughton_rose_crown.jpg",
+        "caption": "PRIMARY CLIPPING · Stamford Mercury (6 Nov 1807, p. 4): Auction notice referencing 'the House of William Loughton, called the Rose and Crown, at Gedney Dike' and neighbouring occupier 'Mr. Henry Loughton.'"
+      }
+    ],
     "locations": [
       "nth_gedney",
       "nth_gedney_dyke",
@@ -3287,7 +3389,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "What once seemed a puzzle of grand Loughton middle names — Adlard, Mowbray, and Blythe — snaps into crystal focus inside Lincolnshire's Wapentake of Elloe (Gedney, Gedney Dyke, Fleet, Holbeach, and Whaplode). From Adlard Welby (lord of Gedney 1564) and Adlard Stukeley of Holbeach (d. 1706) to yeoman Samuel Adlard (1681–91), 'Adlard' was Elloe's signature badge.",
-      "Even better: a 30 June 1819 wedding at Fleet (the exact year before [[james_loughton_sr|Martha Mowbray Chapman]] was born in Gedney!) was witnessed side by side by Cook Blythe Chapman and Henry Mowbray — explaining in one stroke why Martha carried 'Mowbray' and why her grandson [[harry_blythe_loughton|Pte. Harry Blythe Loughton]] (and son Cooke Blythe Loughton, b. 1846) carried 'Blythe'!"
+      "Even better: a 30 June 1819 wedding at Fleet (the exact year before [[james_loughton_sr|Martha Mowbray Chapman]] was born in Gedney!) was witnessed side by side by Cook Blythe Chapman and Henry Mowbray — explaining in one stroke why Martha carried 'Mowbray' and why her grandson [[harry_blythe_loughton|Pte. Harry Blythe Loughton]] (and son Cooke Blythe Loughton, b. 1846) carried 'Blythe'!",
+      "Georgian Lincolnshire press sweeps document the Fenland Loughton and Chapman households in vivid detail: the Stamford Mercury (6 November 1807, p. 4) locates William Loughton as innkeeper of 'the Rose and Crown, at Gedney Dike' alongside Henry Loughton occupying neighbouring Fleet lands (and operating as grocer, bakehouse, and wheelwright at Fosdyke Fen in 1807), while the Lincolnshire Chronicle (7 February 1849) records the estate assignment of Gedney farmer Cook Blythe Chapman."
     ],
     "parents": [
       "ancient_paternal_allied"
@@ -3300,6 +3403,10 @@ window.HERITAGE_PEOPLE = [
       {
         "label": "TNA PROB 11/491/249 (Adlard Stukeley, 1706)",
         "url": "https://discovery.nationalarchives.gov.uk/details/r/D612470"
+      },
+      {
+        "label": "Stamford Mercury (6 Nov 1807, p. 4) — William & Henry Loughton, Gedney Dike",
+        "url": "https://www.findmypast.co.uk/image-viewer?issue=BL%2F0000237%2F18071106&page=4&article=022"
       }
     ],
     "tier": "standard",
@@ -3340,6 +3447,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/greens_norton_st_bartholomew.jpg",
         "caption": "The ironstone parish church of St Bartholomew, Greens Norton, Northamptonshire, where direct ancestors Elisha Linnell Sr. (c.1758–1829) and Emma ('Amy') Piercy (1761–1848) were married on 20 May 1784."
+      },
+      {
+        "src": "photos/clippings/fmp_sweep_1785_elisha_linnell_sheep_reward.jpg",
+        "caption": "PRIMARY CLIPPING · Northampton Mercury (17 Dec 1785, p. 1): 'SHEEP-STEALERS.' — signed Five Guineas reward notice by Elisha Linnell after a fat ewe was stolen from Crockwell-Hill, Canons Ashby."
       }
     ],
     "locations": [
@@ -3358,7 +3469,8 @@ window.HERITAGE_PEOPLE = [
       "Returning to Daventry at the peak of the coaching era (when 250+ coaches thundered through weekly to the Wheatsheaf and Saracen's Head), Elisha worked gruelling shifts as a horsekeeper changing teams day and night, baptizing eleven children at Holy Cross (1785–1806), including [[charles_linnell|Charles]], [[edward_linnell_1803|Edward]] (1803), John (m. Harriet Haddon), and Catherine (whose daughter Mary Ann Faulkner emigrated to Nelson, New Zealand in 1856!). Buried 23 Feb 1829 aged 70; widow Emma lived with son Edward on High Street until 1848 aged 88.",
       "Findmypast Northamptonshire Parish Registers (1538–1784) unlock Emma Piercy's exact baptism and parents: 'Eme Pearcy', baptized 16 September 1761 at St Martin's, Litchborough (adjacent to Greens Norton), daughter of Thomas & Mary Pearcy. Elisha Linnell Sr. (b. c.1759, buried 23 Feb 1829 Daventry aged 70) married Emma by Licence on 20 May 1784 styled 'of Bugbrooke, Husbandman'. Because Bugbrooke and Stowe Nine Churches/Everdon baptisms skip 1748–1781 in the census, his c.1759 baptism sits behind an archival register gap (earlier unlinked Northants namesakes include Elisha Linnel bap. 2 May 1736 at Stowe Nine Churches to Elisha & Dorothy, and Elisha bap. 13 May 1731 at Great Brington to Henry & Ann, with Northants Linnell wills reaching 1516).",
       "Can we push behind Elisha Linnell Sr. (b. c.1758/59)? Our exhaustive audit of all 25 Linnells on the 1777 Northamptonshire Militia Lists plus TNA Discovery and London Archives Stowe deeds (A/CSC/1931–1939) uncovered two striking new leads — a second young Daventry Linnell under 'Clerks and Apprentices' (p. 44) and 'George Linnell, labourer' living two lines from 'Arthur Percey, butcher' in Litchborough (p. 48) — while proving that Stowe, Braunston, Aston-le-Walls, Pattishall (framework-knitter Abraham Linnell, d. pre-1780), and Maidford formed one tight yeoman kin-network. Honestly, however, proving Elisha Sr.'s exact father hits a genuine open-online archival wall because 1750–65 baptisms (Braunston/Maidford/Bugbrooke/Stowe/Everdon), the May 1784 Peterborough Marriage Licence Bond, and Archdeaconry of Northampton wills remain offline in manuscript at Northamptonshire Archives.",
-      "A direct Findmypast sweep of all 316,691 Northamptonshire Baptisms confirmed ZERO Elisha/Elias/Elijah Linnell baptisms exist anywhere in the county between 1748 and 1766 (only 1731 Great Brington, 1736 Stowe Nine Churches, and 1747 Everdon) — proving the mid-1700s baptismal gap is real. However, Findmypast's Northamptonshire & Rutland Probate Index just uncovered the EXACT silver-bullet Archdeaconry wills waiting at Northamptonshire Archives: **Amos Linnell, husbandman of Bugbrooke (Will proved 14 August 1773)** — prime father candidate matching Elisha Sr.'s own 'husbandman of Bugbrooke' status! — alongside **Elisha Linnell of Bugbrooke (yeoman, Will+Codicil 12 Aug 1809)**, **Elisha Linnell of Stowe Nine Churches (yeoman, Will 18 Sep 1756)**, **Abraham Linnell of Pattishall (framework knitter, Will 13 Apr 1776)**, and **Elisha Linnell of Daventry (grocer, Will 31 Oct 1829)**."
+      "A direct Findmypast sweep of all 316,691 Northamptonshire Baptisms confirmed ZERO Elisha/Elias/Elijah Linnell baptisms exist anywhere in the county between 1748 and 1766 (only 1731 Great Brington, 1736 Stowe Nine Churches, and 1747 Everdon) — proving the mid-1700s baptismal gap is real. However, Findmypast's Northamptonshire & Rutland Probate Index just uncovered the EXACT silver-bullet Archdeaconry wills waiting at Northamptonshire Archives: **Amos Linnell, husbandman of Bugbrooke (Will proved 14 August 1773)** — prime father candidate matching Elisha Sr.'s own 'husbandman of Bugbrooke' status! — alongside **Elisha Linnell of Bugbrooke (yeoman, Will+Codicil 12 Aug 1809)**, **Elisha Linnell of Stowe Nine Churches (yeoman, Will 18 Sep 1756)**, **Abraham Linnell of Pattishall (framework knitter, Will 13 Apr 1776)**, and **Elisha Linnell of Daventry (grocer, Will 31 Oct 1829)**.",
+      "Eighteenth-century issues of the Northampton Mercury preserve Elisha Linnell's own voice in print: on 17 December 1785 (p. 1), 'ELISHA LINNELL' offered a signed Five Guineas reward after sheep-stealers slaughtered a fat ewe in 'a Close called Crockwell-Hill, in the Parish of Cannons Ashby' and hid its head and skin in a straw stack. Nearly half a century later (19 October 1833), the paper reported a younger Canons Ashby/local Elisha Linnell forensically matching a stolen five-ounce strip of bacon straight back onto the cut edge of his own flitch in court."
     ],
     "parents": [
       "ancient_linnell"
@@ -3371,6 +3483,10 @@ window.HERITAGE_PEOPLE = [
       {
         "label": "Greens Norton 1784 Marriage Register (Entry 137)",
         "url": "http://www.tinstaafl.co.uk/eandwhmi/northamptonshire/church%20pages/greens_norton.html#1780"
+      },
+      {
+        "label": "Northampton Mercury (17 Dec 1785, p. 1) — Elisha Linnell Sheep-Stealers Reward",
+        "url": "https://www.findmypast.co.uk/image-viewer?issue=BL%2F0000317%2F17851217&page=1&article=011"
       }
     ],
     "tier": "featured",
@@ -3435,6 +3551,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/christ_church_oxford_tom_quad.jpg",
         "caption": "Tom Quad and Tom Tower, Christ Church, Oxford — institutional landlord of 10 Market Place, Daventry (endowed from Daventry Cluniac Priory by Cardinal Wolsey in 1525), whose estate ledgers pinpoint Charles Linnell's lead-casting workshop."
+      },
+      {
+        "src": "photos/clippings/fmp_sweep_1861_charles_linnell_spectacles.jpg",
+        "caption": "PRIMARY CLIPPING · Northampton Mercury (22 Jun 1861, p. 8): Daventry County Court suit 'Linnell, painter, v. Charles Peet, chimney sweep' over a broken pair of spectacles without which Charles 'could not work at the finer branch of his trade.'"
       }
     ],
     "locations": [
@@ -3584,6 +3704,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/news_1884_john_hilton_kay_heywood.jpg",
         "caption": "PRIMARY CLIPPING · Heywood Advertiser (26 Dec 1884, p. 9): 'Since the Starkeys left Heywood the hall has been occupied by Mr. John Hilton Kay, who committed suicide there...'"
+      },
+      {
+        "src": "photos/clippings/fmp_sweep_1885_john_hilton_kay_retraction.jpg",
+        "caption": "PRIMARY CLIPPING · Heywood Advertiser (9 Jan 1885, p. 4): 'A CORRECTION.' — formal newspaper retraction apologising for wrongly attributing the Heywood Hall suicide to John Hilton Kay."
+      },
+      {
+        "src": "photos/clippings/fmp_sweep_1836_james_kay_heywood_suicide.jpg",
+        "caption": "PRIMARY CLIPPING · London Evening Standard (15 Oct 1836, p. 2, citing Manchester Guardian/Chronicle): Report that John Hilton Kay's son, James Kay of Heywood Hall, died by suicide in his bedroom."
       }
     ],
     "locations": [
@@ -3639,6 +3767,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/sibsey_trader_windmill_lincs.jpg",
         "caption": "Sibsey Trader Mill, Lincolnshire — iconic six-sailed nineteenth-century Fenland tower windmill evoking the hereditary corn-milling world of James Loughton and James Adlard Loughton."
+      },
+      {
+        "src": "photos/clippings/fmp_sweep_1807_william_loughton_rose_crown.jpg",
+        "caption": "PRIMARY CLIPPING · Stamford Mercury (6 Nov 1807, p. 4): Earlier Gedney Dike Loughton kin — 'the House of William Loughton, called the Rose and Crown, at Gedney Dike' and 'Mr. Henry Loughton.'"
       }
     ],
     "locations": [
@@ -3755,7 +3887,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Son of Hellidon's hereditary [[hellidon_perkins_watkins_1700|Watkins]] carpenters, Charles married Ann Perkins in Q1 1845 (Daventry RD), raising [[levi_watkins|Levi]] (1847), Charles (1851), Andrew (1853, carpenter of 33 Warwick St, Daventry), and [[henry_linnell|Ann ('Annie') Perkins Watkins]] (1855) on Cox's Lane, Hellidon.",
-      "Crucially, the 1881 Census proved Ann was still alive beside Charles (aged 57, ruling out an unrelated 1865 death!) while caring for 7-year-old grandson Levi Charles Watkins — named in honour of their 17-year-old son [[levi_watkins|Levi]], who perished in the 1864 Claydon well rescue."
+      "Crucially, the 1881 Census proved Ann was still alive beside Charles (aged 57, ruling out an unrelated 1865 death!) while caring for 7-year-old grandson Levi Charles Watkins — named in honour of their 17-year-old son [[levi_watkins|Levi]], who perished in the 1864 Claydon well rescue.",
+      "Northamptonshire newspaper archives capture the rough reality of the Hellidon Watkins–Perkins trades: on 24 January 1874 (Northampton Mercury, p. 8), pump-makers John and Thomas Watkins sued local relative/employer Edward Newitt Perkins over well-and-pump work described in court as 'nasty and dangerous,' testifying to the customary wage of '3s. a day in money and 1s. a day for beer.'"
     ],
     "parents": [
       "hellidon_perkins_watkins_1700"
@@ -4081,6 +4214,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/census_1901_henry_linnell_34_stewart_st.jpg",
         "caption": "PRIMARY RECORD · 1901 Census (34 Stewart Street, Chilvers Coton, Nuneaton): Builder Henry Linnell, wife Annie Perkins Watkins, children Harry Charles, Annie & Margaret, and Welsh terracotta modeller boarder Lewellyn Davies."
+      },
+      {
+        "src": "photos/clippings/fmp_sweep_1934_henry_linnell_funeral.jpg",
+        "caption": "PRIMARY CLIPPING · Midland Counties Tribune (23 Feb 1934, p. 8): Funeral report of Henry Linnell (aged 77, of 34 Stewart Street, Nuneaton) at Chilvers Coton Churchyard — bearers from the Operative Bricklayers' Society, mourners including son Harry, grandson H. W. Linnell, and nephew & niece Mr. and Mrs. Levi Watkins."
       }
     ],
     "locations": [
@@ -5896,6 +6033,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/handbag11_1888_longton_probate_bill_p1.jpg",
         "caption": "WINIFRED'S HANDBAG ARCHIVE · H. J. Longton's Probate Bill (12 Jan – 2 Feb 1888), proving Robert Dawson Kay hired Warrington solicitor H. J. Longton ('another lawyer') and called at his Warrington office in person on 28 Jan, 1, 2, 6, 7 & 8 Feb 1888."
+      },
+      {
+        "src": "photos/clippings/fmp_sweep_1906_robert_dawson_kay_acquittal.jpg",
+        "caption": "PRIMARY CLIPPING · Birmingham Daily Gazette (1 Nov 1906, p. 6): 'MANAGER GOT TIRED BUT IS ACQUITTED OF CHARGE OF THEFT' — full report of Robert Dawson Kay's Birmingham Quarter Sessions acquittal."
       }
     ],
     "locations": [
@@ -6173,7 +6314,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Baptized on 31 March 1793 in Newburn, Northumberland to William and Elizabeth Caselaw (Tessa's 4× great-grandparents, anchored in Northumberland/Durham Caselaw records back to 1734/1752), John Caselaw married Tanfield-born Frances Newton at Esh, County Durham on 26 November 1812.",
-      "After baptizing daughter Mary Caselaw at Esh Laude RC Chapel in February 1820 (and younger children Frances and William at St Thomas Aquinas RC, Stella, Blaydon), John rose to become a prosperous Merchant Tailor and Gentleman at Stella, Ryton, Durham (1851 Census HO107/2403/446/20), leaving a formal Durham Will (DPR/I/1/1852/C2) in 1852."
+      "After baptizing daughter Mary Caselaw at Esh Laude RC Chapel in February 1820 (and younger children Frances and William at St Thomas Aquinas RC, Stella, Blaydon), John rose to become a prosperous Merchant Tailor and Gentleman at Stella, Ryton, Durham (1851 Census HO107/2403/446/20), leaving a formal Durham Will (DPR/I/1/1852/C2) in 1852.",
+      "Early North East newspaper notices (Newcastle Courant, 24 February 1816 & 29 April 1842) record the local Caselaw circle at Hexham (linen draper John Caselaw) and an endearing seasonal note from Stella, Durham — where 'Mr. John Caselaw, Stella' saw his beehives swarm remarkably early in April 1842 — right where the Caselaw, Ogilvie, and Macklam families converged."
     ],
     "parents": [
       "ancient_sowerby_ogilvie_macklam"
@@ -7206,24 +7348,30 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "thomas_aris_sr_sandwich",
-    "name": "Thomas Aris Sr. (c.1804–1855) — Sandwich Gaol Governor",
+    "name": "Thomas Aris Sr. (c.1800–1855) — Sandwich Gaol Governor",
     "shortName": "Thomas Aris Sr. (1804)",
     "gen": 0,
     "branch": "maternal",
     "direct": true,
     "tier": "standard",
-    "dates": "c.1804 – 1855",
+    "dates": "c.1800 – 13 Aug 1855",
     "roleShort": "Governor of Sandwich Gaol (1832–51)",
     "relation": "Tessa's 3× great-grandfather",
     "tagline": "Served for two decades as Governor of Sandwich Gaol in Kent; grandfather of Camden Square's Stella Bedford (Alice Aris).",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/clippings/fmp_sweep_1855_thomas_aris_sandwich_gaol_death.jpg",
+        "caption": "PRIMARY CLIPPING · Dover Telegraph (25 Aug 1855, p. 8): 'Aug. 13, of apoplexy, Mr. Thomas Aris, Governor of Sandwich Prison, aged 55 years.'"
+      }
+    ],
     "locations": [
       "se_sandwich_gaol_guildhall",
       "se_st_clements_sandwich",
       "se_sandwich_kent"
     ],
     "bio": [
-      "Presided over Sandwich Gaol in Kent from at least 1832 through 1851, baptizing son [[thomas_aris|Thomas Aris Jr.]] (later London Customs Gauger) at Norman St Clement's Church, Sandwich — the furthest verifiable anchor of the Aris / Bedford line."
+      "Presided over Sandwich Gaol in Kent from at least 1832 through 1851, baptizing son [[thomas_aris|Thomas Aris Jr.]] (later London Customs Gauger) at Norman St Clement's Church, Sandwich — the furthest verifiable anchor of the Aris / Bedford line.",
+      "Kentish newspapers pin down both his exact death and his wife's official role: the Dover Telegraph (25 August 1855, p. 8) announces 'Aug. 13, of apoplexy, Mr. Thomas Aris, Governor of Sandwich Prison, aged 55 years' (fixing his birth around 1800), while the Kent Herald (18 October 1855, p. 3) confirms that Mrs. Aris served officially alongside him as Matron of Sandwich Gaol. Earlier Quarter Sessions and Assizes reports (1830, 1841, 1843) record Thomas testifying as gaoler. (Note: he is entirely distinct from his namesake Thomas Aris, Governor of Coldbath Fields Prison in London, 1797–1839.)"
     ],
     "parents": [],
     "sources": [],
@@ -10549,14 +10697,20 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/winlaton_stella_tyneside.jpg",
         "caption": "Eighteenth-century Path Head Water Mill at Summerhill on the historic Stella Hall estate between Winlaton, Stella, and Blaydon-on-Tyne — evoking the industrial river-valley world of Tyneside ancestors John Caselaw (1793–1852) and George John Ogilvie (bap. 1843)."
+      },
+      {
+        "src": "photos/clippings/fmp_sweep_1915_ogilvie_macklam_funeral.jpg",
+        "caption": "PRIMARY CLIPPING · Blaydon Courier (1 May 1915, p. 4): Blaydon Cemetery funeral report uniting the Ogilvie, Macklam, and Caselaw families — naming sons David, William, and George J. Ogilvie, brother-in-law Anthony Macklam, Dr. J. H. Ogilvie (Birtley), and Mr. Wm. Caselaw."
       }
     ],
     "locations": [
-      "ne_winlaton_blaydon_ogilvie"
+      "ne_winlaton_blaydon_ogilvie",
+      "ne_blaydon_cemetery_ogilvie"
     ],
     "bio": [
       "Baptised **31 July 1843** in Newcastle upon Tyne to [[david_aitken_ogilvie|David Aitken Ogilvie]] & [[mary_caselaw|Mary Caselaw]] and enumerated aged 7 at 24 High Street, Blairgowrie in 1851, George John returned south to his mother's Tyneside/Stella heartland and married Blaydon-born **Annie Daglish** in Q4 1864 (Gateshead 10A/929).",
-      "Across the 1871, 1881, and 1891 Censuses (Burn Side, Bridge Street & 13 Mabel Street, **Winlaton, Gateshead**), George worked as a foundry cupola man and raised five children: **Mary** (1866), **David** (1868, iron founder), **Jane** (1871), **William** (1876, apprentice fitter), and **George Ogilvie** (1879). When his widow Annie ('Mrs. Ogilvie') was buried in Blaydon in **May 1915** (*Blaydon Courier*, 1 May 1915), her mourners included brother-in-law [[anthony_macklam|Anthony Macklam]] and nephews [[james_macklam|James]] & [[edwin_ogilvie_macklam|Edwin Ogilvie Macklam]]!"
+      "Across the 1871, 1881, and 1891 Censuses (Burn Side, Bridge Street & 13 Mabel Street, **Winlaton, Gateshead**), George worked as a foundry cupola man and raised five children: **Mary** (1866), **David** (1868, iron founder), **Jane** (1871), **William** (1876, apprentice fitter), and **George Ogilvie** (1879). When his widow Annie ('Mrs. Ogilvie') was buried in Blaydon in **May 1915** (*Blaydon Courier*, 1 May 1915), her mourners included brother-in-law [[anthony_macklam|Anthony Macklam]] and nephews [[james_macklam|James]] & [[edwin_ogilvie_macklam|Edwin Ogilvie Macklam]]!",
+      "Batch 3 press sweeps unearthed George John Ogilvie's exact son David Aitken Ogilvie's baptism at Stella, Durham (8 March 1868, father George John Ogilvie, furnaceman) and George's own moving April 1915 funeral report at Blaydon Cemetery (Blaydon Courier, 1 May 1915, p. 4), which brought all three maternal North East clans together around his grave: sons David, William, and George J. Ogilvie (Jesmond), cousin Dr. J. H. Ogilvie (Birtley), brother-in-law [[anthony_macklam|Anthony Macklam]] with nephews [[james_macklam|James]] and [[edwin_ogilvie_macklam|Edward]] and nieces Edie and Georgina Macklam, and kinsman Mr. Wm. Caselaw."
     ],
     "sources": [
       {
@@ -10566,6 +10720,10 @@ window.HERITAGE_PEOPLE = [
       {
         "label": "Findmypast 1891 Census — 13 Mabel St, Winlaton",
         "url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1891%2F0028747801"
+      },
+      {
+        "label": "Blaydon Courier (1 May 1915, p. 4) — Ogilvie / Macklam / Caselaw Funeral",
+        "url": "https://www.findmypast.co.uk/image-viewer?issue=BL%2F0001758%2F19150501&page=0004&article=082"
       }
     ]
   },
@@ -10587,6 +10745,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/handbag_1901_todd_solicitor_burch_estate.jpg",
         "caption": "THE ARCHIVAL KEY · W. Henry Todd's 26 February 1901 letter 're Burch decd' from Winifred's handbag — tracing Aunt Sarah Burch's estate to administratrix Jane Elizabeth Latham, whose 1864 marriage register proved father Richard Burch, Gas Engineer of Heywood!"
+      },
+      {
+        "src": "photos/clippings/fmp_sweep_1837_richard_burch_locomotive_patent.jpg",
+        "caption": "PRIMARY CLIPPING · Morning Advertiser (2 Mar 1837, p. 3): Sealed 16 Feb 1837 patent granted to 'Richard Burch, of Heywood, in the county of Lancaster, mechanist' for locomotive, railway, and marine steam-engine improvements."
+      },
+      {
+        "src": "photos/clippings/fmp_sweep_1851_richard_burch_platt_loom_patent.jpg",
+        "caption": "PRIMARY CLIPPING · Nottingham Journal (8 Aug 1851, p. 7): 'List of New Patents' — joint weaving-loom patent granted to Oldham engineering titan John Platt and 'Richard Burch, of Heywood, in the same county, manager.'"
       }
     ],
     "locations": [
@@ -10596,7 +10762,8 @@ window.HERITAGE_PEOPLE = [
     "bio": [
       "Unlocked entirely through the 26 February 1901 Manchester solicitor's letter ('re Burch decd') preserved inside granddaughter [[winifred_kay|Winifred Kay]]'s handbag, Richard Burch (c. 1799/1800 – prob. Q1 1870, Stockport RD aged 70) stands out as one of the most remarkable mechanical minds in the entire paternal tree — launching a four-generation chain of British patent-holding inventors on the Burch–Kay–Donnaven line!",
       "In 1827, Richard Burch married '... Hope' at St Michael & All Angels, Ashton-under-Lyne (confirmed by Mother's Maiden Name 'HOPE' on all four civil-registered Heywood sons born 1838–1844). Moving between Bury (where daughters [[mary_ann_burch_kay|Mary Ann]], c.1829, and [[burch_aunts_latham|Jane Elizabeth]], c.1836–37, were born) and Heywood, Richard became Manager of the Heywood Gas Works at Hooley Bridge (1841 Directory) and resided on Queen Street, Heywood (1850 Directory) — mere streets from [[hilton_kay|Hilton Kay, Esq.]] of St. James' Square, directly explaining how Hilton met and married Mary Ann Burch in September 1852!",
-      "Even more remarkably, in 1837 'Richard Burch, of Heywood, in the County of Lancaster, Mechanist' secured British Patent No. 7301 for 'Certain improvements in locomotive steam engines to be used either upon rail or other roads; which improvements are also applicable to marine and stationary steam engines' — the ingenious Burch Oscillating-Cylinder Opposed-Piston Steam Locomotive, illustrated in The London Journal of Arts & Sciences (Vol. XI, 1838) and profiled in Douglas Self's Museum of Retro Technology! He signed in person as 'Richard Burch, Gas Engineer' at daughter Jane Elizabeth's 22 December 1864 wedding at St Paul's, Halliwell, Bolton, and probably died in Q1 1870 aged 70 in Stockport RD (the exact district & adjacent page to his tin-plate-worker son Alfred Burch of 46 Hyde Lane, Hyde, d. 4 March 1873)."
+      "Even more remarkably, in 1837 'Richard Burch, of Heywood, in the County of Lancaster, Mechanist' secured British Patent No. 7301 for 'Certain improvements in locomotive steam engines to be used either upon rail or other roads; which improvements are also applicable to marine and stationary steam engines' — the ingenious Burch Oscillating-Cylinder Opposed-Piston Steam Locomotive, illustrated in The London Journal of Arts & Sciences (Vol. XI, 1838) and profiled in Douglas Self's Museum of Retro Technology! He signed in person as 'Richard Burch, Gas Engineer' at daughter Jane Elizabeth's 22 December 1864 wedding at St Paul's, Halliwell, Bolton, and probably died in Q1 1870 aged 70 in Stockport RD (the exact district & adjacent page to his tin-plate-worker son Alfred Burch of 46 Hyde Lane, Hyde, d. 4 March 1873).",
+      "Findmypast newspaper sweeps (1837–1861) reveal Richard Burch as a three-time Victorian industrial inventor rather than a single-patent mechanist: alongside his February 1837 locomotive steam-engine patent (No. 7301, Morning Advertiser 2 Mar 1837, p. 3), he obtained a second patent in November 1837 for improvements in manufacturing coal gas (Nottingham Journal 8 Dec 1837; Railway Times 19 May 1838), and in August 1851 co-patented power-loom weaving improvements directly alongside famous Oldham machinery titan John Platt (Nottingham Journal 8 Aug 1851, p. 7). Like many pioneering inventors, commercial fortune proved volatile: London Gazette bankruptcy notices in October 1854 and September 1861 record him as a 'bobbin maker and grocer, late of Heywood' and Bury."
     ],
     "sources": [
       {
@@ -10610,6 +10777,14 @@ window.HERITAGE_PEOPLE = [
       {
         "label": "Ashton-under-Lyne Parish Register (1827): Richard Burch & ... Hope",
         "url": "https://www.lan-opc.org.uk/"
+      },
+      {
+        "label": "Morning Advertiser (2 Mar 1837, p. 3) — Locomotive Patent",
+        "url": "https://www.findmypast.co.uk/image-viewer?issue=BL%2F0001427%2F18370302&page=3&article=030"
+      },
+      {
+        "label": "Nottingham Journal (8 Aug 1851, p. 7) — Platt & Burch Loom Patent",
+        "url": "https://www.findmypast.co.uk/image-viewer?issue=BL%2F0002131%2F18510808&page=7&article=078"
       }
     ]
   },
@@ -10765,6 +10940,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/handbag14_1888_jan28_curnock_p6.jpg",
         "caption": "WINIFRED'S HANDBAG ARCHIVE · Page 6 of Eliza Ann Curnock's 28 January 1888 letter: 'Don't treat me with contemptuous silence, an answer either way will oblige me. Your affte Cousin, Eliza A. Curnock.'"
+      },
+      {
+        "src": "photos/clippings/fmp_sweep_1917_eliza_ann_curnock_obit.jpg",
+        "caption": "PRIMARY CLIPPING · Buxton Herald (17 Oct 1917, p. 4): 'DEATH OF MRS. CURNOCK.' — obituary praising her as Wesleyan Circuit Stewardess, President of the British Women's Temperance Association, and noting her 18 Oct 1917 burial at Heywood Cemetery."
       }
     ],
     "locations": [
@@ -10775,7 +10954,9 @@ window.HERITAGE_PEOPLE = [
       "wal_arnesby_colwyn_bay",
       "nth_74_long_st_middleton",
       "wal_ivy_house_middletown_welshpool",
-      "nth_dawson_fold_heywood_land"
+      "nth_dawson_fold_heywood_land",
+      "nth_heywood_cemetery",
+      "se_st_albans_wesleyan_curnock"
     ],
     "bio": [
       "Unmasked from [[hilton_kay|Hilton Kay]]'s 30 November 1887 Latchford deathbed letter ('Mrs Curnock came & stopt all day with us. She told me that she has made a fresh Will, since Curnock's Death... Mrs Curnock has got him [Alfred Grundy] to reduce his Interest from 5 £% to £4% that will save me £4 a Year'), Eliza Ann Nuttall (b. c.1833–34, Birtle-cum-Bamford / Heap) was Hilton Kay's prosperous maternal first cousin!",
@@ -10789,7 +10970,8 @@ window.HERITAGE_PEOPLE = [
       "SOLVING WHO BOUGHT ALFRED'S 300-YEAR HEYWOOD SHARE (1 FEBRUARY 1888 — H. J. LONGTON'S PROBATE BILL): Page 1 of Warrington solicitor Henry John Longton's original three-page Bill of Costs for proving [[hilton_kay|Hilton Kay]]'s will (12 January – 13 February 1888, £5 5s. 0d., preserved in [[winifred_kay|Winifred]]'s handbag) delivers the stunning sequel to Eliza Ann's grieving 11 January 1888 letter from Ivy House, Middletown: rather than watch the three-century [[dawson_fold_heywood_1588|Dawson Fold]] estate pass to strangers, Eliza Ann stepped in personally! On 30 January 1888 Longton wrote to [[alfred_hilton_kay|Alfred Kay]] that 'the Will was required for proving as Mrs Curnock's Solicitors advised it necessary,' and on 1 February 1888 Messrs. Grundy & Son in Manchester informed Longton 'he had received a telegram from Mrs Curnock that she had arranged with Mr Alfred Kay and he had agreed to sell his share.' Keeping the ancestral freehold inside the Dawson-Kay bloodline explains why Alfred trusted her with his 'Parcel of Deeds' before sailing to New York in April 1889 — and why she stayed his family's devoted lifelong benefactor until her death in 1917.",
       "THE EXACT BUYOUT PRICE — £220 (£110 EACH) OVER THE £400 MORTGAGE (21 JANUARY 1888): Ten days after her grieving 11 January letter from Ivy House, Middletown (and eleven days before her 1 February telegram to Grundy!), Eliza Ann wrote again to [[alfred_hilton_kay|Alfred]] in Retford (arrival postmark RETFORD B JA 23 88): 'Robert has offered his share in your Father's property to me... I have written him by this post offering him £220 for his & your shares in the Estate over & above the Mortgage [£400 = £620 total]... you & Bob would Each receive £110 — that is supposing that you agree to my offer.' She explained she had tried to buy only Bob's half (because 'Bob says that he is thinking of taking his Wife & family to America & is so urgent to sell'), but mortgagee Alfred Grundy refused to split the mortgage — noting candidly 'we have not let a building plot for years now' yet generously offering to arrange a separate mortgage if Alfred wanted to keep his half! Seventeen years later, in September 1905 ('SP 05', addressed to Mrs. A. H. Kay at newly discovered 38 Oaston Road, Nuneaton — three months before [[winifred_kay|Winifred]] was born), 71-year-old Eliza Ann closed with a sensational postscript: 'Oh! you wanted to know on what pretext he borrowed that money from me. He gave me the idea that he was going to furnish a shop with India Rubber & put Alfred in as Manager. He asked for £20. I sent him £10.'",
       "THE COMPLETE 1 SEPTEMBER 1905 TEMPERANCE CONFESSION ('THE FIRST DAWSON WHO BECAME AN ABSTAINER'): Four newly recovered front pages from 'Ryecroft – Buxton · 1 Sep 1905' join seamlessly onto Dose 12's closing sheet addressed to [[eliza_ann_donnaven|Mrs. A. H. Kay]] at 38 Oaston Road, Nuneaton, revealing a deeply candid family struggle with alcohol across the Kay and Dawson lines: 'I was sorry to read the contents of your letter; it was so sad, & I feel so unable to help to remedy matters, if A. [Alfred] will not abstain from the Drink! I should have thought he would have taken warning by his Uncles & Father's sad Ends, & at least let it alone! It is the curse of our Country. I do hope you will teach your Children never to touch it. It is 44 years since I signed the pledge [1861] & have kept it faithfully to my great Joy & comfort. I believe I was the first \"Dawson\" who became an abstainer, & shall always be thankful that I did. For one thing I should never have had my good husband otherwise, for he would never have married a woman who was not. I always say I had one of the best Mothers in the world & one of the best Husbands... I am not a narrow, bigoted Teetotaler, but I do wish every woman abstained & taught her children to abstain too... Esther [Sarah Esther Kay] has gone to Bangor again for a week.'",
-      "28 JANUARY 1888 LIFETIME BUY-BACK LETTER (6 PAGES) & 24 JANUARY WELSHPOOL COVER: Dose 14 completes the four-letter January–February 1888 Heywood legal drama! After Alfred failed to answer her 21 January and 24 January ('WELSHPOOL B JA 24 88') letters, she instructed Manchester solicitor Alfred Grundy on Thursday 26 January to convey Robert's share alone — only for Grundy to write back Saturday morning 28 January threatening a compulsory mortgagee sale of BOTH shares ('I still think the best plan will be for me (A.G.) to sell to you as Mortgagee both shares'), observing that Grundy 'does not know you at all, what your position is, or what your habits are.' To shield Alfred from compulsory foreclosure, Eliza Ann enclosed her full schedule of rents and claims (noting Nov 1884 half-year expenses of £10 4s. 7d.), matched Robert's £110 cash payout over the £400 mortgage, and gave Alfred a remarkable written promise: 'I will promise you that you shall have the share back again at any time during my life, when you wish to redeem it — at what it shall cost me now, with any Interest that I may be out of pocket in the meantime' — closing firmly: 'Write as soon as you can. Don't treat me with contemptuous silence, an answer either way will oblige me.' Four days later (1 February 1888), Alfred said yes and she telegraphed Grundy to complete the purchase."
+      "28 JANUARY 1888 LIFETIME BUY-BACK LETTER (6 PAGES) & 24 JANUARY WELSHPOOL COVER: Dose 14 completes the four-letter January–February 1888 Heywood legal drama! After Alfred failed to answer her 21 January and 24 January ('WELSHPOOL B JA 24 88') letters, she instructed Manchester solicitor Alfred Grundy on Thursday 26 January to convey Robert's share alone — only for Grundy to write back Saturday morning 28 January threatening a compulsory mortgagee sale of BOTH shares ('I still think the best plan will be for me (A.G.) to sell to you as Mortgagee both shares'), observing that Grundy 'does not know you at all, what your position is, or what your habits are.' To shield Alfred from compulsory foreclosure, Eliza Ann enclosed her full schedule of rents and claims (noting Nov 1884 half-year expenses of £10 4s. 7d.), matched Robert's £110 cash payout over the £400 mortgage, and gave Alfred a remarkable written promise: 'I will promise you that you shall have the share back again at any time during my life, when you wish to redeem it — at what it shall cost me now, with any Interest that I may be out of pocket in the meantime' — closing firmly: 'Write as soon as you can. Don't treat me with contemptuous silence, an answer either way will oblige me.' Four days later (1 February 1888), Alfred said yes and she telegraphed Grundy to complete the purchase.",
+      "Contemporary press obituaries illuminate both Eliza Ann and her husband Rev. George Curnock's remarkable public standing. Following George's death on 20 July 1887 (Herts Advertiser 23 Jul 1887, p. 5), St Albans mourned its beloved four-year Wesleyan minister and Precentor of the Wesleyan Conference. Thirty years later, the Buxton Herald (17 Oct 1917, p. 4) reported Eliza Ann's death on 15 October 1917 aged 81, celebrating her as a long-serving Wesleyan Circuit Stewardess ('a position not often held by a lady') and President of the local British Women's Temperance Association; she was brought home to Lancashire for burial at Heywood Cemetery on 18 October 1917, with her step-grandson Rev. Eric Waterhouse, M.A., B.D., assisting at the graveside."
     ],
     "sources": [
       {
@@ -10799,6 +10981,14 @@ window.HERITAGE_PEOPLE = [
       {
         "label": "Probate Calendar (1917): Eliza Ann Curnock, Ryecroft, Buxton (£7,376 9s.)",
         "url": "https://probatesearch.service.gov.uk/"
+      },
+      {
+        "label": "Buxton Herald (17 Oct 1917, p. 4) — Death of Mrs. Curnock",
+        "url": "https://www.findmypast.co.uk/image-viewer?issue=BL%2F0001676%2F19171017&page=4&article=054"
+      },
+      {
+        "label": "Herts Advertiser (23 Jul 1887, p. 5) — Rev. George Curnock Obituary",
+        "url": "https://www.findmypast.co.uk/image-viewer?issue=BL%2F0000415%2F18870723&page=5&article=074"
       }
     ],
     "aliases": [

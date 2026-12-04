@@ -2007,7 +2007,7 @@ window.HERITAGE_LOCATIONS = [
     "people": [
       "Old Testament Linnell Cluster (Geoff's 1700s Linnell kin)"
     ],
-    "summary": "Dryden estate parish tied to the older Elisha Linnell (1789 marriage and 1797 Dryden lease D(CA)/752) as well as kin Abraham and Rebecca Linnell.",
+    "summary": "Dryden estate parish tied to the older Elisha Linnell (1789 marriage and 1797 Dryden lease D(CA)/752) as well as kin Abraham and Rebecca Linnell. On 17 December 1785, the Northampton Mercury (p. 1) printed a signed Five Guineas reward notice by Elisha Linnell after sheep-stealers slaughtered a fat ewe in 'a Close called Crockwell-Hill, in the Parish of Cannons Ashby.'",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.15029,-1.15811",
     "precision": "village",
     "confidence": "[LIKELY / STRONG LEAD]",
@@ -3196,7 +3196,7 @@ window.HERITAGE_LOCATIONS = [
       "Fenland Chapman–Mowbray–Adlard (Geoff's 3×–4× great-grandparents)",
       "James Loughton Sr. (Geoff's 2× great-grandfather)"
     ],
-    "summary": "Neighbouring Fenland village one mile north-east of Gedney within the historic South Holland Loughton/Chapman/Mowbray family corridor.",
+    "summary": "Neighbouring Fenland village one mile north-east of Gedney within the historic South Holland Loughton/Chapman/Mowbray family corridor. The Stamford Mercury (6 Nov 1807, p. 4) further reveals that William Loughton kept 'the Rose and Crown, at Gedney Dike' while Henry Loughton occupied adjacent Fleet fenland — proving the Loughton family's Fenland innkeeping and farming roots generations before Nuneaton.",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.81353,0.09412",
     "precision": "village",
     "confidence": "[CONFIRMED]",
@@ -5346,7 +5346,7 @@ window.HERITAGE_LOCATIONS = [
       "Thomas Aris (Tessa's 2× great-grandfather)",
       "Thomas Aris Sr. (1804) (Tessa's 3× great-grandfather)"
     ],
-    "summary": "Historic Cinque Port birthplace (c.1833) of Customs Gauger Thomas Aris, father of Alice Aris / Stella Bedford and maternal grandfather of Ideal Rose Calvert.",
+    "summary": "Historic Cinque Port birthplace (c.1833) of Customs Gauger Thomas Aris, father of Alice Aris / Stella Bedford and maternal grandfather of Ideal Rose Calvert. Extraordinary double ancestral coincidence: on 5 September 1772 (Oxford Journal & Kentish Weekly Post), Matthew Brettingham, Esq. (from the Norwich architectural dynasty on Tessa's Sowerby side) was appointed Collector of the Customs in the Port and Town of Sandwich — the very Cinque Port where Tessa's maternal Aris line served as Sandwich Gaol Governor & Matron (Thomas Aris Sr., d. 13 Aug 1855) and Customs Gauger!",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.27525,1.34083",
     "precision": "town",
     "confidence": "[CONFIRMED]",
@@ -6880,7 +6880,7 @@ window.HERITAGE_LOCATIONS = [
     "people": [
       "G. B. Sowerby I (Tessa's 3× great-grandfather)"
     ],
-    "summary": "West End natural-history gallery and shell showroom of George Brettingham Sowerby I, F.L.S., where specimens from Charles Darwin's HMS Beagle voyage were studied.",
+    "summary": "West End natural-history gallery and shell showroom of George Brettingham Sowerby I, F.L.S., where specimens from Charles Darwin's HMS Beagle voyage were studied. The Morning Herald (30 June 1831, p. 1) reveals that George Brettingham Sowerby I executed an Assignment Indenture for creditors here on 25th June, 1831, assigning his estate to trustees including fellow naturalist Henry Rowe Stutchbury.",
     "precision": "Exact Building",
     "verified_by": "ArcGIS PointAddress (score 99.2) -> 156 Regent Street, West End, Westminster, London, England, W1B 5TB",
     "people_links": [
@@ -13497,6 +13497,176 @@ window.HERITAGE_LOCATIONS = [
         "id": "gordon_roland_calvert",
         "name": "Gordon Roland Calvert",
         "kinship": "Tessa's uncle",
+        "branch": "maternal"
+      }
+    ]
+  },
+  {
+    "id": "nth_heywood_cemetery",
+    "name": "Heywood Cemetery, Rochdale Road East, Heywood, Lancashire OL10 1RL",
+    "region": "Lancashire (Heywood & Bury)",
+    "lat": 53.60022,
+    "lon": -2.1946,
+    "branch": "paternal",
+    "people": [
+      "Eliza Ann (Nuttall) Curnock ('Mrs Curnock', 1835–1917)"
+    ],
+    "summary": "Burial place of Eliza Ann (Nuttall) Curnock ('Mrs Curnock', aunt of Alfred Hilton Kay and wife of Rev. George Curnock), interred here on Thursday 18 October 1917 following her death aged 81 at Buxton. The Buxton Herald (17 Oct 1917, p. 4) notes the service was jointly conducted by Rev. J. H. Clemenson and her step-grandson Rev. Eric Waterhouse, M.A., B.D., remembering her as Buxton's Wesleyan Circuit Stewardess ('a position not often held by a lady') and President of the British Women's Temperance Association.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.60022,-2.1946",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Postcodes.io OL10 1RL (Heywood Cemetery) + Buxton Herald 17 Oct 1917 p. 4",
+    "canonical_url": "https://www.findmypast.co.uk/image-viewer?issue=BL%2F0001676%2F19171017&page=4&article=054",
+    "audit_note": "Heywood Cemetery, Rochdale Road East, Heywood OL10 1RL",
+    "people_links": [
+      {
+        "id": "eliza_ann_nuttall_curnock",
+        "name": "Eliza Ann (Nuttall) Curnock",
+        "kinship": "Geoff's paternal great-great-aunt (by marriage)",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "lon_bridge_st_southwark_easley",
+    "name": "Bridge Street (Southwark Bridge Road), Southwark, London SE1",
+    "region": "London & Greater London",
+    "lat": 51.50697,
+    "lon": -0.092685,
+    "branch": "maternal",
+    "people": [
+      "Joseph Easley (c.1805–1872)"
+    ],
+    "summary": "Southwark coach-making workshop of Joseph Easley (father of Annie, Eliza Clara, and Grace Henrietta Easley), recorded across the London Gazette (19368/19371/19728), The Patriot (30 Mar 1836), and the Weekly Chronicle (5 May 1839) during his 1836–1839 bankruptcy and insolvent-debtor proceedings as 'Joseph Easley, Bridge-street, Southwark, coach-maker' before the family relocated to Camera Square, Chelsea.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.50697,-0.092685",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Postcodes.io SE1 9BU (Southwark Bridge Rd / historic Bridge St, Southwark) + London Gazette 6 Apr 1836 & Weekly Chronicle 5 May 1839",
+    "canonical_url": "https://www.findmypast.co.uk/image-viewer?issue=BL%2F0002408%2F18360406",
+    "audit_note": "Historic Bridge Street / Southwark Bridge Road, Southwark SE1 9BU",
+    "people_links": [
+      {
+        "id": "joseph_easley",
+        "name": "Joseph Easley",
+        "kinship": "Tessa's 2× great-grandfather",
+        "branch": "maternal"
+      }
+    ]
+  },
+  {
+    "id": "lon_58_london_wall_wallace",
+    "name": "58 London Wall (Wallace Bros. Stamp Dealers), City of London EC2",
+    "region": "London & Greater London",
+    "lat": 51.516861,
+    "lon": -0.086535,
+    "branch": "maternal",
+    "people": [
+      "John Alfred Grace Wallace (1871–1954)"
+    ],
+    "summary": "City of London wholesale philatelic offices of Wallace Bros. ('58 London Wall EC2'), recorded as the workplace of John Alfred Wallace and his sons Herbert and Albert on the 1921 Census (when widowed great-great-grandmother Eliza Calvert was staying at their Anerley home) and noted in the South London Observer (3 Sep 1927, p. 5) before the firm's later headquarters at 94 Old Broad Street. By his death in July 1954 (Daily Express 10 Jul 1954), Wallace was hailed as 'the world's biggest wholesale stamp dealer with a stock of over 100,000,000.'",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.516861,-0.086535",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Postcodes.io EC2M 5TP (58 London Wall, EC2) + 1921 Census RG15/03520/0205 + South London Observer 3 Sep 1927 p. 5",
+    "canonical_url": "https://www.findmypast.co.uk/image-viewer?issue=BL%2F0004818%2F19270903&page=0005&article=074",
+    "audit_note": "58 London Wall, City of London EC2M 5TP",
+    "people_links": [
+      {
+        "id": "john_alfred_wallace",
+        "name": "John Alfred Grace Wallace",
+        "kinship": "Tessa's great-uncle / Calvert cousin & executor",
+        "branch": "maternal"
+      }
+    ]
+  },
+  {
+    "id": "lon_coade_manufactory_lambeth",
+    "name": "Coade's Artificial Stone Manufactory, Narrow Wall (Belvedere Road), Lambeth SE1",
+    "region": "London & Greater London",
+    "lat": 51.505768,
+    "lon": -0.1168,
+    "branch": "maternal",
+    "people": [
+      "Anne Brettingham de Carle (1764–1815)",
+      "Lancelot Brettingham (c.1664–1727), Matthew Brettingham & the Norwich de Carles"
+    ],
+    "summary": "Site of Eleanor Coade's celebrated Artificial Stone Manufactory on Lambeth's South Bank (now beneath the Royal Festival Hall, SE1 8XX). The Norfolk Chronicle (8 Sep 1792) reveals that Anne Brettingham de Carle's brother, Robert De Carle Jr. (d. Feb 1791), was 'an eminent modeller, whose skill was unrivalled' working for Coade's Manufactory in Lambeth — directly explaining how Norwich-born Anne came to Lambeth and married naturalist James Sowerby in 1786.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.505768,-0.1168",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Postcodes.io SE1 8XX (Belvedere Rd / historic Narrow Wall, Lambeth) + Norfolk Chronicle 8 Sep 1792",
+    "canonical_url": "https://www.findmypast.co.uk/image-viewer?issue=BL%2F0000180%2F17920908",
+    "audit_note": "Historic Coade's Artificial Stone Manufactory site, Narrow Wall / Belvedere Road, Lambeth SE1 8XX",
+    "people_links": [
+      {
+        "id": "anne_brettingham_de_carle",
+        "name": "Anne Brettingham de Carle",
+        "kinship": "Tessa's 4× great-grandmother",
+        "branch": "maternal"
+      },
+      {
+        "id": "de_carle_brettingham",
+        "name": "Norwich de Carles & Brettinghams",
+        "kinship": "Tessa's 5×–6× great-grandparents",
+        "branch": "maternal"
+      }
+    ]
+  },
+  {
+    "id": "se_st_albans_wesleyan_curnock",
+    "name": "Marlborough Road Wesleyan Chapel, St Albans, Hertfordshire AL1",
+    "region": "Southern & Eastern England, Wales & Cornwall",
+    "lat": 51.750787,
+    "lon": -0.334733,
+    "branch": "paternal",
+    "people": [
+      "Eliza Ann (Nuttall) Curnock ('Mrs Curnock', 1835–1917)"
+    ],
+    "summary": "Wesleyan Methodist ministry of Rev. George Curnock (d. 20 July 1887, husband of Eliza Ann Nuttall Curnock and Precentor of the Wesleyan Conference), who served the St Albans Wesleyan congregation for four years until May 1887. The Herts Advertiser (23 July 1887, p. 5) mourned his passing as 'a man of great Christian courtesy, and much beloved by all who knew him.'",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.750787,-0.334733",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Postcodes.io AL1 3XQ (Marlborough Rd Wesleyan Methodist Church, St Albans) + Herts Advertiser 23 Jul 1887 p. 5",
+    "canonical_url": "https://www.findmypast.co.uk/image-viewer?issue=BL%2F0000415%2F18870723&page=5&article=074",
+    "audit_note": "Marlborough Road Methodist Church, St Albans AL1 3XQ",
+    "people_links": [
+      {
+        "id": "eliza_ann_nuttall_curnock",
+        "name": "Eliza Ann (Nuttall) Curnock",
+        "kinship": "Geoff's paternal great-great-aunt (by marriage)",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "ne_blaydon_cemetery_ogilvie",
+    "name": "Blaydon Cemetery, Shibdon Road, Blaydon-on-Tyne, Durham NE21",
+    "region": "North East (Durham & Northumberland)",
+    "lat": 54.964222,
+    "lon": -1.71273,
+    "branch": "maternal",
+    "people": [
+      "George John Ogilvie (bap. 1843–1915) & Annie Daglish",
+      "Anthony Macklam (1846–1921)"
+    ],
+    "summary": "Burial site of George John Ogilvie (brother of Sarah Livingston Ogilvie / Macklam), whose April 1915 funeral reported in the Blaydon Courier (1 May 1915, p. 4) united all three maternal North East lines in one mourners' list: sons David, William, and George J. Ogilvie, cousin Dr. J. H. Ogilvie (Birtley), brother-in-law Anthony Macklam with nephews James and Edward and nieces Edie and Georgina Macklam, and kinsman Mr. Wm. Caselaw.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=54.964222,-1.71273",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Postcodes.io NE21 5AE (Blaydon Cemetery, Shibdon Rd) + Blaydon Courier 1 May 1915 p. 4",
+    "canonical_url": "https://www.findmypast.co.uk/image-viewer?issue=BL%2F0001758%2F19150501&page=0004&article=082",
+    "audit_note": "Blaydon Cemetery, Shibdon Road, Blaydon-on-Tyne NE21 5AE",
+    "people_links": [
+      {
+        "id": "george_john_ogilvie_winlaton",
+        "name": "George John Ogilvie",
+        "kinship": "Tessa's great-great-uncle",
+        "branch": "maternal"
+      },
+      {
+        "id": "anthony_macklam",
+        "name": "Anthony Macklam",
+        "kinship": "Tessa's maternal great-grandfather",
         "branch": "maternal"
       }
     ]
