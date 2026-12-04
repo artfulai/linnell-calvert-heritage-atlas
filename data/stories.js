@@ -1,358 +1,556 @@
 window.HERITAGE_STORIES = {
-  why_ogilvy: {
-    kicker: "Tessa's Central Question · Answered Across Seven Generations",
-    title: "Why “Ogilvie”?",
-    subtitle: "How Tessa Mary Ogilvie Calvert received her Scottish middle name directly through her mother Mary Macklam from Mary Macklam’s own grandmother — and the six unbroken Scottish generations standing behind it.",
-    leadQuote: {
-      text: "When Mary Macklam gave birth to her daughter in Berkhamsted on 20 March 1944 while Captain Derrick Calvert was sailing toward Monte Cassino, she honoured her own Scottish grandmother by naming the baby Tessa Mary Ogilvie Calvert.",
-      cite: "Direct Maternal Chain: Sarah Livingston Ogilvie (1848–1903) → James Macklam (1878–1951) → Mary Macklam (1911–1963) → Tessa Mary Ogilvie Calvert (b. 20 March 1944)"
+  "why_ogilvy": {
+    "kicker": "Tessa's Central Question · Answered Across Seven Generations",
+    "title": "Why “Ogilvie”?",
+    "subtitle": "How Tessa Mary Ogilvie Calvert received her Scottish middle name directly through her mother Mary Macklam from Mary Macklam’s own grandmother — and the six unbroken Scottish generations standing behind it.",
+    "leadQuote": {
+      "text": "When Mary Macklam gave birth to her daughter in Berkhamsted on 20 March 1944 while Captain Derrick Calvert was sailing toward Monte Cassino, she honoured her own Scottish grandmother by naming the baby Tessa Mary Ogilvie Calvert.",
+      "cite": "Direct Maternal Chain: Sarah Livingston Ogilvie (1848–1903) → James Macklam (1878–1951) → Mary Macklam (1911–1963) → Tessa Mary Ogilvie Calvert (b. 20 March 1944)"
     },
-    chain: [
+    "chain": [
       {
-        step: "1 · 20 March 1944 (Berkhamsted)",
-        person: "[[tessa_mary_calvert|Tessa Mary Ogilvie Calvert]]",
-        role: "Tessa — bearer of the Ogilvie middle name",
-        text: "Born on 20 March 1944 during the height of the Second World War, Tessa received her middle name Ogilvie directly from her mother [[mary_macklam|Mary Macklam]]."
+        "step": "1 · 20 March 1944 (Berkhamsted)",
+        "person": "[[tessa_mary_calvert|Tessa Mary Ogilvie Calvert]]",
+        "role": "Tessa — bearer of the Ogilvie middle name",
+        "text": "Born on 20 March 1944 during the height of the Second World War, Tessa received her middle name Ogilvie directly from her mother [[mary_macklam|Mary Macklam]]."
       },
       {
-        step: "2 · 1911–1963 (Hill Top, Esh → Kensington → St Albans)",
-        person: "[[mary_macklam|Mary Macklam (Tessa's mother)]]",
-        role: "Granddaughter of Sarah Livingston Ogilvie",
-        text: "Mary Macklam was born in February 1911 at Hill Top, Esh, County Durham — eight years after her paternal grandmother Sarah Livingston Ogilvie passed away in that very same village. Mary grew up surrounded by her widowed grandfather [[anthony_macklam|Anthony Macklam]], her father [[james_macklam|James Macklam]], and her uncle [[edwin_ogilvie_macklam|Edwin Ogilvie Macklam]] (born 1885), who carried his mother’s proud Scottish maiden name — and passed ‘Ogilvie’ to ALL THREE of his own children ([[catherine_ogilvie_macklam_dack|Catherine Ogilvie]], [[edwin_gordon_ogilvie_macklam|Edwin O. & Gordon O. Macklam]]), just as brother [[anthony_john_macklam|Anthony John]] named his son [[ronald_ogilvie_macklam|Ronald Ogilvie Macklam]] (1924). Passing ‘Ogilvie’ to Tessa kept Mary’s grandmother’s name alive across an entire generation."
+        "step": "2 · 1911–1963 (Hill Top, Esh → Kensington → St Albans)",
+        "person": "[[mary_macklam|Mary Macklam (Tessa's mother)]]",
+        "role": "Granddaughter of Sarah Livingston Ogilvie",
+        "text": "Mary Macklam was born in February 1911 at Hill Top, Esh, County Durham — eight years after her paternal grandmother Sarah Livingston Ogilvie passed away in that very same village. Mary grew up surrounded by her widowed grandfather [[anthony_macklam|Anthony Macklam]], her father [[james_macklam|James Macklam]], and her uncle [[edwin_ogilvie_macklam|Edwin Ogilvie Macklam]] (born 1885), who carried his mother’s proud Scottish maiden name — and passed ‘Ogilvie’ to ALL THREE of his own children ([[catherine_ogilvie_macklam_dack|Catherine Ogilvie]], [[edwin_gordon_ogilvie_macklam|Edwin O. & Gordon O. Macklam]]), just as brother [[anthony_john_macklam|Anthony John]] named his son [[ronald_ogilvie_macklam|Ronald Ogilvie Macklam]] (1924). Passing ‘Ogilvie’ to Tessa kept Mary’s grandmother’s name alive across an entire generation."
       },
       {
-        step: "3 · 1848–1903 (Blairgowrie → Coupar Angus → Esh Laude)",
-        person: "[[sarah_livingston_ogilvie|Sarah Livingston Ogilvie]]",
-        role: "Mary Macklam’s grandmother (Tessa’s maternal great-grandmother)",
-        text: "Born on 11 December 1848 at 24 High Street, Blairgowrie, Perthshire, Sarah lost her master-painter father at age four and was sheltered at age twelve on Barlatch Street, Coupar Angus by her widowed aunt [[aunt_janet_hovell|Janet Hovell née Ogilvie]]. In 1875 she married Ushaw bootmaker [[anthony_macklam|Anthony Macklam]] at St Michael’s Catholic Church, Esh Laude — returning full circle to her own mother’s native Durham parish — and passed away at Hill Top, Esh on 17 March 1903."
+        "step": "3 · 1848–1903 (Blairgowrie → Coupar Angus → Esh Laude)",
+        "person": "[[sarah_livingston_ogilvie|Sarah Livingston Ogilvie]]",
+        "role": "Mary Macklam’s grandmother (Tessa’s maternal great-grandmother)",
+        "text": "Born on 11 December 1848 at 24 High Street, Blairgowrie, Perthshire, Sarah lost her master-painter father at age four and was sheltered at age twelve on Barlatch Street, Coupar Angus by her widowed aunt [[aunt_janet_hovell|Janet Hovell née Ogilvie]]. In 1875 she married Ushaw bootmaker [[anthony_macklam|Anthony Macklam]] at St Michael’s Catholic Church, Esh Laude — returning full circle to her own mother’s native Durham parish — and passed away at Hill Top, Esh on 17 March 1903."
       },
       {
-        step: "4 · c.1811–1856 (Dundee, Newcastle & Blairgowrie)",
-        person: "[[david_aitken_ogilvie|David Aitken Ogilvie]] & [[mary_caselaw|Mary Caselaw]]",
-        role: "Sarah’s parents (Tessa’s 2× great-grandparents)",
-        text: "Dundee-born Master Painter David Aitken Ogilvie (employing five men in Blairgowrie) crossed the border to marry County Durham bride Mary Caselaw (baptised at Esh Laude Catholic Chapel in 1820, daughter of Stella merchant tailor [[john_caselaw_newburn|John Caselaw]]). Why did they give Sarah the middle name ‘Livingston’? Not from explorer David Livingstone, but directly after David’s own younger sister, [[aunt_sarah_livingston_1817|Aunt Sarah Livingston Ogilvie]], baptised in Dundee on 31 August 1817."
+        "step": "4 · c.1811–1856 (Dundee, Newcastle & Blairgowrie)",
+        "person": "[[david_aitken_ogilvie|David Aitken Ogilvie]] & [[mary_caselaw|Mary Caselaw]]",
+        "role": "Sarah’s parents (Tessa’s 2× great-grandparents)",
+        "text": "Dundee-born Master Painter David Aitken Ogilvie (employing five men in Blairgowrie) crossed the border to marry County Durham bride Mary Caselaw (baptised at Esh Laude Catholic Chapel in 1820, daughter of Stella merchant tailor [[john_caselaw_newburn|John Caselaw]]). Why did they give Sarah the middle name ‘Livingston’? Not from explorer David Livingstone, but directly after David’s own younger sister, [[aunt_sarah_livingston_1817|Aunt Sarah Livingston Ogilvie]], baptised in Dundee on 31 August 1817."
       },
       {
-        step: "5 · 1750–1859 (Coupar Angus, Falkirk, Dundee & Arbroath)",
-        person: "[[george_ogilvie_1808|George Ogilvie]] & [[christian_donaldson|Christian Donaldson]] → [[william_donaldson_1777|Donaldson]] → [[john_bell_margaret_craig_1750|Bell & Craig]]",
-        role: "Tessa’s 3×, 4× & 5× great-grandparents",
-        text: "On 11 June 1808 in Coupar Angus, Stirlingshire Militia soldier George Ogilvie (later a Dundee & Arbroath spirit dealer and innkeeper) married Christian Donaldson (1781–1859, buried in Arbroath Abbey Churchyard — literally the consecrated ground where Clan Ogilvy fought the bloody Battle of Arbroath in January 1446!). Her parents William Donaldson (grocer) and [[janet_bell_1750|Janet Bell]] married on Christmas Eve 1777, tracing straight back to Coupar Angus wright John Bell and [[margaret_craig_1750|Margaret Craig]] — born around 1720, baptising Janet on 5 January 1750 just four years after the Jacobite Rising."
+        "step": "5 · 1750–1859 (Coupar Angus, Falkirk, Dundee & Arbroath)",
+        "person": "[[george_ogilvie_1808|George Ogilvie]] & [[christian_donaldson|Christian Donaldson]] → [[william_donaldson_1777|Donaldson]] → [[john_bell_margaret_craig_1750|Bell & Craig]]",
+        "role": "Tessa’s 3×, 4× & 5× great-grandparents",
+        "text": "On 11 June 1808 in Coupar Angus, Stirlingshire Militia soldier George Ogilvie (later a Dundee & Arbroath spirit dealer and innkeeper) married Christian Donaldson (1781–1859, buried in Arbroath Abbey Churchyard — literally the consecrated ground where Clan Ogilvy fought the bloody Battle of Arbroath in January 1446!). Her parents William Donaldson (grocer) and [[janet_bell_1750|Janet Bell]] married on Christmas Eve 1777, tracing straight back to Coupar Angus wright John Bell and [[margaret_craig_1750|Margaret Craig]] — born around 1720, baptising Janet on 5 January 1750 just four years after the Jacobite Rising."
       },
       {
-        step: "6 · 1172 & 1651–52 (Glamis & Dunnottar Castle)",
-        person: "[[ogilvy_dunnottar_1651|Clan Ogilvy of Angus & Dunnottar Castle]]",
-        role: "The Ancient Scottish Clan Behind the Name",
-        text: "The Ogilvy / Ogilvie name itself descends from Gilbert, son of Gillebride, Pictish-Gaelic Mormaer (Earl) of Angus, granted the Barony of Ogilvy beside Glamis around 1172 — barely ten miles from where Sarah Livingston Ogilvie was born in Blairgowrie. In 1651–52, Sir George Ogilvy of Barras and his wife Elizabeth Douglas immortalized the name by holding cliff-top Dunnottar Castle against Cromwell’s army while smuggling Scotland’s Crown Jewels (the Honours of Scotland) safely out to hide beneath the flagstones of Kinneff Kirk."
+        "step": "6 · 1172 & 1651–52 (Glamis & Dunnottar Castle)",
+        "person": "[[ogilvy_dunnottar_1651|Clan Ogilvy of Angus & Dunnottar Castle]]",
+        "role": "The Ancient Scottish Clan Behind the Name",
+        "text": "The Ogilvy / Ogilvie name itself descends from Gilbert, son of Gillebride, Pictish-Gaelic Mormaer (Earl) of Angus, granted the Barony of Ogilvy beside Glamis around 1172 — barely ten miles from where Sarah Livingston Ogilvie was born in Blairgowrie. In 1651–52, Sir George Ogilvy of Barras and his wife Elizabeth Douglas immortalized the name by holding cliff-top Dunnottar Castle against Cromwell’s army while smuggling Scotland’s Crown Jewels (the Honours of Scotland) safely out to hide beneath the flagstones of Kinneff Kirk."
       }
     ],
-    blocks: [
+    "blocks": [
       {
-        heading: "Why Two Spellings — “Ogilvie” and “Ogilvy”?",
-        branch: "maternal",
-        paragraphs: [
+        "heading": "Why Two Spellings — “Ogilvie” and “Ogilvy”?",
+        "branch": "maternal",
+        "paragraphs": [
           "Both spellings belong to the exact same Perthshire and Angus family — and even within Tessa’s own direct line, Scottish clerks switched freely between them. On the 1850 Blairgowrie baptism register, Tessa’s great-grandmother is written as [[sarah_livingston_ogilvie|Sarah Livingston Ogilvie]], yet on the very next year’s 1851 Blairgowrie census her father is written as [[david_aitken_ogilvie|David A. Ogilvy]], Painter employing five men.",
           "Across Scotland, the historic territorial barony near Glamis was spelled Ogilvy, while nineteenth-century civil registers in Dundee, Blairgowrie, and County Durham gradually favoured Ogilvie — the spelling passed down not only through [[edwin_ogilvie_macklam|Uncle Edwin Ogilvie Macklam]] and his Sunderland daughter [[catherine_ogilvie_macklam_dack|Catherine Ogilvie Macklam]] (1913–1958), but straight through [[mary_macklam|Mary Macklam]] to [[tessa_mary_calvert|Tessa Mary Ogilvie Calvert]]."
         ],
-        media: [
-          { src: "photos/clippings/scot_1850_blairgowrie_ogilvie_opr.jpg", caption: "1850 Blairgowrie Parish Register: original baptism entry naming David Aitken Ogilvie, Mary Caselaw, Jessie, and Sarah Livingston Ogilvie (born 11 December 1848).", wide: true },
-          { src: "photos/clippings/scot_1851_blairgowrie_ogilvie_census.jpg", caption: "1851 Blairgowrie Census (24 High Street): David A. Ogilvy, 39, Master Painter employing 5 men, born Dundee, with Durham-born wife Mary Caselaw.", wide: true }
+        "media": [
+          {
+            "src": "photos/clippings/scot_1850_blairgowrie_ogilvie_opr.jpg",
+            "caption": "1850 Blairgowrie Parish Register: original baptism entry naming David Aitken Ogilvie, Mary Caselaw, Jessie, and Sarah Livingston Ogilvie (born 11 December 1848).",
+            "wide": true
+          },
+          {
+            "src": "photos/clippings/scot_1851_blairgowrie_ogilvie_census.jpg",
+            "caption": "1851 Blairgowrie Census (24 High Street): David A. Ogilvy, 39, Master Painter employing 5 men, born Dundee, with Durham-born wife Mary Caselaw.",
+            "wide": true
+          }
         ]
       },
       {
-        heading: "From Perthshire’s Abbeys to Durham’s Catholic Hills",
-        branch: "maternal",
-        paragraphs: [
+        "heading": "From Perthshire’s Abbeys to Durham’s Catholic Hills",
+        "branch": "maternal",
+        "paragraphs": [
           "One of the warmest twists uncovered by the records is why a Scottish Ogilvie girl ended up marrying a Durham bootmaker at St Michael’s Catholic Church, Esh Laude in 1875. When [[david_aitken_ogilvie|David Aitken Ogilvie]] died suddenly in Blairgowrie in May 1853 aged forty-one (leaving £217 1s. 1d.), his Durham-born widow [[mary_caselaw|Mary Caselaw]] ran an inn on Bridge Lane, Blairgowrie, while young [[sarah_livingston_ogilvie|Sarah]] and sister [[jessie_ogilvie_1850|Jessie]] were lovingly sheltered in Coupar Angus by widowed [[aunt_janet_hovell|Aunt Janet Hovell]] on the very street where their grandmother [[christian_donaldson|Christina Ogilvie]] had lived.",
           "As a young woman, Sarah journeyed south to her mother Mary Caselaw’s own childhood village of Esh Laude — marrying [[anthony_macklam|Anthony Macklam]] at the exact chapel where her mother had been baptised fifty-five years earlier, and raising seven children including Tessa’s grandfather [[james_macklam|James Macklam]] and [[edwin_ogilvie_macklam|Edwin Ogilvie Macklam]]."
         ],
-        media: [
-          { src: "photos/clippings/scot_1861_coupar_angus_sarah_jessie.jpg", caption: "1861 Coupar Angus Census (Barlatch Street): widowed Aunt Janet Hovell sheltering nieces Sarah (12) and Jessie (11) Ogilvie.", wide: true },
-          { src: "photos/historical/esh_laude_st_michael.jpg", caption: "St Michael’s Catholic Church, Esh Laude, County Durham — where Mary Caselaw was baptised (1820) and where her daughter Sarah Livingston Ogilvie married Anthony Macklam (1875)." },
-          { src: "photos/historical/dunnottar_castle_scotland.jpg", caption: "Dunnottar Castle, Aberdeenshire — held by Sir George Ogilvy of Barras in 1651–52 to rescue Scotland’s Crown Jewels from Cromwell’s army." }
+        "media": [
+          {
+            "src": "photos/clippings/scot_1861_coupar_angus_sarah_jessie.jpg",
+            "caption": "1861 Coupar Angus Census (Barlatch Street): widowed Aunt Janet Hovell sheltering nieces Sarah (12) and Jessie (11) Ogilvie.",
+            "wide": true
+          },
+          {
+            "src": "photos/historical/esh_laude_st_michael.jpg",
+            "caption": "St Michael’s Catholic Church, Esh Laude, County Durham — where Mary Caselaw was baptised (1820) and where her daughter Sarah Livingston Ogilvie married Anthony Macklam (1875)."
+          },
+          {
+            "src": "photos/historical/dunnottar_castle_scotland.jpg",
+            "caption": "Dunnottar Castle, Aberdeenshire — held by Sir George Ogilvy of Barras in 1651–52 to rescue Scotland’s Crown Jewels from Cromwell’s army."
+          }
         ]
       }
     ]
   },
-
-  heroes: {
-    kicker: "Gallantry in War & Outside War · Both Sides of the Family",
-    title: "Heroes of History",
-    subtitle: "From a seventeen-year-old Northamptonshire carpenter giving his lifeline in a poisoned well to soldiers, tunnellers, and Crown-Jewel defenders across three centuries — the bravest men and women of the Linnell and Calvert families.",
-    leadQuote: {
-      text: "Again and again across both sides of the tree, when another human life hung in the balance — whether forty-five feet down an Oxfordshire well, beneath the chalk craters of the Somme, or in the dark along Route 6 at Monte Cassino — our forebears stepped forward without hesitation.",
-      cite: "Uniting the Paternal (Linnell · Watkins · Loughton) and Maternal (Calvert · Macklam · Ogilvie) Honour Rolls"
+  "heroes": {
+    "kicker": "Gallantry in War & Outside War · Both Sides of the Family",
+    "title": "Heroes of History",
+    "subtitle": "From a seventeen-year-old Northamptonshire carpenter giving his lifeline in a poisoned well to soldiers, tunnellers, and Crown-Jewel defenders across three centuries — the bravest men and women of the Linnell and Calvert families.",
+    "leadQuote": {
+      "text": "Again and again across both sides of the tree, when another human life hung in the balance — whether forty-five feet down an Oxfordshire well, beneath the chalk craters of the Somme, or in the dark along Route 6 at Monte Cassino — our forebears stepped forward without hesitation.",
+      "cite": "Uniting the Paternal (Linnell · Watkins · Loughton) and Maternal (Calvert · Macklam · Ogilvie) Honour Rolls"
     },
-    blocks: [
+    "blocks": [
       {
-        heading: "Outside War — Pure Civilian Self-Sacrifice",
-        badge: "Geoff’s Side · Civilian Heroism · 1864",
-        branch: "paternal",
-        paragraphs: [
+        "heading": "Outside War — Pure Civilian Self-Sacrifice",
+        "badge": "Geoff’s Side · Civilian Heroism · 1864",
+        "branch": "paternal",
+        "paragraphs": [
           "<strong>[[levi_watkins|Levi Watkins]] (1847–1864, Geoff’s 2× great-uncle):</strong> On Friday 5 August 1864 at Claydon Hay Farm near Banbury, seventeen-year-old Hellidon carpenter Levi Watkins — elder brother of Geoff’s great-grandmother [[annie_perkins_watkins|Annie Perkins Watkins]] — was helping lower a pump into a forty-five-foot well unknowingly poisoned by leaking gas-tar fumes. When his cousin Luke Watkins descended and collapsed unconscious over the bucket, Levi did not wait for help.",
           "With a rope fastened round his own waist, seventeen-year-old Levi lowered himself straight into the invisible carbonated-hydrogen gas, untied the rope from himself, fastened it securely round his unconscious cousin, and signalled the workmen above to haul Luke up to daylight. When they dropped the rope back down for Levi, the fumes overcame him as he tried to climb the pump pipe, and he fell to his death. Nine years later, his younger brother [[andrew_charles_watkins|Andrew Watkins]] named his own newborn son Levi Charles Watkins so the brave boy’s sacrifice would never be forgotten in Hellidon."
         ],
-        media: [
-          { src: "photos/clippings/news_1864_levi_watkins_well.jpg", caption: "The Bicester Herald (12 August 1864): verbatim inquest report detailing seventeen-year-old Levi Watkins tying his own lifeline around unconscious cousin Luke Watkins." },
-          { src: "photos/historical/st_john_baptist_hellidon.jpg", caption: "St John the Baptist Church, Hellidon, Northamptonshire — where Levi Watkins lies honoured beside the western church wall." }
+        "media": [
+          {
+            "src": "photos/clippings/news_1864_levi_watkins_well.jpg",
+            "caption": "The Bicester Herald (12 August 1864): verbatim inquest report detailing seventeen-year-old Levi Watkins tying his own lifeline around unconscious cousin Luke Watkins."
+          },
+          {
+            "src": "photos/historical/st_john_baptist_hellidon.jpg",
+            "caption": "St John the Baptist Church, Hellidon, Northamptonshire — where Levi Watkins lies honoured beside the western church wall."
+          }
         ]
       },
       {
-        heading: "Capt. Derrick George Calvert — Gallantry Across Three WWII Theatres",
-        badge: "Tessa’s Father · Dunkirk, Monte Cassino & Athens · 1940–1944",
-        branch: "maternal",
-        paragraphs: [
+        "heading": "Capt. Derrick George Calvert — Gallantry Across Three WWII Theatres",
+        "badge": "Tessa’s Father · Dunkirk, Monte Cassino & Athens · 1940–1944",
+        "branch": "maternal",
+        "paragraphs": [
           "<strong>[[derrick_george_calvert|Capt. Derrick George Calvert]] (1909–1944, Tessa’s father):</strong> Commissioned into the Essex Regiment on the eve of war in August 1939, Derrick showed calm, unflinching leadership across three of the fiercest campaigns of the Second World War.",
           "<strong>1. The La Bassée Canal & Dunkirk (26 May 1940):</strong> Commanding 2nd Battalion The Essex Regiment’s 25mm anti-tank platoon on the canal at Meurchin during the retreat to Dunkirk, Derrick held his exposed gun position as German armour rolled forward — his third direct hit sent the lead enemy armoured vehicle bursting into flames, buying precious time for the brigade’s withdrawal.",
           "<strong>2. Night Ambush at Monte Cassino (18 May 1944):</strong> Two months after baby [[tessa_mary_calvert|Tessa]] was born in England, Derrick (now serving with 2nd Battalion The Bedfordshire & Hertfordshire Regiment) slipped down Route 6 in pitch darkness at 00:36 with two platoons to cut the German escape route. After breaking up an enemy column at five yards’ range, at 02:00 Derrick crept forward down Route 6 with just one rifleman and a Thompson submachine gun — returning with three German prisoners.",
           "<strong>3. The Battle of Athens (28 December 1944):</strong> Ordered to Greece during the bitter street fighting of December 1944, Derrick was mortally wounded on 28 December aged thirty-five. He rests overlooking the Saronic Gulf in Phaleron War Cemetery (Grave 18.B.5), beneath the inscription chosen by his widow [[mary_macklam|Mary Macklam]]: <em>“We loved him so — Mourned by wife Mary, Daughter Tessa Mary, And all relatives.”</em>"
         ],
-        media: [
-          { src: "photos/historical/iwm_f4120_2nd_essex_25mm_meurchin_1940.jpg", caption: "2nd Battalion, The Essex Regiment manning their 25mm anti-tank gun near Meurchin, France, April 1940 — Derrick Calvert’s exact unit weeks before his third-shot armoured-car kill." },
-          { src: "photos/clippings/montecassino_1944_route6_diary.jpg", caption: "Original 2nd Beds & Herts War Diary (18 May 1944, 00:36–02:00): recording Lt. D. G. Calvert’s night ambush on Route 6 at Monte Cassino with a Thompson submachine gun." },
-          { src: "photos/historical/iwm_na20863_british_army_athens_1944.jpg", caption: "British troops in central Athens during the December 1944 street fighting." },
-          { src: "photos/historical/phaleron_war_cemetery_athens.jpg", caption: "Phaleron War Cemetery, Athens — final resting place of Capt. Derrick George Calvert (Grave 18.B.5)." }
+        "media": [
+          {
+            "src": "photos/historical/iwm_f4120_2nd_essex_25mm_meurchin_1940.jpg",
+            "caption": "2nd Battalion, The Essex Regiment manning their 25mm anti-tank gun near Meurchin, France, April 1940 — Derrick Calvert’s exact unit weeks before his third-shot armoured-car kill."
+          },
+          {
+            "src": "photos/clippings/montecassino_1944_route6_diary.jpg",
+            "caption": "Original 2nd Beds & Herts War Diary (18 May 1944, 00:36–02:00): recording Lt. D. G. Calvert’s night ambush on Route 6 at Monte Cassino with a Thompson submachine gun."
+          },
+          {
+            "src": "photos/historical/iwm_na20863_british_army_athens_1944.jpg",
+            "caption": "British troops in central Athens during the December 1944 street fighting."
+          },
+          {
+            "src": "photos/historical/phaleron_war_cemetery_athens.jpg",
+            "caption": "Phaleron War Cemetery, Athens — final resting place of Capt. Derrick George Calvert (Grave 18.B.5)."
+          }
         ]
       },
       {
-        heading: "2nd Lt. Cecil Calvert, R.E. — Bare-Handed Somme Rescue & Ultimate Sacrifice",
-        badge: "Tessa’s 2nd Cousin Once Removed · 179th Tunnelling Company · September 1915",
-        branch: "maternal",
-        paragraphs: [
+        "heading": "2nd Lt. Cecil Calvert, R.E. — Bare-Handed Somme Rescue & Ultimate Sacrifice",
+        "badge": "Tessa’s 2nd Cousin Once Removed · 179th Tunnelling Company · September 1915",
+        "branch": "maternal",
+        "paragraphs": [
           "<strong>[[cecil_f_h_calvert|2nd Lt. Cecilius (‘Cecil’) Frederick Holcombe Calvert, R.E.]] (1894–1915, Tessa’s 2nd cousin once removed):</strong> Eldest son of [[albert_frederick_calvert|Albert Frederick Calvert]] and trained at Harrow and the Camborne School of Mines, twenty-year-old Cecil joined the 179th Tunnelling Company, Royal Engineers beneath the crater-scarred no-man’s-land of La Boisselle (‘The Glory Hole’) on the Somme.",
           "<strong>6 September 1915 — Three Hours With His Bare Hands:</strong> When heavy enemy shelling collapsed a forward British mining shaft, entombing two sappers alive, German listeners were yards away. Knowing the metallic clink of spades would trigger a fatal counter-blast, Cecil stayed under bombardment for three straight hours clawing chalk and earth away with his bare, bleeding hands until he dragged both buried men out alive — earning an immediate recommendation for the Distinguished Service Order (D.S.O.).",
           "<strong>14 September 1915 — “He Gave His Life For A Comrade”:</strong> Eight days later, a German counter-mine flooded a British gallery with lethal carbon monoxide. Without pausing, Cecil descended into the poisoned tunnel to bring out an overcome miner and died of the fumes aged twenty. He lies in Albert Communal Cemetery Extension beneath the words <em>“HE GAVE HIS LIFE FOR A COMRADE.”</em>"
         ],
-        media: [
-          { src: "photos/cecil_frederick_holcombe_calvert_1915_portrait.jpg", caption: "2nd Lt. Cecil F. H. Calvert, R.E. (1894–1915) — recommended for the D.S.O. after his bare-handed rescue at La Boisselle." },
-          { src: "photos/historical/la_boisselle_lochnagar_crater.jpg", caption: "La Boisselle on the Somme — the chalk tunnelling sector where the 179th Tunnelling Company fought underground in September 1915." }
+        "media": [
+          {
+            "src": "photos/cecil_frederick_holcombe_calvert_1915_portrait.jpg",
+            "caption": "2nd Lt. Cecil F. H. Calvert, R.E. (1894–1915) — recommended for the D.S.O. after his bare-handed rescue at La Boisselle."
+          },
+          {
+            "src": "photos/historical/la_boisselle_lochnagar_crater.jpg",
+            "caption": "La Boisselle on the Somme — the chalk tunnelling sector where the 179th Tunnelling Company fought underground in September 1915."
+          }
         ]
       },
       {
-        heading: "Brothers & Uncles Who Fell Under Fire — Gazala, Vermelles & Arras",
-        badge: "Both Sides · WWI & WWII Sacrifice",
-        branch: "both",
-        paragraphs: [
+        "heading": "Brothers & Uncles Who Fell Under Fire — Gazala, Vermelles & Arras",
+        "badge": "Both Sides · WWI & WWII Sacrifice",
+        "branch": "both",
+        "paragraphs": [
           "<strong>[[aubrey_cecil_calvert|Rfn. Aubrey Cecil Calvert]] (1919–1942, Tessa’s uncle):</strong> Derrick’s youngest brother served as Rifleman 6968695 with the crack 1st Battalion, The Rifle Brigade in the Western Desert. On 14 June 1942, standing in the armoured rearguard at Gazala / Knightsbridge, Libya against forty German panzers to hold open the withdrawal corridor, Aubrey was killed in action aged twenty-three. His name is carved on Column 74 of the Alamein Memorial in Egypt.",
           "<strong>[[harry_blythe_loughton|Pte. Harry Blythe Loughton]] (1894–1916, Geoff’s great-uncle):</strong> Youngest brother of Geoff’s grandmother [[sarah_ann_loughton|Sarah Ann Loughton]], twenty-year-old Harry volunteered on 7 September 1914 in the very first rush of Kitchener’s New Army (8th King’s Own Scottish Borderers). Sent into the slag heaps and mine craters of Loos and Vermelles, he was killed in action aged twenty-two on 21 February 1916 — the exact morning Verdun opened — and rests in Vermelles British Cemetery.",
           "<strong>[[alfred_joseph_macklam|Pte. Alfred Joseph Macklam]] (1889–1917, Tessa’s great-uncle):</strong> Youngest son of Ushaw bootmaker [[anthony_macklam|Anthony Macklam]] and [[sarah_livingston_ogilvie|Sarah Livingston Ogilvie]], Alfred was conscripted into 10th Battalion Durham Light Infantry despite a paralysed shoulder muscle. He marched into blinding snow at 05:30 on Easter Monday, Day 1 of the Battle of Arras (9 April 1917), and fell at Tilloy, resting in Tilloy British Cemetery."
         ],
-        media: [
-          { src: "photos/historical/alamein_memorial_egypt.jpg", caption: "The Alamein Memorial, Egypt — Column 74 commemorates Rfn. Aubrey Cecil Calvert (KIA 14 June 1942, aged 23)." },
-          { src: "photos/clippings/news_1916_harry_blythe_loughton_kia.jpg", caption: "The Hinckley Echo (22 March 1916): ‘KILLED IN FRANCE — Pte. Harry B. Loughton, aged 22.’" },
-          { src: "photos/historical/tilloy_british_cemetery.jpg", caption: "Tilloy British Cemetery near Arras — resting place of Pte. Alfred Joseph Macklam (KIA 9 April 1917)." }
+        "media": [
+          {
+            "src": "photos/historical/alamein_memorial_egypt.jpg",
+            "caption": "The Alamein Memorial, Egypt — Column 74 commemorates Rfn. Aubrey Cecil Calvert (KIA 14 June 1942, aged 23)."
+          },
+          {
+            "src": "photos/clippings/news_1916_harry_blythe_loughton_kia.jpg",
+            "caption": "The Hinckley Echo (22 March 1916): ‘KILLED IN FRANCE — Pte. Harry B. Loughton, aged 22.’"
+          },
+          {
+            "src": "photos/historical/tilloy_british_cemetery.jpg",
+            "caption": "Tilloy British Cemetery near Arras — resting place of Pte. Alfred Joseph Macklam (KIA 9 April 1917)."
+          }
         ]
       },
       {
-        heading: "Honour Roll of Wartime Service & Ancient Valour",
-        badge: "Both Sides · 1651–1945",
-        branch: "both",
-        paragraphs: [
+        "heading": "Honour Roll of Wartime Service & Ancient Valour",
+        "badge": "Both Sides · 1651–1945",
+        "branch": "both",
+        "paragraphs": [
           "<strong>[[albert_cyril_calvert|Capt. Albert Cyril Holcombe Calvert, M.C.]] (1896–1965, Tessa’s 2nd cousin once removed):</strong> Cecil’s younger brother served as Captain and Adjutant of the 8th York & Lancaster Regiment across Egypt, France, Flanders, and Italy — wounded in action and decorated with both the British Military Cross and the Italian <em>Croce di Guerra</em>.",
           "<strong>[[harry_charles_linnell|T/Col/Sgt. Harry Charles Linnell]] (1881–1951, Geoff’s grandfather):</strong> Nuneaton master builder who served overseas in the First World War as Temporary Colour Sergeant 83928 in the Machine Gun Corps.",
           "<strong>[[alfred_hilton_kay|Pte. Alfred Hilton Kay]] (1864–1924, Geoff’s maternal grandfather):</strong> Newly uncovered via Winifred’s handbag — volunteering at age 52 (eleven years above the 1916 conscription ceiling!) as Private 13572 in Southern Command’s 253rd Protection Company, Royal Defence Corps at 29 Camp, Larkhill, Salisbury Plain (1916–17), while employer Lister &amp; Co. Ltd. sent him a 19 December 1916 Christmas card wishing <em>‘VICTORY, PEACE, YOUR SAFE RETURN.’</em>",
           "<strong>The Fighting Macklams, Sowerbys & WWII Evaders/POWs:</strong> [[anthony_john_macklam|Anthony John Macklam]] (two-war veteran: 1902 Boer War Imperial Yeomanry and WWI Royal Naval Division), [[edwin_ogilvie_macklam|AB Edwin Ogilvie Macklam]] (63rd Royal Naval Division), [[charles_norman_macklam|Sgt. Charles Norman Macklam]] (6th DLI, killed in Normandy on 18 July 1944), Sydney cousin [[john_keith_sowerby_aif|Driver John Keith Sowerby]] (9th Div. AIF ‘Rat of Tobruk’), WWII Darwin-burn Theatre Sister [[matron_elizabeth_sowerby|Matron Elizabeth Sowerby]] (who rebuilt Madang Hospital, PNG), China-born Sowerby cousin <strong>[[kenneth_mccoy_rcaf|WO2 Kenneth Lloyd Douglas McCoy, RCAF]]</strong> (1921–1945 — shot down over Duisburg in May 1944, escaped/evaded back to Britain, volunteered for ops again, and fell over the Kattegat in March 1945; Runnymede Panel 281), plus Geoff’s WWII POW cousins <strong>[[charles_frank_hilton_cure|Pte. Charles Frank Hilton Cure]]</strong> (German Stalag POW, 1940) and <strong>[[norman_thomas_loughton_pow|Pte. Norman Thomas Loughton]]</strong> (Mediterranean POW, 1943) and New Zealand pioneer <strong>[[henry_murcott_nz|Henry Murcott]]</strong> (1888–1951, who survived a 1901 pocket-knife field amputation to farm one-handed for life).",
           "<strong>[[ogilvy_dunnottar_1651|Sir George Ogilvy & Elizabeth Douglas]] (1651–52, Tessa’s Clan Ogilvy forebears):</strong> Held sea-girt Dunnottar Castle through an eight-month Cromwellian siege so Scotland’s Crown, Sceptre, and Sword of State could be smuggled past enemy pickets and buried safely beneath the floor of Kinneff Kirk — echoing Clan Ogilvy’s medieval stands at Bannockburn (1314), Red Harlaw (1411), and the Battle of Arbroath (1446)."
         ],
-        media: [
-          { src: "photos/clippings/gazette_cyril_calvert_1919_mc.jpg", caption: "Edinburgh Gazette (6 January 1919): Military Cross award to Capt. Albert Cyril Holcombe Calvert." },
-          { src: "photos/historical/wwi_vickers_machine_gun.jpg", caption: "WWI Machine Gun Corps Vickers crew — the corps in which Geoff’s grandfather Harry Charles Linnell served as T/Col/Sgt. 83928." }
+        "media": [
+          {
+            "src": "photos/clippings/gazette_cyril_calvert_1919_mc.jpg",
+            "caption": "Edinburgh Gazette (6 January 1919): Military Cross award to Capt. Albert Cyril Holcombe Calvert."
+          },
+          {
+            "src": "photos/historical/wwi_vickers_machine_gun.jpg",
+            "caption": "WWI Machine Gun Corps Vickers crew — the corps in which Geoff’s grandfather Harry Charles Linnell served as T/Col/Sgt. 83928."
+          }
         ]
       }
     ]
   },
-
-  overlaps: {
-    kicker: "Serendipitous Echoes · Centuries Before Geoff & Tessa Met",
-    title: "Overlapping Families",
-    subtitle: "Long before Geoffrey Frank Linnell and Tessa Mary Ogilvie Calvert ever met, their two family histories brushed past one another in uncanny ways — from William Blake’s art circle and the Western Front to Victorian patent offices, Australia, and four shared British towns.",
-    leadQuote: {
-      text: "When Geoffrey Frank Linnell married Tessa Mary Ogilvie Calvert, two currents of British history merged — only for the archives to reveal that Linnells and Calverts had already been painting side by side, fighting twenty miles apart in France, and crossing the same oceans for generations.",
-      cite: "Eight Verified Intersections Across the Linnell & Calvert Histories"
+  "overlaps": {
+    "kicker": "Serendipitous Echoes · Centuries Before Geoff & Tessa Met",
+    "title": "Overlapping Families & Brushes with World History",
+    "subtitle": "Eight uncanny crossings between Geoff’s and Tessa’s ancestors — plus six verified collisions with Churchill, Rommel, Hitler, Marx, Engels, Blake, Edison, Tesla, Charles I, Cromwell & George Eliot.",
+    "leadQuote": {
+      "text": "When Geoffrey Frank Linnell married Tessa Mary Ogilvie Calvert, two currents of British history merged — only for the archives to reveal that Linnells and Calverts had already been painting side by side, fighting twenty miles apart in France, and crossing the same oceans for generations.",
+      "cite": "Eight Verified Intersections Across the Linnell & Calvert Histories"
     },
-    blocks: [
+    "blocks": [
       {
-        heading: "1. William Blake’s “Ancients”: A Linnell & A Calvert Side by Side (1820s–1880s)",
-        badge: "Art & Cultural Intersection",
-        branch: "both",
-        paragraphs: [
+        "heading": "1. William Blake’s “Ancients”: A Linnell & A Calvert Side by Side (1820s–1880s)",
+        "badge": "Art & Cultural Intersection",
+        "branch": "both",
+        "paragraphs": [
           "More than 140 years before Geoff and Tessa met, one of Britain’s most celebrated artistic partnerships united a <strong>Linnell</strong> and a <strong>Calvert</strong>. Portraitist and landscape painter <strong>John Linnell (1792–1882)</strong> — carrying the exact Northamptonshire-rooted surname — was William Blake’s chief patron and father-in-law to Samuel Palmer. Standing directly beside him in Blake’s Shoreham circle (‘The Ancients’) was visionary wood-engraver <strong>[[edward_calvert_artist|Edward Calvert]] (1799–1883)</strong>, raised at St Winnow, Cornwall as elder son of [[rowland_edward_calvert|Capt. Rowland Edward Calvert]] — the sole Calvert household in St Winnow alongside Tessa’s mineralogist patriarch [[john_calvert|John Calvert]].",
           "Edward Calvert and John Linnell remained lifelong friends for over fifty years — an extraordinary cultural foreshadowing of the Linnell–Calvert marriage to come."
         ],
-        media: [
-          { src: "photos/historical/edward_calvert_woodcut.jpg", caption: "Visionary wood engraving by Edward Calvert (1799–1883), lifelong friend of painter John Linnell in William Blake’s circle." }
+        "media": [
+          {
+            "src": "photos/historical/edward_calvert_woodcut.jpg",
+            "caption": "Visionary wood engraving by Edward Calvert (1799–1883), lifelong friend of painter John Linnell in William Blake’s circle."
+          }
         ]
       },
       {
-        heading: "2. Twenty Miles Apart on the Western Front (1915–1917)",
-        badge: "Pas-de-Calais & The Somme",
-        branch: "both",
-        paragraphs: [
+        "heading": "2. Twenty Miles Apart on the Western Front (1915–1917)",
+        "badge": "Pas-de-Calais & The Somme",
+        "branch": "both",
+        "paragraphs": [
           "During the First World War, both sides of the family bled along the exact same forty-five-mile stretch of northern French chalk:",
           "Geoff’s great-uncle <strong>[[harry_blythe_loughton|Pte. Harry Blythe Loughton]]</strong> (8th KOSB) fell at <strong>Vermelles</strong> on 21 February 1916. Barely <strong>twenty miles due south</strong> down the Artois ridge, Tessa’s great-uncle <strong>[[alfred_joseph_macklam|Pte. Alfred Joseph Macklam]]</strong> (10th DLI) fell on Day 1 of the Battle of <strong>Arras</strong> on 9 April 1917. And just <strong>twenty-five miles further south</strong> along the same road, Tessa’s second cousin once removed <strong>[[cecil_f_h_calvert|2nd Lt. Cecil Calvert]]</strong> fell underground at <strong>La Boisselle</strong> on 14 September 1915 — while Geoff’s grandfather <strong>[[harry_charles_linnell|T/Col/Sgt. Harry Charles Linnell]]</strong> served on the very same Western Front in the Machine Gun Corps."
         ],
-        media: [
-          { src: "photos/historical/vermelles_british_cemetery.jpg", caption: "Vermelles British Cemetery (Geoff’s great-uncle Pte. Harry Blythe Loughton, 1916) — just 20 miles north of Tilloy British Cemetery, Arras (Tessa’s great-uncle Pte. Alfred Macklam, 1917)." }
+        "media": [
+          {
+            "src": "photos/historical/vermelles_british_cemetery.jpg",
+            "caption": "Vermelles British Cemetery (Geoff’s great-uncle Pte. Harry Blythe Loughton, 1916) — just 20 miles north of Tilloy British Cemetery, Arras (Tessa’s great-uncle Pte. Alfred Macklam, 1917)."
+          }
         ]
       },
       {
-        heading: "3. Restless Victorian Inventors, Scientists & Patent-Holders",
-        badge: "1830s–1930s · London, Dublin & Manchester",
-        branch: "both",
-        paragraphs: [
+        "heading": "3. Restless Victorian Inventors, Scientists & Patent-Holders",
+        "badge": "1830s–1930s · London, Dublin & Manchester",
+        "branch": "both",
+        "paragraphs": [
           "Both families shared an uncanny Victorian itch to invent, classify, and patent. On Geoff’s side, Winifred Kay’s handbag unlocked Heywood gas engineer <strong>[[richard_burch_1837|Richard Burch]]</strong> (British Patent No. 7301, 1837, for the oscillating-cylinder opposed-piston steam locomotive!), Dublin-born machinist <strong>[[james_nicholas_donnaven|James Nicholas Donnaven]]</strong> won <strong>UK Patent 1701</strong> for improved roller skates (1876) and marketed <em>The Simplex Tap</em> (1886), while Manchester cotton master <strong>[[hilton_kay|Hilton Kay]]</strong> pivoted into vulcanized India rubber alongside Silvertown’s famous Stephen William Silver (1863) and stood in the exact same 14 June 1850 <em>Hansard</em> debate as reformer John Bright.",
           "On Tessa’s side, five generations of <strong>[[james_sowerby|Sowerbys]]</strong> illustrated Charles Darwin’s <em>Beagle</em> fossils and barnacles (and granddaughter Dr. Margaret Sowerby Lacey published 1946 <em>Nature</em> antibiotic research), <strong>[[john_calvert|John Calvert]]</strong> packed 200 crates of fossils now at the Smithsonian and Princeton, and cousins <strong>[[herbert_albert_wallace|Herbert & Albert Wallace]]</strong> marketed the patented electric watermark detector <em>The Philatector</em> (1938)."
         ],
-        media: [
-          { src: "photos/clippings/gazette_donnaven_1876_patent1701.jpg", caption: "Geoff’s side: James Nicholas Donnaven’s 1876 London Gazette roller-skate patent (UK Patent 1701)." },
-          { src: "photos/clippings/philatector_patent_gb522018a.jpg", caption: "Tessa’s side: UK Patent GB522018A (1938) for The Philatector electric watermark detector marketed by H. & A. Wallace." }
+        "media": [
+          {
+            "src": "photos/clippings/gazette_donnaven_1876_patent1701.jpg",
+            "caption": "Geoff’s side: James Nicholas Donnaven’s 1876 London Gazette roller-skate patent (UK Patent 1701)."
+          },
+          {
+            "src": "photos/clippings/philatector_patent_gb522018a.jpg",
+            "caption": "Tessa’s side: UK Patent GB522018A (1938) for The Philatector electric watermark detector marketed by H. & A. Wallace."
+          }
         ]
       },
       {
-        heading: "4. Twin Artistic & Cultural Pedigrees — The Redgraves & Holkham Hall",
-        badge: "1531–Present · Northamptonshire & Norfolk",
-        branch: "both",
-        paragraphs: [
+        "heading": "4. Twin Artistic & Cultural Pedigrees — The Redgraves & Holkham Hall",
+        "badge": "1531–Present · Northamptonshire & Norfolk",
+        "branch": "both",
+        "paragraphs": [
           "Remarkably, both sides link directly into household names of British art, architecture, and stage history. On Geoff’s side, Northamptonshire yeomen <strong>[[edward_whitmell_1653|Edward]] & [[ann_whitmell|Ann Whitmell]]</strong> of Crick (rooted back to 1531) directly birthed Britain’s celebrated <strong>Redgrave acting dynasty</strong> (through Mary Whitmell’s 1809 marriage to Thomas Redgrave → Sir Michael, Vanessa, Lynn, Corin, Natasha & Joely Richardson).",
           "On Tessa’s side, <strong>[[anne_brettingham_de_carle|Anne Brettingham de Carle]]</strong> (wife of [[james_sowerby|James Sowerby]]) was great-niece of <strong>[[de_carle_brettingham|Matthew Brettingham]]</strong>, Palladian executive architect of Norfolk’s grand <strong>Holkham Hall</strong> — while Tessa’s grandfather [[george_calvert|George Calvert]] was elected Fellow of the Royal Philatelic Society in the same 1918–19 session as the future King Edward VIII and owned Captain James Cook’s 1768 <em>HMS Endeavour</em> letter!"
         ],
-        media: [
-          { src: "photos/historical/st_margaret_crick.jpg", caption: "Geoff’s side: St Margaret of Antioch, Crick — ancestral parish of the Whitmell yeomen and the Redgrave acting dynasty." },
-          { src: "photos/historical/holkham_hall_norfolk.jpg", caption: "Tessa’s side: Holkham Hall, Norfolk — Palladian masterpiece built by Anne Brettingham de Carle’s great-uncle Matthew Brettingham." }
+        "media": [
+          {
+            "src": "photos/historical/st_margaret_crick.jpg",
+            "caption": "Geoff’s side: St Margaret of Antioch, Crick — ancestral parish of the Whitmell yeomen and the Redgrave acting dynasty."
+          },
+          {
+            "src": "photos/historical/holkham_hall_norfolk.jpg",
+            "caption": "Tessa’s side: Holkham Hall, Norfolk — Palladian masterpiece built by Anne Brettingham de Carle’s great-uncle Matthew Brettingham."
+          }
         ]
       },
       {
-        heading: "5. Across the Southern Hemisphere — Australia & New Zealand",
-        badge: "1840s–2024 · Sydney, Melbourne & Nelson",
-        branch: "both",
-        paragraphs: [
+        "heading": "5. Across the Southern Hemisphere — Australia & New Zealand",
+        "badge": "1840s–2024 · Sydney, Melbourne & Nelson",
+        "branch": "both",
+        "paragraphs": [
           "Both families felt the pull of the Antipodes and Asia. On Tessa’s side, [[john_calvert|John Calvert]] prospected New South Wales goldfields in the 1840s–50s, [[henry_charlotte_sowerby|Henry Sowerby]] emigrated to Melbourne in 1854, [[john_alfred_wallace|John Alfred Wallace]] opened Melbourne’s first stamp shop at 562 Collins Street in 1890, [[albert_frederick_calvert|Albert F. Calvert]] mounted the 1896 Western Australian Expedition, [[gb_sowerby_4|G. B. Sowerby IV]] founded the thriving Sydney and Papua New Guinea Sowerby branch, and [[arthur_de_carle_sowerby|Arthur de Carle Sowerby]] & [[frederick_seguier_drake|Prof. F. S. Drake]] led natural history and archaeology across China and Hong Kong.",
           "Meanwhile on Geoff’s side, Daventry Linnell kinsfolk descended from [[elisha_linnell_sr|Elisha Linnell Sr.]]’s daughter [[catherine_linnell_faulkner|Catherine]] sailed aboard <em>Emma Colvin</em> in 1856 to pioneer <strong>Nelson, New Zealand</strong> (producing one-armed farmer hero [[henry_murcott_nz|Henry Murcott]]), [[lily_nina_vivienne_watkins|‘Nina Vivienne’ Watkins]] emigrated to Canada in 1924, and [[james_albert_bert_gallagher|Bert Gallagher]] spent 17 years in Sierra Leone — while on Tessa’s side, George Calvert’s own 1768 Captain Cook <em>Endeavour</em> letter now sits as a national treasure in Auckland Libraries, New Zealand!"
         ]
       },
       {
-        heading: "6. Full-Circle Returns & Craftsmen’s Grit",
-        badge: "Cornwall, Durham & The Midlands",
-        branch: "both",
-        paragraphs: [
+        "heading": "6. Full-Circle Returns & Craftsmen’s Grit",
+        "badge": "Cornwall, Durham & The Midlands",
+        "branch": "both",
+        "paragraphs": [
           "Both families show a poetic habit of circling home and rising back after adversity. On Geoff’s side, [[charles_linnell|Charles Linnell]] (1828 & 1842), [[hilton_kay|Hilton Kay]] (1851 & 1863), and [[james_adlard_loughton|James Adlard Loughton]] (1878) all faced Victorian insolvency courts — yet their children and grandchildren built prosperous businesses, civic leadership ([[frank_kay_uncle_frank|Uncle Frank]] polling 14,266 votes in 1950), and enduring homes from Nuneaton to Stockport and Altrincham.",
           "On Tessa’s side, bankrupt Chelsea coachmaker [[joseph_easley|Joseph Easley]]’s daughters reinvented themselves as London naturalists, [[sarah_livingston_ogilvie|Sarah Livingston Ogilvie]] returned from Perthshire to marry in her mother [[mary_caselaw|Mary Caselaw]]’s exact County Durham chapel at Esh Laude — and two centuries after [[john_calvert|John Calvert]] was born in St Winnow, Cornwall, Tessa’s cousin <strong>[[adrian_bossey|Prof. Adrian Bossey]]</strong> returned the Calvert line right back to Cornwall as Head of Subject at Falmouth University, twenty-five miles from St Winnow."
         ]
       },
       {
-        heading: "7. Uncanny Home-Town Crossings — Stockport, Slough, Durham & Bournemouth",
-        badge: "1920s–1960s · Four Shared British Towns",
-        branch: "both",
-        paragraphs: [
+        "heading": "7. Uncanny Home-Town Crossings — Stockport, Slough, Durham & Bournemouth",
+        "badge": "1920s–1960s · Four Shared British Towns",
+        "branch": "both",
+        "paragraphs": [
           "Even our newest 20th-century collateral sweep uncovered startling geographic crossings between the two sides before Geoff and Tessa ever met. <strong>[[albert_cyril_calvert|Capt. Albert Cyril Holcombe Calvert, M.C.]]</strong> (Tessa’s decorated WWI second cousin once removed) spent his final years in Cheshire and died in <strong>Stockport</strong> on 9 October 1965 — Geoff’s exact birthplace!",
           "Meanwhile Cyril’s younger brother (and Roderick’s twin) <strong>[[albert_calvert_younger_sons|Paul John Calvert]]</strong> worked for the WWII Admiralty Scientific Research Dept. at Ditton Park, <strong>Slough</strong> (right beside Geoff’s great-uncle <strong>[[albert_nicholas_donovan|Albert Nicholas Donovan]]</strong>, works manager at Slough Trading Estate!), twin brother <strong>Roderick (‘Rodrigo’) Calvert</strong> married in <strong>Durham</strong> (Mary Macklam’s home county) in 1942, and Mary Macklam’s nephew <strong>[[james_g_macklam_1935|James G. Macklam]]</strong> raised five children in <strong>Christchurch &amp; Bournemouth</strong> — the exact coastal town where Tessa’s philatelic cousin <strong>[[john_alfred_wallace|John Alfred Grace Wallace]]</strong> retired and passed away in 1954."
         ]
       },
       {
-        heading: "8. The Solid-Walnut Counters of Derry & Toms (Slough → Kensington, 1929–1939)",
-        badge: "1929–1939 · Slough Trading Estate & 99 Kensington High Street",
-        branch: "both",
-        paragraphs: [
+        "heading": "8. The Solid-Walnut Counters of Derry & Toms (Slough → Kensington, 1929–1939)",
+        "badge": "1929–1939 · Slough Trading Estate & 99 Kensington High Street",
+        "branch": "both",
+        "paragraphs": [
           "On 20 December 1929, Geoff’s ingenious great-uncle <strong>[[albert_nicholas_donovan|Albert Nicholas Donovan]]</strong> wound up <em>Donovan (Shopfitters) Limited</em> (of Buckingham Avenue, Slough Trading Estate) at <strong>68 Kensington High Street</strong> — directly across the road from department-store titan <strong>John Barker &amp; Co. Ltd.</strong> (owners of both Barkers and <strong>Derry &amp; Toms</strong> at No. 99). By September 1934, the <em>Uxbridge &amp; West Drayton Gazette</em> named Albert as <strong>“Works Manager to Messrs. Barker at Slough”</strong> — at the exact moment John Barker &amp; Co.’s in-house Slough Trading Estate works crafted virtually all of the solid-walnut store fixtures and Art Deco display counters for the monumental 1930s rebuilding of Barkers and Derry &amp; Toms.",
           "Five years later, the September 1939 Register catches Tessa’s mother <strong>[[mary_macklam|Mary Macklam]]</strong> working daily behind those very Art Deco counters as a Shop Assistant in the Stationery Department of <strong>Derry &amp; Toms, 99 Kensington High Street</strong> — decades before her daughter Tessa ever met Albert’s great-nephew Geoffrey!"
         ],
-        media: [
-          { src: "photos/historical/slough_trading_estate.jpg", caption: "Geoff’s side: Slough Trading Estate — where Albert Nicholas Donovan served as Works Manager to Messrs. Barker at Slough (1934)." },
-          { src: "photos/historical/derry_and_toms_kensington.jpg", caption: "Tessa’s side: Derry & Toms, 99 Kensington High Street — furnished with Barker’s Slough solid-walnut counters, where Mary Macklam worked in the Stationery Department." }
+        "media": [
+          {
+            "src": "photos/historical/slough_trading_estate.jpg",
+            "caption": "Geoff’s side: Slough Trading Estate — where Albert Nicholas Donovan served as Works Manager to Messrs. Barker at Slough (1934)."
+          },
+          {
+            "src": "photos/historical/derry_and_toms_kensington.jpg",
+            "caption": "Tessa’s side: Derry & Toms, 99 Kensington High Street — furnished with Barker’s Slough solid-walnut counters, where Mary Macklam worked in the Stationery Department."
+          }
+        ]
+      },
+      {
+        "heading": "9. Winston Churchill Inside Besieged Athens on the Exact Day Capt. Derrick Calvert Fell (25–28 Dec 1944)",
+        "badge": "World History Collision · Athens (Dekemvriana)",
+        "branch": "maternal",
+        "paragraphs": [
+          "On Christmas Day, <strong>25 December 1944</strong>, Prime Minister <strong>Winston Churchill</strong> flew secretly into war-torn Athens aboard <em>HMS Ajax</em> and established headquarters at the <strong>Hotel Grande Bretagne</strong> on Syntagma Square — narrowly escaping an ELAS resistance plot that packed over a ton of German dynamite and Italian TNT into the sewers directly beneath the building.",
+          "Churchill chaired the emergency Athens peace conference there from <strong>26 to 28 December 1944</strong> while sniper fire rang across the city — and Tessa’s father [[derrick_george_calvert|Capt. Derrick George Calvert]] was <strong>killed in action fighting ELAS in those exact streets on 28 December 1944</strong>, the closing day of Churchill’s conference. A generation earlier in WWI, Tessa’s Macklam great-uncles [[edwin_ogilvie_macklam|Edwin]] and [[anthony_john_macklam|Anthony John Macklam]] had both served in <strong>‘Churchill’s Own’ 63rd (Royal Naval) Division</strong>."
+        ]
+      },
+      {
+        "heading": "10. Three Calvert–Sowerby Cousins vs. Field Marshal Erwin Rommel Across Two Continents (1940–1942)",
+        "badge": "World History Collision · La Bassée, Gazala & El Alamein",
+        "branch": "maternal",
+        "paragraphs": [
+          "Across twenty-nine months and two continents, three different men on Tessa’s tree stood directly across the line from <strong>Field Marshal Erwin Rommel</strong>. On <strong>26 May 1940</strong>, [[derrick_george_calvert|Capt. Derrick Calvert]] knocked out a German armoured car at Meurchin on the <strong>La Bassée Canal</strong> — the exact canal perimeter being forced on 26–27 May by Major-General Rommel’s <strong>7th Panzer Division (‘The Ghost Division’)</strong>, the crossing that won Rommel his Knight’s Cross on 27 May.",
+          "Two years later on ‘Black Saturday’ (<strong>14 June 1942</strong>), Derrick’s youngest brother [[aubrey_cecil_calvert|Rfn. Aubrey Cecil Calvert]] (1st Rifle Brigade) was killed holding the Acroma / Point 187 rearguard directly under <strong>Rommel’s Panzerarmee Afrika</strong> breakout at Gazala. Four months after that (Oct–Nov 1942), their Australian cousin [[john_keith_sowerby_aif|Driver John Keith Sowerby]] (9th Division AIF) fought Rommel at <strong>El Alamein</strong> — the very battlefield whose memorial carries Aubrey’s name."
+        ]
+      },
+      {
+        "heading": "11. Adolf Hitler’s 16th Bavarian Regiment on the Western Front (1915–1918) & Pioneer Frank Kay’s Gas-Blinded Postcard",
+        "badge": "World History Collision · Arras, Vermelles & Special Brigade RE",
+        "branch": "both",
+        "paragraphs": [
+          "Two great-uncles on opposite halves of the tree fought directly across from Corporal <strong>Adolf Hitler’s 16th Bavarian Reserve Infantry Regiment (‘List Regiment’)</strong>. In March 1917 Hitler rejoined the regiment as a headquarters dispatch runner right ahead of the <strong>Battle of Arras (April–May 1917, Vimy / Monchy-le-Preux sector)</strong> — the exact offensive in which Tessa’s great-uncle [[alfred_joseph_macklam|Pte. Alfred Joseph Macklam]] went over the top in Easter Monday snow on <strong>9 April 1917</strong> and fell at Tilloy-lès-Mofflaines (2.5 miles west of Monchy-le-Preux). A year earlier in the winter of 1915–16, Geoff’s great-uncle [[harry_blythe_loughton|Pte. Harry Blythe Loughton]] (8th KOSB) held the Loos–Vermelles trenches barely 6–8 miles south of the 16th Bavarian’s Fromelles / Fournes / Aubers sector.",
+          "What about Geoff’s [[frank_kay_uncle_frank|Uncle Frank Kay]] (Pioneer 334895, <strong>Royal Engineers Special Brigade — the British ‘Chemists’ Battalion’</strong>)? Could Frank have been involved in the British mustard-gas attack that temporarily blinded Hitler near Wervik on 13–14 October 1918? The primary records settle the question cleanly: Frank’s newly recovered <strong>10 August 1918 hospital postcard from France</strong> (<em>‘I am still getting on alright but still I cannot see... expecting to come to Blighty’</em>) proves Frank himself had already been blinded by gas and evacuated home to England <strong>two full months before</strong> Hitler was hit — though Frank’s own Special Brigade ran gas operations across that very front."
+        ],
+        "media": [
+          {
+            "src": "photos/clippings/handbag13_1918_frank_gas_postcard_msg_enhanced.jpg",
+            "caption": "Pioneer Frank Kay’s 10 August 1918 gas-blinded hospital postcard from France ('but still I cannot see... expecting to come to Blighty')."
+          }
+        ]
+      },
+      {
+        "heading": "12. Karl Marx, Friedrich Engels & William Blake — Streets, Shops & Graves (1790–1884)",
+        "badge": "World History Collision · Lambeth, Bloomsbury, Kentish Town & Manchester",
+        "branch": "both",
+        "paragraphs": [
+          "Thirty years before [[edward_calvert_artist|Edward Calvert]] and painter John Linnell joined <strong>William Blake’s</strong> circle in the 1820s, Tessa’s direct ancestor [[james_sowerby|James Sowerby]] lived at <strong>2 Mead Place, Lambeth (1786–1822)</strong> while Blake lived two streets away at <strong>13 Hercules Buildings, Lambeth (1790–1800)</strong> — printing <em>Songs of Experience</em> and <em>The Tyger</em> barely a four-minute walk from Sowerby’s front door.",
+          "Half a century later, <strong>Karl Marx</strong> overlapped the Sowerbys and Calverts in work, home, and grave: from 1850 to 1875 Marx wrote <em>Das Kapital</em> inside the British Museum Reading Room directly opposite [[gb_sowerby_1|G. B. Sowerby I & II]]’s home and shell shop at <strong>50 Great Russell Street</strong>; from 1864 to 1883 Marx lived at <strong>1 and 41 Maitland Park Road, Kentish Town</strong> — ten minutes’ walk from [[john_calvert|John Calvert]]’s ‘Museum House’ at <strong>33 &amp; 72 Caversham Road</strong> (1871–97); and Marx was buried in <strong>Highgate Cemetery</strong> in March 1883 beside James Sowerby (1822), G. B. Sowerby I (1854), and G. B. Sowerby II (1884). Meanwhile in Manchester, <strong>Friedrich Engels</strong> toured Heywood and Rochdale mills for <em>The Condition of the Working Class in England</em> (1845), attacked John Bright’s factory-bill stance (the exact 14 June 1850 <em>Hansard</em> battle featuring [[hilton_kay|Hilton Kay]]), and singled out <em>‘the breezy heights of Cheetham Hill, Broughton, and Pendleton’</em> — the exact two suburbs where Hilton lived and [[alfred_hilton_kay|Alfred]] was born in March 1864!"
+        ]
+      },
+      {
+        "heading": "13. Edison & Tesla Outside City Hall (Oct 1889), George Eliot’s Church & ‘My Boy Jack’ (1915)",
+        "badge": "World History Collision · New York, Nuneaton & Loos",
+        "branch": "paternal",
+        "paragraphs": [
+          "Exactly seven days before [[alfred_hilton_kay|Alfred Hilton Kay]] and [[eliza_ann_donnaven|Eliza Ann Donnaven]] climbed the steps of <strong>New York City Hall (No. 8 City Hall)</strong> to marry on <strong>18 October 1889</strong>, Western Union lineman John Feeks was publicly electrocuted on live AC wires at Centre &amp; Chambers Streets — right across the north edge of City Hall Park (<strong>11 October 1889</strong>) — igniting New York’s infamous ‘Electric Wire Panic’ at the climax of the <strong>War of the Currents</strong>. That very week, emergency axe crews chopped overhead wires outside City Hall while <strong>Nikola Tesla</strong> ran his lab 6 blocks south at 89 Liberty Street and <strong>Thomas Edison’s</strong> Pearl Street Station stood 4 blocks east.",
+          "Back in Warwickshire, novelist <strong>George Eliot</strong> (Mary Ann Evans, b. 1819 at nearby Arbury) was baptized at <strong>All Saints, Chilvers Coton</strong> — immortalizing it as ‘Shepperton Church’ in <em>Scenes of Clerical Life</em> — the exact parish church where [[henry_linnell|Henry Linnell]] and his descendants worshipped, married, and rest. And in September 1915 on the Western Front, [[harry_blythe_loughton|Pte. Harry Blythe Loughton]]’s 8th KOSB fought at the <strong>Battle of Loos</strong> right beside <strong>Rudyard Kipling’s</strong> 18-year-old son Lt. John Kipling (missing 27 Sept 1915, inspiring <em>‘My Boy Jack’</em>) and poet <strong>Robert Graves</strong> (<em>Goodbye to All That</em>)."
+        ]
+      },
+      {
+        "heading": "14. King Charles I on Geoff’s Lanes (June 1645), Cromwell at Dunnottar (1651–52) & OSS Operation Sparrow (1945)",
+        "badge": "World History Collision · English Civil War & WWII Shanghai",
+        "branch": "both",
+        "paragraphs": [
+          "From <strong>7 to 12 June 1645</strong> — immediately before the decisive <strong>Battle of Naseby (14 June 1645)</strong> — <strong>King Charles I</strong> lodged at The Wheatsheaf Inn in Daventry while his Royalist army camped on Borough Hill and posted guards at <strong>Whilton Bridge, Crick, and Bugbrooke</strong>, the exact Northamptonshire parishes of [[tudor_linnells_1520|Roger Lynnell]] (Whilton, d. 1654) and [[edward_whitmell_1653|Edward Whitmell]] (Crick/Maidford, d. 1652). Six years later (1651–52), on the opposite half of the tree, [[ogilvy_dunnottar_1651|Sir George Ogilvy]] held <strong>Dunnottar Castle</strong> to smuggle Scotland’s Crown Jewels away from <strong>Oliver Cromwell’s</strong> New Model Army.",
+          "Two and a half centuries later in China, Sowerby cousin [[rev_arthur_sowerby_china|Rev. Arthur Sowerby]] narrowly escaped Governor Yuxian’s <strong>9 July 1900 Taiyuan Massacre</strong> (ordered under <strong>Empress Dowager Cixi’s</strong> Boxer decree) solely because he was on English furlough; forty-two years later, his explorer son [[arthur_de_carle_sowerby|Arthur de Carle Sowerby]] survived Kempeitai Bridge House interrogation, Shanghai’s strict <strong>Haiphong Road Camp</strong> (alongside <em>Sin City</em> journalist Ralph Shaw), and <strong>Lincoln Avenue Camp</strong> — liberated in August 1945 by the U.S. OSS parachute mission <strong>Operation Sparrow</strong>."
         ]
       }
     ]
   },
-
-  threads: {
-    kicker: "Generational Echoes · Nine Centuries Across Both Family Trees",
-    title: "Threads Through Time",
-    subtitle: "Surprising within-family continuations, recurring trades, geographic boomerangs, and long-gap historical echoes — grouped cleanly into our Paternal (Linnell) and Maternal (Calvert) lineages. Use the filter below to read all twelve threads together or focus on one side.",
-    filterable: true,
-    leadQuote: {
-      text: "Look across nine centuries of primary archives and a hidden music emerges: six straight generations of builders and naturalists, centuries-old boomerangs back to Maidford, Arbroath, Esh Laude, and Cornwall, a Victorian steam-locomotive inventor unlocked from Winifred’s handbag, and a creative grit linking 1565 Norwich stonemasons, 1777 Lancashire mills, Glastonbury 1992, and an 85-year-old’s 2026 doctorate in York Minster.",
-      cite: "Twelve Verified Within-Family Continuations (6 Paternal Linnell · 6 Maternal Calvert)"
+  "threads": {
+    "kicker": "Generational Echoes · Nine Centuries Across Both Family Trees",
+    "title": "Threads Through Time",
+    "subtitle": "Surprising within-family continuations, recurring trades, geographic boomerangs, and long-gap historical echoes — grouped cleanly into our Paternal (Linnell) and Maternal (Calvert) lineages. Use the filter below to read all twelve threads together or focus on one side.",
+    "filterable": true,
+    "leadQuote": {
+      "text": "Look across nine centuries of primary archives and a hidden music emerges: six straight generations of builders and naturalists, centuries-old boomerangs back to Maidford, Arbroath, Esh Laude, and Cornwall, a Victorian steam-locomotive inventor unlocked from Winifred’s handbag, and a creative grit linking 1565 Norwich stonemasons, 1777 Lancashire mills, Glastonbury 1992, and an 85-year-old’s 2026 doctorate in York Minster.",
+      "cite": "Twelve Verified Within-Family Continuations (6 Paternal Linnell · 6 Maternal Calvert)"
     },
-    blocks: [
+    "blocks": [
       {
-        heading: "P1. Six Generations of Lead, Stone, Timber & Mortar (1626–1986)",
-        badge: "Linnell Side · 360-Year Craftsman Relay",
-        branch: "paternal",
-        paragraphs: [
+        "heading": "P1. Six Generations of Lead, Stone, Timber & Mortar (1626–1986)",
+        "badge": "Linnell Side · 360-Year Craftsman Relay",
+        "branch": "paternal",
+        "paragraphs": [
           "Across 360 uninterrupted years — from Stuart Hellidon to late-twentieth-century Stockport — at least six consecutive generations of Perkinses, Watkinses, Linnells, and Loughtons lived by the plumb line, chisel, ladle, and trowel. In Hellidon, [[stuart_perkins_hellidon_1626|Susanna Perkins]] (1626) and 1777 carpenter Thomas Perkins merged with woodworkers Stephen Watkins (paid in 1831 to repair Hellidon church’s wooden violoncello!) and pump-maker [[charles_watkins|Charles Watkins]] — whose sons included boy-hero carpenter [[levi_watkins|Levi Watkins]] (1847–1864) and Nuneaton builder [[andrew_charles_watkins|Andrew Watkins]] (£1,414), father of WWI civil engineer and Nuneaton Borough F.C. Chairman [[charles_harry_watkins|Harry Watkins]] (Harry Watkins Ltd.).",
           "Meanwhile in Daventry, [[charles_linnell|Charles Linnell]] (1799–1863) cast molten lead atop Cardinal Wolsey’s former Cluniac Priory at 10 Market Place (his actual melted lead droplets were metal-detected by archaeologists in 2004!). Sons [[joseph_john_edward_linnell|Joseph John Linnell]] (who boasted of crafting a trade box ‘good enough for the Queen’) and [[elisha_linnell_jr|Elisha Linnell Jr.]] (whose 1878 death certificate records ‘White softening of brain 2 years’ from white-lead grinding) passed the trade to [[henry_linnell|Henry Linnell]] (who married [[annie_perkins_watkins|Annie Perkins Watkins]] in 1881, fusing both building dynasties into H. Linnell &amp; Son, £2,118), [[harry_charles_linnell|Harry Charles Linnell]] (Llanelli, Ibstock &amp; Nuneaton Master Builder), and fourth-generation Authorised Plumber [[harry_wilfred_linnell|Harry Wilfred Linnell]] (1905–1986) of Nuneaton and Stockport."
         ],
-        media: [
-          { src: "photos/historical/daventry_cluniac_priory_print.jpg", caption: "Daventry Cluniac Priory precinct (Christ Church, Oxford estate) — beneath which 2004 archaeologists excavated Charles Linnell’s molten lead droplets." },
-          { src: "photos/historical/manor_park_nuneaton_borough.jpg", caption: "Manor Park, Nuneaton Borough F.C. — chaired through its 1950 Football League bid by master builder Harry Watkins (grandson of Hellidon carpenter Charles Watkins)." },
-          { src: "photos/clippings/news_1912_henry_linnell_builder_ad.jpg", caption: "1912 Nuneaton Chronicle advert for H. Linnell & Son, Builders and Contractors." },
-          { src: "photos/harry_wilfred_linnell_pipe.jpg", caption: "Harry Wilfred Linnell (1905–1986), fourth consecutive generation of Linnell plumbers and sanitary engineers." }
+        "media": [
+          {
+            "src": "photos/historical/daventry_cluniac_priory_print.jpg",
+            "caption": "Daventry Cluniac Priory precinct (Christ Church, Oxford estate) — beneath which 2004 archaeologists excavated Charles Linnell’s molten lead droplets."
+          },
+          {
+            "src": "photos/historical/manor_park_nuneaton_borough.jpg",
+            "caption": "Manor Park, Nuneaton Borough F.C. — chaired through its 1950 Football League bid by master builder Harry Watkins (grandson of Hellidon carpenter Charles Watkins)."
+          },
+          {
+            "src": "photos/clippings/news_1912_henry_linnell_builder_ad.jpg",
+            "caption": "1912 Nuneaton Chronicle advert for H. Linnell & Son, Builders and Contractors."
+          },
+          {
+            "src": "photos/harry_wilfred_linnell_pipe.jpg",
+            "caption": "Harry Wilfred Linnell (1905–1986), fourth consecutive generation of Linnell plumbers and sanitary engineers."
+          }
         ]
       },
       {
-        heading: "P2. Steam, Cotton, Rubber, Rollerskates & Boilers: Four Generations of Patent-Holders (1777–1960s)",
-        badge: "Linnell Side · 185+ Years of Industrial Daring",
-        branch: "paternal",
-        paragraphs: [
+        "heading": "P2. Steam, Cotton, Rubber, Rollerskates & Boilers: Four Generations of Patent-Holders (1777–1960s)",
+        "badge": "Linnell Side · 185+ Years of Industrial Daring",
+        "branch": "paternal",
+        "paragraphs": [
           "On Geoffrey’s maternal-paternal side, the Lancashire Burches, Kays, and Dublin–Manchester Donnavens chased every wave of British technology for nearly two centuries — launching a newly discovered chain of patent-holding inventors. Starting with Heywood’s very first cotton-spinning mill at Wrigley Brook (1777) under [[john_hilton_kay|John Hilton Kay]] of Heywood Hall, his neighbour on Queen Street, Heywood was Gas Works Manager <strong>[[richard_burch_1837|Richard Burch]]</strong> (c.1800–1870, newly unlocked through Winifred Kay’s handbag!) — holder of <strong>British Patent No. 7301 (1837)</strong> for the ingenious oscillating-cylinder opposed-piston steam locomotive! When Richard’s daughter [[mary_ann_burch_kay|Mary Ann Burch]] wed [[hilton_kay|Hilton Kay]] in 1852, Hilton pivoted fearlessly after an 1851 cotton bankruptcy into vulcanized India rubber alongside East London’s Silvertown founder Stephen William Silver (1863). Both surviving sons carried the polymer frontier forward: [[robert_dawson_kay|Robert Dawson Kay]] managed the Garment &amp; Mechanical Departments at Warrington’s Castle Rubber Works (1887), won five British and German patents (including an 1887 German life-saving breathing valve), and weathered a 1901 boiler explosion at Gee Cross’s Alpha Rubber Works, while [[alfred_hilton_kay|Alfred Hilton Kay]] was personally wooed back to Retford’s Victoria Works in 1883 and 1885 by Northern Rubber Co. chief Francis (‘Frank’) Pegler (co-founder of Peglers Valves and grandfather of <em>Flying Scotsman</em> saviour Alan Pegler!).",
           "Marrying straight into that drive was Dublin machinist [[james_nicholas_donnaven|James Nicholas Donnaven]], who won UK Roller-Skate Patent 1701 at the height of 1876 ‘Rinkomania’, ran Manchester’s Lever Street steam sawmills, and invented the automatic Simplex Bar Tap (1886). His son [[albert_nicholas_donovan|Albert Nicholas Donovan]] founded Donovan (Shopfitters) Ltd. on Slough Trading Estate (1928) before serving as Works Manager to Messrs. Barker at Slough crafting solid-walnut Art Deco store counters — while nephew [[frank_kay_uncle_frank|Uncle Frank Kay]] chaired Frederick Kay (Engineering) Ltd. in Chesham, manufacturing the celebrated cream-enamel ‘Kayenco Superb’ automatic gas-fired central heating boilers across 1950s–60s Britain."
         ],
-        media: [
-          { src: "photos/historical/victorian_roller_skates_1876.jpg", caption: "1876 London chromolithograph (‘The Rink Galop’, Royal Aquarium) — exact year of James Nicholas Donnaven’s UK Roller-Skate Patent 1701." },
-          { src: "photos/historical/gee_cross_hyde_cheshire.jpg", caption: "Peak Forest Canal mills at Hyde, Cheshire — industrial heartland of Robert Dawson Kay’s Alpha Rubber Works." },
-          { src: "photos/historical/listers_mills_attleborough_nuneaton.jpg", caption: "Mill Walk, Nuneaton (1923 oil painting by Charles Jacombs) — painted the year before Alfred Hilton Kay died at work at Lister’s Mills." },
-          { src: "photos/historical/slough_trading_estate.jpg", caption: "Slough Trading Estate — home of Albert Nicholas Donovan’s bespoke shopfitting plant and Messrs. Barker’s Slough works." }
+        "media": [
+          {
+            "src": "photos/historical/victorian_roller_skates_1876.jpg",
+            "caption": "1876 London chromolithograph (‘The Rink Galop’, Royal Aquarium) — exact year of James Nicholas Donnaven’s UK Roller-Skate Patent 1701."
+          },
+          {
+            "src": "photos/historical/gee_cross_hyde_cheshire.jpg",
+            "caption": "Peak Forest Canal mills at Hyde, Cheshire — industrial heartland of Robert Dawson Kay’s Alpha Rubber Works."
+          },
+          {
+            "src": "photos/historical/listers_mills_attleborough_nuneaton.jpg",
+            "caption": "Mill Walk, Nuneaton (1923 oil painting by Charles Jacombs) — painted the year before Alfred Hilton Kay died at work at Lister’s Mills."
+          },
+          {
+            "src": "photos/historical/slough_trading_estate.jpg",
+            "caption": "Slough Trading Estate — home of Albert Nicholas Donovan’s bespoke shopfitting plant and Messrs. Barker’s Slough works."
+          }
         ]
       },
       {
-        heading: "P3. Four Centuries of Village Inns, Canal Taverns & Milk Bars (1600s–1960s)",
-        badge: "Linnell Side · Five Separate Hospitality Branches",
-        branch: "paternal",
-        paragraphs: [
+        "heading": "P3. Four Centuries of Village Inns, Canal Taverns & Milk Bars (1600s–1960s)",
+        "badge": "Linnell Side · Five Separate Hospitality Branches",
+        "branch": "paternal",
+        "paragraphs": [
           "Across five distinct paternal lines — Whitmell, Linnell, Loughton, Donnaven/Gallagher, and Kay — our ancestors kept Britain’s taprooms, inns, and cafés glowing for over 350 years. In Crick, Northamptonshire, [[ann_whitmell|Ann Whitmell]]’s yeoman kinsmen ran the 1600s thatched village landmark The Shoulder of Mutton for 47 uninterrupted years (1791–1838). In 1862, Daventry glazier [[joseph_john_edward_linnell|Joseph John Linnell]] married Phillippa Johnson (daughter of Daventry’s Swan Inn landlord) to keep the bustling <strong>Cross Guns Inn</strong> right at Braunston’s Grand Union &amp; Oxford Canal junction — where resolute widow Phillippa stayed behind the bar after Joseph’s death in 1875.",
           "Migrating from the Lincolnshire fens before 1871, [[james_loughton_sr|James &amp; Martha Loughton]] founded Nuneaton’s legendary miners’ local <strong>The Dugdale Arms (‘The Dug’)</strong> — its cold Bass cellar built directly over the subterranean Wem Brook with a built-in flood pump (surviving as The Merevale until May 2004!) — while son [[james_adlard_loughton|James Adlard Loughton]] kept the Queen’s Arms on Queen Street, Royal Leamington Spa (to 1878). In Manchester, patentee [[james_nicholas_donnaven|James Nicholas Donnaven]] ran The George beerhouse in Ancoats (1881) and son-in-law James Gallagher owned a Manchester restaurant — before [[frank_kay_uncle_frank|Uncle Frank Kay]] scaled the calling across Cheshire and Lancashire with Altrincham’s <strong>Townfield Hall Hotel</strong>, Blackpool’s Jervis’s Hotels, and Levenshulme’s beloved <strong>Brearley’s Milk Bar</strong> barely 1.2 miles from 4 Alford Road!"
         ],
-        media: [
-          { src: "photos/historical/cross_guns_inn_braunston.jpg", caption: "Historic photograph of The Cross Guns Inn, High Street, Braunston — kept by Joseph John & Phillippa Linnell." },
-          { src: "photos/historical/braunston_canal_village_northants.jpg", caption: "1834 cast-iron Triple Bridge at Braunston Turn (Grand Union & Oxford Canal junction), steps from the Cross Guns Inn." },
-          { src: "photos/historical/dugdale_arms_nuneaton_1940s.jpg", caption: "The Dugdale Arms (‘The Dug’), 80 Dugdale Street, Nuneaton — founded by Fenland migrants James & Martha Loughton." },
-          { src: "photos/historical/leamington_spa_victorian.jpg", caption: "1860s Francis Bedford albumen print of Lower Parade, Royal Leamington Spa — era of James Adlard Loughton’s Queen’s Arms Inn." }
+        "media": [
+          {
+            "src": "photos/historical/cross_guns_inn_braunston.jpg",
+            "caption": "Historic photograph of The Cross Guns Inn, High Street, Braunston — kept by Joseph John & Phillippa Linnell."
+          },
+          {
+            "src": "photos/historical/braunston_canal_village_northants.jpg",
+            "caption": "1834 cast-iron Triple Bridge at Braunston Turn (Grand Union & Oxford Canal junction), steps from the Cross Guns Inn."
+          },
+          {
+            "src": "photos/historical/dugdale_arms_nuneaton_1940s.jpg",
+            "caption": "The Dugdale Arms (‘The Dug’), 80 Dugdale Street, Nuneaton — founded by Fenland migrants James & Martha Loughton."
+          },
+          {
+            "src": "photos/historical/leamington_spa_victorian.jpg",
+            "caption": "1860s Francis Bedford albumen print of Lower Parade, Royal Leamington Spa — era of James Adlard Loughton’s Queen’s Arms Inn."
+          }
         ]
       },
       {
-        heading: "P4. The Two-Century Maidford–Bugbrooke Boomerang, Civic Echoes & Living Names (1181–1950)",
-        badge: "Linnell Side · 769 Years of Soil, Politics & Memory",
-        branch: "paternal",
-        paragraphs: [
+        "heading": "P4. The Two-Century Maidford–Bugbrooke Boomerang, Civic Echoes & Living Names (1181–1950)",
+        "badge": "Linnell Side · 769 Years of Soil, Politics & Memory",
+        "branch": "paternal",
+        "paragraphs": [
           "Some continuations live in soil, ballots, and baptismal fonts. Medieval Linnells (‘de Lunel’) clustered from 1181 inside a tight six-mile triangle of West Northamptonshire encompassing Farthingstone, Maidford (1390), Bugbrooke (Rev. John Linnell 1531; 1773 Amos &amp; 1809 Elisha wills), and Whilton. Astonishingly, PCC probate proves Crick yeoman [[edward_whitmell_1653|Edward Whitmell]] (d. 1652) descended from Edward Whitmell of Maidford (1611) and styled himself ‘of Bugbrooke’ in 1630 — meaning when [[charles_linnell|Charles Linnell]] married [[ann_whitmell|Ann Whitmell]] in 1823, they reunited two clans whose ancestors had walked the exact same Maidford–Bugbrooke lanes two centuries earlier!",
           "Equally uncanny is our exact centenary Lancashire political echo: on <strong>14 June 1850</strong>, [[hilton_kay|Hilton Kay]]’s Heywood cotton-masters’ petition entered the exact House of Commons <em>Hansard</em> Factories Bill debate in which Rochdale’s John Bright MP spoke (explaining Winifred Kay’s treasured John Bright letters). <strong>Exactly 100 years later, on 23 February 1950</strong>, grandson [[frank_kay_uncle_frank|Uncle Frank Kay]] (‘OUR FRANK’) stood ten miles away in Farnworth against Cabinet Minister George Tomlinson MP, polling 14,266 votes on an 88.14% turnout! Alongside them ran five generations of living tribute names refusing to let heroes fade: boy-hero [[levi_watkins|Levi Watkins]] → nephew [[levi_charles_watkins|Levi Charles Watkins]] (Chief Goods Foreman, Nuneaton Trent Valley); 1782 Cook Blythe Chapman → fallen [[harry_blythe_loughton|Pte. Harry Blythe Loughton]]; four straight Hilton Kays; Slough uncle Albert Donovan → [[harry_donovan_linnell|Harry Donovan (‘Don’) Linnell]]; and Uncle Frank → [[geoffrey_frank_linnell|Geoffrey Frank Linnell]]."
         ],
-        media: [
-          { src: "photos/historical/bugbrooke_st_michael_church.jpg", caption: "St Michael & All Angels, Bugbrooke, Northants — ancestral corridor shared by both medieval/Georgian Linnells and 1630 Whitmells." },
-          { src: "photos/historical/greens_norton_st_bartholomew.jpg", caption: "St Bartholomew’s, Greens Norton — where Elisha Linnell of Bugbrooke married Emma Piercy on 20 May 1784." },
-          { src: "photos/historical/george_tomlinson_mp_1950.jpg", caption: "Farnworth Town Hall, Lancashire — constituency where Uncle Frank Kay polled 14,266 votes in Feb 1950, a century after Hilton Kay’s 1850 Hansard debate." },
-          { src: "photos/historical/nuneaton_trent_valley_station.jpg", caption: "c.1870 Victorian photo of Nuneaton Trent Valley Station — where boy-hero Levi’s namesake nephew Levi Charles Watkins rose to Chief Goods Foreman." }
+        "media": [
+          {
+            "src": "photos/historical/bugbrooke_st_michael_church.jpg",
+            "caption": "St Michael & All Angels, Bugbrooke, Northants — ancestral corridor shared by both medieval/Georgian Linnells and 1630 Whitmells."
+          },
+          {
+            "src": "photos/historical/greens_norton_st_bartholomew.jpg",
+            "caption": "St Bartholomew’s, Greens Norton — where Elisha Linnell of Bugbrooke married Emma Piercy on 20 May 1784."
+          },
+          {
+            "src": "photos/historical/george_tomlinson_mp_1950.jpg",
+            "caption": "Farnworth Town Hall, Lancashire — constituency where Uncle Frank Kay polled 14,266 votes in Feb 1950, a century after Hilton Kay’s 1850 Hansard debate."
+          },
+          {
+            "src": "photos/historical/nuneaton_trent_valley_station.jpg",
+            "caption": "c.1870 Victorian photo of Nuneaton Trent Valley Station — where boy-hero Levi’s namesake nephew Levi Charles Watkins rose to Chief Goods Foreman."
+          }
         ]
       },
       {
-        heading: "P5. Frontier Grit, Stage Footlights & A PhD at Eighty-Five (1638–2026)",
-        badge: "Linnell Side · Cape Cod, New Zealand, West Africa & York Minster",
-        branch: "paternal",
-        paragraphs: [
+        "heading": "P5. Frontier Grit, Stage Footlights & A PhD at Eighty-Five (1638–2026)",
+        "badge": "Linnell Side · Cape Cod, New Zealand, West Africa & York Minster",
+        "branch": "paternal",
+        "paragraphs": [
           "Far from staying tethered to Midland workshops, our paternal kin stepped boldly onto global frontiers, theatrical stages, and university lecterns for nearly four centuries. In 1638, Northamptonshire-rooted Congregational deacon ‘Mr.’ Robert Linnell sailed to Massachusetts to co-found Barnstable on Cape Cod. In 1856, Elisha Linnell Sr.’s granddaughter Mary Ann Faulkner sailed aboard <em>Emma Colvin</em> to pioneer Brightwater, Nelson, New Zealand — where grandson [[henry_murcott_nz|Henry Murcott]] (1888–1951) survived a 1901 pocket-knife field amputation aged thirteen to farm one-handed, drive cars, and serve on local school boards.",
           "Meanwhile two separate paternal branches stepped under bright theatre lights: Crick’s [[mary_whitmell_redgrave|Mary Whitmell]] (m. Thomas Redgrave 1809) founded Britain’s supreme acting dynasty (Sir Michael, Vanessa, Corin &amp; Lynn Redgrave), while Hellidon-rooted [[lily_nina_vivienne_watkins|Lily ‘Nina Vivienne’ Watkins]] starred for actor-manager Sir Seymour Hicks before sailing to Canada in 1924. And on the Donnaven branch, after [[james_albert_bert_gallagher|Bert &amp; Pat Gallagher]] spent seventeen wartime years in Freetown, Sierra Leone (1928–1945), their youngest son <strong>Dr. Arthur Robin Gallagher</strong> — who had left school at sixteen — returned to study at age 73 and graduated with his PhD in <strong>2026 inside York Minster at age 85</strong> (York St John University’s oldest-ever graduate!), writing his doctoral thesis and novel on family diaries and hidden inheritance!"
         ],
-        media: [
-          { src: "photos/historical/brightwater_nelson_nz.jpg", caption: "1865 wood engraving of Nelson Harbour, New Zealand — nine years after the Emma Colvin carried Elisha Linnell Sr.’s granddaughter to Brightwater." },
-          { src: "photos/historical/seymour_hicks_1920s_stage.jpg", caption: "Sir Seymour Hicks & Ellaline Terriss (1930 press photo) — Lily ‘Nina Vivienne’ Watkins starred in his musical comedies before moving to Canada." },
-          { src: "photos/historical/freetown_sierra_leone_historic.jpg", caption: "Early-1930s postcard of Freetown, Sierra Leone — wartime home of Bert & Pat Gallagher (1928–1945)." },
-          { src: "photos/historical/york_minster_historic.jpg", caption: "York Minster — where Bert & Pat’s son Dr. Arthur Robin Gallagher graduated PhD at age 85 in 2026, writing on family inheritance." }
+        "media": [
+          {
+            "src": "photos/historical/brightwater_nelson_nz.jpg",
+            "caption": "1865 wood engraving of Nelson Harbour, New Zealand — nine years after the Emma Colvin carried Elisha Linnell Sr.’s granddaughter to Brightwater."
+          },
+          {
+            "src": "photos/historical/seymour_hicks_1920s_stage.jpg",
+            "caption": "Sir Seymour Hicks & Ellaline Terriss (1930 press photo) — Lily ‘Nina Vivienne’ Watkins starred in his musical comedies before moving to Canada."
+          },
+          {
+            "src": "photos/historical/freetown_sierra_leone_historic.jpg",
+            "caption": "Early-1930s postcard of Freetown, Sierra Leone — wartime home of Bert & Pat Gallagher (1928–1945)."
+          },
+          {
+            "src": "photos/historical/york_minster_historic.jpg",
+            "caption": "York Minster — where Bert & Pat’s son Dr. Arthur Robin Gallagher graduated PhD at age 85 in 2026, writing on family inheritance."
+          }
         ]
       },
       {
-        heading: "P6. Out of Winifred’s Handbag: Four Generations of Private Manuscripts (1837–1924)",
-        badge: "Linnell Side · Newly Decoded Family Heirlooms",
-        branch: "paternal",
-        paragraphs: [
+        "heading": "P6. Out of Winifred’s Handbag: Four Generations of Private Manuscripts (1837–1924)",
+        "badge": "Linnell Side · Newly Decoded Family Heirlooms",
+        "branch": "paternal",
+        "paragraphs": [
           "Kept carefully inside [[winifred_kay|Winifred Kay Linnell]]’s own handbag for decades — and likely passed straight from her father [[alfred_hilton_kay|Alfred Hilton Kay]] (1864–1924) and eldest sister [[marion_kay_perry|Marion Kay]] — five fragile Victorian and Edwardian papers transformed our understanding of four paternal generations. Two original letters signed <em>‘Fras Pegler’</em> (21 May 1883 to 5 Armitage Street, Lower Broughton &amp; Whitsun Eve, 23 May 1885 on Northern Rubber Co. printed letterhead enclosing a 10/- Postal Note) proved teenage Alfred was personally recruited to Retford by Francis (‘Frank’) Pegler (1856–1938, High Sheriff of Notts, co-founder of Peglers Valves, and grandfather of <em>Flying Scotsman</em> rescuer Alan Pegler!).",
           "Even more moving is grandfather [[hilton_kay|Hilton Kay]]’s own three-page pencil deathbed letter (<em>‘Latchford Novr 30th 1887’</em> on red Station Temperance Hotel, Palatine Buildings, Blackpool stationery) written 26 days before his Boxing Day death — detailing [[robert_dawson_kay|Robert]]’s rise at Warrington’s Castle Rubber Works right after Chairman Capt. Sylvanus Reynolds’s fatal Risley Moss shooting accident (13 Nov 1887), wealthy first cousin [[eliza_ann_nuttall_curnock|Mrs. Eliza Ann Curnock]] convincing Heywood solicitor Alfred Grundy to cut Hilton’s £400 interest from 5% to 4%, and Hilton’s unforgettable 3 o’clock postscript complaining Robert had spent his 2/6 stamps while <em>‘on the fuddle on Saturday’</em> — paired with Robert’s £12 15s. 0d. funeral account (29 Dec 1887), receipted over a Queen Victoria Penny Lilac stamp on 16 February 1888 for Alfred’s £6 7s. 6d. half share! Finally, Manchester solicitor W. Henry Todd’s 26 February 1901 account (<em>‘re Burch decd’</em>, misaddressed to <em>‘23 Cross Hill, Bedford [Retford], Notts’</em>) settled Aunt [[burch_aunts_latham|Sarah Burch]]’s £1,193 estate (paying Alfred £132 0s. 9d. including £15 of Rochdale Spinning Co. shares via Pilling &amp; Co.) and unlocked Mary Ann Burch’s father — 1837 steam-locomotive inventor [[richard_burch_1837|Richard Burch]] — while Marion’s 9 May 1924 Liverpool Victoria requisition locked Alfred’s exact birthday to Friday 11 March 1864 at Clarence Street, Cheetham Hill Road.",
           "A second trove from Winifred’s handbag widened the story even further: a 13–14 December 1887 Warrington-to-Retford envelope posted at the exact midpoint of Hilton Kay’s final 26 days; the engraved <em>‘Office of the Board of Aldermen, No. 8 City Hall, City of New York’</em> official envelope (spectacularly solved in Dose 4 as the original container of Alfred &amp; Eliza Ann’s 1889 City Hall wedding certificate!); Lister &amp; Co.’s 19 December 1916 wartime Christmas card and colour Manningham Mills trade card; the 1917 Larkhill Camp envelope revealing 52-year-old [[alfred_hilton_kay|Alfred Hilton Kay]]’s voluntary WWI service as <strong>Private A. Kay 13572, 253rd Royal Defence Corps</strong>; and three early Nuneaton Real-Photograph Postcards from <strong>Horace Henry Dudley’s 63 Abbey Street studio</strong> capturing teenage [[maud_eleanor_kay|Aunt Nell]], young [[frank_kay_uncle_frank|Uncle Frank]] in his wire-rimmed pince-nez glasses, and their sister (prime candidate [[beatrice_kay_cure|Beatrice Kay]]).",
@@ -360,115 +558,241 @@ window.HERITAGE_STORIES = {
           "Then came the crowning transatlantic bombshell of the entire handbag: the ornate, red-wafer-sealed original <strong>Certificate of Marriage</strong> proving that on <strong>Friday 18 October 1889</strong>, [[alfred_hilton_kay|Alfred H. Kay]] and [[eliza_ann_donnaven|Eliza Ann Donnaven]] — both living in <strong>Astoria, Queens, New York</strong> beside Queens’ booming 1889 India-rubber hub (I. B. Kleinert &amp; Poppenhusen!) — were married <strong>at New York City Hall</strong> by Tammany Hall 1st District Alderman <strong>Cornelius Flynn</strong> (Room No. 8 City Hall!), witnessed by brother [[robert_dawson_kay|Robert Dawson Kay]] and William F. Dixson and sealed by Civil War veteran Henry A. Van Pelt, Commissioner of Deeds! Beside it lay Aunt [[burch_aunts_latham|Sarah Burch]]’s complete 1900–1901 Administratrix’ Account &amp; share ledger (confirming £1,056 6s. 0d. split across all six heirs, unveiling Hyde cousins Walter Burch &amp; Miss H. Burch, and revealing 20 shares in Kay’s Atlas Brewery at Sarah’s own 225 Stockport Road address!), Alfred’s <strong>12 August 1920 Somerset House search</strong> for Cousin Eliza Ann Curnock’s 18-folio £7,376 Will, and three evocative Victorian/Edwardian studio portraits (c. 1893–96 brick-courtyard family group, A. Hinkins of Retford, &amp; Van Ralty Studios).",
           "A fifth installment closed the 33-year Curnock arc to the exact day and showcased the Kay siblings’ extraordinary solidarity: a four-page letter dated <strong>12 August 1920</strong> (the exact date of Alfred’s Somerset House search!) from widowed step-daughter-in-law <strong>Mary Emma Curnock</strong> at <em>Kendalcroft, Epping</em> enclosing [[alfred_hilton_kay|Alfred]]’s <strong>£25 7s. 2d.</strong> cheque (£25 legacy + 7/2 interest), explaining why Bury solicitors <strong>Messrs. Grundy &amp; Co.</strong> (from Hilton Kay’s 1887 letter!) had lost Alfred’s address after the older partners died, offering to pack and return [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]]’s <strong>Electro-Silver Tea Tray</strong> to [[eliza_ann_donnaven|Eliza Ann Kay]], and naming Rochdale first cousins <strong>James Spencer Kay</strong> (1863, pharmaceutical chemist, whose WWI-veteran son came home <em>‘without a scratch’</em>) and <strong>Sarah Esther Kay</strong> (1865–c.1919, Buxton companion)! Alongside it lay [[marion_kay_perry|Marion]]’s two <strong>National Health Insurance Record Cards</strong> starting on <strong>15 July 1912 — Day One of the National Insurance Act</strong> — with <strong>313 out of 313 consecutive weekly stamps (1917–1923, zero arrears!)</strong>, and [[frank_kay_uncle_frank|Uncle Frank Kay]]’s <strong>Liverpool Victoria Friendly Society</strong> Funeral Expenses book opened on <strong>Saturday 5 April 1924 — forty-eight hours before Alfred died at Lister’s Mills</strong> — insuring all six of his brothers and sisters at 2d. a week each (1/0 weekly, paid without a single arrear)!"
         ],
-        media: [
-          { src: "photos/clippings/handbag_1887_hilton_kay_letter_p1.jpg", caption: "Page 1 of Hilton Kay’s own 30 November 1887 pencil deathbed letter on Station Temperance Hotel, Blackpool stationery." },
-          { src: "photos/clippings/handbag_1887_hilton_kay_funeral_bill.jpg", caption: "29 Dec 1887 itemized funeral bill (£12 15s. 0d.) receipted by Robert Dawson Kay across a 1d Queen Victoria Lilac stamp on 16 Feb 1888." },
-          { src: "photos/clippings/handbag_1885_northern_rubber_memo.jpg", caption: "Whitsun Eve (23 May 1885) Northern Rubber Co. memorandum signed by Francis (‘Frank’) Pegler enclosing a 10/- Postal Note." },
-          { src: "photos/clippings/handbag_1901_todd_solicitor_burch_estate.jpg", caption: "26 Feb 1901 Manchester solicitor letter (‘re Burch decd’) settling Aunt Sarah Burch’s estate & unlocking 1837 locomotive inventor Richard Burch." },
-          { src: "photos/clippings/handbag2_1917_env_larkhill_13572_front.jpg", caption: "1917 WWI cover to Private A. Kay 13572, 253rd Royal Defence Corps, 29 Camp, Larkhill, Salisbury Plain (mailed from 20 Attleborough Road, Nuneaton)." },
-          { src: "photos/clippings/handbag2_1916_listers_wwi_card_back.jpg", caption: "Lister & Co. Ltd. 19 December 1916 Christmas card wishing enlisted Attleborough Mills staff ‘VICTORY, PEACE, YOUR SAFE RETURN.’" },
-          { src: "photos/clippings/handbag2_rppc_nell_and_sister_dudley.jpg", caption: "c. 1915–18 Horace Dudley (63 Abbey Street, Nuneaton) RPPC studio portrait of teenage Aunt Nell (right) and sister (prime candidate Beatrice Kay)." },
-          { src: "photos/clippings/handbag2_rppc_frank_and_sister_couple.jpg", caption: "c. 1915–20 RPPC portrait of young Uncle Frank Kay in round pince-nez glasses alongside the same dark-browed Kay sister." },
-          { src: "photos/clippings/handbag3_rppc_soldier_royal_warwickshire_dudley.jpg", caption: "Horace Dudley Nuneaton portrait of a mature Royal Warwickshire Regiment soldier (left-shoulder white lanyard) — strongest candidate portrait of 52-year-old Alfred Hilton Kay in WWI." },
-          { src: "photos/clippings/handbag3_rppc_aif_tom_oconnor_1917.jpg", caption: "‘Your Old Pal / Tom O’Connor / 3/10/17’ — three 2nd Australian Division AIF diggers from Rollestone Camp adjacent to Larkhill." },
-          { src: "photos/clippings/handbag3_1906_curnock_letter_p1_p4.jpg", caption: "22 May 1906 letter from Cousin Eliza Ann Curnock (Ryecroft, Buxton) to Mrs A. H. Kay at 53 Victoria Street, Nuneaton." },
-          { src: "photos/clippings/handbag3_1919_edbook_statement_chns_ency.jpg", caption: "3 June 1919 Educational Book Co. Ltd. statement for Arthur Mee’s Children’s Encyclopaedia (£6 0s. 0d.), with Eliza Ann Kay’s handwritten Postal Order instalments." },
-          { src: "photos/clippings/handbag4_1889_nyc_marriage_cert_alfred_eliza.jpg", caption: "CROWN JEWEL (18 OCTOBER 1889): Original New York City Hall Marriage Certificate of Alfred H. Kay & Eliza Ann Donnaven (both of Astoria, NY), witnessed by brother Robert Dawson Kay!" },
-          { src: "photos/clippings/handbag4_1901_sarah_burch_admin_account_left.jpg", caption: "1901 Administratrix’ Account (‘RE SARAH BURCH DECEASED’) naming all six heirs (£1,056 6s. 0d.) including Hyde cousins Walter Burch & Miss H. Burch." },
-          { src: "photos/clippings/handbag4_1920_curnock_somerset_house_form.jpg", caption: "12 August 1920 Somerset House Form C showing Alfred Hilton Kay’s search for Cousin Eliza Ann Curnock’s 18-folio £7,376 Will." },
-          { src: "photos/clippings/handbag5_1920_epping_letter_p1.jpg", caption: "12 August 1920 (Kendalcroft, Epping): Mary Curnock encloses Alfred Hilton Kay’s £25 7s. 2d. legacy cheque on the exact day of his Somerset House search!" },
-          { src: "photos/clippings/handbag5_1918_marion_nhi_card1_inside.jpg", caption: "Marion Kay’s National Health Insurance Record Card: enrolled 15.7.12 (Day One of the 1911 Act!) — 313/313 consecutive weeks (1917–23) with zero arrears." },
-          { src: "photos/clippings/handbag5_1924_lv_book_lives_assured.jpg", caption: "5 April 1924 (48 hours before Alfred died at Lister’s Mills!): Uncle Frank Kay’s Liverpool Victoria book insuring all six Kay siblings at 2d./week." }
+        "media": [
+          {
+            "src": "photos/clippings/handbag_1887_hilton_kay_letter_p1.jpg",
+            "caption": "Page 1 of Hilton Kay’s own 30 November 1887 pencil deathbed letter on Station Temperance Hotel, Blackpool stationery."
+          },
+          {
+            "src": "photos/clippings/handbag_1887_hilton_kay_funeral_bill.jpg",
+            "caption": "29 Dec 1887 itemized funeral bill (£12 15s. 0d.) receipted by Robert Dawson Kay across a 1d Queen Victoria Lilac stamp on 16 Feb 1888."
+          },
+          {
+            "src": "photos/clippings/handbag_1885_northern_rubber_memo.jpg",
+            "caption": "Whitsun Eve (23 May 1885) Northern Rubber Co. memorandum signed by Francis (‘Frank’) Pegler enclosing a 10/- Postal Note."
+          },
+          {
+            "src": "photos/clippings/handbag_1901_todd_solicitor_burch_estate.jpg",
+            "caption": "26 Feb 1901 Manchester solicitor letter (‘re Burch decd’) settling Aunt Sarah Burch’s estate & unlocking 1837 locomotive inventor Richard Burch."
+          },
+          {
+            "src": "photos/clippings/handbag2_1917_env_larkhill_13572_front.jpg",
+            "caption": "1917 WWI cover to Private A. Kay 13572, 253rd Royal Defence Corps, 29 Camp, Larkhill, Salisbury Plain (mailed from 20 Attleborough Road, Nuneaton)."
+          },
+          {
+            "src": "photos/clippings/handbag2_1916_listers_wwi_card_back.jpg",
+            "caption": "Lister & Co. Ltd. 19 December 1916 Christmas card wishing enlisted Attleborough Mills staff ‘VICTORY, PEACE, YOUR SAFE RETURN.’"
+          },
+          {
+            "src": "photos/clippings/handbag2_rppc_nell_and_sister_dudley.jpg",
+            "caption": "c. 1915–18 Horace Dudley (63 Abbey Street, Nuneaton) RPPC studio portrait of teenage Aunt Nell (right) and sister (prime candidate Beatrice Kay)."
+          },
+          {
+            "src": "photos/clippings/handbag2_rppc_frank_and_sister_couple.jpg",
+            "caption": "c. 1915–20 RPPC portrait of young Uncle Frank Kay in round pince-nez glasses alongside the same dark-browed Kay sister."
+          },
+          {
+            "src": "photos/clippings/handbag3_rppc_soldier_royal_warwickshire_dudley.jpg",
+            "caption": "Horace Dudley Nuneaton portrait of a mature Royal Warwickshire Regiment soldier (left-shoulder white lanyard) — strongest candidate portrait of 52-year-old Alfred Hilton Kay in WWI."
+          },
+          {
+            "src": "photos/clippings/handbag3_rppc_aif_tom_oconnor_1917.jpg",
+            "caption": "‘Your Old Pal / Tom O’Connor / 3/10/17’ — three 2nd Australian Division AIF diggers from Rollestone Camp adjacent to Larkhill."
+          },
+          {
+            "src": "photos/clippings/handbag3_1906_curnock_letter_p1_p4.jpg",
+            "caption": "22 May 1906 letter from Cousin Eliza Ann Curnock (Ryecroft, Buxton) to Mrs A. H. Kay at 53 Victoria Street, Nuneaton."
+          },
+          {
+            "src": "photos/clippings/handbag3_1919_edbook_statement_chns_ency.jpg",
+            "caption": "3 June 1919 Educational Book Co. Ltd. statement for Arthur Mee’s Children’s Encyclopaedia (£6 0s. 0d.), with Eliza Ann Kay’s handwritten Postal Order instalments."
+          },
+          {
+            "src": "photos/clippings/handbag4_1889_nyc_marriage_cert_alfred_eliza.jpg",
+            "caption": "CROWN JEWEL (18 OCTOBER 1889): Original New York City Hall Marriage Certificate of Alfred H. Kay & Eliza Ann Donnaven (both of Astoria, NY), witnessed by brother Robert Dawson Kay!"
+          },
+          {
+            "src": "photos/clippings/handbag4_1901_sarah_burch_admin_account_left.jpg",
+            "caption": "1901 Administratrix’ Account (‘RE SARAH BURCH DECEASED’) naming all six heirs (£1,056 6s. 0d.) including Hyde cousins Walter Burch & Miss H. Burch."
+          },
+          {
+            "src": "photos/clippings/handbag4_1920_curnock_somerset_house_form.jpg",
+            "caption": "12 August 1920 Somerset House Form C showing Alfred Hilton Kay’s search for Cousin Eliza Ann Curnock’s 18-folio £7,376 Will."
+          },
+          {
+            "src": "photos/clippings/handbag5_1920_epping_letter_p1.jpg",
+            "caption": "12 August 1920 (Kendalcroft, Epping): Mary Curnock encloses Alfred Hilton Kay’s £25 7s. 2d. legacy cheque on the exact day of his Somerset House search!"
+          },
+          {
+            "src": "photos/clippings/handbag5_1918_marion_nhi_card1_inside.jpg",
+            "caption": "Marion Kay’s National Health Insurance Record Card: enrolled 15.7.12 (Day One of the 1911 Act!) — 313/313 consecutive weeks (1917–23) with zero arrears."
+          },
+          {
+            "src": "photos/clippings/handbag5_1924_lv_book_lives_assured.jpg",
+            "caption": "5 April 1924 (48 hours before Alfred died at Lister’s Mills!): Uncle Frank Kay’s Liverpool Victoria book insuring all six Kay siblings at 2d./week."
+          }
         ]
       },
       {
-        heading: "M1. Six Generations of Collectors, Naturalists, Scientists & Curators (1757–2024)",
-        badge: "Calvert Side · 267-Year Eye for Wonder",
-        branch: "maternal",
-        paragraphs: [
+        "heading": "M1. Six Generations of Collectors, Naturalists, Scientists & Curators (1757–2024)",
+        "badge": "Calvert Side · 267-Year Eye for Wonder",
+        "branch": "maternal",
+        "paragraphs": [
           "Few British lineages rival the sustained scientific and curatorial drive running through Tessa’s maternal tree. Beginning with Royal Academy-trained [[james_sowerby|James Sowerby]] (<em>English Botany</em>’s 2,592 hand-coloured plates &amp; 1804’s <em>Sowerby’s Beaked Whale</em>), sons [[james_de_carle_sowerby|James de Carle Sowerby]] (co-founder of the Royal Botanic Society, 1839), [[gb_sowerby_1|G. B. Sowerby I]] (who catalogued Charles Darwin’s <em>HMS Beagle</em> fossil shells), and [[gb_sowerby_2|G. B. Sowerby II]] (Darwin’s barnacle illustrator) turned London natural history into a family enterprise. In June 1880, Regent’s Park Secretary [[william_sowerby_jellyfish|William Sowerby]] peered into the heated giant water-lily tank and discovered the world’s first freshwater jellyfish — <em>Craspedacusta sowerbii</em>, later proved native to China’s Yangtze River just two years before his twin nephew and niece sailed to China, where great-nephew [[arthur_de_carle_sowerby|Arthur de Carle Sowerby]] rebuilt the Shanghai Museum right at the mouth of the Yangtze!",
           "Alongside them marched colour-blind [[gb_sowerby_3|G. B. Sowerby III]] (~720 new mollusc species), [[john_calvert|John Frederick Calvert]] (200 crates of Regency fossils now at the Smithsonian &amp; Princeton), [[george_calvert|George Calvert F.R.P.S.L.]] (elected in the same 1918–19 session as the future King Edward VIII, owner of Captain Cook’s 1768 <em>Endeavour</em> letter), Stamp King [[john_alfred_wallace|John Alfred Grace Wallace]] (1 billion stamps) &amp; sons [[herbert_albert_wallace|Herbert &amp; Albert Wallace]] (<em>The Philatector</em> electric watermark detector), Imperial College bacteriologist [[dr_margaret_sowerby_lacey|Dr. Margaret Sowerby Lacey]] (1946 <em>Nature</em> antibiotic <em>javanicin</em>), HKU Dean [[frederick_seguier_drake|Prof. Frederick Seguier Drake]] (1955 excavation of Hong Kong’s 2,000-year-old Lei Cheng Uk Han Tomb), PNG orchid pioneer [[matron_elizabeth_sowerby|Matron Elizabeth Sowerby]], and Sydney industrial chemist [[brett_sowerby_jr|Brett Sowerby Jr.]] (d. 2024)."
         ],
-        media: [
-          { src: "photos/historical/craspedacusta_sowerbii_jellyfish.jpg", caption: "Craspedacusta sowerbii — the Yangtze-native freshwater jellyfish discovered by William Sowerby in Regent’s Park in June 1880." },
-          { src: "photos/historical/arthur_de_carle_sowerby_china.jpg", caption: "Arthur de Carle Sowerby (far left) on the 1908–09 North China Expedition — later Smithsonian collector and Shanghai Museum Director." },
-          { src: "photos/historical/lei_cheng_uk_han_tomb_hk.jpg", caption: "The 2,000-year-old Lei Cheng Uk Eastern Han Tomb in Kowloon, Hong Kong — saved and excavated in 1955 by Prof. Frederick Seguier Drake." },
-          { src: "photos/historical/philatector_bakelite_detector.jpg", caption: "Original vintage boxed Bakelite ‘The Philatector’ Electric Watermark Detector sold globally by H. & A. Wallace (94 Old Broad Street)." }
+        "media": [
+          {
+            "src": "photos/historical/craspedacusta_sowerbii_jellyfish.jpg",
+            "caption": "Craspedacusta sowerbii — the Yangtze-native freshwater jellyfish discovered by William Sowerby in Regent’s Park in June 1880."
+          },
+          {
+            "src": "photos/historical/arthur_de_carle_sowerby_china.jpg",
+            "caption": "Arthur de Carle Sowerby (far left) on the 1908–09 North China Expedition — later Smithsonian collector and Shanghai Museum Director."
+          },
+          {
+            "src": "photos/historical/lei_cheng_uk_han_tomb_hk.jpg",
+            "caption": "The 2,000-year-old Lei Cheng Uk Eastern Han Tomb in Kowloon, Hong Kong — saved and excavated in 1955 by Prof. Frederick Seguier Drake."
+          },
+          {
+            "src": "photos/historical/philatector_bakelite_detector.jpg",
+            "caption": "Original vintage boxed Bakelite ‘The Philatector’ Electric Watermark Detector sold globally by H. & A. Wallace (94 Old Broad Street)."
+          }
         ]
       },
       {
-        heading: "M2. The Two-Century Cornish Boomerang & The 134-Year Brodie Castle Echo (1763–2026)",
-        badge: "Calvert Side · St Winnow → Coverack → Brodie Castle → Falmouth",
-        branch: "maternal",
-        paragraphs: [
+        "heading": "M2. The Two-Century Cornish Boomerang & The 134-Year Brodie Castle Echo (1763–2026)",
+        "badge": "Calvert Side · St Winnow → Coverack → Brodie Castle → Falmouth",
+        "branch": "maternal",
+        "paragraphs": [
           "No geographic arc feels more fated than the Calvert return to Cornwall across 263 years. Starting beside the River Fowey at St Winnow and Lostwithiel with [[rowland_edward_calvert|Capt. Rowland Edward Calvert alias Crouch]] (d. 1813, Kresen Kernow <code>SO/W/327</code>) and St Winnow-born mineralogist [[john_calvert|John Frederick Calvert]] (c.1811–1897), two sons of Albert Frederick Calvert circled straight back to Cornwall a century later: eldest son [[cecil_f_h_calvert|2nd Lt. Cecil Calvert, R.E.]] trained underground at Camborne School of Mines (1914) before his Somme heroism, while twin [[albert_calvert_younger_sons|Roderick (‘Rodrigo’) Calvert]] founded Carnsulan Nurseries at Coverack on the Lizard Peninsula, breeding RHS golden daffodils (<em>‘Cornish Prince’</em>, <em>‘Portallow’</em>, <em>‘Coverack Lad’</em>).",
           "<strong>The 134-Year Brodie Castle Echo (1800 → 1934):</strong> Among Roderick’s showcase Coverack daffodils was the 1934 RHS Award of Merit winner <em>‘Coverack Perfection’</em> — bred by Major Ian Brodie, 24th Laird of Brodie at Brodie Castle, Morayshire. Astonishingly, <strong>one hundred and thirty-four years earlier (1800)</strong>, his ancestor James Brodie, 21st Laird of Brodie had sent the stranded Moray Firth whale skull to [[james_sowerby|James Sowerby]] in London that gave science <em>Sowerby’s Beaked Whale</em>! And eighty years after Coverack, Tessa’s cousin [[adrian_bossey|Prof. Adrian Bossey]] returned the bloodline once more to Cornwall at Falmouth University — barely 25 miles from St Winnow and 12 miles from Coverack."
         ],
-        media: [
-          { src: "photos/historical/coverack_harbour_cornwall.jpg", caption: "Coverack Harbour on Cornwall’s Lizard Peninsula — coastal home of Roderick (‘Rodrigo’) Calvert’s Carnsulan Nurseries." },
-          { src: "photos/historical/cornish_daffodils_narcissus.jpg", caption: "Golden Cornish daffodils blooming along the coastal cliffs — the horticulture in which Roderick Calvert registered RHS cultivars." },
-          { src: "photos/historical/brodie_castle_morayshire.jpg", caption: "Brodie Castle, Morayshire — seat of BOTH the 1800 whale-skull donor to James Sowerby and the 1934 breeder of Roderick Calvert’s ‘Coverack Perfection’!" },
-          { src: "photos/historical/st_winnow_church_cornwall.jpg", caption: "St Winnow Church on the River Fowey — our 1763–1813 Cornish starting point, 25 miles from Prof. Adrian Bossey’s Falmouth University." }
+        "media": [
+          {
+            "src": "photos/historical/coverack_harbour_cornwall.jpg",
+            "caption": "Coverack Harbour on Cornwall’s Lizard Peninsula — coastal home of Roderick (‘Rodrigo’) Calvert’s Carnsulan Nurseries."
+          },
+          {
+            "src": "photos/historical/cornish_daffodils_narcissus.jpg",
+            "caption": "Golden Cornish daffodils blooming along the coastal cliffs — the horticulture in which Roderick Calvert registered RHS cultivars."
+          },
+          {
+            "src": "photos/historical/brodie_castle_morayshire.jpg",
+            "caption": "Brodie Castle, Morayshire — seat of BOTH the 1800 whale-skull donor to James Sowerby and the 1934 breeder of Roderick Calvert’s ‘Coverack Perfection’!"
+          },
+          {
+            "src": "photos/historical/st_winnow_church_cornwall.jpg",
+            "caption": "St Winnow Church on the River Fowey — our 1763–1813 Cornish starting point, 25 miles from Prof. Adrian Bossey’s Falmouth University."
+          }
         ]
       },
       {
-        heading: "M3. The 413-Year Arbroath Abbey & Durham–Perthshire Boomerang + The Ogilvie Relay (1446–1944)",
-        badge: "Calvert Side · 498 Years of Scottish & Durham Kinship",
-        branch: "maternal",
-        paragraphs: [
+        "heading": "M3. The 413-Year Arbroath Abbey & Durham–Perthshire Boomerang + The Ogilvie Relay (1446–1944)",
+        "badge": "Calvert Side · 498 Years of Scottish & Durham Kinship",
+        "branch": "maternal",
+        "paragraphs": [
           "On 23 January 1446, [[ogilvy_dunnottar_1651|Clan Ogilvy]] fought the bloody Battle of Arbroath outside Arbroath Abbey gates. <strong>Four hundred and thirteen years later (3 August 1859)</strong>, Tessa’s 3× great-grandmother [[christian_donaldson|Christian Donaldson Ogilvie]] (widow of 1808 Stirlingshire Militia soldier [[george_ogilvie_1808|George Ogilvie]] and granddaughter of 1750 Coupar Angus wright [[john_bell_margaret_craig_1750|John Bell &amp; Margaret Craig]]) was laid to rest in <em>Abbey Churchyard, Arbroath</em> — literally the consecrated ground where the clan had bled four centuries earlier!",
           "Then came an extraordinary Durham–Perthshire double boomerang. Baptised in 1820 at St Michael’s Catholic Chapel, Esh Laude, Durham, [[mary_caselaw|Mary Caselaw]] moved north to Blairgowrie with Dundee master painter [[david_aitken_ogilvie|David Aitken Ogilvie]] (d. 1853). Years later, BOTH of her lines circled straight back to her native Durham soil: son [[george_john_ogilvie_winlaton|George John Ogilvie]] settled at Winlaton right beside his mother’s childhood village of Stella (raising five Ogilvie children), while daughter [[sarah_livingston_ogilvie|Sarah Livingston Ogilvie]] returned south to marry [[anthony_macklam|Anthony Macklam]] in 1875 inside St Michael’s, Esh Laude — the exact chapel where her mother had been baptised 55 years earlier! Thereafter, Sarah’s Scottish maiden name passed like a sacred relay baton across <strong>six descendants in three generations</strong>: son [[edwin_ogilvie_macklam|Edwin Ogilvie Macklam]], all three of his children ([[catherine_ogilvie_macklam_dack|Catherine Ogilvie]], [[edwin_gordon_ogilvie_macklam|Edwin O. &amp; Gordon O.]]), grandson [[ronald_ogilvie_macklam|Ronald Ogilvie Macklam]] (Anthony John’s son), and granddaughter Mary Macklam’s daughter [[tessa_mary_calvert|Tessa Mary Ogilvie Calvert]]."
         ],
-        media: [
-          { src: "photos/historical/arbroath_abbey_scotland.jpg", caption: "Arbroath Abbey, Angus — site of Clan Ogilvy’s 1446 battle and Christina Donaldson Ogilvie’s August 1859 burial 413 years later." },
-          { src: "photos/historical/coupar_angus_perthshire.jpg", caption: "1762 Tolbooth Steeple, Coupar Angus — heart of the Bell, Donaldson, and Ogilvie generations from 1750 to 1861." },
-          { src: "photos/historical/winlaton_stella_tyneside.jpg", caption: "Stella & Winlaton on Tyneside — where Mary Caselaw’s son George John Ogilvie circled back beside her childhood village." },
-          { src: "photos/historical/roker_st_andrews_sunderland.jpg", caption: "St Andrew’s Church, Roker, Sunderland — where Edwin’s daughter Catherine Ogilvie Macklam wed in 1942." }
+        "media": [
+          {
+            "src": "photos/historical/arbroath_abbey_scotland.jpg",
+            "caption": "Arbroath Abbey, Angus — site of Clan Ogilvy’s 1446 battle and Christina Donaldson Ogilvie’s August 1859 burial 413 years later."
+          },
+          {
+            "src": "photos/historical/coupar_angus_perthshire.jpg",
+            "caption": "1762 Tolbooth Steeple, Coupar Angus — heart of the Bell, Donaldson, and Ogilvie generations from 1750 to 1861."
+          },
+          {
+            "src": "photos/historical/winlaton_stella_tyneside.jpg",
+            "caption": "Stella & Winlaton on Tyneside — where Mary Caselaw’s son George John Ogilvie circled back beside her childhood village."
+          },
+          {
+            "src": "photos/historical/roker_st_andrews_sunderland.jpg",
+            "caption": "St Andrew’s Church, Roker, Sunderland — where Edwin’s daughter Catherine Ogilvie Macklam wed in 1942."
+          }
         ]
       },
       {
-        heading: "M4. Five Generations Drawn Across the Southern Ocean — And Circling Home (1840s–2024)",
-        badge: "Calvert Side · 180 Years Across Australia, PNG, NZ & Kent",
-        branch: "maternal",
-        paragraphs: [
+        "heading": "M4. Five Generations Drawn Across the Southern Ocean — And Circling Home (1840s–2024)",
+        "badge": "Calvert Side · 180 Years Across Australia, PNG, NZ & Kent",
+        "branch": "maternal",
+        "paragraphs": [
           "Across 180 years, the Southern Ocean pulled five straight generations of Tessa’s maternal kin halfway around the earth. First went [[john_calvert|John Frederick Calvert]] (1840s–50s New South Wales gold) and [[henry_charlotte_sowerby|Henry Sowerby]], who sailed to Melbourne in 1854 and formally applied on 19 February 1860 to join the doomed Burke &amp; Wills Expedition. Next came [[john_alfred_wallace|John Alfred Grace Wallace]], literally born at sea on the Southern Ocean in 1871, who opened Melbourne’s first stamp shop at 562 Collins Street in 1890 before returning to build London’s billion-stamp empire. Then [[albert_frederick_calvert|Albert Frederick Calvert]] funded the tragic 1896 Calvert Scientific Exploring Expedition across Western Australia’s Great Sandy Desert — the exact year his 14-year-old brother [[leonard_cecil_calvert|Leonard Cecil Calvert]] died of typhoid at Roebourne.",
           "Around 1900, [[gb_sowerby_4|G. B. Sowerby IV]] settled as a Sydney dentist (naming his Tamworth home ‘Fontenay’ after his father’s Richmond villa!), founding four vibrant Australian and Papua New Guinea generations including Tobruk veteran [[john_keith_sowerby_aif|Driver John Keith Sowerby]], PNG hospital rebuilder [[matron_elizabeth_sowerby|Matron Elizabeth Sowerby]], and Oran Park Buckle Coupe racer [[brett_sowerby_jr|Brett Sowerby Jr.]] (d. 2024) — mirrored by Sydney drama master [[florence_sowerby_drake|Eric Sowerby Drake]]. Meanwhile Tessa’s uncle [[gordon_roland_calvert|Gordon Roland Calvert]] (who passed Grade A Tanning at Sydney Tech College in 1934) completed a quiet boomerang home to Birchington &amp; Margate, Kent from 1959 until age 93 (Dec 2005) — while George Calvert’s own 1768 Captain Cook <em>Endeavour</em> letter made the final voyage south to Auckland Libraries, New Zealand!"
         ],
-        media: [
-          { src: "photos/historical/burke_and_wills_1860_melbourne.jpg", caption: "S. T. Gill’s 1860 watercolour of Burke & Wills departing Melbourne — the exact expedition Henry Sowerby applied to join." },
-          { src: "photos/historical/calvert_expedition_1896_wa.jpg", caption: "Authentic 1896 group photograph of Albert Frederick Calvert’s Scientific Exploring Expedition to Western Australia (SLSA B-9758)." },
-          { src: "photos/historical/collaroy_beach_sydney.jpg", caption: "1920 sepia photograph of Collaroy Beach, Sydney (SLNSW) — shoreline home of G. B. Sowerby IV and his seven Australian children." },
-          { src: "photos/historical/margate_birchington_kent.jpg", caption: "Birchington-on-Sea, Kent (c.1913) — the Thanet coast to which Uncle Gordon Roland Calvert returned from Australia (1959–2005)." }
+        "media": [
+          {
+            "src": "photos/historical/burke_and_wills_1860_melbourne.jpg",
+            "caption": "S. T. Gill’s 1860 watercolour of Burke & Wills departing Melbourne — the exact expedition Henry Sowerby applied to join."
+          },
+          {
+            "src": "photos/historical/calvert_expedition_1896_wa.jpg",
+            "caption": "Authentic 1896 group photograph of Albert Frederick Calvert’s Scientific Exploring Expedition to Western Australia (SLSA B-9758)."
+          },
+          {
+            "src": "photos/historical/collaroy_beach_sydney.jpg",
+            "caption": "1920 sepia photograph of Collaroy Beach, Sydney (SLNSW) — shoreline home of G. B. Sowerby IV and his seven Australian children."
+          },
+          {
+            "src": "photos/historical/margate_birchington_kent.jpg",
+            "caption": "Birchington-on-Sea, Kent (c.1913) — the Thanet coast to which Uncle Gordon Roland Calvert returned from Australia (1959–2005)."
+          }
         ]
       },
       {
-        heading: "M5. Architects, Sculptors, Journalists, Showmen & Rebels (1565–2026)",
-        badge: "Calvert Side · 461 Years of Art, Stone, Ink & Defiance",
-        branch: "maternal",
-        paragraphs: [
+        "heading": "M5. Architects, Sculptors, Journalists, Showmen & Rebels (1565–2026)",
+        "badge": "Calvert Side · 461 Years of Art, Stone, Ink & Defiance",
+        "branch": "maternal",
+        "paragraphs": [
           "Running right beside the scientists is an irrepressible 461-year lineage of artists, master builders, writers, showmen, and cultural rebels. In 1565, Walloon Protestant stonemasons fleeing Tournai founded Norwich’s [[norwich_de_carle_strangers_1565|de Carle]] dynasty, marrying into [[de_carle_brettingham|Matthew Brettingham the Elder]] (Palladian executive architect of Norfolk’s Holkham Hall and London’s Norfolk House). Sculptor Robert Brettingham de Carle — ‘the first artist’ of Lambeth’s Coade Stone works — crafted an exquisite 1781 stoneware harvest jug inscribed for his classmate [[james_sowerby|James Sowerby]] (preserved today in the Victoria &amp; Albert Museum!) five years before introducing James to his sister [[anne_brettingham_de_carle|Anne Brettingham de Carle]].",
           "That creative audacity flared across every century: St Winnow’s visionary Blakean engraver [[edward_calvert_artist|Edward Calvert]]; Blairgowrie master painter [[david_aitken_ogilvie|David Aitken Ogilvie]]; County Durham music teacher and journalist [[marie_tobin|Marie Tobin Macklam]]; irrepressible Victorian showmen [[john_calvert|John Calvert]] (the 1854 <em>Wyld’s Great Globe</em> gilded-lead farce) and [[albert_frederick_calvert|Albert F. Calvert]] (40+ Moorish Spain volumes &amp; 1923’s Grand Duchess Xenia Romanov jewels trial); Seoul professor [[henry_burgess_drake|Henry Burgess Drake]] (whose 1925 gothic thriller <em>The Shadowy Thing</em> won praise from H. P. Lovecraft before Mervyn Peake illustrated his 1952 fantasy); and modern rebel [[adrian_bossey|Prof. Adrian Bossey]], who took Carter USM to Glastonbury’s 1992 main stage before pioneering haptic dancefloors at Falmouth University."
         ],
-        media: [
-          { src: "photos/historical/tournai_belfry_belgium.jpg", caption: "Vintage view of Tournai Grand-Place & Belfry, Wallonia — continental homeland of the 1565 de Carle Protestant refugees." },
-          { src: "photos/historical/holkham_hall_norfolk.jpg", caption: "Holkham Hall, Norfolk (1818 engraving) — Palladian triumph of Anne Brettingham de Carle’s great-uncle Matthew Brettingham." },
-          { src: "photos/historical/wylds_great_globe_1851.jpg", caption: "Wyld’s Great Globe, Leicester Square (1851 lithograph) — stage of John Calvert’s sensational 1854 gilded-lead courtroom farce." },
-          { src: "photos/historical/albert_calvert_vanity_fair_1895.jpg", caption: "‘Westralia’ (Vanity Fair, 1895) — capturing Albert Frederick Calvert’s Edwardian showmanship." }
+        "media": [
+          {
+            "src": "photos/historical/tournai_belfry_belgium.jpg",
+            "caption": "Vintage view of Tournai Grand-Place & Belfry, Wallonia — continental homeland of the 1565 de Carle Protestant refugees."
+          },
+          {
+            "src": "photos/historical/holkham_hall_norfolk.jpg",
+            "caption": "Holkham Hall, Norfolk (1818 engraving) — Palladian triumph of Anne Brettingham de Carle’s great-uncle Matthew Brettingham."
+          },
+          {
+            "src": "photos/historical/wylds_great_globe_1851.jpg",
+            "caption": "Wyld’s Great Globe, Leicester Square (1851 lithograph) — stage of John Calvert’s sensational 1854 gilded-lead courtroom farce."
+          },
+          {
+            "src": "photos/historical/albert_calvert_vanity_fair_1895.jpg",
+            "caption": "‘Westralia’ (Vanity Fair, 1895) — capturing Albert Frederick Calvert’s Edwardian showmanship."
+          }
         ]
       },
       {
-        heading: "M6. From Minerals to Mines: Four Generations Underground (1804–1915)",
-        badge: "Calvert Side · Rock, Ore, Gold & Subterranean Courage",
-        branch: "maternal",
-        paragraphs: [
+        "heading": "M6. From Minerals to Mines: Four Generations Underground (1804–1915)",
+        "badge": "Calvert Side · Rock, Ore, Gold & Subterranean Courage",
+        "branch": "maternal",
+        "paragraphs": [
           "Woven beneath the botany and books runs a gritty calling tied directly to rock, ore, and underground shafts. [[james_sowerby|James Sowerby]] and [[james_de_carle_sowerby|James de Carle Sowerby]] laid Britain’s visual foundation of geology in <em>British Mineralogy</em> (1804–17) and <em>Exotic Mineralogy</em>, while [[henry_charlotte_sowerby|Henry Sowerby]] authored <em>Popular Mineralogy</em> (1850) before prospecting Victorian goldfields. Through the Easley households that mineral obsession met Cornish mining engineer [[john_calvert|John Frederick Calvert]] (who sparked the 1853 Clogau Welsh Gold Rush), son Frederick at the ‘Los Angelos Gold Mines, South America’ (1892), and grandson [[albert_frederick_calvert|Albert Frederick Calvert]] on Western Australia’s goldfields — echoed up north by Scottish master stone mason [[early_macklams_1607_1777|Duncan Macklam]] and Winlaton iron-foundry furnace man [[george_john_ogilvie_winlaton|George John Ogilvie]].",
           "All three generations of Calvert mining lore culminated beneath the Western Front in twenty-year-old [[cecil_f_h_calvert|2nd Lt. Cecil Frederick Holcombe Calvert, R.E.]] (1894–1915). Trained at the Royal School of Mines and Cornwall’s <strong>Camborne School of Mines</strong> — whose original brass WWI memorial plaque still bears <strong>‘C. F. H. CALVERT. S.STF.R.’</strong> — Cecil joined the 179th Tunnelling Company at La Boisselle (‘The Glory Hole’), clawed through collapsed chalk for three straight hours with his bare bleeding hands on 6 September 1915 to save two entombed sappers (D.S.O. recommendation), and descended into lethal mine gas eight days later to rescue a fallen comrade, dying aged twenty beneath the epitaph: <em>‘HE GAVE HIS LIFE FOR A COMRADE.’</em>"
         ],
-        media: [
-          { src: "photos/historical/sowerby_mineral_conchology_pl632.jpg", caption: "Hand-coloured geological plate from James & James de Carle Sowerby’s Mineral Conchology." },
-          { src: "photos/historical/clogau_gold_mine_wales.jpg", caption: "Clogau St David’s Gold Mine, Wales — where John Frederick Calvert helped launch the 1853–54 Welsh Gold Rush." },
-          { src: "photos/historical/camborne_school_of_mines_cornwall.jpg", caption: "1893 J. C. Burrows photograph of the Mineralogy Hall at Camborne Mining School, where 2nd Lt. Cecil Calvert trained." },
-          { src: "photos/historical/camborne_wwi_plaque_cecil_calvert.jpg", caption: "Original brass Camborne Mining School WWI Memorial Plaque literally inscribed ‘C. F. H. CALVERT. S.STF.R.’ (left column, 10th name)." }
+        "media": [
+          {
+            "src": "photos/historical/sowerby_mineral_conchology_pl632.jpg",
+            "caption": "Hand-coloured geological plate from James & James de Carle Sowerby’s Mineral Conchology."
+          },
+          {
+            "src": "photos/historical/clogau_gold_mine_wales.jpg",
+            "caption": "Clogau St David’s Gold Mine, Wales — where John Frederick Calvert helped launch the 1853–54 Welsh Gold Rush."
+          },
+          {
+            "src": "photos/historical/camborne_school_of_mines_cornwall.jpg",
+            "caption": "1893 J. C. Burrows photograph of the Mineralogy Hall at Camborne Mining School, where 2nd Lt. Cecil Calvert trained."
+          },
+          {
+            "src": "photos/historical/camborne_wwi_plaque_cecil_calvert.jpg",
+            "caption": "Original brass Camborne Mining School WWI Memorial Plaque literally inscribed ‘C. F. H. CALVERT. S.STF.R.’ (left column, 10th name)."
+          }
         ]
       }
     ]
