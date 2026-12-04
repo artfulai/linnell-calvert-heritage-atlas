@@ -764,7 +764,11 @@
     document.getElementById('drawer-name').textContent = p.name;
     const kinStr = p.kinship ? `(${p.kinship}) · ` : '';
     document.getElementById('drawer-dates').textContent = `${kinStr}${p.dates || ''}`;
-    document.getElementById('drawer-tagline').textContent = p.tagline || '';
+    const tagEl = document.getElementById('drawer-tagline');
+    tagEl.innerHTML = formatRichText(p.tagline || '');
+    tagEl.querySelectorAll('.rel-link').forEach(a => {
+      a.addEventListener('click', () => jumpToPerson(a.dataset.jump));
+    });
 
     const gal = document.getElementById('drawer-gallery');
     const photos = p.photos || [];
@@ -785,7 +789,8 @@
     }
 
     const bioEl = document.getElementById('drawer-bio');
-    bioEl.innerHTML = (p.bio || []).map(para => `<p>${formatRichText(para)}</p>`).join('');
+    const bioParas = (p.bio || []).length === 1 && p.bio[0] === p.tagline ? [] : (p.bio || []);
+    bioEl.innerHTML = bioParas.map(para => `<p>${formatRichText(para)}</p>`).join('');
     bioEl.querySelectorAll('.rel-link').forEach(a => {
       a.addEventListener('click', () => jumpToPerson(a.dataset.jump));
     });
