@@ -1,7 +1,7 @@
 /* ============================================================================
    THE LINNELL & CALVERT GRAND FAMILY TREE (TRADITIONAL PARCHMENT EDITION)
    - Center: Geoffrey Frank Linnell & Tessa Mary Ogilvie Calvert (Kristian & Philip)
-   - 247 Individually Placed Nodes (1520–Present, incl. Richard Burch, Sarah Burch, Eliza Ann Curnock & 100+ siblings)
+   - 255 Individually Placed Nodes (1520–Present, incl. 300-Year Dawson Fold Line, Betty Dawson, Eliza Ann Curnock, Rochdale & London Kays, Richard & Sarah Burch & 100+ siblings)
    - 3 Visual Tiers: Featured (double gilded border), Standard, Compact
    - Elderly-Parent-Friendly Navigation: Drag anywhere + gentle zoom (zero clutter!)
    - Shared Walking World Map Tab (410 verified pins + gold Lunel glass markers + clickable relative links)
@@ -898,19 +898,37 @@
   }
   document.getElementById('btn-close-ancient').addEventListener('click', closeAncient);
 
-  // ================= SEARCH RELATIVES ON TREE =================
+  // ================= SEARCH RELATIVES ON TREE (MULTI-TOKEN + BIO MENTIONS) =================
   const searchInput = document.getElementById('tree-search');
   const searchDropdown = document.getElementById('search-results');
   searchInput.addEventListener('input', () => {
     const q = searchInput.value.trim().toLowerCase();
     if (!q) { searchDropdown.classList.add('hidden'); return; }
-    const hits = PEOPLE.filter(p => (p.name + ' ' + (p.shortName || '') + ' ' + (p.kinship || '') + ' ' + (p.tagline || '') + ' ' + (p.dates || '')).toLowerCase().includes(q)).slice(0, 14);
+    const tokens = q.split(/\s+/).filter(Boolean);
+    const primaryHits = [];
+    const bioHits = [];
+    for (const p of PEOPLE) {
+      const primaryHay = (
+        (p.name || '') + ' ' + (p.shortName || '') + ' ' + (p.kinship || '') + ' ' +
+        (p.relation || '') + ' ' + (p.roleShort || '') + ' ' + (p.tagline || '') + ' ' +
+        (p.dates || '') + ' ' + ((p.aliases || []).join(' '))
+      ).toLowerCase();
+      if (tokens.every(t => primaryHay.includes(t))) {
+        primaryHits.push({ p, inBioOnly: false });
+      } else {
+        const bioHay = (primaryHay + ' ' + ((p.bio || []).join(' '))).toLowerCase();
+        if (tokens.every(t => bioHay.includes(t))) {
+          bioHits.push({ p, inBioOnly: true });
+        }
+      }
+    }
+    const hits = primaryHits.concat(bioHits).slice(0, 16);
     if (!hits.length) {
       searchDropdown.innerHTML = `<div class="search-item"><span>No match found</span></div>`;
     } else {
-      searchDropdown.innerHTML = hits.map(p => `
+      searchDropdown.innerHTML = hits.map(({ p, inBioOnly }) => `
         <div class="search-item" data-pid="${p.id}">
-          <strong>${escapeHtml(p.shortName || p.name)}</strong>
+          <strong>${escapeHtml(p.shortName || p.name)}${inBioOnly ? ' <em>(mentioned in bio)</em>' : ''}</strong>
           <span>${escapeHtml(p.kinship ? `(${p.kinship}) · ${p.dates || ''}` : (p.dates || ''))}</span>
         </div>
       `).join('');

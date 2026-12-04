@@ -431,11 +431,11 @@ window.HERITAGE_LAYOUT = {
       "col": "P3"
     },
     "robert_dawson_kay": {
-      "x": 2120,
-      "y": 3020,
+      "x": 2560,
+      "y": 3810,
       "direct": false,
-      "tier": "standard",
-      "col": "P3"
+      "tier": "featured",
+      "col": "P2"
     },
     "hilton_kay": {
       "x": 2120,
@@ -1719,11 +1719,11 @@ window.HERITAGE_LAYOUT = {
       "col": "P1"
     },
     "annie_kay_1879": {
-      "x": 2560,
-      "y": 3020,
+      "x": 3000,
+      "y": 4420,
       "direct": false,
       "tier": "compact",
-      "col": "P2"
+      "col": "P1"
     },
     "george_john_ogilvie_winlaton": {
       "x": 6280,
@@ -1748,10 +1748,66 @@ window.HERITAGE_LAYOUT = {
     },
     "eliza_ann_nuttall_curnock": {
       "x": 2120,
-      "y": 2880,
+      "y": 2700,
+      "direct": false,
+      "tier": "featured",
+      "col": "P3"
+    },
+    "dawson_fold_heywood_1588": {
+      "x": 1240,
+      "y": 2780,
+      "direct": true,
+      "tier": "standard",
+      "col": "P5"
+    },
+    "betty_dawson_nuttall": {
+      "x": 1680,
+      "y": 2700,
+      "direct": false,
+      "tier": "standard",
+      "col": "P4"
+    },
+    "william_kay_elizabeth_spencer": {
+      "x": 2120,
+      "y": 2960,
       "direct": false,
       "tier": "standard",
       "col": "P3"
+    },
+    "rochdale_kay_cousins": {
+      "x": 2560,
+      "y": 3045,
+      "direct": false,
+      "tier": "standard",
+      "col": "P2"
+    },
+    "emily_coulter_kay": {
+      "x": 2560,
+      "y": 3940,
+      "direct": false,
+      "tier": "standard",
+      "col": "P2"
+    },
+    "hilton_kay_heywood_children": {
+      "x": 2560,
+      "y": 4070,
+      "direct": false,
+      "tier": "compact",
+      "col": "P2"
+    },
+    "burch_latham_cousins_1900": {
+      "x": 2560,
+      "y": 4195,
+      "direct": false,
+      "tier": "standard",
+      "col": "P2"
+    },
+    "robert_london_kay_children": {
+      "x": 3000,
+      "y": 4535,
+      "direct": false,
+      "tier": "standard",
+      "col": "P1"
     }
   },
   "FAMILIES": [
@@ -1996,7 +2052,9 @@ window.HERITAGE_LAYOUT = {
         "mary_ann_burch_kay"
       ],
       "children": [
-        "alfred_hilton_kay"
+        "alfred_hilton_kay",
+        "robert_dawson_kay",
+        "hilton_kay_heywood_children"
       ],
       "directChild": "alfred_hilton_kay",
       "branch": "paternal",
@@ -2070,7 +2128,7 @@ window.HERITAGE_LAYOUT = {
         "ann_dawson_kay"
       ],
       "children": [
-        "robert_dawson_kay",
+        "william_kay_elizabeth_spencer",
         "hilton_kay"
       ],
       "directChild": "hilton_kay",
@@ -3189,13 +3247,16 @@ window.HERITAGE_LAYOUT = {
     {
       "id": "fam_robert_dawson_kay_kids",
       "parents": [
-        "robert_dawson_kay"
+        "robert_dawson_kay",
+        "emily_coulter_kay"
       ],
       "children": [
-        "annie_kay_1879"
+        "annie_kay_1879",
+        "robert_london_kay_children"
       ],
       "branch": "paternal",
-      "showBox": false
+      "showBox": true,
+      "label": "Children of Robert & Emily Kay"
     },
     {
       "id": "fam_richard_burch",
@@ -3207,6 +3268,52 @@ window.HERITAGE_LAYOUT = {
         "burch_aunts_latham"
       ],
       "directChild": "mary_ann_burch_kay",
+      "branch": "paternal",
+      "showBox": false
+    },
+    {
+      "id": "fam_dawson_fold",
+      "parents": [
+        "dawson_fold_heywood_1588"
+      ],
+      "children": [
+        "betty_dawson_nuttall",
+        "ann_dawson_kay"
+      ],
+      "directChild": "ann_dawson_kay",
+      "branch": "paternal",
+      "showBox": false
+    },
+    {
+      "id": "fam_betty_dawson_nuttall",
+      "parents": [
+        "betty_dawson_nuttall"
+      ],
+      "children": [
+        "eliza_ann_nuttall_curnock"
+      ],
+      "branch": "paternal",
+      "showBox": false
+    },
+    {
+      "id": "fam_william_kay_rochdale",
+      "parents": [
+        "william_kay_elizabeth_spencer"
+      ],
+      "children": [
+        "rochdale_kay_cousins"
+      ],
+      "branch": "paternal",
+      "showBox": false
+    },
+    {
+      "id": "fam_burch_latham_cousins",
+      "parents": [
+        "burch_aunts_latham"
+      ],
+      "children": [
+        "burch_latham_cousins_1900"
+      ],
       "branch": "paternal",
       "showBox": false
     }
@@ -3248,7 +3355,7 @@ window.HERITAGE_LAYOUT = {
       "from": "hilton_kay",
       "to": "eliza_ann_nuttall_curnock",
       "kind": "kinsman",
-      "label": "1st cousin (1887)"
+      "label": "1st cousin (Dawson)"
     }
   ]
 };

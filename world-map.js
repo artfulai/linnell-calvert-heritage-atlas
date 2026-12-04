@@ -176,12 +176,13 @@
           if (activeBranch === 'maternal' && l.branch === 'paternal') return false;
         }
         if (!q) return true;
+        const tokens = q.split(/\s+/).filter(Boolean);
         const hay = (
           l.name + ' ' + l.region + ' ' + (l.summary || '') + ' ' + (l.badge || '') + ' ' +
           (l.people || []).join(' ') + ' ' +
           (l.people_links || []).map(x => x.name + ' ' + x.kinship).join(' ')
         ).toLowerCase();
-        return hay.includes(q);
+        return tokens.every(t => hay.includes(t));
       });
 
       const badge = document.getElementById(cfg.showingBadgeId);

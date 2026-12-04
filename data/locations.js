@@ -3289,7 +3289,7 @@ window.HERITAGE_LOCATIONS = [
       "Aunt Queen & Paddy Wilkinson (Geoff's aunt)",
       "Aunt Nell (Maud Eleanor Kay) (Geoff's aunt)"
     ],
-    "summary": "1888–1901 Nottinghamshire base where Alfred Hilton Kay served as Works Manager (named in Hilton Kay's 1888 will; adjacent to Northern Rubber Co. Victoria Works) and where daughters Nell and Queenie were born. Winifred Kay's handbag preserved two original letters (21 May 1883 & Whitsun Eve 23 May 1885) written to young Alfred Hilton Kay by Northern Rubber Co. chief Francis ('Frank') Pegler (1856–1938; High Sheriff of Notts 1919, co-founder of Peglers Valves of Doncaster, and grandfather of Flying Scotsman saviour Alan Pegler!), plus W. Henry Todd's 26 Feb 1901 Burch-estate letter misaddressed by his Manchester clerk as '23 Cross Hill, Bedford [Retford], Notts.'",
+    "summary": "1888–1901 Nottinghamshire base where Alfred Hilton Kay served as Works Manager (named in Hilton Kay's 1888 will; adjacent to Northern Rubber Co. Victoria Works) and where daughters Nell and Queenie were born. Winifred Kay's handbag preserved two original letters (21 May 1883 & Whitsun Eve 23 May 1885) written to young Alfred Hilton Kay by Northern Rubber Co. chief Francis ('Frank') Pegler (1856–1938; High Sheriff of Notts 1919, co-founder of Peglers Valves of Doncaster, and grandfather of Flying Scotsman saviour Alan Pegler!), plus W. Henry Todd's 26 Feb 1901 Burch-estate letter misaddressed by his Manchester clerk as '23 Cross Hill, Bedford [Retford], Notts.' Newly recovered 26 Feb 1898 prequel memo shows Managing Director Francis Pegler sending Alfred Paramatta cloth in Manchester for a South Africa Cavalier coat cutting-efficiency test ('30/- per week as before at High St'), while H. J. Longton's Feb 1888 Probate Bill shows Alfred swearing Hilton's probate oath before Retford solicitor J. G. Dimock (Mee & Co., Church Gate).",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.31689,-0.94711",
     "precision": "street",
     "confidence": "[CONFIRMED]",
@@ -3507,7 +3507,8 @@ window.HERITAGE_LOCATIONS = [
     "people": [
       "Hilton Kay (Geoff's great-grandfather)",
       "John Hilton Kay (Geoff's 2× great-grandfather)",
-      "James Kay & Mary Hilton (4× Great-Grandparents (Paternal Kay–Hilton Line))"
+      "James Kay & Mary Hilton (4× Great-Grandparents (Paternal Kay–Hilton Line))",
+      "4 Young Heywood Kays"
     ],
     "summary": "Lancashire cotton town anchored by John Hilton Kay (1784–1845) & Hilton Kay (1816–1887) — see separate pins for Heywood Hall and Wrigley Brook Mill.",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.59000,-2.21900",
@@ -3533,6 +3534,12 @@ window.HERITAGE_LOCATIONS = [
         "name": "James Kay & Mary Hilton",
         "kinship": "4× Great-Grandparents (Paternal Kay–Hilton Line)",
         "branch": "paternal"
+      },
+      {
+        "id": "hilton_kay_heywood_children",
+        "name": "4 Young Heywood Kays",
+        "kinship": "Geoff's great-uncles & great-aunts (d. young)",
+        "branch": "paternal"
       }
     ],
     "branch": "paternal"
@@ -3544,7 +3551,9 @@ window.HERITAGE_LOCATIONS = [
     "lat": 53.61537,
     "lon": -2.15576,
     "people": [
-      "Hilton Kay (Geoff's great-grandfather)"
+      "Hilton Kay (Geoff's great-grandfather)",
+      "William Kay & E. Spencer",
+      "Rochdale Kay Cousins"
     ],
     "summary": "Mill town three miles east of Heywood and home of Quaker statesman John Bright, whose original letters were preserved as family heirlooms by Winifred Kay.",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.61537,-2.15576",
@@ -3557,6 +3566,18 @@ window.HERITAGE_LOCATIONS = [
         "id": "hilton_kay",
         "name": "Hilton Kay",
         "kinship": "Geoff's great-grandfather",
+        "branch": "paternal"
+      },
+      {
+        "id": "william_kay_elizabeth_spencer",
+        "name": "William Kay & E. Spencer",
+        "kinship": "Geoff's 2× great-uncle (Hilton Kay's brother)",
+        "branch": "paternal"
+      },
+      {
+        "id": "rochdale_kay_cousins",
+        "name": "Rochdale Kay Cousins",
+        "kinship": "Geoff's 1st cousins twice removed ('The Rochdalians')",
         "branch": "paternal"
       }
     ],
@@ -3746,7 +3767,8 @@ window.HERITAGE_LOCATIONS = [
     "lat": 53.43719,
     "lon": -2.06884,
     "people": [
-      "Robert Dawson Kay (Geoff's great-uncle)"
+      "Robert Dawson Kay (Geoff's great-uncle)",
+      "Latham & Hyde Burch Cousins"
     ],
     "summary": "Cheshire mill village near Hyde where Alfred Hilton Kay's elder brother Robert Dawson Kay ran Alpha Rubber Works, continuing the family's Victorian India-rubber trade.",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.43719,-2.06884",
@@ -3759,6 +3781,12 @@ window.HERITAGE_LOCATIONS = [
         "id": "robert_dawson_kay",
         "name": "Robert Dawson Kay",
         "kinship": "Geoff's great-uncle",
+        "branch": "paternal"
+      },
+      {
+        "id": "burch_latham_cousins_1900",
+        "name": "Latham & Hyde Burch Cousins",
+        "kinship": "Geoff's 1st cousins twice removed",
         "branch": "paternal"
       }
     ],
@@ -12182,7 +12210,7 @@ window.HERITAGE_LOCATIONS = [
       "Robert Dawson Kay (1858–1924)",
       "Eliza Ann Curnock (1834–1917)"
     ],
-    "summary": "Riverside Bridge Street/Wharf Street works of The Castle Rubber Company Ltd. (where Robert Dawson Kay managed the Garment & half the Mechanical Department under Chairman Capt. Sylvanus Reynolds, killed in a Risley Moss shooting accident 13 Nov 1887) and nearby 275 Catherine Terrace, Latchford (off Knutsford Rd), where dying Hilton Kay penned his 30 Nov 1887 pencil letter 26 days before his Boxing Day death (funeral 29 Dec 1887 by Edward Connor & Lowden Wells, £12 15s. 0d.).",
+    "summary": "Riverside Bridge Street/Wharf Street works of The Castle Rubber Company Ltd. (where Robert Dawson Kay managed the Garment & half the Mechanical Department under Chairman Capt. Sylvanus Reynolds, killed in a Risley Moss shooting accident 13 Nov 1887) and nearby 275 Catherine Terrace, Latchford (off Knutsford Rd), where dying Hilton Kay penned his 30 Nov 1887 pencil letter 26 days before his Boxing Day death (funeral 29 Dec 1887 by Edward Connor & Lowden Wells, £12 15s. 0d.). Also the Warrington base of solicitor H. J. Longton (15 Upper Bank St), whose £5 5s. 0d. Bill of Costs (receipted 25 Feb 1888) details proving Hilton Kay's will and Robert's six office visits.",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.3848,-2.5872",
     "precision": "approximate",
     "confidence": "CONFIRMED",
@@ -12441,13 +12469,20 @@ window.HERITAGE_LOCATIONS = [
     "precision": "street",
     "audit_note": "Verified from 1911 Census ('Ryecroft, Manchester Road, Buxton', household of Eliza[beth] Ann Curnock) and her 22 May 1906 handbag letter + 15 Oct 1917 probate (£7,376 9s.).",
     "people": [
-      "Eliza Ann (Nuttall) Curnock (Hilton Kay's wealthy first cousin, d. 15 Oct 1917, £7,376)"
+      "Eliza Ann (Nuttall) Curnock (Hilton Kay's wealthy first cousin, d. 15 Oct 1917, £7,376)",
+      "Rochdale Kay Cousins"
     ],
     "people_links": [
       {
         "id": "eliza_ann_nuttall_curnock",
         "name": "Eliza Ann (Nuttall) Curnock",
         "kinship": "Hilton Kay's first cousin",
+        "branch": "paternal"
+      },
+      {
+        "id": "rochdale_kay_cousins",
+        "name": "Rochdale Kay Cousins",
+        "kinship": "Geoff's 1st cousins twice removed ('The Rochdalians')",
         "branch": "paternal"
       }
     ],
@@ -12620,7 +12655,9 @@ window.HERITAGE_LOCATIONS = [
     "people": [
       "Robert Dawson Kay (Geoff's great-uncle, 1858–1924)",
       "Alfred Hilton Kay (Geoff's maternal grandfather, 1864–1924)",
-      "Mary Irene 'Queenie' ('Polly') Kay (Geoff's maternal aunt, 1901–post-1960)"
+      "Mary Irene 'Queenie' ('Polly') Kay (Geoff's maternal aunt, 1901–post-1960)",
+      "Emily (Coulter) Kay",
+      "Nellie, Hilton & Ida Kay"
     ],
     "summary": "1920–1921 home of Alfred Hilton Kay's sole surviving brother Robert Dawson Kay (1858–1924, Rubber Trade Commercial Traveller, d. Q3 1924 Kensington aged 66) and his wife Emily Kay née Coulter (b. 1855 Manchester; 1921 Census RG15/00166/0575/01–02). From here in July 1920, \"Aunt Emily\" (signed \"E. Kay\") personally inspected cousin Eliza Ann Curnock's 1918 will at Somerset House and wrote two urgent letters to niece \"Polly\" (Mary Irene Kay) alerting Nuneaton to Alfred's unclaimed £25 legacy at Messrs. Alfred Grundy & Co., King St., Manchester.",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.51993,-0.21292",
@@ -12647,6 +12684,18 @@ window.HERITAGE_LOCATIONS = [
         "name": "Mary Irene (Queenie/Polly) Kay",
         "kinship": "Geoff's maternal aunt",
         "branch": "paternal"
+      },
+      {
+        "id": "emily_coulter_kay",
+        "name": "Emily (Coulter) Kay",
+        "kinship": "Geoff's great-aunt by marriage ('Aunt Emily / E. Kay')",
+        "branch": "paternal"
+      },
+      {
+        "id": "robert_london_kay_children",
+        "name": "Nellie, Hilton & Ida Kay",
+        "kinship": "Geoff's 1st cousins once removed",
+        "branch": "paternal"
       }
     ]
   },
@@ -12658,7 +12707,9 @@ window.HERITAGE_LOCATIONS = [
     "lon": -0.23815,
     "branch": "paternal",
     "people": [
-      "Robert Dawson Kay (Geoff's great-uncle, 1858–1924)"
+      "Robert Dawson Kay (Geoff's great-uncle, 1858–1924)",
+      "Emily (Coulter) Kay",
+      "Nellie, Hilton & Ida Kay"
     ],
     "summary": "1911 Census home (RG14PN209 SN12) of Robert Dawson Kay (53, Rubber Commercial Traveller) and Emily Coulter Kay (54, married 33 years; 4 children born, 3 living), minutes from son Hilton Kay (1882–1943, Patrol Motor Engineer at 13 Caxton Road, Shepherd's Bush, married Jessie Dennis 1909 in Aston).",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.50008,-0.23815",
@@ -12673,6 +12724,18 @@ window.HERITAGE_LOCATIONS = [
         "name": "Robert Dawson Kay",
         "kinship": "Geoff's great-uncle",
         "branch": "paternal"
+      },
+      {
+        "id": "emily_coulter_kay",
+        "name": "Emily (Coulter) Kay",
+        "kinship": "Geoff's great-aunt by marriage",
+        "branch": "paternal"
+      },
+      {
+        "id": "robert_london_kay_children",
+        "name": "Nellie, Hilton & Ida Kay",
+        "kinship": "Geoff's 1st cousins once removed",
+        "branch": "paternal"
       }
     ]
   },
@@ -12684,7 +12747,9 @@ window.HERITAGE_LOCATIONS = [
     "lon": -0.04276,
     "branch": "paternal",
     "people": [
-      "Robert Dawson Kay (Geoff's great-uncle, 1858–1924)"
+      "Robert Dawson Kay (Geoff's great-uncle, 1858–1924)",
+      "Emily (Coulter) Kay",
+      "Nellie, Hilton & Ida Kay"
     ],
     "summary": "1901 Census London home (RG13/559/51/36/244, indexed Wylen St) of Robert Dawson Kay (44, Commercial Traveller) and Emily (45) with daughters Eleanor \"Nellie\" Kay (20, Actress, b. Clayton, Lancs) and Retford-born Ida Louisa Kay (17, b. Q4 1883 East Retford).",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.44842,-0.04276",
@@ -12698,6 +12763,18 @@ window.HERITAGE_LOCATIONS = [
         "id": "robert_dawson_kay",
         "name": "Robert Dawson Kay",
         "kinship": "Geoff's great-uncle",
+        "branch": "paternal"
+      },
+      {
+        "id": "emily_coulter_kay",
+        "name": "Emily (Coulter) Kay",
+        "kinship": "Geoff's great-aunt by marriage",
+        "branch": "paternal"
+      },
+      {
+        "id": "robert_london_kay_children",
+        "name": "Nellie, Hilton & Ida Kay",
+        "kinship": "Geoff's 1st cousins once removed",
         "branch": "paternal"
       }
     ]
@@ -12832,7 +12909,8 @@ window.HERITAGE_LOCATIONS = [
     "branch": "paternal",
     "people": [
       "Eliza Ann Nuttall Curnock (Wealthy First Cousin)",
-      "Alfred Hilton Kay (Geoff's grandfather)"
+      "Alfred Hilton Kay (Geoff's grandfather)",
+      "Rochdale Kay Cousins"
     ],
     "summary": "First Buxton home of widowed cousin Eliza Ann (Nuttall) Curnock (moving here from Middletown (nr. Welshpool) on 8 May 1889 for the Buxton air and baths to treat her rheumatism, prior to Ryecroft, Manchester Road). From 5 Mountlands on 23 September 1890 she welcomed Alfred & his new wife back to Old England with 1/9 Saturday return rail tickets; confirmed on the 1891 Census (RG12/2779/25/44) living here with Rochdale first cousin Louisa (\"Louise\") Kay (25) and servant Susanna Milson.",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.25659,-1.91044",
@@ -12852,6 +12930,12 @@ window.HERITAGE_LOCATIONS = [
         "id": "alfred_hilton_kay",
         "name": "Alfred Hilton Kay",
         "kinship": "Geoff's grandfather",
+        "branch": "paternal"
+      },
+      {
+        "id": "rochdale_kay_cousins",
+        "name": "Rochdale Kay Cousins",
+        "kinship": "Geoff's 1st cousins twice removed ('The Rochdalians')",
         "branch": "paternal"
       }
     ]
@@ -12905,7 +12989,8 @@ window.HERITAGE_LOCATIONS = [
     "branch": "paternal",
     "people": [
       "Eliza Ann Nuttall Curnock (Wealthy First Cousin)",
-      "Alfred Hilton Kay (Geoff's grandfather)"
+      "Alfred Hilton Kay (Geoff's grandfather)",
+      "Rochdale Kay Cousins"
     ],
     "summary": "Pharmacy opened in 1890 by Alfred Hilton Kay's Rochdale first cousin James Spencer Kay (1863–1923, son of William Kay & Elizabeth Spencer of 153 Drake St, Rochdale): reported by Eliza Ann Curnock on 23 September 1890 (\"Spencer has begun business for himself in Middleton & is doing fairly well I think\") and verified on the 1891 Census (RG12/3320/100/5) alongside sister Sarah Esther (\"Sis\") Kay (26, before her Buxton move). Spencer wed Elizabeth Crouchley at St Leonard's, Middleton on 27 April 1892 (Manchester Courier) and died 24 Feb 1923 in Warrington leaving probate to WWI survivor son Herbert Cecil Kay.",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.55155,-2.19698",
@@ -12925,6 +13010,12 @@ window.HERITAGE_LOCATIONS = [
         "id": "alfred_hilton_kay",
         "name": "Alfred Hilton Kay",
         "kinship": "Geoff's grandfather",
+        "branch": "paternal"
+      },
+      {
+        "id": "rochdale_kay_cousins",
+        "name": "Rochdale Kay Cousins",
+        "kinship": "Geoff's 1st cousins twice removed ('The Rochdalians')",
         "branch": "paternal"
       }
     ]
@@ -13141,9 +13232,12 @@ window.HERITAGE_LOCATIONS = [
       "Eliza Ann Nuttall Curnock (Wealthy First Cousin)",
       "Hilton Kay (Geoff's great-grandfather)",
       "Alfred Hilton Kay (Geoff's grandfather)",
-      "Robert Dawson Kay (Geoff's great-great-uncle)"
+      "Robert Dawson Kay (Geoff's great-great-uncle)",
+      "John Dawson (Dawson Fold)",
+      "Betty (Dawson) Nuttall",
+      "William Kay & E. Spencer"
     ],
-    "summary": "Ancestral Heywood freehold building land descending through the Dawson family of Dawson Fold (John Dawson's co-heiress daughters Ann Dawson [m. John Hilton Kay 1815] & Betty Dawson [m. Nuttall, Freeholder]) — explicitly described by Eliza Ann Curnock on 11 January 1888 as having been \"handed down from Father to Son for more than 3 hundred years\" (since before 1588!). Co-owned in undivided chief-rent shares by Eliza Ann Curnock, William Kay's Rochdale children (Spencer, Sarah Esther & Louise), and Hilton Kay's sons Robert & Alfred (whose £400 Grundy mortgage triggered Robert's 1888 push to sell, ending 300+ years of ownership ahead of their 1888–89 New York crossing).",
+    "summary": "Ancestral Heywood freehold building land descending through the Dawson family of Dawson Fold (John Dawson's co-heiress daughters Ann Dawson [m. John Hilton Kay 1815] & Betty Dawson [m. Nuttall, Freeholder]) — explicitly described by Eliza Ann Curnock on 11 January 1888 as having been \"handed down from Father to Son for more than 3 hundred years\" (since before 1588!). Co-owned in undivided chief-rent shares by Eliza Ann Curnock, William Kay's Rochdale children (Spencer, Sarah Esther & Louise), and Hilton Kay's sons Robert & Alfred (whose £400 Grundy mortgage triggered Robert's 1888 push to sell, ending 300+ years of ownership ahead of their 1888–89 New York crossing). Warrington solicitor H. J. Longton's Probate Bill (12 Jan – 25 Feb 1888) reveals the dramatic finale: on 1 February 1888, Cousin Eliza Ann Curnock telegraphed Manchester solicitors Grundy & Son that she had arranged directly with Alfred Kay to buy his share herself, keeping the Tudor estate inside the bloodline!",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.59512,-2.21174",
     "precision": "town",
     "confidence": "[CONFIRMED]",
@@ -13173,6 +13267,24 @@ window.HERITAGE_LOCATIONS = [
         "id": "alfred_hilton_kay",
         "name": "Alfred Hilton Kay",
         "kinship": "Geoff's grandfather",
+        "branch": "paternal"
+      },
+      {
+        "id": "dawson_fold_heywood_1588",
+        "name": "John Dawson (Dawson Fold)",
+        "kinship": "Geoff's 3× great-grandfather (Tudor Dawson Fold line)",
+        "branch": "paternal"
+      },
+      {
+        "id": "betty_dawson_nuttall",
+        "name": "Betty (Dawson) Nuttall",
+        "kinship": "Geoff's 3× great-aunt (Ann Dawson's sister)",
+        "branch": "paternal"
+      },
+      {
+        "id": "william_kay_elizabeth_spencer",
+        "name": "William Kay & E. Spencer",
+        "kinship": "Geoff's 2× great-uncle (Hilton Kay's brother)",
         "branch": "paternal"
       }
     ]

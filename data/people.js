@@ -3896,6 +3896,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/handbag2_1887_env_warrington_retford.jpg",
         "caption": "WINIFRED'S HANDBAG (13–14 DECEMBER 1887): Original Warrington → Retford postal cover (WARRINGTON 2X DE 13 87 → RETFORD A DE 14 87) addressed to 'Mr A Kay, Victoria St, Retford, Notts' — posted at the exact mathematical midpoint of Hilton Kay's final 26 days (+13 days after his 30 Nov deathbed letter, and 13 days before his Boxing Day death on 26 Dec 1887)."
+      },
+      {
+        "src": "photos/clippings/handbag11_1888_longton_probate_bill_p3_receipt.jpg",
+        "caption": "WINIFRED'S HANDBAG ARCHIVE · Final page of H. J. Longton's £5 5s. 0d. Bill of Costs (13 Feb 1888), citing 'Executor's funeral expenditure £12-15-0 altogether' and receipted over a 1d Queen Victoria Penny Lilac stamp on 25 Feb 1888 ('& retained £5 in hand for succession duty &c')."
       }
     ],
     "locations": [
@@ -3918,7 +3922,8 @@ window.HERITAGE_PEOPLE = [
       "Following an 1851 cotton bankruptcy, Hilton pivoted boldly into Victorian India-rubber on Corporation Street, Manchester — advertising fishing boots and S. W. Silver's patent steam packing before a Cotton Famine conveyance directly to Stephen William Silver (founder of Silvertown, London Gazette 1863). Widowed young when wife Mary Ann Burch died in Salford aged 37 (1867), Hilton raised sons Robert Dawson Kay (Alpha Rubber Works, Hyde) and [[alfred_hilton_kay|Alfred Hilton Kay]], dying in Latchford/Warrington in 1887 aged 71.",
       "WINIFRED'S HANDBAG TREASURE (30 NOVEMBER 1887 DEATHBED LETTER & 29 DECEMBER 1887 FUNERAL BILL): Preserved inside granddaughter [[winifred_kay|Winifred Kay]]'s handbag for over a century is Hilton Kay's own haunting three-page pencil letter written on red-lettered stationery of the Station Temperance Hotel, Palatine Buildings, Blackpool, datelined 'Latchford Novr 30th 1887' — just 26 days before he died on Boxing Day (26 Dec 1887) at 275 Catherine Terrace, Latchford (formerly an Agent at 25 Victoria Street, Lower Broughton). Confined to bed for a fortnight after a severe stomach haemorrhage ('I parted with some blood from my Stomach & it left me very weak... Emily is too busy'), he begged youngest son [[alfred_hilton_kay|Alfred]] in Retford for stamps, urged him to buy back his 'solid fine Gold' ring held by landlady Mrs. Baker against a 25s. debt ('it will make you a handsome Scarf Ring'), noted he had not heard from former 1881 housekeeper Rebecca (likely Rebecca Rabbitt, who married George Harrison in Salford in 1886), and praised wealthy widowed first cousin [[eliza_ann_nuttall_curnock|Mrs. Eliza Ann Curnock]] for spending the day with him and persuading Bury/Heywood solicitor Alfred Grundy (d. 1892, £122,264) to cut his interest from 5% to 4% — saving £4/year on a £400 loan! In a priceless 3 o'clock postscript, Hilton grumbled that elder son [[robert_dawson_kay|Robert]] had spent Alfred's 2s. 6d. postal stamps 'as he was on the fuddle on Saturday — you ought to know better than send him my bit of Tit-bit money.' Also inside the handbag is Robert's itemized funeral bill dated 29 December 1887 (£12 15s. 0d. total: Edward Connor's coaches £4 4s., two drivers 7s., Warrington undertaker Lowden Wells's coffin £2, Latchford nurse Mrs. Siddall 10s., minister's fee & grave £1 14s., doctor's bill £1 5s., miscellaneous/railway fares £2 15s.), receipted by Robert across a Queen Victoria 1d Lilac Inland Revenue stamp on 16 February 1888 — the exact day Chester Probate was granted (£20) — recording £6 7s. 6d. received from Alfred for his half share.",
       "A companion postal cover from Winifred's handbag — postmarked WARRINGTON 2X DE 13 87 and received at RETFORD A DE 14 87 ('Mr A Kay, Victoria St, Retford, Notts') — sits at the exact midpoint of Hilton's final twenty-six days (13 days after his 30 November deathbed letter and 13 days before his Boxing Day death), written in a vigorous slanted hand likely belonging to Robert or Emily sending an urgent pre-Christmas bulletin. FreeBMD also resolves Hilton's missing elder son William as William Dawson Kay (b. Q2 1856 Salford, d. Q4 1864 Manchester).",
-      "Findmypast burial & civil registration audit proves four of Hilton & Mary Ann Burch's six Cheetham-born children died in infancy/childhood and were buried at St James, Heywood: Frederic Dawson Kay (1853–22 Aug 1853), William Dawson Kay (1856–Q4 1864), Emmeline Kay (1860–10 Nov 1861), and Albert Edward Kay (Q3 1862–Q2 1863) — leaving only Robert Dawson Kay (1858–1924) and Alfred Hilton Kay (1864–1924)."
+      "Findmypast burial & civil registration audit proves four of Hilton & Mary Ann Burch's six Cheetham-born children died in infancy/childhood and were buried at St James, Heywood: Frederic Dawson Kay (1853–22 Aug 1853), William Dawson Kay (1856–Q4 1864), Emmeline Kay (1860–10 Nov 1861), and Albert Edward Kay (Q3 1862–Q2 1863) — leaving only Robert Dawson Kay (1858–1924) and Alfred Hilton Kay (1864–1924).",
+      "COMPLETE DAY-BY-DAY PROBATE BILL OF COSTS (12 JAN – 25 FEB 1888): Winifred's handbag preserves the entire three-page brass-pinned bill of Warrington solicitor Henry John Longton (15 Upper Bank Street, Warrington) to 'The Executors of the late Hilton Kay deceased' (£5 5s. 0d. — 5s. cheaper than Manchester solicitor Grundy's £5 10s. quote on 11 January!). It logs every single step: [[robert_dawson_kay|Robert D. Kay]] instructing Longton on 28 January; Mrs. [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]]'s solicitors requiring Probate and her 1 February telegram buying [[alfred_hilton_kay|Alfred]]'s Heywood share; Alfred swearing and reswearing the oath in Retford before East Retford solicitor John George Dimock (Mee & Co., Church Gate); Chester Probate Registry fees (£1 11s. 6d. on 11 February, Probate issued 16 February 1888); and Longton's 13 February summary quoting the exact £12 15s. 0d. funeral expenditure from Dose 1, receipted over a 1d Penny Lilac stamp on 25 February 1888 with '& retained £5 in hand for succession duty &c.'"
     ],
     "parents": [
       "john_hilton_kay"
@@ -4380,6 +4385,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/handbag10_1904_tuttle_hill_rent2_cover_alfred.jpg",
         "caption": "Second 1904 Tuttle Hill Rent Book (\"Alfred Kay, Tuttle Hill, 6/- weekly\", 14 Aug–19 Dec 1904) completing 39 zero-arrears weeks across 1904!"
+      },
+      {
+        "src": "photos/clippings/handbag11_1898_pegler_memo_26feb.jpg",
+        "caption": "WINIFRED'S HANDBAG ARCHIVE · Francis Pegler's handwritten Northern Rubber Co. memo (26 Feb 1898) to 'Mr A Kay, Manchester', offering 30/- per week 'as before at High St' and sending Paramatta cloth for a South Africa Cavalier coat cutting-efficiency test."
+      },
+      {
+        "src": "photos/clippings/handbag11_1888_longton_probate_bill_p2b.jpg",
+        "caption": "WINIFRED'S HANDBAG ARCHIVE · Page 2 of H. J. Longton's Probate Bill (6–8 Feb 1888), sending Hilton Kay's Probate oath to East Retford solicitor J. G. Dimock (Mee & Co., Church Gate) for Alfred to reswear in Retford."
       }
     ],
     "locations": [
@@ -4418,7 +4431,8 @@ window.HERITAGE_PEOPLE = [
       "WINIFRED'S HANDBAG — MARY CURNOCK'S 12 AUGUST 1920 EPPING LETTER (£25 7s. 2d. LEGACY & ELECTRO-SILVER TEA TRAY): Synchronized to the exact day of Alfred's 12 August 1920 Somerset House Will search, a four-page letter from Kendalcroft, Epping (Tel: 7 Epping, postmarked EPPING 12.45PM 14 AU 20 on a 2d orange stamp) written by widowed step-daughter-in-law Mary Emma (Leslie) Curnock enclosed Alfred's cheque for £25 7s. 2d. (£25 legacy from Cousin [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]] plus 7/2 Epping bank interest)! Mary explained why Bury/Heywood solicitors Messrs. Grundy & Co. (the exact firm from Hilton Kay's 1887 deathbed letter!) had never traced Alfred's Nuneaton address — 'the older members of the firm have passed away & since then Partnership has been dissolved' — and quoted Eliza Ann's private chattels note: 'The Electro Silver Tea Tray I should like to be returned to Eliza Ann Kay.' Mary also named Alfred's Rochdale first cousins Sarah Esther Kay (bap. 4 May 1865, Eliza Ann's lifelong Buxton companion) and James Spencer Kay (b. 8 Mar 1863, pharmaceutical chemist, son of Hilton's brother William Kay & Elizabeth Spencer — whose 17 Dec 1860 Rochdale marriage Eliza Ann Nuttall witnessed!), noting Spencer's son 'went all through the War without a scratch' and returned home one week before Aunt Esther died.",
       "Aunt Emily Kay's two July 1920 letters from 54 Chesterton Rd, North Kensington reveal Alfred was temporarily \"unable to write\" in July 1920, and that Emily's Somerset House inspection triggered his 29 July 1920 letter to Messrs. Alfred Grundy & Co. (King St., Manchester — the exact solicitor firm from Hilton Kay's 1887 letter), bringing Mary Curnock's 31 July 1920 identity-proof letter (postmarked Epping 1 Aug 1920) ahead of the 12 August 1920 £25 7s. 2d. cheque.",
       "TWO 1889–1890 TRANSATLANTIC LETTERS & 56 HATFIELD STREET, HARPURHEY (1891 CENSUS): Winifred's handbag preserved two complete letters from cousin Eliza Ann Curnock bracketing Alfred's New York voyage! On 12 April 1889 from \"Arnesby\", Grove Park, Colwyn Bay, she accepted Alfred's parcel of family deeds for safekeeping and wished him \"a pleasant & safe voyage & good success at the other side the Fish-pond\" — proving brother Robert (SS City of Chester 1888; SS Etruria 1889) crossed first and Alfred sailed right after April 1889 (NY arrival T612, age 26; Manhattan Marriage Index cn 11934 on 18 Oct 1889 confirms parents Hilton & Mary Ann Burch / James Nicholas & Elizabeth Smith). By 23 September 1890 Alfred & bride Eliza Ann had returned to England and settled at 56 Hatfield Street, Conran Street, Harpurhey, Manchester (black-edged envelope postmarked same-day SP 23 90) — verified on the 1891 Census (RG12/3269/121/26, Sched. 175) with Alfred (27, Waterproof garment cutter), Eliza A. (22), infant Marion E. (0), and 18-year-old live-in domestic servant Frances H. Hasell!",
-      "ONLY KNOWN LETTER IN ALFRED'S OWN HAND (10 AUG 1918, LONGBRIDGE CAMP) & 4 MARCH 1898 PEGLER RETURN-TO-RETFORD MEMO: Two extraordinary new manuscripts complete Alfred's industrial and wartime arc! First, a purple-typed 4 March 1898 Northern Rubber Company memorandum signed by Francis Pegler (\"I note that you will come at 30/-. Bring with you the coats you have in work. Enclosed find £1 for expenses.\") proves the exact date Alfred moved back from Manchester to Retford (where Nell & Queenie were born in 1899–1901) before arriving in Nuneaton by 19 March 1904 (Tuttle Hill rent book). Second, postmarked Northfield 10 AU 18 with George V 1½d wartime postage, Alfred's own four-page pencil letter from Longbridge Camp (\"Sat. 10th Aug. / 18 — Dear Mam... Yours, Dad\") proves that after Larkhill Camp (1917), 54-year-old Alfred was posted to stand armed guard at Birmingham's massive Austin Motor Co. munitions works (\"phone Austin Motor Co., Longbridge (Guard)\") — written the exact morning after the Midland Counties Tribune (9 Aug 1918) reported son Pioneer Frank Kay (334895, Royal Engineers) dangerously ill from gas poisoning at No. 33 CCS, France, expressing immense relief that Frank was coming home to an English hospital while warmly having a corporal mend Mrs. Wood's watch (\"as I am not to a bob or two\")."
+      "ONLY KNOWN LETTER IN ALFRED'S OWN HAND (10 AUG 1918, LONGBRIDGE CAMP) & 4 MARCH 1898 PEGLER RETURN-TO-RETFORD MEMO: Two extraordinary new manuscripts complete Alfred's industrial and wartime arc! First, a purple-typed 4 March 1898 Northern Rubber Company memorandum signed by Francis Pegler (\"I note that you will come at 30/-. Bring with you the coats you have in work. Enclosed find £1 for expenses.\") proves the exact date Alfred moved back from Manchester to Retford (where Nell & Queenie were born in 1899–1901) before arriving in Nuneaton by 19 March 1904 (Tuttle Hill rent book). Second, postmarked Northfield 10 AU 18 with George V 1½d wartime postage, Alfred's own four-page pencil letter from Longbridge Camp (\"Sat. 10th Aug. / 18 — Dear Mam... Yours, Dad\") proves that after Larkhill Camp (1917), 54-year-old Alfred was posted to stand armed guard at Birmingham's massive Austin Motor Co. munitions works (\"phone Austin Motor Co., Longbridge (Guard)\") — written the exact morning after the Midland Counties Tribune (9 Aug 1918) reported son Pioneer Frank Kay (334895, Royal Engineers) dangerously ill from gas poisoning at No. 33 CCS, France, expressing immense relief that Frank was coming home to an English hospital while warmly having a corporal mend Mrs. Wood's watch (\"as I am not to a bob or two\").",
+      "THE SOUTH AFRICA CAVALIER COAT CUTTING TEST (26 FEBRUARY 1898 — FRANCIS PEGLER'S PREQUEL MEMO): Six days before [[alfred_hilton_kay|Alfred]] received Francis Pegler's 4 March 1898 engagement memo (30/- per week plus £1 moving expenses), Pegler wrote by hand from The Northern Rubber Company, Retford to 'Mr A Kay, Manchester' on 26 February 1898: 'I would give 30/- per week as before at High St [Northern Rubber's Manchester garment branch on High Street]. What would be your expenses in coming to Retford? I send you today a length of common Paramatta for you to make at once in style sent to So. Africa — 1 Cavalier best make 55\" × 44\" cut from 3 yards of cloth; 1 do. M.M. 55\" × 44\" cut from 2¾ yards of cloth. The lining up of 1½\" black proof need not be given in this instance. Return these with all speed together with your waste in cutting.' Alfred passed the bench-cutting yardage audit with flying colours and moved [[eliza_ann_donnaven|Eliza Ann]] and their four young children back to Retford within a week! Meanwhile, Warrington solicitor H. J. Longton's newly recovered Jan–Feb 1888 Probate Bill also proves Alfred lived in Retford in Feb 1888 (swearing his father's Probate oath before Retford solicitor John George Dimock of Mee & Co., Church Gate) and sold his share of the 300-year [[dawson_fold_heywood_1588|Heywood estate]] directly to Cousin [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]] via her 1 February 1888 telegram to Grundy."
     ],
     "parents": [
       "hilton_kay"
@@ -4449,7 +4463,15 @@ window.HERITAGE_PEOPLE = [
       }
     ],
     "tier": "featured",
-    "kinship": "Geoff's grandfather"
+    "kinship": "Geoff's grandfather",
+    "aliases": [
+      "Alfred Kay",
+      "A. H. Kay",
+      "Dad",
+      "Francis Pegler",
+      "J. G. Dimock",
+      "H. J. Longton"
+    ]
   },
   {
     "id": "eliza_ann_donnaven",
@@ -5044,7 +5066,7 @@ window.HERITAGE_PEOPLE = [
       },
       {
         "src": "photos/clippings/handbag5_1918_marion_nhi_card1_front.jpg",
-        "caption": "Marion E. Kay's National Health Insurance Record Card (Liverpool Victoria No. S 110880, Nuneaton Agent J. Morris, 20 Attleboro Rd)."
+        "caption": "Marion E. Kay's National Health Insurance Record Card (Liverpool Victoria No. S 110800, Nuneaton Agent J. Morris, 20 Attleboro Rd)."
       },
       {
         "src": "photos/clippings/handbag5_1918_marion_nhi_card1_inside.jpg",
@@ -5057,6 +5079,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/handbag9_1931_commercial_union_fire_receipt.jpg",
         "caption": "Michaelmas 1931 Commercial Union (ex-Liverpool Victoria) Fire Renewal Receipt for M. E. Kay (£150 insured, 3/- premium, Agent Charles Everitt, Nuneaton)."
+      },
+      {
+        "src": "photos/clippings/handbag11_1926_marion_nhi_card3_front.jpg",
+        "caption": "WINIFRED'S HANDBAG ARCHIVE · Marion E. Kay's third National Health Insurance Record Card (Liverpool Victoria No. AS/110800, Agent J. Morris) showing '20' crossed out and updated to '8 Attleboro Road, Nuneaton'!"
+      },
+      {
+        "src": "photos/clippings/handbag11_1926_marion_nhi_card3_inside.jpg",
+        "caption": "WINIFRED'S HANDBAG ARCHIVE · Inside Marion's 1923–1926 NHI Card (9d./week): 53 + 52 + 52 = 157/157 perfect stamps initialled 'J.M.' — completing an unbroken 9-year streak of 470/470 consecutive weekly stamps (July 1917 – 4 July 1926)!"
       }
     ],
     "locations": [
@@ -5072,9 +5102,10 @@ window.HERITAGE_PEOPLE = [
       "Moving from 112 Sale Road, Manchester (1939) to grand detached Victorian villa Groombridge House on Townfield Road, Altrincham (right beside brother [[frank_kay_uncle_frank|Frank]]'s Townfield Hall Hotel and serving as Northern Office for Frederick Kay Engineering!), Marion lost Fred on 25 July 1953 (£8,082) and passed away on 4 November 1959 at 'The Cottage, Townfield Road,' leaving £11,414 17s. 3d.",
       "WINIFRED'S HANDBAG ARCHIVE (9 MAY 1924): Thirty-two days after her father [[alfred_hilton_kay|Alfred Hilton Kay]] died suddenly at Lister's Mills (7 April 1924), thirty-three-year-old unmarried Marion took charge of the family's post-death paperwork at 20 Attleborough Road, Nuneaton — signing a National Insurance Act, 1911 (Section 114) 6d. birth-certificate requisition on 9 May 1924 (stamped 10 May 1924) for Liverpool Victoria Approved Society to prove Alfred's 1864 Cheetham Hill Road birth for death-benefit settlement. Preserved alongside it is an official O.H.M.S. Ministry of Labour, Employment and Insurance Department (E.D.E. 28, Nuneaton) envelope addressed to 'Miss M. Kay, 20 Attleboro Rd., Nuneaton' (from the post-1920 Unemployment Insurance Act silk-mill short-time era) which housed Hilton Kay's 1887 funeral account.",
       "In May 1906, when Marion was sixteen at 53 Victoria Street, Nuneaton, wealthy Buxton cousin [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]] enclosed a printed card for her: 'I have put a little card in that perhaps Marion may like to learn: it wld be a bonnie little Recitation or if she thinks it too simple for her perhaps one of the younger children would.'",
-      "DAY ONE OF THE BRITISH WELFARE STATE (15 JULY 1912) & 313/313 PERFECT WEEKS (1917–1923): Preserved inside sister [[winifred_kay|Winifred]]'s handbag are two original National Health Insurance Member's Record Cards (Liverpool Victoria Approved Society, 18 St. Andrew Street, London E.C.4; Nuneaton Agent J. Morris; Membership No. S 110880, 20 Attleboro Rd). Both record Marion's 'Date of entry into Insurance' as 15.7.12 — Monday 15 July 1912, literally Day One of Lloyd George's National Insurance Act 1911! Across six full years (1917–1923), capturing the exact July 1920 statutory jump from 6d. to 9d. a week under the National Health Insurance Act 1920, Marion logged 313 out of 313 consecutive weekly stamps (52 + 52 + 53 + 52 + 52 + 52) with ZERO missed weeks and Arrears Penalty: Nil — even through the 1918–19 influenza pandemic! She also stands first on brother [[frank_kay_uncle_frank|Frank Kay]]'s 5 April 1924 Liverpool Victoria six-sibling Funeral Expenses book (2d./week).",
+      "DAY ONE OF THE BRITISH WELFARE STATE (15 JULY 1912) & 313/313 PERFECT WEEKS (1917–1923): Preserved inside sister [[winifred_kay|Winifred]]'s handbag are two original National Health Insurance Member's Record Cards (Liverpool Victoria Approved Society, 18 St. Andrew Street, London E.C.4; Nuneaton Agent J. Morris; Membership No. S 110800, 20 Attleboro Rd). Both record Marion's 'Date of entry into Insurance' as 15.7.12 — Monday 15 July 1912, literally Day One of Lloyd George's National Insurance Act 1911! Across six full years (1917–1923), capturing the exact July 1920 statutory jump from 6d. to 9d. a week under the National Health Insurance Act 1920, Marion logged 313 out of 313 consecutive weekly stamps (52 + 52 + 53 + 52 + 52 + 52) with ZERO missed weeks and Arrears Penalty: Nil — even through the 1918–19 influenza pandemic! She also stands first on brother [[frank_kay_uncle_frank|Frank Kay]]'s 5 April 1924 Liverpool Victoria six-sibling Funeral Expenses book (2d./week).",
       "Payer of Miss M. E. Kay's 1917–1933 Liverpool Victoria family book (taking over from mother Eliza Ann after Eliza's 13 January 1929 death — when the original 1923–27 11d./wk book paid by Mrs E. Kay dropped to 8d./wk; weekly shillings continued across Oct 1930–Sep 1931 on Folio 49 with zero arrears) and recipient of Agent Matthew Pattison's 31 Aug 1933 (10 policies, 3 books) and 22 Aug 1935 Form 284a receipts.",
-      "Also preserved in Winifred's handbag is Marion's Michaelmas 1931 Commercial Union Assurance Co. Ltd. (formerly Liverpool Victoria Insurance Corp.) Fire Renewal Receipt (No. 645, Policy E14240301, paid 1 Oct 1931: £150 sum insured, 3/- annual premium), signed by longtime Atherstone-born Nuneaton insurance collector Charles Everitt (1870–1942, 12 Earls Road)."
+      "Also preserved in Winifred's handbag is Marion's Michaelmas 1931 Commercial Union Assurance Co. Ltd. (formerly Liverpool Victoria Insurance Corp.) Fire Renewal Receipt (No. 645, Policy E14240301, paid 1 Oct 1931: £150 sum insured, 3/- annual premium), signed by longtime Atherstone-born Nuneaton insurance collector Charles Everitt (1870–1942, 12 Earls Road).",
+      "NINE UNBROKEN YEARS — 470 OUT OF 470 WEEKLY STAMPS & THE 20 → 8 ATTLEBOROUGH ROAD MOVE (JULY 1923 – 4 JULY 1926): A third original National Health Insurance Member's Record Card from [[winifred_kay|Winifred]]'s handbag (Liverpool Victoria Approved Society No. AS/110800, Nuneaton Agent John Morris, 9d./week) extends Marion's flawless work record across three more full contribution years: 53 weeks ending 6 July 1924 (27+26 — not missing a single stamp even the week father [[alfred_hilton_kay|Alfred]] died suddenly at Lister's Mills on 7 April 1924!), 52 weeks ending 5 July 1925 (26+26), and 52 weeks ending 4 July 1926 (26+26, right through the May 1926 General Strike), every half-year initialled 'J.M.' with Arrears Penalty: Nil. Together with her 1917–1923 cards (313/313), Marion logged 470 out of 470 consecutive weekly stamps across nine full years (July 1917 – July 1926)! Best of all, the card's front shows '20' struck through in ink and replaced with '8 Attleboro Road, Nuneaton' — direct contemporaneous proof of the widow Eliza Ann & Marion household downsizing down the street after Alfred's death."
     ],
     "parents": [
       "alfred_hilton_kay",
@@ -5091,7 +5122,14 @@ window.HERITAGE_PEOPLE = [
       }
     ],
     "tier": "featured",
-    "kinship": "Geoff's aunt"
+    "kinship": "Geoff's aunt",
+    "aliases": [
+      "Marion Kay",
+      "Marion Perry",
+      "Marion E. Kay",
+      "Fred Perry",
+      "John Morris"
+    ]
   },
   {
     "id": "mary_irene_kay",
@@ -5699,15 +5737,15 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "robert_dawson_kay",
-    "name": "Robert Dawson Kay (b. 1858) — Alpha Rubber Works, Hyde",
+    "name": "Robert Dawson Kay (1858–1924)",
     "shortName": "Robert Dawson Kay",
-    "gen": 4,
+    "gen": 2,
     "branch": "paternal",
     "direct": false,
-    "dates": "1858–1924",
+    "dates": "1858 – Q3 1924",
     "roleShort": "Alpha Rubber Works · Hyde",
-    "relation": "Paternal Great-Great-Uncle (Elder Brother of Alfred Hilton Kay)",
-    "tagline": "Co-executor of Hilton Kay's 1888 will who carried the family India-rubber craft forward as proprietor of Alpha Rubber Works at Gee Cross, Hyde.",
+    "relation": "Elder Brother of Alfred Hilton Kay (Geoff's Great-Uncle)",
+    "tagline": "Eldest surviving son of Hilton Kay; Alpha & Castle Rubber manager, Warrington (1888), Astoria NY witness (1889) & London rubber traveller",
     "photos": [
       {
         "src": "photos/historical/gee_cross_hyde_cheshire.jpg",
@@ -5732,6 +5770,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/handbag6_1920_emily_kay_kensington_letter_p1.jpg",
         "caption": "July 1920 letter from Emily Kay revealing her Somerset House check on Mrs. Curnock's will (£25 at Messrs. Alfred Grundy & Co., Manchester)."
+      },
+      {
+        "src": "photos/clippings/handbag11_1888_longton_probate_bill_p1.jpg",
+        "caption": "WINIFRED'S HANDBAG ARCHIVE · H. J. Longton's Probate Bill (12 Jan – 2 Feb 1888), proving Robert Dawson Kay hired Warrington solicitor H. J. Longton ('another lawyer') and called at his Warrington office in person on 28 Jan, 1, 2, 6, 7 & 8 Feb 1888."
       }
     ],
     "locations": [
@@ -5754,10 +5796,12 @@ window.HERITAGE_PEOPLE = [
       "TRANSATLANTIC MARRIAGE BOMBSHELL (FRIDAY 18 OCTOBER 1889 — NEW YORK CITY HALL & ASTORIA, QUEENS): Preserved complete with its embossed red wafer seal inside Winifred's handbag is the ornate original Certificate of Marriage (printed by W. R. Gould, 168 Nassau St., N.Y.) proving why no English wedding record ever existed: on 18 October 1889, [[alfred_hilton_kay|Alfred H. Kay]] and [[eliza_ann_donnaven|Eliza Ann Donnaven]] — both resident in Astoria, Queens, New York (right beside College Point's booming 1889 I. B. Kleinert & Poppenhusen India-rubber factories!) — were married 'At the City Hall, N.Y. City' by Tammany Hall Alderman Cornelius Flynn (1st District, Office of the Board of Aldermen, No. 8 City Hall — completely solving the torn City Hall envelope from Dose 2!), witnessed by elder brother [[robert_dawson_kay|Robert Dawson Kay]] of Astoria, N.Y. and William F. Dixson of Astoria, N.Y., and sealed by Civil War veteran Henry A. Van Pelt, Commissioner of Deeds! They sailed back to North Manchester by late 1890, where eldest daughter [[marion_kay_perry|Marion]] was born in Q4 1890.",
       "Winifred Handbag Dose 6 & Findmypast 1901–1921 Censuses: Married Emily Coulter (Q2 1878 Chorlton; daughter of Mayo-born Eleanor Coulter) and followed the India-rubber trade from Clayton to West Ham/Silvertown (son Hilton Kay b. Q1 1882, later Shepherd's Bush patrol motor engineer, d. 1943 Uxbridge), East Retford (daughter Ida Louisa b. Q4 1883), Warrington (1888), Astoria NY (1889 wedding witness), and Gee Cross, Hyde before settling in London as a Rubber Trade Commercial Traveller at 20 Wyleu St, Honor Oak Park, Lewisham (1901, where eldest daughter Eleanor \"Nellie\" Kay, b. 1880, worked as an Actress), 248 Goldhawk Rd, Hammersmith (1911), and 54 Chesterton Rd, North Kensington W10 (1920–21). In July 1920 his wife Emily (\"E. Kay\") personally inspected cousin Eliza Ann Curnock's 1918 will at Somerset House and wrote two urgent letters to niece \"Polly\" (Mary Irene Kay) alerting Nuneaton to Alfred's unclaimed £25 legacy at Messrs. Alfred Grundy & Co., King St., Manchester. Died Q3 1924 in Kensington aged 66 — the exact same year as brother Alfred in Nuneaton.",
       "TRANSATLANTIC CROSSINGS CONFIRMED (1888–1889): Eliza Ann Curnock's 12 April 1889 Colwyn Bay letter confirms Robert (\"Bob\") crossed the Atlantic ahead of Alfred (\"Ever since Bob went I have had a feeling in my bones that you would go there also\"), corroborated by Findmypast NARA NY arrival records for Robert D. Kay on SS City of Chester (1888, age 30, M237 roll 519) and Cunard's SS Etruria (1889, age 31, M237 roll 535) right ahead of witnessing Alfred's 18 October 1889 New York City Hall wedding!",
-      "THE 1888 HEYWOOD SALE & NEW YORK MOTIVE: Eliza Ann Curnock's 11 January 1888 letter from Ivy House, Middletown reveals that immediately after father Hilton's funeral, Robert hired a separate lawyer behind Alfred and Grundy's backs to sell his share of the 300-year-old ancestral Heywood freehold land (mortgaged for £400) — shattering Eliza Ann's dream that Rob & Alfred would build their own India-rubber factory in Heywood, and likely raising the capital for Robert's 1888 crossing on SS City of Chester to New York!"
+      "THE 1888 HEYWOOD SALE & NEW YORK MOTIVE: Eliza Ann Curnock's 11 January 1888 letter from Ivy House, Middletown reveals that immediately after father Hilton's funeral, Robert hired a separate lawyer behind Alfred and Grundy's backs to sell his share of the 300-year-old ancestral Heywood freehold land (mortgaged for £400) — shattering Eliza Ann's dream that Rob & Alfred would build their own India-rubber factory in Heywood, and likely raising the capital for Robert's 1888 crossing on SS City of Chester to New York!",
+      "THE 'STRANGE LAWYER' UNMASKED (H. J. LONGTON, WARRINGTON — JAN–FEB 1888): Winifred's handbag preserves the complete three-page Bill of Costs (£5 5s. 0d.) of Warrington solicitor Henry John Longton (15 Upper Bank St., Warrington) — proving Longton was the exact 'another lawyer' [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]] fretted over on 11 January 1888! After Alfred Grundy refused to prove [[hilton_kay|Hilton]]'s will without £5 10s. upfront on 11 January, Robert called personally at Longton's Warrington office six times (28 Jan, 1, 2, 6, 7 & 8 Feb 1888), supplied his own birth date for Somerset House succession accounts 'which Mr. Alfred H. Kay was unable to give' (4–6 Feb!), reswore the Probate oath on 8 February, and signed Alfred's £6 7s. 6d. funeral half-share receipt on 16 February 1888 (exact day Chester Probate was granted). With wife [[emily_coulter_kay|Emily Coulter]] he raised four children: [[annie_kay_1879|Annie]] (1879) and London trio [[robert_london_kay_children|Eleanor 'Nellie' (Actress), Hilton (1882–1943) & Ida Louisa (1883)]]."
     ],
     "parents": [
-      "hilton_kay"
+      "hilton_kay",
+      "mary_ann_burch_kay"
     ],
     "sources": [
       {
@@ -5769,9 +5813,16 @@ window.HERITAGE_PEOPLE = [
         "url": "https://probatesearch.service.gov.uk/"
       }
     ],
-    "tier": "standard",
-    "kinship": "Geoff's great-uncle",
-    "highlight": true
+    "tier": "featured",
+    "kinship": "Geoff's great-uncle (Alfred's elder brother)",
+    "highlight": true,
+    "aliases": [
+      "Robert Kay",
+      "Rob Kay",
+      "Bob Kay",
+      "R. D. Kay",
+      "Emily Kay"
+    ]
   },
   {
     "id": "edith_mary_eliza_macklam",
@@ -7799,7 +7850,9 @@ window.HERITAGE_PEOPLE = [
       "Daughter of a Dawson Fold farming family, Ann Dawson married Heywood cotton master [[john_hilton_kay|John Hilton Kay]] by licence at Bury on 30 July 1815, becoming mistress of Heywood Hall and mother of [[hilton_kay|Hilton Kay]] (b. Oct 1816). Following the heartbreaking deaths of two infant sons named Samuel in May 1831 and February 1832, Ann passed away aged 41 and was buried at St Luke's, Heywood on 17 March 1832.",
       "300-YEAR ANCESTRAL HEYWOOD ESTATE (PRE-1588–1888): Winifred Kay's handbag preserved an extraordinary seven-page letter dated 11 January 1888 from Ann Dawson's niece Eliza Ann (Nuttall) Curnock (daughter of Ann's younger sister Betty Dawson, 1793–post-1861, Freeholder) grieving Robert Dawson Kay's plan to sell his share of their jointly held Heywood freehold building land — declaring: \"It has been handed down from Father to Son for more than 3 hundred years\" (tracing the Dawson Fold / Heywood freehold back before 1588 into Tudor Lancashire!)."
     ],
-    "parents": [],
+    "parents": [
+      "dawson_fold_heywood_1588"
+    ],
     "sources": [],
     "kinship": "Geoff's 2× great-grandmother"
   },
@@ -10318,14 +10371,14 @@ window.HERITAGE_PEOPLE = [
     "id": "annie_kay_1879",
     "name": "Annie Kay (b. 1879, Chorlton)",
     "shortName": "Annie Kay (dau. of Robert Dawson)",
-    "gen": 2,
+    "gen": 1,
     "branch": "paternal",
     "direct": false,
     "tier": "compact",
     "dates": "b. 1879 (Chorlton-on-Medlock)",
     "roleShort": "Daughter of Inventor Robert Dawson Kay & Emily Coulter",
-    "relation": "Geoff's maternal 1st cousin once removed",
-    "kinship": "Geoff's maternal 1st cousin once removed",
+    "relation": "Eldest Daughter of Robert Dawson Kay & Emily Coulter",
+    "kinship": "Geoff's 1st cousin once removed (Winifred's 1st cousin)",
     "tagline": "Confirmed via LancashireBMD as daughter of Alfred Hilton Kay's inventive rubber-manufacturer brother Robert Dawson Kay (5 patents!) and wife Emily Coulter (m. 1878).",
     "photos": [],
     "locations": [
@@ -10339,6 +10392,10 @@ window.HERITAGE_PEOPLE = [
         "label": "LancashireBMD Birth CHO/120/66 (1879)",
         "url": "https://www.lancashirebmd.org.uk/"
       }
+    ],
+    "parents": [
+      "robert_dawson_kay",
+      "emily_coulter_kay"
     ]
   },
   {
@@ -10480,14 +10537,16 @@ window.HERITAGE_PEOPLE = [
     "shortName": "Eliza Ann Curnock",
     "branch": "paternal",
     "direct": false,
-    "tier": "standard",
+    "tier": "featured",
     "gen": 3,
     "dates": "c. 1834 – 15 Oct 1917",
     "roleShort": "Hilton Kay's 1st Cousin (£7,376)",
     "relation": "Hilton Kay's First Cousin (Geoff's 1st Cousin 3× Removed)",
     "kinship": "Geoff's 1st cousin 3× removed (Hilton Kay's maternal first cousin)",
-    "tagline": "Wealthy Wesleyan minister's widow (£7,376) who visited dying Hilton Kay in Nov 1887 & persuaded Alfred Grundy to cut his £400 interest from 5% to 4%",
-    "parents": [],
+    "tagline": "Wealthy maternal 1st cousin (£7,376) who rescued the 300-year Tudor Heywood Dawson estate by buying Alfred's share in Feb 1888",
+    "parents": [
+      "betty_dawson_nuttall"
+    ],
     "photos": [
       {
         "src": "photos/clippings/handbag_1887_hilton_kay_letter_p3_sig.jpg",
@@ -10544,6 +10603,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/handbag10_1888_curnock_heywood_p6_p7_sig.jpg",
         "caption": "11 Jan 1888 Pages 6–7: Her dream that Rob & Alfred would start an India Rubber business on their own Heywood land — \"That was a little castle that soon tumbled.\""
+      },
+      {
+        "src": "photos/clippings/handbag11_1888_longton_probate_bill_p1.jpg",
+        "caption": "WINIFRED'S HANDBAG ARCHIVE · Page 1 of Warrington solicitor H. J. Longton's Probate Bill (12 Jan–2 Feb 1888), recording on 1 February 1888 that Manchester solicitor Grundy had received a telegram from Mrs. Curnock confirming Alfred Kay had agreed to sell his Heywood share directly to her."
       }
     ],
     "locations": [
@@ -10564,7 +10627,8 @@ window.HERITAGE_PEOPLE = [
       "SOMERSET HOUSE PROBATE CHECK (12 AUGUST 1920): Official Principal Probate Registry Form C (No. 336, stamped 12 AUG 1920, with OHMS Somerset House return envelope) shows Alfred Hilton Kay paid 2s. 6d. to search Cousin [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]]'s 18-folio Will (proved at Derby 16 April 1918, £7,376 — quoted 10/6 for a plain copy or 15/3 certified) — checking up on the 'fresh Will' his father Hilton had mentioned back on 30 November 1887!",
       "EPPING LETTER & ROCHDALE FIRST COUSINS RESOLVED (12 AUGUST 1920): Mary Curnock of Kendalcroft, Epping (widow of dental surgeon George Dennis Curnock, 1857–1911 — Rev. George Curnock's son by his first marriage, making Mary Eliza Ann's step-daughter-in-law and Derby probate executrix!) wrote to [[alfred_hilton_kay|Alfred Hilton Kay]] on 12 August 1920 sending his £25 legacy plus 7/2 interest (£25 7s. 2d.) and offering to return Eliza Ann's Electro-Silver Tea Tray to [[eliza_ann_donnaven|Eliza Ann Kay]]. She also solved the identity of 'Esther' from the 1906 Buxton letter as first cousin Sarah Esther Kay (bap. 4 May 1865 St Chad, Rochdale, d. c. 1919) — daughter of Hilton's brother William Kay & Elizabeth Spencer, whose 17 Dec 1860 St Chad Rochdale wedding Eliza Ann Nuttall personally witnessed! — alongside brother James Spencer Kay (b. 8 Mar 1863 Rochdale, pharmaceutical chemist) whose WWI-veteran son came home 'without a scratch' one week before Aunt Esther died.",
       "1889 COLWYN BAY & 1890 BUXTON LETTERS + \"THE ROCHDALIANS\" SOLVED: Two newly recovered Victorian mourning-bordered letters inside Winifred's handbag showcase Eliza Ann Curnock's wit and devotion — safeguarding Alfred's deeds from \"Arnesby\", Colwyn Bay on 12 April 1889 ahead of moving to 3–5 Mountlands, Hardwick Square South, Buxton (8 May 1889) for her rheumatism, then writing on 23 September 1890 to newlyweds Alfred & Eliza Ann at 56 Hatfield Street, Harpurhey (\"I hug my Rheumatism still, or rather it clings to me... quite a gad-about for an old body\"). Her mentions of \"the Rochdalians\", \"Sis & Louise\", and \"Spencer\" are 100% solved via 1881–1911 Censuses: Uncle William Kay & Elizabeth Spencer's three children of 153 Drake St, Rochdale — chemist James Spencer Kay (1863–1923, opening 74 Long Street, Middleton in 1890, marrying Elizabeth Crouchley 27 Apr 1892, father of WWI survivor Herbert Cecil Kay), lifelong Buxton companion Sarah Esther (\"Sis\"/\"Esther\") Kay (1865–Q4 1917, d. Chapel-en-le-Frith aged 52 in the very same quarter as Eliza Ann!), and Louisa (\"Louise\") Kay (living at 5 Hardwick Square South in 1891, RG12/2779/25/44).",
-      "THE 11 JANUARY 1888 HEYWOOD ESTATE LETTER (IVY HOUSE, MIDDLETOWN NR. WELSHPOOL): Written sixteen days after Hilton Kay's Boxing Day 1887 death on heavy mourning paper for Rev. George Curnock (d. 20 Jul 1887 at Ivy House), this seven-page masterpiece is the missing keystone connecting Hilton's Nov 1887 deathbed letter to Alfred's Apr 1889 parcel of deeds! Eliza Ann reveals Hilton's Heywood chief-rent share was mortgaged to Mr. Alfred Grundy for £400 (cut from 5% to 4%), begs Alfred to hold Robert back from selling land \"handed down from Father to Son for more than 3 hundred years\" (explaining that the Rochdale cousins Sarah Esther, Louise & Spencer were working their mortgaged share clear, and inviting everyone to meet at Heywood on May Rent Day), and confides her broken dream: \"Perhaps these two, Rob & Alfred, will start an India Rubber business in Heywood, & build a place for themselves on their own land... That was a little castle that soon tumbled.\""
+      "THE 11 JANUARY 1888 HEYWOOD ESTATE LETTER (IVY HOUSE, MIDDLETOWN NR. WELSHPOOL): Written sixteen days after Hilton Kay's Boxing Day 1887 death on heavy mourning paper for Rev. George Curnock (d. 20 Jul 1887 at Ivy House), this seven-page masterpiece is the missing keystone connecting Hilton's Nov 1887 deathbed letter to Alfred's Apr 1889 parcel of deeds! Eliza Ann reveals Hilton's Heywood chief-rent share was mortgaged to Mr. Alfred Grundy for £400 (cut from 5% to 4%), begs Alfred to hold Robert back from selling land \"handed down from Father to Son for more than 3 hundred years\" (explaining that the Rochdale cousins Sarah Esther, Louise & Spencer were working their mortgaged share clear, and inviting everyone to meet at Heywood on May Rent Day), and confides her broken dream: \"Perhaps these two, Rob & Alfred, will start an India Rubber business in Heywood, & build a place for themselves on their own land... That was a little castle that soon tumbled.\"",
+      "SOLVING WHO BOUGHT ALFRED'S 300-YEAR HEYWOOD SHARE (1 FEBRUARY 1888 — H. J. LONGTON'S PROBATE BILL): Page 1 of Warrington solicitor Henry John Longton's original three-page Bill of Costs for proving [[hilton_kay|Hilton Kay]]'s will (12 January – 13 February 1888, £5 5s. 0d., preserved in [[winifred_kay|Winifred]]'s handbag) delivers the stunning sequel to Eliza Ann's grieving 11 January 1888 letter from Ivy House, Middletown: rather than watch the three-century [[dawson_fold_heywood_1588|Dawson Fold]] estate pass to strangers, Eliza Ann stepped in personally! On 30 January 1888 Longton wrote to [[alfred_hilton_kay|Alfred Kay]] that 'the Will was required for proving as Mrs Curnock's Solicitors advised it necessary,' and on 1 February 1888 Messrs. Grundy & Son in Manchester informed Longton 'he had received a telegram from Mrs Curnock that she had arranged with Mr Alfred Kay and he had agreed to sell his share.' Keeping the ancestral freehold inside the Dawson-Kay bloodline explains why Alfred trusted her with his 'Parcel of Deeds' before sailing to New York in April 1889 — and why she stayed his family's devoted lifelong benefactor until her death in 1917."
     ],
     "sources": [
       {
@@ -10573,6 +10637,361 @@ window.HERITAGE_PEOPLE = [
       },
       {
         "label": "Probate Calendar (1917): Eliza Ann Curnock, Ryecroft, Buxton (£7,376 9s.)",
+        "url": "https://probatesearch.service.gov.uk/"
+      }
+    ],
+    "aliases": [
+      "Eliza Curnock",
+      "Mrs Curnock",
+      "Eliza Ann Nuttall",
+      "Mary Curnock",
+      "Rev. George Curnock"
+    ]
+  },
+  {
+    "id": "dawson_fold_heywood_1588",
+    "name": "John Dawson & the 300-Year Dawson Fold Line (pre-1588–1832)",
+    "shortName": "John Dawson (Dawson Fold)",
+    "branch": "paternal",
+    "direct": true,
+    "tier": "standard",
+    "gen": 5,
+    "dates": "pre-1588 – c. 1832",
+    "roleShort": "300-Year Heywood Freeholders",
+    "relation": "Father of Ann Dawson & Betty (Dawson) Nuttall (Geoff's 3× Great-Grandfather)",
+    "kinship": "Geoff's 3× great-grandfather (Tudor Dawson Fold line)",
+    "tagline": "Elizabethan-rooted Heywood freehold family whose chief-rent land passed 'from Father to Son for more than 3 hundred years'",
+    "aliases": [
+      "Dawson Fold",
+      "Heywood Freehold",
+      "Tudor Dawson"
+    ],
+    "parents": [],
+    "locations": [
+      "nth_dawson_fold_heywood_land",
+      "nth_heywood_wrigley_brook"
+    ],
+    "photos": [
+      {
+        "src": "photos/clippings/handbag10_1888_curnock_heywood_p2_300yrs.jpg",
+        "caption": "WINIFRED'S HANDBAG ARCHIVE · Page 3 of Eliza Ann Curnock's 11 Jan 1888 letter testifying that the Heywood Dawson land 'has been handed down from Father to Son for more than 3 hundred years' (pre-1588!)."
+      }
+    ],
+    "bio": [
+      "The Dawson family of Dawson Fold, Heywood (parish of Bury, Lancashire) held ancestral freehold building land and chief rents in Heywood stretching back into Elizabethan England — proved directly by a seven-page letter dated 11 January 1888 preserved inside [[winifred_kay|Winifred Kay]]'s handbag.",
+      "Writing from Ivy House, Middletown, granddaughter [[eliza_ann_nuttall_curnock|Eliza Ann (Nuttall) Curnock]] grieved that great-grandson [[robert_dawson_kay|Robert Dawson Kay]] planned to sell his share of their jointly held Heywood estate, declaring: 'I must confess I felt grieved when I heard that you proposed to sell this property. It has been handed down from Father to Son for more than 3 hundred years.'",
+      "Through two surviving daughters — co-heiresses [[ann_dawson_kay|Ann Dawson]] (1791–1832, who married Heywood cotton master [[john_hilton_kay|John Hilton Kay]] in 1815) and younger sister [[betty_dawson_nuttall|Betty Dawson]] (b. 1793, 'Freeholder,' mother of [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]]) — undivided shares of the pre-1588 freehold descended to both the Kay and Nuttall/Curnock branches. When [[hilton_kay|Hilton Kay]] died in Dec 1887, Eliza Ann Curnock stepped in via a 1 February 1888 telegram to Manchester solicitors Grundy & Son to buy [[alfred_hilton_kay|Alfred]]'s share herself rather than let the Tudor land leave the bloodline."
+    ],
+    "sources": [
+      {
+        "label": "Winifred Kay Handbag Archive (11 Jan 1888 & 1 Feb 1888)",
+        "url": "https://artfulai.github.io/linnell-calvert-heritage-atlas/"
+      }
+    ]
+  },
+  {
+    "id": "betty_dawson_nuttall",
+    "name": "Betty (Dawson) Nuttall (1793 – post-1861)",
+    "shortName": "Betty (Dawson) Nuttall",
+    "branch": "paternal",
+    "direct": false,
+    "tier": "standard",
+    "gen": 4,
+    "dates": "b. 25 Jul 1793 – post-1861",
+    "roleShort": "Ann Dawson's Sister · Heywood Freeholder",
+    "relation": "Younger Sister of Ann Dawson; Mother of Eliza Ann Curnock (Geoff's Great-Great-Great-Aunt)",
+    "kinship": "Geoff's 3× great-aunt (Ann Dawson's sister)",
+    "tagline": "Heywood freeholder co-heiress whose daughter Eliza Ann (Nuttall) Curnock became the financial guardian angel of the Kay clan",
+    "aliases": [
+      "Elizabeth Nuttall",
+      "Betty Dawson",
+      "Mrs Nuttall"
+    ],
+    "parents": [
+      "dawson_fold_heywood_1588"
+    ],
+    "locations": [
+      "nth_dawson_fold_heywood_land",
+      "nth_heywood_wrigley_brook"
+    ],
+    "photos": [],
+    "bio": [
+      "Born 25 July 1793 into the three-century [[dawson_fold_heywood_1588|Dawson Fold, Heywood]] freehold family, Betty Dawson was the younger sister of Geoff's 2× great-grandmother [[ann_dawson_kay|Ann (Dawson) Kay]] (1791–1832) — establishing the exact blood link explaining why Betty's daughter [[eliza_ann_nuttall_curnock|Eliza Ann (Nuttall) Curnock]] was [[hilton_kay|Hilton Kay]]'s maternal first cousin (and Geoff's 1st cousin 3× removed!).",
+      "Recorded in the 1851 Colchester Census (HO107/1781D) and 1861 Lytham Census (RG9/3147) as widowed 'Elizabeth Nuttall, aged 67, Freeholder, born Heywood,' she lived with daughter [[eliza_ann_nuttall_curnock|Eliza Ann Nuttall]] AND took in her late sister Ann's unmarried daughter Sarah Kay (aged 30, b. Heap — explicitly listed as 'Niece').",
+      "Through Betty's undivided co-ownership of the ancestral Heywood freehold building land, her daughter Eliza Ann inherited both the financial independence (£7,376 estate) and fierce pride in the 300-year Dawson land that led her to rescue [[alfred_hilton_kay|Alfred Hilton Kay]]'s share in February 1888."
+    ],
+    "sources": [
+      {
+        "label": "1851 Colchester Census (HO107/1781D) & 1861 Lytham Census (RG9/3147)",
+        "url": "https://www.findmypast.co.uk/"
+      }
+    ]
+  },
+  {
+    "id": "william_kay_elizabeth_spencer",
+    "name": "William Kay (b. 1828) & Elizabeth Spencer (d. 1886)",
+    "shortName": "William Kay & E. Spencer",
+    "branch": "paternal",
+    "direct": false,
+    "tier": "standard",
+    "gen": 3,
+    "dates": "b. 1828 · m. 17 Dec 1860 (Rochdale)",
+    "roleShort": "Hilton Kay's Brother · Rochdale Branch",
+    "relation": "Younger Brother of Hilton Kay (Geoff's 2× Great-Uncle)",
+    "kinship": "Geoff's 2× great-uncle (Hilton Kay's brother)",
+    "tagline": "Heywood-born brother of Hilton Kay who founded the 'Rochdalians' branch; his 1860 St Chad Rochdale wedding was witnessed by Eliza Ann Nuttall",
+    "aliases": [
+      "William Kay",
+      "Elizabeth Spencer",
+      "Sarah Kay 1831",
+      "Rochdale Kays"
+    ],
+    "parents": [
+      "john_hilton_kay",
+      "ann_dawson_kay"
+    ],
+    "locations": [
+      "nth_rochdale",
+      "nth_heywood_wrigley_brook",
+      "nth_dawson_fold_heywood_land"
+    ],
+    "photos": [],
+    "bio": [
+      "Younger brother of [[hilton_kay|Hilton Kay]] (and brother of unmarried sister Sarah Kay, b. c.1831 Heap, who lived as 'Niece' with Aunt [[betty_dawson_nuttall|Betty (Dawson) Nuttall]] in 1861), William Kay was born in Heywood in 1828 to cotton master [[john_hilton_kay|John Hilton Kay]] and [[ann_dawson_kay|Ann Dawson]].",
+      "On 17 December 1860 at St Chad's, Rochdale, William married Elizabeth Spencer — a wedding personally witnessed by his maternal first cousin [[eliza_ann_nuttall_curnock|Eliza Ann Nuttall]] (who also co-executed Elizabeth Kay's £612 Rochdale will in May 1886!).",
+      "William & Elizabeth's family at 153 Drake Street, Rochdale (1881 Census RG11/4107/53/1) became the beloved 'Rochdalians' cited across Eliza Ann Curnock's 1888–1890 letters in [[winifred_kay|Winifred]]'s handbag: three children — [[rochdale_kay_cousins|James Spencer Kay (Chemist), Sarah Esther ('Sis'/'Esther') Kay & Louisa Kay]] — who shared the ancestral Heywood freehold alongside Hilton's sons [[robert_dawson_kay|Robert]] and [[alfred_hilton_kay|Alfred]]."
+    ],
+    "sources": [
+      {
+        "label": "1881 Census (RG11/4107/53/1, 153 Drake St, Rochdale) & St Chad Marriage 1860",
+        "url": "https://www.findmypast.co.uk/"
+      }
+    ]
+  },
+  {
+    "id": "rochdale_kay_cousins",
+    "name": "The 'Rochdalians': James Spencer (1863–1923), Sarah Esther (1865–1917) & Louisa Kay (1866)",
+    "shortName": "Rochdale Kay Cousins",
+    "branch": "paternal",
+    "direct": false,
+    "tier": "standard",
+    "gen": 2,
+    "dates": "1863 – 1923 (Middleton & Buxton)",
+    "roleShort": "Alfred's 1st Cousins · 'The Rochdalians'",
+    "relation": "Children of William Kay & Elizabeth Spencer (Geoff's 1st Cousins Twice Removed)",
+    "kinship": "Geoff's 1st cousins twice removed ('The Rochdalians')",
+    "tagline": "Middleton chemist 'Spencer' (father of WWI survivor Herbert Cecil Kay), Buxton companion 'Sis' (d. 1917) & 'Louise' — solved from the 1890 Buxton letter!",
+    "aliases": [
+      "James Spencer Kay",
+      "Spencer Kay",
+      "Sarah Esther Kay",
+      "Sis Kay",
+      "Esther Kay",
+      "Louisa Kay",
+      "Louise Kay",
+      "Herbert Cecil Kay",
+      "Rochdalians"
+    ],
+    "parents": [
+      "william_kay_elizabeth_spencer"
+    ],
+    "locations": [
+      "nth_74_long_st_middleton",
+      "nth_rochdale",
+      "mid_5_mountlands_buxton",
+      "mid_ryecroft_buxton"
+    ],
+    "photos": [
+      {
+        "src": "photos/clippings/handbag8_1890_curnock_buxton_p3.jpg",
+        "caption": "WINIFRED'S HANDBAG ARCHIVE · Eliza Ann Curnock's 23 Sept 1890 Buxton letter reporting on 'the Rochdalians' — Spencer opening his chemist shop at Middleton, Sis housekeeping, and Louise staying at Buxton."
+      }
+    ],
+    "bio": [
+      "Named affectionately as 'the Rochdalians' in [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]]'s 11 January 1888 and 23 September 1890 letters inside [[winifred_kay|Winifred]]'s handbag, the three children of [[william_kay_elizabeth_spencer|William Kay & Elizabeth Spencer]] (153 Drake Street, Rochdale) were first cousins to [[alfred_hilton_kay|Alfred]] and [[robert_dawson_kay|Robert Dawson Kay]] — and co-heirs to the 300-year [[dawson_fold_heywood_1588|Heywood Dawson]] chief-rent estate.",
+      "JAMES SPENCER KAY ('Spencer', b. 8 March 1863 Rochdale – d. 24 Feb 1923 Warrington 8C/173): Qualified pharmaceutical chemist who opened his shop at 74 Long Street, Middleton in 1890 (1891 Census RG12/3320/100/5), married Elizabeth Crouchley at St Leonard's, Middleton on 27 April 1892 (Manchester Courier), later practised in Bingham, Notts (1901) & Whitefield, Bury (1911), and left probate (31 July 1923) to his son HERBERT CECIL KAY — the WWI veteran whom Mary Curnock noted in August 1920 had come home from the Great War 'without a scratch' just before Aunt Esther died!",
+      "SARAH ESTHER KAY ('Sis' / 'Esther', bap. 4 May 1865 St Chad, Rochdale – d. Q4 1917 Chapel-en-le-Frith 7B/805, age 52): Kept house for brother Spencer at 74 Long Street, Middleton in 1891 before becoming Cousin [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]]'s devoted lifelong companion at 'Ryecroft,' Buxton (1901 RG13/3270/103/29, 1911 RG14PN21236) — dying in Q4 1917, the exact same quarter as Eliza Ann herself (15 Oct 1917)!",
+      "LOUISA ('Louise') KAY (b. c.1866 Cheetham Hill): Living with Cousin Eliza Ann at 5 Hardwick Square South (Mountlands), Buxton in April 1891 (RG12/2779/25/44, 'Cousin, Single, 25') and staying at Ivy House, Middletown with Sarah Esther in January 1888 as the three Rochdale cousins carefully worked their mortgaged share of the Heywood land clear."
+    ],
+    "sources": [
+      {
+        "label": "1891 Middleton (RG12/3320) & Buxton Censuses (RG12/2779, RG13/3270)",
+        "url": "https://www.findmypast.co.uk/"
+      },
+      {
+        "label": "Probate Calendar (31 Jul 1923): James Spencer Kay to Herbert Cecil Kay",
+        "url": "https://probatesearch.service.gov.uk/"
+      }
+    ]
+  },
+  {
+    "id": "emily_coulter_kay",
+    "name": "Emily (Coulter) Kay ('Aunt Emily / E. Kay', c.1856–post-1921)",
+    "shortName": "Emily (Coulter) Kay",
+    "branch": "paternal",
+    "direct": false,
+    "tier": "standard",
+    "gen": 2,
+    "dates": "c. 1856 – post-1921 (London W10)",
+    "roleShort": "Robert D. Kay's Wife · Somerset House Sleuth",
+    "relation": "Wife of Robert Dawson Kay (Geoff's Great-Aunt by Marriage)",
+    "kinship": "Geoff's great-aunt by marriage ('Aunt Emily / E. Kay')",
+    "tagline": "Mayo-rooted wife of Robert D. Kay who personally checked Eliza Ann Curnock's will at Somerset House in July 1920 to claim Alfred's £25 legacy",
+    "aliases": [
+      "Aunt Emily",
+      "E. Kay",
+      "Emily Coulter",
+      "Emily Kay",
+      "54 Chesterton Road"
+    ],
+    "parents": [],
+    "locations": [
+      "lon_54_chesterton_road_kensington",
+      "lon_248_goldhawk_road_hammersmith",
+      "lon_20_wyleu_street_lewisham"
+    ],
+    "photos": [
+      {
+        "src": "photos/clippings/handbag6_1920_emily_kay_kensington_letter_p1.jpg",
+        "caption": "WINIFRED'S HANDBAG ARCHIVE · Aunt Emily ('E. Kay') writing urgently from 54 Chesterton Road, North Kensington W10 in July 1920 after checking Cousin Eliza Ann Curnock's will at Somerset House."
+      }
+    ],
+    "bio": [
+      "Daughter of County Mayo-born Eleanor Coulter, Emily Coulter married [[robert_dawson_kay|Robert Dawson Kay]] in Q2 1878 (Chorlton, Manchester) and moved with him across the Victorian India-rubber map: Clayton, Silvertown (West Ham), East Retford, Warrington, Hyde, and finally London — 20 Wyleu Street, Honor Oak Park, Lewisham (1901), 248 Goldhawk Road, Hammersmith (1911), and 54 Chesterton Road, North Kensington W10 (1920–1921).",
+      "Winifred's handbag preserved two urgent July 1920 letters signed 'Yours sincerely, E. Kay' from 54 Chesterton Road to niece 'Polly' ([[mary_irene_kay|Mary Irene 'Aunt Queen' Kay]]) in Nuneaton — revealing that Emily personally walked into Somerset House in London, paid to inspect Cousin [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]]'s 1918 will, discovered [[alfred_hilton_kay|Alfred]]'s unclaimed £25 legacy, and tracked down Manchester solicitors Alfred Grundy & Co. (King Street) so Nuneaton could claim the £25 7s. 2d. cheque!",
+      "Together Emily and Robert raised four children — eldest daughter [[annie_kay_1879|Annie]] (b. 1879) and London trio [[robert_london_kay_children|Eleanor 'Nellie' (Actress), Hilton (1882–1943) & Ida Louisa (1883)]]."
+    ],
+    "sources": [
+      {
+        "label": "1901 Lewisham, 1911 Hammersmith & 1921 Kensington Censuses (Findmypast)",
+        "url": "https://www.findmypast.co.uk/"
+      }
+    ]
+  },
+  {
+    "id": "hilton_kay_heywood_children",
+    "name": "John Hilton (1854–56), Emmeline (1856–61), Mary (1859–61) & Sarah Ann Kay (1861–67)",
+    "shortName": "4 Young Heywood Kays",
+    "branch": "paternal",
+    "direct": false,
+    "tier": "compact",
+    "gen": 2,
+    "dates": "1854 – 1867 (Heywood)",
+    "roleShort": "Alfred's 4 Young Siblings",
+    "relation": "Deceased Children of Hilton Kay & Mary Ann Burch (Geoff's Great-Uncles & Great-Aunts)",
+    "kinship": "Geoff's great-uncles & great-aunts (d. young, Heywood)",
+    "tagline": "Four Heywood siblings buried at St James's & St Luke's before mother Mary Ann died in 1867, leaving only Robert & Alfred",
+    "aliases": [
+      "John Hilton Kay 1854",
+      "Emmeline Kay",
+      "Mary Kay 1859",
+      "Sarah Ann Kay 1861"
+    ],
+    "parents": [
+      "hilton_kay",
+      "mary_ann_burch_kay"
+    ],
+    "locations": [
+      "nth_heywood_wrigley_brook"
+    ],
+    "photos": [],
+    "bio": [
+      "Lancashire parish registers (St James's & St Luke's, Heywood) reveal the quiet Victorian tragedy behind why only [[robert_dawson_kay|Robert Dawson Kay]] (b. 1858) and [[alfred_hilton_kay|Alfred Hilton Kay]] (b. 1864) survived to inherit [[hilton_kay|Hilton Kay]]'s estate and split Aunt Sarah Burch's 1900 legacy.",
+      "Hilton Kay and [[mary_ann_burch_kay|Mary Ann Burch]] lost four young children in Heywood within eleven heartbreaking years: John Hilton Kay (1854–1856), Emmeline Kay (1856–1861, buried St James Heywood), Mary Kay (1859–1861), and Sarah Ann Kay (1861–1867) — the same terrible year mother Mary Ann herself died aged 38."
+    ],
+    "sources": [
+      {
+        "label": "LAN-OPC: St James & St Luke Heywood Burials (1856–1867)",
+        "url": "https://www.lan-opc.org.uk/Bury/Heywood/stjames/burials_1860-1864.html"
+      }
+    ]
+  },
+  {
+    "id": "robert_london_kay_children",
+    "name": "Eleanor 'Nellie' (1880, Actress), Hilton (1882–1943) & Ida Louisa Kay (1883)",
+    "shortName": "Nellie, Hilton & Ida Kay",
+    "branch": "paternal",
+    "direct": false,
+    "tier": "standard",
+    "gen": 1,
+    "dates": "1880 – 1943 (London)",
+    "roleShort": "Robert & Emily's London Children",
+    "relation": "Children of Robert Dawson Kay & Emily Coulter (Geoff's 1st Cousins Once Removed)",
+    "kinship": "Geoff's 1st cousins once removed (Winifred's London cousins)",
+    "tagline": "Winifred & Marion's theatrical and motor-engineering London cousins at Lewisham, Hammersmith & 54 Chesterton Road W10",
+    "aliases": [
+      "Eleanor Kay",
+      "Nellie Kay",
+      "Hilton Kay 1882",
+      "Ida Louisa Kay",
+      "Ida Kay"
+    ],
+    "parents": [
+      "robert_dawson_kay",
+      "emily_coulter_kay"
+    ],
+    "locations": [
+      "lon_20_wyleu_street_lewisham",
+      "lon_248_goldhawk_road_hammersmith",
+      "lon_54_chesterton_road_kensington",
+      "nth_retford_victoria"
+    ],
+    "photos": [],
+    "bio": [
+      "Uncovered via Findmypast's 1901, 1911 & 1921 Censuses while decoding Aunt [[emily_coulter_kay|Emily Kay]]'s July 1920 letters from 54 Chesterton Road, W10, these three younger siblings of [[annie_kay_1879|Annie Kay]] (1879) were [[winifred_kay|Winifred]] and [[marion_kay_perry|Marion]]'s London first cousins!",
+      "ELEANOR 'NELLIE' KAY (b. 1880): Recorded on the 1901 Census at 20 Wyleu Street, Honor Oak Park, Lewisham as a 20-year-old professional 'Actress'!",
+      "HILTON KAY (b. Q1 1882, West Ham / Silvertown – d. 1943, Uxbridge): Named for grandfather [[hilton_kay|Hilton Kay]]; became a patrol motor engineer in Shepherd's Bush / Hammersmith (248 Goldhawk Road, 1911; 54 Chesterton Road, 1921).",
+      "IDA LOUISA KAY (b. Q4 1883, East Retford, Notts): Born right when father [[robert_dawson_kay|Robert]] and uncle [[alfred_hilton_kay|Alfred]] were both working at Francis Pegler's Northern Rubber Works in Retford! Raised with the family in Lewisham, Hammersmith & North Kensington."
+    ],
+    "sources": [
+      {
+        "label": "1901 Lewisham, 1911 Hammersmith & 1921 Kensington Censuses (Findmypast)",
+        "url": "https://www.findmypast.co.uk/"
+      }
+    ]
+  },
+  {
+    "id": "burch_latham_cousins_1900",
+    "name": "Rev. John Alfred Latham (1865), Walter Burch & Miss H. Burch",
+    "shortName": "Latham & Hyde Burch Cousins",
+    "branch": "paternal",
+    "direct": false,
+    "tier": "standard",
+    "gen": 2,
+    "dates": "fl. 1865 – 1912 (Burnley & Hyde)",
+    "roleShort": "1900 Sarah Burch Estate Cousins",
+    "relation": "1st Cousins of Alfred & Robert Kay (Geoff's 1st Cousins Twice Removed)",
+    "kinship": "Geoff's 1st cousins twice removed (Burch & Latham cousins)",
+    "tagline": "Vicar of Worsthorne (Rev. J. A. Latham) & Hyde cousins Walter and Miss H. Burch who shared Aunt Sarah Burch's £1,193 estate with Alfred in 1901",
+    "aliases": [
+      "Rev. John Alfred Latham",
+      "John Alfred Latham",
+      "Walter Burch",
+      "Miss H. Burch",
+      "H. Burch",
+      "Worsthorne"
+    ],
+    "parents": [
+      "burch_aunts_latham"
+    ],
+    "locations": [
+      "nth_heywood_gas_works_burch",
+      "nth_gee_cross_hyde"
+    ],
+    "photos": [
+      {
+        "src": "photos/clippings/handbag4_1901_sarah_burch_admin_account_right.jpg",
+        "caption": "WINIFRED'S HANDBAG ARCHIVE · W. Henry Todd's 1901 Administratrix' Account naming Walter Burch Esq. (1/8, £132 0s. 9d.) and Miss H. Burch (1/8, £132 0s. 9d.) right beside Robert and Alfred Kay."
+      }
+    ],
+    "bio": [
+      "Brought to light by Manchester solicitor W. Henry Todd's 1901 Administratrix' Account ('RE SARAH BURCH DECEASED', £1,193 2s. 2d.) inside [[winifred_kay|Winifred]]'s handbag, these three maternal first cousins of [[alfred_hilton_kay|Alfred]] and [[robert_dawson_kay|Robert Dawson Kay]] descend from [[richard_burch_1837|Richard Burch]]'s younger children [[burch_aunts_latham|Jane Elizabeth (Burch) Latham & Alfred Burch of Hyde]].",
+      "THE REV. JOHN ALFRED LATHAM (bap. 24 Dec 1865, Halliwell, Bolton): Son of Aunt Jane Elizabeth (Burch) Latham & oil merchant William Latham; served as longtime Vicar of Worsthorne near Burnley, Lancashire, inheriting his mother's £2,453 16s. 2d. St. Annes-on-Sea estate in December 1912.",
+      "WALTER BURCH ESQ. & MISS H. BURCH (Hyde, Cheshire): Children of Uncle Alfred Burch (1841–1873, Tin Plate Worker of 46 Hyde Lane, Hyde — after whom Alfred Hilton Kay was likely named!). Each received an exact 1/8th share (£132 0s. 9d.) from Aunt Sarah Burch's 1900 intestacy alongside cousins Robert and Alfred Kay."
+    ],
+    "sources": [
+      {
+        "label": "W. Henry Todd 1901 Administratrix' Account & Probate 1912 (St. Annes-on-Sea)",
         "url": "https://probatesearch.service.gov.uk/"
       }
     ]
