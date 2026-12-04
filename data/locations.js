@@ -12452,7 +12452,7 @@ window.HERITAGE_LOCATIONS = [
       }
     ],
     "branch": "paternal",
-    "summary": "Spa-town villa on Manchester Road, Buxton from which Hilton Kay's wealthy widowed first cousin Eliza Ann (Nuttall) Curnock penned her affectionate 22 May 1906 letter to Mrs. A. H. Kay in Nuneaton — excusing a £10 loan, sending winter gifts for baby Winifred, and advising Alfred that 'it is \"plod\" not brilliancy that succeeds.' She lived here with companion Esther and domestic staff until dying on 15 October 1917 leaving £7,376 9s."
+    "summary": "Spa-town villa on Manchester Road, Buxton from which Hilton Kay's wealthy widowed first cousin Eliza Ann (Nuttall) Curnock penned her affectionate 22 May 1906 letter to Mrs. A. H. Kay in Nuneaton — excusing a £10 loan, sending winter gifts for baby Winifred, and advising Alfred that 'it is \"plod\" not brilliancy that succeeds.' She lived here with companion Esther and domestic staff until dying on 15 October 1917 leaving £7,376 9s. Confirmed in 1901 (RG13/3270/103/29) & 1911 (RG14PN21236) living alongside devoted Rochdale cousin Sarah Esther (\"Sis\" / \"Esther\") Kay (1865–Q4 1917, d. Chapel-en-le-Frith aged 52)."
   },
   {
     "id": "sw_rollestone_camp_aif",
@@ -12542,7 +12542,7 @@ window.HERITAGE_LOCATIONS = [
       }
     ],
     "branch": "paternal",
-    "summary": "Landmark Manhattan civic hall where — unlocked directly from Winifred Kay's handbag — Alfred Hilton Kay (25) and Eliza Ann Donnaven (21), both resident in Astoria, Queens, were joined in marriage on Friday 18 October 1889 by Tammany Hall 1st District Alderman Cornelius Flynn (Office of the Board of Aldermen, Room No. 8 City Hall), witnessed by elder brother Robert Dawson Kay and William F. Dixson and sealed by Civil War veteran Henry A. Van Pelt, Commissioner of Deeds."
+    "summary": "Landmark Manhattan civic hall where — unlocked directly from Winifred Kay's handbag — Alfred Hilton Kay (25) and Eliza Ann Donnaven (21), both resident in Astoria, Queens, were joined in marriage on Friday 18 October 1889 by Tammany Hall 1st District Alderman Cornelius Flynn (Office of the Board of Aldermen, Room No. 8 City Hall), witnessed by elder brother Robert Dawson Kay and William F. Dixson and sealed by Civil War veteran Henry A. Van Pelt, Commissioner of Deeds. Independently corroborated by Manhattan Marriage Index cn 11934 (listing parents Hilton & Mary Ann Burch / James Nicholas & Elizabeth Smith) and NARA NY arrival records for elder brother Robert D. Kay (SS City of Chester 1888; SS Etruria 1889) and Alfred Kay (T612, age 26, following Eliza Ann Curnock’s 12 April 1889 Colwyn Bay bon-voyage letter)."
   },
   {
     "id": "amr_astoria_queens_ny",
@@ -12779,6 +12779,152 @@ window.HERITAGE_LOCATIONS = [
         "id": "winifred_kay",
         "name": "Winifred Kay",
         "kinship": "Geoff's mother",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "nth_56_hatfield_st_harpurhey",
+    "name": "56 Hatfield Street (off Conran Street), Harpurhey, Manchester",
+    "region": "Northern England (Lancs, Cheshire & Yorks)",
+    "lat": 53.50831,
+    "lon": -2.21202,
+    "branch": "paternal",
+    "people": [
+      "Alfred Hilton Kay (Geoff's grandfather)",
+      "Eliza Ann Donnaven (Geoff's grandmother)",
+      "Marion & Fred Perry (Geoff's aunt)"
+    ],
+    "summary": "Manchester newlywed home where Alfred Hilton Kay & Eliza Ann Donnaven settled upon returning from New York City / Astoria by September 1890! Addressed on Eliza Ann Curnock's black-edged 23 September 1890 letter (same-day Manchester delivery K SP 23 1890) weeks before eldest daughter Marion Elizabeth Kay was born in Q4 1890, and confirmed on the 1891 Census (RG12/3269/121/26, Sched. 175): Alfred (27, Waterproof garment cutter), Eliza A. (22), infant Marion E. (0), and 18-year-old live-in domestic servant Frances H. Hasell (b. Crewe).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.50831,-2.21202",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Postcodes.io M9 5PR + 1891 Census RG12/3269/121/26 + Winifred Handbag 23 Sep 1890 Curnock Envelope",
+    "canonical_url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1891%2F0022579354",
+    "audit_note": "56 Hatfield Street (off Conran Street), Harpurhey, Manchester M9 5PR",
+    "people_links": [
+      {
+        "id": "alfred_hilton_kay",
+        "name": "Alfred Hilton Kay",
+        "kinship": "Geoff's grandfather",
+        "branch": "paternal"
+      },
+      {
+        "id": "eliza_ann_donnaven",
+        "name": "Eliza Ann Donnaven",
+        "kinship": "Geoff's grandmother",
+        "branch": "paternal"
+      },
+      {
+        "id": "marion_kay_perry",
+        "name": "Marion & Fred Perry",
+        "kinship": "Geoff's aunt",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "mid_5_mountlands_buxton",
+    "name": "5 Mountlands, Hardwick Square South, Buxton, Derbyshire",
+    "region": "Midlands Core (Northants, Oxon & Warwickshire)",
+    "lat": 53.25659,
+    "lon": -1.91044,
+    "branch": "paternal",
+    "people": [
+      "Eliza Ann Nuttall Curnock (Wealthy First Cousin)",
+      "Alfred Hilton Kay (Geoff's grandfather)"
+    ],
+    "summary": "First Buxton home of widowed cousin Eliza Ann (Nuttall) Curnock (moving here from Middleton on 8 May 1889 for the Buxton air and baths to treat her rheumatism, prior to Ryecroft, Manchester Road). From 5 Mountlands on 23 September 1890 she welcomed Alfred & his new wife back to Old England with 1/9 Saturday return rail tickets; confirmed on the 1891 Census (RG12/2779/25/44) living here with Rochdale first cousin Louisa (\"Louise\") Kay (25) and servant Susanna Milson.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.25659,-1.91044",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Postcodes.io SK17 6QD + 1891 Census RG12/2779/25/44 + Winifred Handbag 12 Apr 1889 & 23 Sep 1890 Letters",
+    "canonical_url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1891%2F0018995241",
+    "audit_note": "3–5 Mountlands, Hardwick Square South, Buxton SK17 6QD",
+    "people_links": [
+      {
+        "id": "eliza_ann_nuttall_curnock",
+        "name": "Eliza Ann Curnock",
+        "kinship": "Wealthy Kay first cousin",
+        "branch": "paternal"
+      },
+      {
+        "id": "alfred_hilton_kay",
+        "name": "Alfred Hilton Kay",
+        "kinship": "Geoff's grandfather",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "wal_arnesby_colwyn_bay",
+    "name": "\"Arnesby\", Grove Park, Colwyn Bay, Conwy, North Wales",
+    "region": "Northern England (Lancs, Cheshire & Yorks)",
+    "lat": 53.29152,
+    "lon": -3.72363,
+    "branch": "paternal",
+    "people": [
+      "Eliza Ann Nuttall Curnock (Wealthy First Cousin)",
+      "Alfred Hilton Kay (Geoff's grandfather)",
+      "Robert Dawson Kay (Geoff's great-great-uncle)"
+    ],
+    "summary": "North Wales coastal villa where widowed cousin Eliza Ann Curnock wrote on Friday 12 April 1889 acknowledging Alfred Hilton Kay's parcel of family deeds for safekeeping and wishing him \"a pleasant & safe voyage & good success at the other side the Fish-pond\" as he prepared to follow elder brother Robert (\"Bob\") Dawson Kay to New York.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.29152,-3.72363",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Postcodes.io LL29 7TU + Winifred Handbag 12 April 1889 Colwyn Bay Letter",
+    "canonical_url": "https://en.wikipedia.org/wiki/Colwyn_Bay",
+    "audit_note": "Arnesby, Grove Park, Colwyn Bay LL29 7TU",
+    "people_links": [
+      {
+        "id": "eliza_ann_nuttall_curnock",
+        "name": "Eliza Ann Curnock",
+        "kinship": "Wealthy Kay first cousin",
+        "branch": "paternal"
+      },
+      {
+        "id": "alfred_hilton_kay",
+        "name": "Alfred Hilton Kay",
+        "kinship": "Geoff's grandfather",
+        "branch": "paternal"
+      },
+      {
+        "id": "robert_dawson_kay",
+        "name": "Robert Dawson Kay",
+        "kinship": "Geoff's great-great-uncle",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "nth_74_long_st_middleton",
+    "name": "74 Long Street, Middleton, Greater Manchester (James Spencer Kay, Chemist)",
+    "region": "Northern England (Lancs, Cheshire & Yorks)",
+    "lat": 53.55155,
+    "lon": -2.19698,
+    "branch": "paternal",
+    "people": [
+      "Eliza Ann Nuttall Curnock (Wealthy First Cousin)",
+      "Alfred Hilton Kay (Geoff's grandfather)"
+    ],
+    "summary": "Pharmacy opened in 1890 by Alfred Hilton Kay's Rochdale first cousin James Spencer Kay (1863–1923, son of William Kay & Elizabeth Spencer of 153 Drake St, Rochdale): reported by Eliza Ann Curnock on 23 September 1890 (\"Spencer has begun business for himself in Middleton & is doing fairly well I think\") and verified on the 1891 Census (RG12/3320/100/5) alongside sister Sarah Esther (\"Sis\") Kay (26, before her Buxton move). Spencer wed Elizabeth Crouchley at St Leonard's, Middleton on 27 April 1892 (Manchester Courier) and died 24 Feb 1923 in Warrington leaving probate to WWI survivor son Herbert Cecil Kay.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.55155,-2.19698",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Postcodes.io M24 6UN + 1891 Census RG12/3320/100/5 + Manchester Courier 28 Apr 1892 + Winifred Handbag 23 Sep 1890 Letter",
+    "canonical_url": "https://www.findmypast.co.uk/transcript?id=GBC%2F1891%2F0022971641",
+    "audit_note": "74 Long Street, Middleton, Greater Manchester M24 6UN",
+    "people_links": [
+      {
+        "id": "eliza_ann_nuttall_curnock",
+        "name": "Eliza Ann Curnock",
+        "kinship": "Wealthy Kay first cousin",
+        "branch": "paternal"
+      },
+      {
+        "id": "alfred_hilton_kay",
+        "name": "Alfred Hilton Kay",
+        "kinship": "Geoff's grandfather",
         "branch": "paternal"
       }
     ]
