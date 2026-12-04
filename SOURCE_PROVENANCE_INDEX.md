@@ -3,7 +3,7 @@
 
 **Purpose:** Permanent archival map enabling any future researcher or auditing agent to verify every fact, date, address, estate valuation, kinship link, photograph, and verbatim transcription across *The Linnells* (`The_Linnells.pdf`), *The Calverts* (`The_Calverts.pdf`), the live Family Heritage Atlas (`family-heritage-atlas/data/people.js`, `locations.js`, `stories.js`), and the Master Research Dossier (`family_history_deep_dive_dossier.md`).
 
-**Last Updated:** 3 December 2026 (Phase 14 — Post-Audit Corrections + Winifred Kay Linnell Handbag Archive Doses 1–5, 393 Verified Locations)
+**Last Updated:** 4 December 2026 (Phase 16 — Medieval Lunel Arms on *The Linnells* Cover, Gold Map Pins for Surviving Lunel Stained-Glass Churches, Full `linnell.quickgen.net` Archive & 394 Verified Locations)
 
 ---
 
@@ -109,6 +109,7 @@
 | `scratch/phase9/` | `ten_stories_sources.md` (primary sources for Stories 1–10), `audit_paternal_mistakes.md`, and `audit_maternal_mistakes.md`. |
 | `scratch/dads_photo_captions_complete.md` & `scratch/photos_pdf_pages/` | Complete 33-page page-by-page transcription of Geoffrey Frank Linnell's annotated family photograph album (`Photos.pdf`). |
 | `scratch/adolph_audit/` & `scratch/adolph_imgs/` | Full audit of the Calvert/Adolph/Bossey/Cecil family archive documents and photographs. |
+| `scratch/phase15_quickgen/` | Complete mirror of all 19 blog posts & 7 static pages from `https://linnell.quickgen.net/` (`all_posts.json`, `all_pages.json`), Lunel armorial plates (`CrestVer2.jpg`, `Various_Arms_Lunell.jpg`), Victoria County History of Warwickshire Vol. 6 verification of surviving heraldic glass at St Lawrence Napton-on-the-Hill (`NHLE 1024444`, `Alamy BY79RF`) & St John the Baptist Upper Shuckburgh (`NHLE 1024436`, 1593 panels), and the DRL-numbered American Linnell Veteran Database. |
 
 ---
 

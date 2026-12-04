@@ -10844,20 +10844,51 @@ window.HERITAGE_LOCATIONS = [
   },
   {
     "id": "mid_upper_shuckburgh",
-    "name": "St John the Baptist, Upper Shuckburgh & Napton-on-the-Hill, Warwickshire",
+    "name": "St John the Baptist, Upper Shuckburgh, Warwickshire (1593 Shuckburgh–Lunel Glass)",
     "region": "Midlands (Northamptonshire & Warwickshire)",
-    "lat": 52.25231,
-    "lon": -1.27313,
+    "lat": 52.2518,
+    "lon": -1.27325,
     "people": [
       "Ancient Linnell (de Lunel) (Geoff's medieval surname roots (1181))"
     ],
-    "summary": "Churches preserving the medieval Shuckburgh–Lunel stained-glass arms (Azure, a fess argent between three crescents or) passed via Farthingstone heiress Katherine Lunel in 1460.",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.25231,-1.27313",
+    "summary": "GOLD PIN — SURVIVING 1593 ELIZABETHAN HERALDIC GLASS & MONUMENTS: Private Grade II* estate church (NHLE 1024436, NN11 6DT) inside Shuckburgh Hall deer park, 6.5 miles from Braunston and 7 miles from Farthingstone. Retains two original 16th-century stained-glass panels dated 1593 with four quartered Shuckburgh coats of arms in the south nave window (Victoria County History of Warwickshire, Vol. 6, p. 218), alongside Anthony Shuckburgh's 1594 armorial brasses and John Shuckburgh's 1631 painted/gilt heraldic tomb. Wenceslaus Hollar's 1656 engraving (RCIN 804731) keys #8 Lunell in the church windows; Clifton-upon-Dunsmore and Cubbington lost their pre-Victorian glass and are excluded.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.25180,-1.27325",
     "precision": "building",
     "confidence": "[CONFIRMED]",
-    "verification_source": "Phase 6 Nominatim 5-decimal / OS / Archival Verification",
-    "canonical_url": "https://archive.org/details/visitationcount01britgoog/page/n376",
-    "audit_note": "St John the Baptist, Upper Shuckburgh & Napton-on-the-Hill, Warwickshire (Phase 6 verified)",
+    "verification_source": "OS Grid SP 49712 61860 + Nominatim NN11 6DT + VCH Warwickshire Vol. 6 p. 218 + NHLE 1024436",
+    "canonical_url": "https://www.british-history.ac.uk/vch/warks/vol6/pp215-219",
+    "audit_note": "Phase 16 Gold Pin — confirmed surviving 1593 Elizabethan Shuckburgh heraldic stained glass",
+    "people_links": [
+      {
+        "id": "ancient_linnell",
+        "name": "Ancient Linnell (de Lunel)",
+        "kinship": "Geoff's medieval surname roots (1181)",
+        "branch": "ancient"
+      }
+    ],
+    "branch": "paternal",
+    "markerStyle": "gold",
+    "badge": "Surviving 1593 Shuckburgh–Lunel Glass"
+  },
+  {
+    "id": "mid_napton_st_lawrence",
+    "name": "St Lawrence's Church, Napton-on-the-Hill, Warwickshire (Lunel Stained Glass)",
+    "region": "Midlands (Northamptonshire & Warwickshire)",
+    "lat": 52.24779,
+    "lon": -1.32311,
+    "branch": "paternal",
+    "markerStyle": "gold",
+    "badge": "Confirmed Surviving Lunel Stained Glass",
+    "people": [
+      "Ancient Linnell (de Lunel) (Geoff's medieval surname roots (1181))"
+    ],
+    "summary": "GOLD PIN — PHOTOGRAPHICALLY CONFIRMED SURVIVING LUNEL STAINED GLASS TODAY: Grade II* parish church (NHLE 1024444, School Hill, CV47 8NN) crowning Napton Hill. The north transept heraldic window displays an 8-quarter Shuckburgh stained-glass shield with the medieval Lunel coat of arms clearly visible in Quarter 7 (three gold crescents and horizontal fess on an azure field, alongside Shuckburgh, Carbonel, Napton, Sydenhale, and Dysert; photographed in situ in Alamy BY79RF and documented in VCH Warwickshire Vol. 6 p. 186 and Linnell Family Association records). Inherited via Farthingstone heiress Katherine Lunel's granddaughter Joanna Sydenhale, who married Thomas Shuckburgh c. 1460.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.24779,-1.32311",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Nominatim CV47 8NN + VCH Warwickshire Vol. 6 p. 186 + Alamy BY79RF + NHLE 1024444",
+    "canonical_url": "https://www.british-history.ac.uk/vch/warks/vol6/pp181-187",
+    "audit_note": "Phase 16 Gold Pin — photographically verified surviving Lunel 3-crescent stained glass in north transept",
     "people_links": [
       {
         "id": "ancient_linnell",

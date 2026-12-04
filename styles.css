@@ -1482,6 +1482,47 @@ body {
   border: 2px solid #fffdf7;
   box-shadow: 0 1px 5px rgba(0,0,0,0.45);
 }
+.h-pin-gold {
+  width: 22px; height: 22px; border-radius: 50%;
+  background: radial-gradient(circle at 32% 28%, #fff3b0 0%, #eab93b 45%, #b57e12 100%);
+  border: 2px solid #fffdf5;
+  color: #3d2600;
+  font-size: 11px;
+  line-height: 18px;
+  text-align: center;
+  font-weight: 700;
+  box-shadow: 0 0 0 2.5px rgba(212, 160, 23, 0.55), 0 2px 9px rgba(0, 0, 0, 0.55);
+}
+.wm-gold-badge {
+  display: inline-block;
+  font-family: 'Inter', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  background: linear-gradient(90deg, #fae392, #e0aa36);
+  color: #382304;
+  border: 1px solid #a87616;
+  border-radius: 4px;
+  padding: 2px 7px;
+  margin-bottom: 5px;
+}
+.dir-item.dir-item-gold {
+  background: linear-gradient(90deg, rgba(234, 185, 59, 0.14), rgba(255, 250, 235, 0.7));
+  border-left: 3px solid #d4a017;
+}
+.dir-branch-dot.gold-dot {
+  box-shadow: 0 0 0 2px rgba(212, 160, 23, 0.35);
+}
+.pill-btn.gold-pill {
+  color: #7c5407;
+  border-color: rgba(201, 148, 22, 0.55);
+}
+.pill-btn.gold-pill.active {
+  background: linear-gradient(135deg, #d8a224, #a5730d) !important;
+  color: #fffdf6 !important;
+  border-color: #8b5e08 !important;
+}
 
 .wm-popup {
   font-family: 'EB Garamond', Georgia, serif;

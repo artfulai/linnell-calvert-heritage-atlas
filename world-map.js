@@ -1,9 +1,10 @@
 /* ============================================================================
-   SHARED WALKING-GRADE HERITAGE WORLD MAP ENGINE (393 VERIFIED LOCATIONS)
+   SHARED WALKING-GRADE HERITAGE WORLD MAP ENGINE (394 VERIFIED LOCATIONS)
    Powers BOTH standalone `map.html` AND the World Map tab inside `index.html`.
    Features:
    - Clickable ancestor hyperlinks WITH kinship anchors near the start of every entry
    - Rooftop/entrance audited pins with Leaflet MarkerCluster spiderfying
+   - Unclustered gleaming GOLD pins for Warwickshire churches with surviving Lunel stained glass
    - Street Map (Zoom 19), Topographic Footpaths, Satellite & Antique Atlas (auto-fallback)
    - Google Maps Pin + Google Maps Walking Directions + GPX (AllTrails/OS Maps) + KML export
    ============================================================================ */
@@ -77,7 +78,7 @@
       });
     }
 
-    // Use MarkerCluster when loaded so 393 pins never hide under each other!
+    // Use MarkerCluster when loaded so 394 pins never hide under each other!
     const useCluster = typeof L.markerClusterGroup === 'function';
     const markerGroup = useCluster
       ? L.markerClusterGroup({
@@ -100,6 +101,9 @@
           }
         }).addTo(map)
       : L.layerGroup().addTo(map);
+
+    // Dedicated always-visible top layer for GOLD Lunel stained-glass church pins!
+    const goldLayer = L.layerGroup().addTo(map);
 
     // Populate region dropdown
     const regSel = document.getElementById(cfg.regionSelectId);
@@ -167,12 +171,13 @@
       currentFiltered = LOCATIONS.filter(l => {
         if (reg !== 'all' && l.region !== reg) return false;
         if (activeBranch !== 'all') {
+          if (activeBranch === 'gold' && l.markerStyle !== 'gold') return false;
           if (activeBranch === 'paternal' && l.branch === 'maternal') return false;
           if (activeBranch === 'maternal' && l.branch === 'paternal') return false;
         }
         if (!q) return true;
         const hay = (
-          l.name + ' ' + l.region + ' ' + (l.summary || '') + ' ' +
+          l.name + ' ' + l.region + ' ' + (l.summary || '') + ' ' + (l.badge || '') + ' ' +
           (l.people || []).join(' ') + ' ' +
           (l.people_links || []).map(x => x.name + ' ' + x.kinship).join(' ')
         ).toLowerCase();
@@ -183,6 +188,7 @@
       if (badge) badge.textContent = `Showing ${currentFiltered.length} of ${LOCATIONS.length} pins`;
 
       markerGroup.clearLayers();
+      goldLayer.clearLayers();
       markersById.clear();
       const bounds = [];
       const dirList = document.getElementById(cfg.dirListId);
@@ -190,18 +196,31 @@
 
       currentFiltered.forEach(loc => {
         bounds.push([loc.lat, loc.lon]);
+        const isGold = loc.markerStyle === 'gold';
         const br = loc.branch || 'paternal';
-        const pinColor = br === 'maternal' ? '#7e2629' : (br === 'both' ? '#8c611b' : '#1e4d3b');
+        const pinColor = isGold ? '#d4a017' : (br === 'maternal' ? '#7e2629' : (br === 'both' ? '#8c611b' : '#1e4d3b'));
 
-        const dotIcon = L.divIcon({
-          className: 'h-pin-wrap',
-          html: `<div class="h-pin-dot" style="background:${pinColor};"></div>`,
-          iconSize: [14, 14],
-          iconAnchor: [7, 7]
-        });
+        const dotIcon = isGold
+          ? L.divIcon({
+              className: 'h-pin-wrap h-pin-gold-wrap',
+              html: `<div class="h-pin-gold" title="Surviving Lunel Heraldic Stained Glass">&#10022;</div>`,
+              iconSize: [22, 22],
+              iconAnchor: [11, 11]
+            })
+          : L.divIcon({
+              className: 'h-pin-wrap',
+              html: `<div class="h-pin-dot" style="background:${pinColor};"></div>`,
+              iconSize: [14, 14],
+              iconAnchor: [7, 7]
+            });
+
+        const goldBadgeHtml = isGold
+          ? `<div class="wm-gold-badge">&#10022; ${esc(loc.badge || 'Surviving Lunel Heraldic Glass')}</div>`
+          : '';
 
         const popupHtml = `
-          <div class="wm-popup">
+          <div class="wm-popup${isGold ? ' wm-popup-gold' : ''}">
+            ${goldBadgeHtml}
             <div class="wm-pop-title">${esc(loc.name)}</div>
             <div class="wm-pop-meta">${esc(loc.region)} &middot; <span>${esc(loc.precision || 'Verified')}</span></div>
             <div class="wm-pop-people">${renderPeopleLinksHtml(loc, 8)}</div>
@@ -213,22 +232,31 @@
           </div>
         `;
 
-        const marker = L.marker([loc.lat, loc.lon], { icon: dotIcon, _branch: br, title: loc.name })
-          .bindPopup(popupHtml, { maxWidth: 320 });
+        const marker = L.marker([loc.lat, loc.lon], {
+          icon: dotIcon,
+          _branch: br,
+          _isGold: isGold,
+          zIndexOffset: isGold ? 1000 : 0,
+          title: loc.name
+        }).bindPopup(popupHtml, { maxWidth: 330 });
 
         marker.on('popupopen', (ev) => {
           wirePersonClicks(ev.popup.getElement());
         });
 
-        markerGroup.addLayer(marker);
+        if (isGold) {
+          goldLayer.addLayer(marker);
+        } else {
+          markerGroup.addLayer(marker);
+        }
         markersById.set(loc.id, marker);
 
         if (dirList) {
           const row = document.createElement('div');
-          row.className = 'dir-item';
+          row.className = 'dir-item' + (isGold ? ' dir-item-gold' : '');
           row.innerHTML = `
             <div class="dir-item-top">
-              <span class="dir-branch-dot" style="background:${pinColor};"></span>
+              <span class="dir-branch-dot${isGold ? ' gold-dot' : ''}" style="background:${pinColor};"></span>
               <div class="dir-item-title">${esc(loc.name)}</div>
             </div>
             <div class="dir-item-people">${renderPeopleLinksHtml(loc, 4)}</div>
@@ -252,7 +280,7 @@
               }
               setTimeout(() => marker.openPopup(), 40);
             };
-            if (useCluster && typeof markerGroup.zoomToShowLayer === 'function') {
+            if (!isGold && useCluster && typeof markerGroup.zoomToShowLayer === 'function') {
               markerGroup.zoomToShowLayer(marker, openIt);
             } else {
               openIt();
@@ -263,7 +291,7 @@
       });
 
       if (shouldFit && bounds.length > 0) {
-        map.fitBounds(bounds, { padding: [36, 36], maxZoom: 13 });
+        map.fitBounds(bounds, { padding: [36, 36], maxZoom: activeBranch === 'gold' ? 12 : 13 });
       }
     }
 
@@ -330,7 +358,7 @@ ${wpts}
           map.setView([loc.lat, loc.lon], 16, { animate: false });
           setTimeout(() => marker.openPopup(), 40);
         };
-        if (useCluster && typeof markerGroup.zoomToShowLayer === 'function') {
+        if (!marker.options._isGold && useCluster && typeof markerGroup.zoomToShowLayer === 'function') {
           markerGroup.zoomToShowLayer(marker, openIt);
         } else {
           openIt();
