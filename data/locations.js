@@ -8751,7 +8751,8 @@ window.HERITAGE_LOCATIONS = [
       }
     ],
     "branch": "paternal",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.1465,-1.0857"
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.1465,-1.0857",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=52.1465,-1.0857"
   },
   {
     "id": "mid_deacon_st_nuneaton",
@@ -12826,7 +12827,8 @@ window.HERITAGE_LOCATIONS = [
       }
     ],
     "branch": "paternal",
-    "summary": "Military garrison camp on Salisbury Plain where 52-year-old Nuneaton volunteer Private Alfred Hilton Kay (No. 13572) served in Southern Command's 253rd Protection Company, Royal Defence Corps in 1917 — proven by a surviving 1917 envelope mailed from 20 Attleborough Road, Nuneaton inside Winifred Kay's handbag. Camp 29 stood in Larkhill's western sector south of The Packway near Fargo Military Hospital and Stonehenge, where RDC Protection Companies guarded vital installations and German POW labour parties."
+    "summary": "Military garrison camp on Salisbury Plain where 52-year-old Nuneaton volunteer Private Alfred Hilton Kay (No. 13572) served in Southern Command's 253rd Protection Company, Royal Defence Corps in 1917 — proven by a surviving 1917 envelope mailed from 20 Attleborough Road, Nuneaton inside Winifred Kay's handbag. Camp 29 stood in Larkhill's western sector south of The Packway near Fargo Military Hospital and Stonehenge, where RDC Protection Companies guarded vital installations and German POW labour parties.",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.1965,-1.8152"
   },
   {
     "id": "nth_manningham_mills_bradford",
@@ -12862,7 +12864,8 @@ window.HERITAGE_LOCATIONS = [
       }
     ],
     "branch": "paternal",
-    "summary": "Monumental Italianate silk and velvet headquarters of Lister & Co. Ltd. (rebuilt 1871–73 with its 249-foot campanile chimney; incorporated 1889), which acquired Attleborough Mills, Nuneaton in 1892. Preserved in Winifred Kay's handbag are both Lister & Co.'s 19 December 1916 wartime Christmas card ('VICTORY, PEACE, YOUR SAFE RETURN') mailed to enlisted staff and a colour Manningham Mills trade card listing its Addingham and Nuneaton branch works."
+    "summary": "Monumental Italianate silk and velvet headquarters of Lister & Co. Ltd. (rebuilt 1871–73 with its 249-foot campanile chimney; incorporated 1889), which acquired Attleborough Mills, Nuneaton in 1892. Preserved in Winifred Kay's handbag are both Lister & Co.'s 19 December 1916 wartime Christmas card ('VICTORY, PEACE, YOUR SAFE RETURN') mailed to enlisted staff and a colour Manningham Mills trade card listing its Addingham and Nuneaton branch works.",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=53.8124,-1.7875"
   },
   {
     "id": "mid_63_abbey_st_dudley",
@@ -12898,7 +12901,8 @@ window.HERITAGE_LOCATIONS = [
       }
     ],
     "branch": "paternal",
-    "summary": "Nuneaton town-centre branch studio of prolific Midlands photographer Horace Henry Dudley (1877–1945) and brother Alfred J. C. Dudley, active from the 1910s through 1940. Two Real-Photograph Postcards preserved inside Winifred Kay's handbag carry Horace Dudley's studio imprints and capture teenage Aunt Nell Kay both solo and posed alongside a sister (prime candidate Beatrice Kay) during the 1914–1918 war years."
+    "summary": "Nuneaton town-centre branch studio of prolific Midlands photographer Horace Henry Dudley (1877–1945) and brother Alfred J. C. Dudley, active from the 1910s through 1940. Two Real-Photograph Postcards preserved inside Winifred Kay's handbag carry Horace Dudley's studio imprints and capture teenage Aunt Nell Kay both solo and posed alongside a sister (prime candidate Beatrice Kay) during the 1914–1918 war years.",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=52.5236,-1.4694"
   },
   {
     "id": "mid_53_victoria_st_nuneaton",
@@ -12934,7 +12938,8 @@ window.HERITAGE_LOCATIONS = [
       }
     ],
     "branch": "paternal",
-    "summary": "Earliest documented Nuneaton home of Alfred Hilton & Eliza Ann Kay — echoing their earlier Victoria Street home in East Retford! Preserved on the envelope of Cousin Eliza Ann Curnock's 22 May 1906 Buxton letter (five months after baby Winifred's December 1905 birth), Victoria Street's Victorian terraces off Queen's Road stood ten minutes from 20 Attleborough Road before clearance for Nuneaton's ring road around 1978."
+    "summary": "Earliest documented Nuneaton home of Alfred Hilton & Eliza Ann Kay — echoing their earlier Victoria Street home in East Retford! Preserved on the envelope of Cousin Eliza Ann Curnock's 22 May 1906 Buxton letter (five months after baby Winifred's December 1905 birth), Victoria Street's Victorian terraces off Queen's Road stood ten minutes from 20 Attleborough Road before clearance for Nuneaton's ring road around 1978.",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=52.5231,-1.4744"
   },
   {
     "id": "mid_ryecroft_buxton",
@@ -12964,7 +12969,8 @@ window.HERITAGE_LOCATIONS = [
       }
     ],
     "branch": "paternal",
-    "summary": "Spa-town villa on Manchester Road, Buxton from which Hilton Kay's wealthy widowed first cousin Eliza Ann (Nuttall) Curnock penned her affectionate 22 May 1906 letter to Mrs. A. H. Kay in Nuneaton — excusing a £10 loan, sending winter gifts for baby Winifred, and advising Alfred that 'it is \"plod\" not brilliancy that succeeds.' She lived here with companion Esther and domestic staff until dying on 15 October 1917 leaving £7,376 9s. Confirmed in 1901 (RG13/3270/103/29) & 1911 (RG14PN21236) living alongside devoted Rochdale cousin Sarah Esther (\"Sis\" / \"Esther\") Kay (1865–Q4 1917, d. Chapel-en-le-Frith aged 52)."
+    "summary": "Spa-town villa on Manchester Road, Buxton from which Hilton Kay's wealthy widowed first cousin Eliza Ann (Nuttall) Curnock penned her affectionate 22 May 1906 letter to Mrs. A. H. Kay in Nuneaton — excusing a £10 loan, sending winter gifts for baby Winifred, and advising Alfred that 'it is \"plod\" not brilliancy that succeeds.' She lived here with companion Esther and domestic staff until dying on 15 October 1917 leaving £7,376 9s. Confirmed in 1901 (RG13/3270/103/29) & 1911 (RG14PN21236) living alongside devoted Rochdale cousin Sarah Esther (\"Sis\" / \"Esther\") Kay (1865–Q4 1917, d. Chapel-en-le-Frith aged 52).",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=53.2602,-1.9225"
   },
   {
     "id": "sw_rollestone_camp_aif",
@@ -12988,7 +12994,8 @@ window.HERITAGE_LOCATIONS = [
       }
     ],
     "branch": "paternal",
-    "summary": "Salisbury Plain camp directly adjacent to Alfred Hilton Kay's 29 Camp, Larkhill along Fargo Road, where all three 2nd Australian Division Training Battalions (5th, 6th & 7th — wearing horizontal-split diamond colour patches) trained through early October 1917 before shifting to Fovant on 11 October 1917 — directly explaining the 3 October 1917 postcard of three 2nd Division diggers signed 'Your Old Pal, Tom O'Connor' preserved in Winifred's handbag."
+    "summary": "Salisbury Plain camp directly adjacent to Alfred Hilton Kay's 29 Camp, Larkhill along Fargo Road, where all three 2nd Australian Division Training Battalions (5th, 6th & 7th — wearing horizontal-split diamond colour patches) trained through early October 1917 before shifting to Fovant on 11 October 1917 — directly explaining the 3 October 1917 postcard of three 2nd Division diggers signed 'Your Old Pal, Tom O'Connor' preserved in Winifred's handbag.",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.1960,-1.8602"
   },
   {
     "id": "lon_17_new_bridge_st_edbook",
@@ -13018,7 +13025,8 @@ window.HERITAGE_LOCATIONS = [
       }
     ],
     "branch": "paternal",
-    "summary": "Headquarters of Lord Northcliffe's Amalgamated Press subscription arm, The Educational Book Company Ltd., to which Eliza Ann Kay of Nuneaton faithfully remitted £6 0s. 0d. in hard-won shillings and Postal Orders between September 1918 and 16 October 1919 (Account No. 015888) to buy Arthur Mee's 8-volume Children's Encyclopaedia for thirteen-year-old Winifred and young Fred."
+    "summary": "Headquarters of Lord Northcliffe's Amalgamated Press subscription arm, The Educational Book Company Ltd., to which Eliza Ann Kay of Nuneaton faithfully remitted £6 0s. 0d. in hard-won shillings and Postal Orders between September 1918 and 16 October 1919 (Account No. 015888) to buy Arthur Mee's 8-volume Children's Encyclopaedia for thirteen-year-old Winifred and young Fred.",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.5131,-0.1043"
   },
   {
     "id": "amr_nyc_city_hall_astoria",
@@ -13054,7 +13062,8 @@ window.HERITAGE_LOCATIONS = [
       }
     ],
     "branch": "paternal",
-    "summary": "Landmark Manhattan civic hall where — unlocked directly from Winifred Kay's handbag — Alfred Hilton Kay (25) and Eliza Ann Donnaven (21), both resident in Astoria, Queens, were joined in marriage on Friday 18 October 1889 by Tammany Hall 1st District Alderman Cornelius Flynn (Office of the Board of Aldermen, Room No. 8 City Hall), witnessed by elder brother Robert Dawson Kay and William F. Dixson and sealed by Civil War veteran Henry A. Van Pelt, Commissioner of Deeds. Independently corroborated by Manhattan Marriage Index cn 11934 (listing parents Hilton & Mary Ann Burch / James Nicholas & Elizabeth Smith) and NARA NY arrival records for elder brother Robert D. Kay (SS City of Chester 1888; SS Etruria 1889) and Alfred Kay (T612, age 26, following Eliza Ann Curnock’s 12 April 1889 Colwyn Bay bon-voyage letter)."
+    "summary": "Landmark Manhattan civic hall where — unlocked directly from Winifred Kay's handbag — Alfred Hilton Kay (25) and Eliza Ann Donnaven (21), both resident in Astoria, Queens, were joined in marriage on Friday 18 October 1889 by Tammany Hall 1st District Alderman Cornelius Flynn (Office of the Board of Aldermen, Room No. 8 City Hall), witnessed by elder brother Robert Dawson Kay and William F. Dixson and sealed by Civil War veteran Henry A. Van Pelt, Commissioner of Deeds. Independently corroborated by Manhattan Marriage Index cn 11934 (listing parents Hilton & Mary Ann Burch / James Nicholas & Elizabeth Smith) and NARA NY arrival records for elder brother Robert D. Kay (SS City of Chester 1888; SS Etruria 1889) and Alfred Kay (T612, age 26, following Eliza Ann Curnock’s 12 April 1889 Colwyn Bay bon-voyage letter).",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=40.7128,-74.0060"
   },
   {
     "id": "amr_astoria_queens_ny",
@@ -13090,7 +13099,8 @@ window.HERITAGE_LOCATIONS = [
       }
     ],
     "branch": "paternal",
-    "summary": "Northwestern Queens waterfront town across the East River from Manhattan where Lancashire rubber-works managers Alfred Hilton Kay and Robert Dawson Kay lived alongside bride Eliza Ann Donnaven in October 1889 — steps from College Point's booming India-rubber factories (I. B. Kleinert Rubber Co.'s new 1889 brick plant & Poppenhusen's India Rubber Comb Works) — before Alfred & Eliza returned to Manchester for eldest daughter Marion's birth in late 1890."
+    "summary": "Northwestern Queens waterfront town across the East River from Manhattan where Lancashire rubber-works managers Alfred Hilton Kay and Robert Dawson Kay lived alongside bride Eliza Ann Donnaven in October 1889 — steps from College Point's booming India-rubber factories (I. B. Kleinert Rubber Co.'s new 1889 brick plant & Poppenhusen's India Rubber Comb Works) — before Alfred & Eliza returned to Manchester for eldest daughter Marion's birth in late 1890.",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=40.7644,-73.9235"
   },
   {
     "id": "kendalcroft_epping_essex",
@@ -15467,7 +15477,8 @@ window.HERITAGE_LOCATIONS = [
     "precision": "street",
     "confidence": "[CONFIRMED]",
     "verification_source": "Westminster Rate Books + Old Bailey t17880507-9 + Oxford HSM 1793 Catalogue",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.51215,-0.14495"
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.51215,-0.14495",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.51215,-0.14495"
   },
   {
     "id": "lon_23_mount_st_lambeth_meredith",
@@ -15491,7 +15502,8 @@ window.HERITAGE_LOCATIONS = [
     "precision": "street",
     "confidence": "[CONFIRMED]",
     "verification_source": "Rudiments of Chemical Philosophy (1810) imprint + 1812 Morning Chronicle",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.49985,-0.1149"
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.49985,-0.1149",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.49985,-0.1149"
   },
   {
     "id": "lon_rmg_greenwich_meredith_sextant",
@@ -15515,7 +15527,8 @@ window.HERITAGE_LOCATIONS = [
     "precision": "exact",
     "confidence": "[CONFIRMED]",
     "verification_source": "Royal Museums Greenwich NAV1109",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.48105,-0.00525"
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.48105,-0.00525",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.48105,-0.00525"
   },
   {
     "id": "lon_va_norfolk_house_brettingham",
@@ -15546,7 +15559,8 @@ window.HERITAGE_LOCATIONS = [
     "precision": "exact",
     "confidence": "[CONFIRMED]",
     "verification_source": "V&A Collections W.70:1-1938 & O1022784",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.49664,-0.17218"
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.49664,-0.17218",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.49664,-0.17218"
   },
   {
     "id": "lon_70_great_russell_st_nash",
@@ -15570,7 +15584,8 @@ window.HERITAGE_LOCATIONS = [
     "precision": "exact",
     "confidence": "[CONFIRMED]",
     "verification_source": "Historic England #1330369 + 1854 obituary",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.51806,-0.12525"
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.51806,-0.12525",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.51806,-0.12525"
   },
   {
     "id": "lon_st_helens_bishopsgate_ruddiman",
@@ -15595,7 +15610,8 @@ window.HERITAGE_LOCATIONS = [
     "precision": "exact",
     "confidence": "[CONFIRMED]",
     "verification_source": "Greater London Marriage Index (28 Oct 1804)",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.51478,-0.0818"
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.51478,-0.0818",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.51478,-0.0818"
   },
   {
     "id": "lon_89_limehouse_causeway",
@@ -15627,7 +15643,8 @@ window.HERITAGE_LOCATIONS = [
     "precision": "street",
     "confidence": "[CONFIRMED]",
     "verification_source": "1841–1871 Censuses (RG09/288)",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.51055,-0.0303"
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.51055,-0.0303",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.51055,-0.0303"
   },
   {
     "id": "se_queenborough_sheppey_hall",
@@ -15659,7 +15676,8 @@ window.HERITAGE_LOCATIONS = [
     "precision": "town",
     "confidence": "[CONFIRMED]",
     "verification_source": "FreeREG Kent + 1851 Census",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.4168,0.7453"
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.4168,0.7453",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.4168,0.7453"
   },
   {
     "id": "mid_atherstone_hitchin_chapel",
@@ -15690,7 +15708,8 @@ window.HERITAGE_LOCATIONS = [
     "precision": "town",
     "confidence": "[CONFIRMED]",
     "verification_source": "TNA RG4/3201 + 1851 Census + The Patriot 26 Mar 1858",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.5781,-1.5458"
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.5781,-1.5458",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=52.5781,-1.5458"
   },
   {
     "id": "mid_drayton_daventry_wells",
@@ -15724,7 +15743,8 @@ window.HERITAGE_LOCATIONS = [
     "precision": "town",
     "confidence": "[CONFIRMED]",
     "verification_source": "FreeREG Daventry Holy Cross & Independent Chapel",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.2662,-1.1744"
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.2662,-1.1744",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=52.2662,-1.1744"
   },
   {
     "id": "mid_culworth_tack_smith",
@@ -15756,7 +15776,8 @@ window.HERITAGE_LOCATIONS = [
     "precision": "exact",
     "confidence": "[CONFIRMED]",
     "verification_source": "FreeREG Culworth Parish Registers (1662–1786)",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.1268,-1.2016"
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.1268,-1.2016",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=52.1268,-1.2016"
   },
   {
     "id": "ea_boston_stump_blythe",
@@ -15788,7 +15809,8 @@ window.HERITAGE_LOCATIONS = [
     "precision": "exact",
     "confidence": "[CONFIRMED]",
     "verification_source": "FreeREG St Botolph Boston Parish Registers",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.97885,-0.02475"
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.97885,-0.02475",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=52.97885,-0.02475"
   },
   {
     "id": "nw_14_wilmslow_rd_withington",
@@ -15819,7 +15841,8 @@ window.HERITAGE_LOCATIONS = [
     "precision": "street",
     "confidence": "[CONFIRMED]",
     "verification_source": "1939 Register RG101/4443C/003/27 + Manchester Evening News",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.4336,-2.2309"
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.4336,-2.2309",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=53.4336,-2.2309"
   },
   {
     "id": "nw_farnworth_1950_election",
@@ -15843,7 +15866,8 @@ window.HERITAGE_LOCATIONS = [
     "precision": "town",
     "confidence": "[CONFIRMED]",
     "verification_source": "Stockport County Express (2 Mar 1950) & Midland Counties Tribune (8 Oct 1948)",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.5453,-2.3999"
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.5453,-2.3999",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=53.5453,-2.3999"
   },
   {
     "id": "nw_poulton_farnholme_kay",
@@ -15875,7 +15899,8 @@ window.HERITAGE_LOCATIONS = [
     "precision": "street",
     "confidence": "[CONFIRMED]",
     "verification_source": "1969 UK Probate Calendar + MEN 21 Jan 1955",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.8458,-2.9901"
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.8458,-2.9901",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=53.8458,-2.9901"
   },
   {
     "id": "se_chesham_nashleigh_kayenco",
@@ -15906,7 +15931,8 @@ window.HERITAGE_LOCATIONS = [
     "precision": "town",
     "confidence": "[CONFIRMED]",
     "verification_source": "Buckinghamshire Examiner (4 Mar 1960) & London Gazette 43047 (1963)",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.7163,-0.6095"
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.7163,-0.6095",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.7163,-0.6095"
   },
   {
     "id": "nw_bredbury_stockport_albert_calvert",
@@ -15930,7 +15956,8 @@ window.HERITAGE_LOCATIONS = [
     "precision": "street",
     "confidence": "[CONFIRMED]",
     "verification_source": "1965 UK Probate Calendar + Manchester Evening News 11 Oct 1965",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.4212,-2.1185"
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.4212,-2.1185",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=53.4212,-2.1185"
   },
   {
     "id": "eur_piave_asiago_italy_calvert",
@@ -15954,7 +15981,8 @@ window.HERITAGE_LOCATIONS = [
     "precision": "region",
     "confidence": "[CONFIRMED]",
     "verification_source": "London Gazette 31094 & 31345 + TNA WO 95/4240",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.8758,11.5092"
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.8758,11.5092",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=45.8758,11.5092"
   },
   {
     "id": "afr_tobruk_john_keith_sowerby",
@@ -15978,7 +16006,8 @@ window.HERITAGE_LOCATIONS = [
     "precision": "town",
     "confidence": "[CONFIRMED]",
     "verification_source": "NAA B883, NX10120 (Barcode 4847844)",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.0761,23.9614"
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.0761,23.9614",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=32.0761,23.9614"
   },
   {
     "id": "aus_madang_png_roy_sowerby",
@@ -16002,7 +16031,8 @@ window.HERITAGE_LOCATIONS = [
     "precision": "town",
     "confidence": "[CONFIRMED]",
     "verification_source": "NAA B883, NX201884 p. 11",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-5.2215,145.7869"
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-5.2215,145.7869",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=-5.2215,145.7869"
   },
   {
     "id": "aus_collaroy_sowerby",
@@ -16034,7 +16064,8 @@ window.HERITAGE_LOCATIONS = [
     "precision": "street",
     "confidence": "[CONFIRMED]",
     "verification_source": "NAA A6770 (4538168) & B883 (5589730)",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-33.7336,151.3005"
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-33.7336,151.3005",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=-33.7336,151.3005"
   },
   {
     "id": "sco_glasgow_macklam",
@@ -16059,6 +16090,279 @@ window.HERITAGE_LOCATIONS = [
     "precision": "town",
     "confidence": "[CONFIRMED]",
     "verification_source": "FreeREG Durham St Oswald (13 Sep 1801) & TNA WO 97/489/128",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=55.8642,-4.2518"
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=55.8642,-4.2518",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=55.8642,-4.2518"
+  },
+  {
+    "id": "loc_bartholomew_works_lawford_rd",
+    "name": "Bartholomew Works, Lawford Road, Kentish Town NW5 (Bastian Meter Co.)",
+    "region": "London & South East",
+    "branch": "maternal",
+    "lat": 51.5478,
+    "people": [
+      "George Calvert, F.R.P.S.L.",
+      "Ideal Rose Bedford"
+    ],
+    "people_links": [
+      {
+        "id": "george_calvert",
+        "name": "George Calvert, F.R.P.S.L."
+      },
+      {
+        "id": "ideal_rose_bedford",
+        "name": "Ideal Rose Bedford"
+      }
+    ],
+    "summary": "Electrical factory of Charles Orme Bastian & The Bastian Meter Co. Ltd. (1905–1907), where George Calvert co-patented 12+ UK/US/European electrical inventions — on the EXACT same street where his future wife Ideal Rose Bedford's family lived at 25 Lawford Road!",
+    "photo": "photos/clippings/patent_1906_bastian_calvert_us908378.jpg",
+    "lon": -0.1404,
+    "precision": "verified",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.54780,-0.14040",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.54780,-0.14040"
+  },
+  {
+    "id": "loc_100_evering_road_met_labs",
+    "name": "100 Evering Road, Stoke Newington N16 (\"The Metropolitan Laboratories\")",
+    "region": "London & South East",
+    "branch": "maternal",
+    "lat": 51.5594,
+    "people": [
+      "George Calvert, F.R.P.S.L."
+    ],
+    "people_links": [
+      {
+        "id": "george_calvert",
+        "name": "George Calvert, F.R.P.S.L."
+      }
+    ],
+    "summary": "Laboratory headquarters of George Calvert (\"Scientist\", 1907–1917), where he filed 20+ patents across 9 countries covering catalytic ammonia synthesis, oil hydrogenation, flameless formaldehyde manufacture (US1213740A), synthetic tannins, and engine decarbonisers.",
+    "photo": "photos/clippings/patent_1915_george_calvert_formaldehyde_us1213740.jpg",
+    "lon": -0.0706,
+    "precision": "verified",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.55940,-0.07060",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.55940,-0.07060"
+  },
+  {
+    "id": "loc_elmhurst_arlington_rd_twickenham",
+    "name": "\"Elmhurst\", Arlington Road, Twickenham Park, Middlesex",
+    "region": "London & South East",
+    "branch": "maternal",
+    "lat": 51.4522,
+    "people": [
+      "George Calvert, F.R.P.S.L."
+    ],
+    "people_links": [
+      {
+        "id": "george_calvert",
+        "name": "George Calvert, F.R.P.S.L."
+      }
+    ],
+    "summary": "George Calvert's 1917–1921 residence and chemical engineering lab (just 2 miles from Geoff's Uncle Fred Kay's later Twickenham home!), where he patented portable hospital formaldehyde disinfectors (GB126479A), 1,100°C Cronite cyanogen retorts, and colloidal fuels.",
+    "photo": "photos/clippings/patent_1918_george_calvert_disinfector_gb126479.jpg",
+    "lon": -0.3144,
+    "precision": "verified",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.45220,-0.31440",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.45220,-0.31440"
+  },
+  {
+    "id": "loc_11_darnley_road_hackney",
+    "name": "11 Darnley Road, Hackney, London E9 (Edward Calvert's Final Home)",
+    "region": "London & South East",
+    "branch": "maternal",
+    "lat": 51.5453,
+    "people": [
+      "Edward Calvert (1799–1883)"
+    ],
+    "people_links": [
+      {
+        "id": "edward_calvert_artist",
+        "name": "Edward Calvert (1799–1883)"
+      }
+    ],
+    "summary": "Final Hackney residence of William Blake disciple and Shoreham Ancient Edward Calvert, who died here 14 July 1883 aged 83 (buried Abney Park Cemetery, probate £1,124 6s. 10d.).",
+    "photo": "photos/historical/edward_calvert_1827_the_ploughman_met.jpg",
+    "lon": -0.0522,
+    "precision": "verified",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.54530,-0.05220",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.54530,-0.05220"
+  },
+  {
+    "id": "loc_17_russell_st_brixton_press",
+    "name": "17 Russell Street, Brixton Road, Lambeth (Edward Calvert's Printing Press)",
+    "region": "London & South East",
+    "branch": "maternal",
+    "lat": 51.4742,
+    "people": [
+      "Edward Calvert (1799–1883)"
+    ],
+    "people_links": [
+      {
+        "id": "edward_calvert_artist",
+        "name": "Edward Calvert (1799–1883)"
+      }
+    ],
+    "summary": "Private studio and hand-press where Edward Calvert engraved and published The Bride (17 November 1828, V&A CIRC.1314-1926) and his celebrated Shoreham pastoral wood engravings.",
+    "photo": "photos/historical/edward_calvert_1828_the_bride_va.jpg",
+    "lon": -0.1112,
+    "precision": "verified",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.47420,-0.11120",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.47420,-0.11120"
+  },
+  {
+    "id": "loc_burnham_westgate_hall_norfolk",
+    "name": "Burnham Westgate Hall, Norfolk (Grade II*, John de Carle & Sir John Soane)",
+    "region": "East Anglia & Fens",
+    "branch": "maternal",
+    "lat": 52.9445,
+    "people": [
+      "Matthew Brettingham the Elder (1699–1769)"
+    ],
+    "people_links": [
+      {
+        "id": "de_carle_brettingham",
+        "name": "Matthew Brettingham the Elder (1699–1769)"
+      }
+    ],
+    "summary": "Historic England Grade II* (#1274350) Georgian country house built 1783–85 to Sir John Soane's designs by Norwich sculptor-builder John de Carle (1750–1828), kinsman of Anne Brettingham de Carle.",
+    "lon": 0.7204,
+    "precision": "verified",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.94450,0.72040",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=52.94450,0.72040"
+  },
+  {
+    "id": "loc_5_st_jamess_square_brettingham",
+    "name": "Wentworth House, 5 St James's Square, London SW1 (Grade II*, Matthew Brettingham)",
+    "region": "London & South East",
+    "branch": "maternal",
+    "lat": 51.5076,
+    "people": [
+      "Matthew Brettingham the Elder (1699–1769)"
+    ],
+    "people_links": [
+      {
+        "id": "de_carle_brettingham",
+        "name": "Matthew Brettingham the Elder (1699–1769)"
+      }
+    ],
+    "summary": "Palladian London town mansion designed 1748–49 by Tessa's 5× great-grandfather Matthew Brettingham the Elder (Historic England Grade II* #1264938 — one of 45 NHLE buildings crediting him!).",
+    "lon": -0.1355,
+    "precision": "verified",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.50760,-0.13550",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.50760,-0.13550"
+  },
+  {
+    "id": "loc_owston_ferry_river_trent_1670",
+    "name": "Owston Ferry, River Trent, Lincolnshire (1670–1703 Laughton Lineage)",
+    "region": "East Anglia & Fens",
+    "branch": "paternal",
+    "lat": 53.4951,
+    "people": [
+      "James Laughton (bp. 1677) & Sarah (Bate) Laughton",
+      "James Laughton (bp. 1702/3) & Anna (Hart) Laughton"
+    ],
+    "people_links": [
+      {
+        "id": "james_laughton_sarah_bate_1698",
+        "name": "James & Sarah Laughton (1698)"
+      },
+      {
+        "id": "james_ann_laughton_owston",
+        "name": "James & Anna Laughton (1733)"
+      }
+    ],
+    "summary": "River Trent landing (\"Ferry\") where Geoff's 8× great-grandparents James Laughton & Brigett Buller (m. 18 Nov 1670) and 7× great-grandparents James Laughton & Sarah Bate (m. 26 Nov 1698) lived across three Stuart generations.",
+    "lon": -0.785,
+    "precision": "verified",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.49510,-0.78500",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=53.49510,-0.78500"
+  },
+  {
+    "id": "loc_all_saints_belton_axholme",
+    "name": "All Saints Church, Belton in Axholme, Lincolnshire (1733 Laughton–Hart Wedding)",
+    "region": "East Anglia & Fens",
+    "branch": "paternal",
+    "lat": 53.5535,
+    "people": [
+      "James Laughton (bp. 1702/3) & Anna (Hart) Laughton"
+    ],
+    "people_links": [
+      {
+        "id": "james_ann_laughton_owston",
+        "name": "James & Anna Laughton (1733)"
+      }
+    ],
+    "summary": "Isle of Axholme parish church 2.5 miles NW of Owston where twin James Laughton (1702/3) married Anna Hart on 26 May 1733 (FreeREG).",
+    "lon": -0.8226,
+    "precision": "verified",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.55350,-0.82260",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=53.55350,-0.82260"
+  },
+  {
+    "id": "loc_all_saints_braunston_pebody",
+    "name": "All Saints Church, Braunston, Northamptonshire (1767 Ann Pebody)",
+    "region": "Midlands & Warwickshire",
+    "branch": "paternal",
+    "lat": 52.2889,
+    "people": [
+      "Richard & Sarah Pebody (fl. 1767, Braunston)",
+      "William Wells & Ann (Pebody) Wells"
+    ],
+    "people_links": [
+      {
+        "id": "richard_sarah_pebody_braunston",
+        "name": "Richard & Sarah Pebody"
+      },
+      {
+        "id": "william_ann_wells_daventry",
+        "name": "William & Ann Wells"
+      }
+    ],
+    "summary": "Parish church 2.5 miles NW of Daventry where Ann Pebody (daughter of Richard & Sarah Pebody) was baptised 2 September 1767 before marrying Drayton pig-dealer William Wells in 1789.",
+    "lon": -1.2022,
+    "precision": "verified",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.28890,-1.20220",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=52.28890,-1.20220"
+  },
+  {
+    "id": "loc_st_james_sulgrave_whitmill",
+    "name": "St James the Less, Sulgrave, Northamptonshire (1762 Thomas Whitmill)",
+    "region": "Midlands & Warwickshire",
+    "branch": "paternal",
+    "lat": 52.1049,
+    "people": [
+      "Thomas Whitmell (fl. 1797, Crick)"
+    ],
+    "people_links": [
+      {
+        "id": "thomas_whitmell_crick",
+        "name": "Thomas Whitmell"
+      }
+    ],
+    "summary": "Neighbouring village 1.5 miles from Culworth where Thomas Whitmill (son of Thomas & Susanna) was baptised 14 November 1762 (FreeREG), beside Culworth where he married Mary Smyth in 1786.",
+    "lon": -1.1869,
+    "precision": "verified",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.10490,-1.18690",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=52.10490,-1.18690"
+  },
+  {
+    "id": "loc_stowe_nine_churches_elisha",
+    "name": "St Michael's Church, Stowe Nine Churches, Northamptonshire (1705–1736 Elisha Linnells)",
+    "region": "Midlands & Warwickshire",
+    "branch": "paternal",
+    "lat": 52.2089,
+    "people": [
+      "Elisha Linnell Sr. (c.1758–1829)"
+    ],
+    "people_links": [
+      {
+        "id": "elisha_linnell_sr",
+        "name": "Elisha Linnell Sr."
+      }
+    ],
+    "summary": "Hilltop parish 4 miles south of Whilton hosting Northamptonshire's core cluster of the rare forename \"Elisha Linnell\" (1705/6, 1713/4, and Elisha bp. 2 May 1736).",
+    "lon": -1.0846,
+    "precision": "verified",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.20890,-1.08460",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=52.20890,-1.08460"
   }
 ];

@@ -652,7 +652,7 @@ window.HERITAGE_LAYOUT = {
     },
     "christian_linnell_daventry": {
       "x": 1540,
-      "y": 1141,
+      "y": 1139,
       "direct": false,
       "tier": "standard",
       "col": "P6"
@@ -687,7 +687,7 @@ window.HERITAGE_LAYOUT = {
     },
     "edward_whitmell_1653": {
       "x": 940,
-      "y": 2043,
+      "y": 2039,
       "direct": true,
       "tier": "standard",
       "col": "P7"
@@ -715,14 +715,14 @@ window.HERITAGE_LAYOUT = {
     },
     "tudor_linnells_1520": {
       "x": 940,
-      "y": 1757,
+      "y": 1753,
       "direct": true,
       "tier": "standard",
       "col": "P7"
     },
     "tudor_whitmells_1531": {
       "x": 340,
-      "y": 1889,
+      "y": 1884,
       "direct": true,
       "tier": "standard",
       "col": "P8"
@@ -1044,7 +1044,7 @@ window.HERITAGE_LAYOUT = {
     },
     "gb_sowerby_4": {
       "x": 6860,
-      "y": 1740,
+      "y": 1991,
       "direct": false,
       "tier": "standard",
       "col": "M2"
@@ -1058,7 +1058,7 @@ window.HERITAGE_LAYOUT = {
     },
     "edith_sowerby_1871": {
       "x": 6860,
-      "y": 1808,
+      "y": 2059,
       "direct": false,
       "tier": "mini",
       "col": "M2"
@@ -1240,14 +1240,14 @@ window.HERITAGE_LAYOUT = {
     },
     "annie_easley_wallace": {
       "x": 7460,
-      "y": 2189,
+      "y": 2150,
       "direct": false,
       "tier": "standard",
       "col": "M3"
     },
     "alfred_robert_easley": {
       "x": 7460,
-      "y": 2296,
+      "y": 2257,
       "direct": false,
       "tier": "mini",
       "col": "M3"
@@ -1422,14 +1422,14 @@ window.HERITAGE_LAYOUT = {
     },
     "rowland_edward_calvert": {
       "x": 8660,
-      "y": 1569,
+      "y": 1568,
       "direct": false,
       "tier": "standard",
       "col": "M5"
     },
     "edward_calvert_artist": {
       "x": 8660,
-      "y": 1413,
+      "y": 1412,
       "direct": false,
       "tier": "featured",
       "col": "M5"
@@ -2605,14 +2605,14 @@ window.HERITAGE_LAYOUT = {
     },
     "celia_aris_baker": {
       "x": 7460,
-      "y": 2002,
+      "y": 1963,
       "direct": false,
       "tier": "compact",
       "col": "M3"
     },
     "thomas_baker_aris": {
       "x": 7460,
-      "y": 2049,
+      "y": 2010,
       "direct": false,
       "tier": "mini",
       "col": "M3"
@@ -2633,35 +2633,35 @@ window.HERITAGE_LAYOUT = {
     },
     "thomas_aris_baker_1892": {
       "x": 6860,
-      "y": 1891,
+      "y": 1711,
       "direct": false,
       "tier": "mini",
       "col": "M2"
     },
     "celia_d_baker_1893": {
       "x": 6860,
-      "y": 1936,
+      "y": 1756,
       "direct": false,
       "tier": "compact",
       "col": "M2"
     },
     "dorothy_sarah_j_baker_1894": {
       "x": 6860,
-      "y": 1981,
+      "y": 1801,
       "direct": false,
       "tier": "mini",
       "col": "M2"
     },
     "ida_victoria_baker_1897": {
       "x": 6860,
-      "y": 2020,
+      "y": 1840,
       "direct": false,
       "tier": "mini",
       "col": "M2"
     },
     "cyril_thomas_baker_1899": {
       "x": 6860,
-      "y": 2059,
+      "y": 1879,
       "direct": false,
       "tier": "mini",
       "col": "M2"
@@ -2696,28 +2696,28 @@ window.HERITAGE_LAYOUT = {
     },
     "catherine_rider_calvert": {
       "x": 8660,
-      "y": 1639,
+      "y": 1638,
       "direct": false,
       "tier": "mini",
       "col": "M5"
     },
     "mary_bennell_calvert": {
       "x": 8660,
-      "y": 1492,
+      "y": 1491,
       "direct": false,
       "tier": "mini",
       "col": "M5"
     },
     "samuel_calvert_melbourne": {
       "x": 8060,
-      "y": 1512,
+      "y": 1511,
       "direct": false,
       "tier": "mini",
       "col": "M4"
     },
     "william_calvert_torpedo": {
       "x": 8060,
-      "y": 1551,
+      "y": 1550,
       "direct": false,
       "tier": "mini",
       "col": "M4"
@@ -2731,14 +2731,14 @@ window.HERITAGE_LAYOUT = {
     },
     "maria_louisa_easley_1839": {
       "x": 7460,
-      "y": 2121,
+      "y": 2082,
       "direct": false,
       "tier": "mini",
       "col": "M3"
     },
     "emma_easley_1842": {
       "x": 7460,
-      "y": 2257,
+      "y": 2218,
       "direct": false,
       "tier": "mini",
       "col": "M3"
@@ -3235,14 +3235,14 @@ window.HERITAGE_LAYOUT = {
     },
     "thomas_pearcy_litchborough": {
       "x": 940,
-      "y": 1856,
+      "y": 1852,
       "direct": true,
       "tier": "compact",
       "col": "P7"
     },
     "mary_pearcy_litchborough": {
       "x": 940,
-      "y": 1944,
+      "y": 1940,
       "direct": true,
       "tier": "compact",
       "col": "P7"
@@ -3256,7 +3256,7 @@ window.HERITAGE_LAYOUT = {
     },
     "mrs_linnell_milliner_1780": {
       "x": 940,
-      "y": 1118,
+      "y": 1115,
       "direct": false,
       "tier": "compact",
       "col": "P7"
@@ -3284,49 +3284,49 @@ window.HERITAGE_LAYOUT = {
     },
     "joan_lynell_1516": {
       "x": 940,
-      "y": 1296,
+      "y": 1292,
       "direct": false,
       "tier": "mini",
       "col": "P7"
     },
     "john_lynell_1520": {
       "x": 940,
-      "y": 1335,
+      "y": 1331,
       "direct": false,
       "tier": "mini",
       "col": "P7"
     },
     "rev_john_lynell_1531": {
       "x": 940,
-      "y": 1374,
+      "y": 1370,
       "direct": false,
       "tier": "mini",
       "col": "P7"
     },
     "henry_lunell_1579": {
       "x": 940,
-      "y": 1413,
+      "y": 1409,
       "direct": false,
       "tier": "mini",
       "col": "P7"
     },
     "nathaniel_lynell_1625": {
       "x": 940,
-      "y": 1452,
+      "y": 1448,
       "direct": false,
       "tier": "mini",
       "col": "P7"
     },
     "richard_lynell_1625": {
       "x": 940,
-      "y": 1491,
+      "y": 1487,
       "direct": false,
       "tier": "mini",
       "col": "P7"
     },
     "robert_linnell_barnstable_1638": {
       "x": 940,
-      "y": 1530,
+      "y": 1526,
       "direct": false,
       "tier": "mini",
       "col": "P7"
@@ -3361,7 +3361,7 @@ window.HERITAGE_LAYOUT = {
     },
     "roger_lynell_1654": {
       "x": 940,
-      "y": 1569,
+      "y": 1565,
       "direct": false,
       "tier": "mini",
       "col": "P7"
@@ -3375,7 +3375,7 @@ window.HERITAGE_LAYOUT = {
     },
     "edward_whitmell_maidford_1611": {
       "x": 340,
-      "y": 1754,
+      "y": 1749,
       "direct": false,
       "tier": "compact",
       "col": "P8"
@@ -3403,7 +3403,7 @@ window.HERITAGE_LAYOUT = {
     },
     "adlard_welby_1564": {
       "x": 940,
-      "y": 1628,
+      "y": 1624,
       "direct": false,
       "tier": "mini",
       "col": "P7"
@@ -3424,7 +3424,7 @@ window.HERITAGE_LAYOUT = {
     },
     "john_linnell_painter_1792": {
       "x": 9260,
-      "y": 1357,
+      "y": 1356,
       "direct": false,
       "tier": "mini",
       "col": "M6"
@@ -3536,14 +3536,14 @@ window.HERITAGE_LAYOUT = {
     },
     "warin_le_calfhirde_1269": {
       "x": 9260,
-      "y": 1405,
+      "y": 1404,
       "direct": false,
       "tier": "mini",
       "col": "M6"
     },
     "william_calvehird_1297": {
       "x": 9260,
-      "y": 1446,
+      "y": 1445,
       "direct": false,
       "tier": "mini",
       "col": "M6"
@@ -3655,28 +3655,28 @@ window.HERITAGE_LAYOUT = {
     },
     "walter_lunel_1181": {
       "x": 340,
-      "y": 1556,
+      "y": 1551,
       "direct": false,
       "tier": "mini",
       "col": "P8"
     },
     "robert_lunel_1198": {
       "x": 340,
-      "y": 1604,
+      "y": 1599,
       "direct": false,
       "tier": "mini",
       "col": "P8"
     },
     "hugh_lunel_1254": {
       "x": 340,
-      "y": 1652,
+      "y": 1647,
       "direct": false,
       "tier": "mini",
       "col": "P8"
     },
     "philip_lunel_1406": {
       "x": 340,
-      "y": 1700,
+      "y": 1695,
       "direct": false,
       "tier": "mini",
       "col": "P8"
@@ -4068,28 +4068,28 @@ window.HERITAGE_LAYOUT = {
     },
     "john_wells_hannah_pescoe": {
       "x": 940,
-      "y": 2231,
+      "y": 2218,
       "direct": true,
       "tier": "mini",
       "col": "P7"
     },
     "richard_pescoe_mary_wills": {
       "x": 340,
-      "y": 2105,
+      "y": 2090,
       "direct": true,
       "tier": "mini",
       "col": "P8"
     },
     "john_smith_elizabeth_tack": {
       "x": 940,
-      "y": 2142,
+      "y": 2138,
       "direct": true,
       "tier": "compact",
       "col": "P7"
     },
     "john_tack_culworth_1704": {
       "x": 340,
-      "y": 2002,
+      "y": 1998,
       "direct": true,
       "tier": "mini",
       "col": "P8"
@@ -4177,6 +4177,34 @@ window.HERITAGE_LAYOUT = {
       "direct": false,
       "tier": "mini",
       "col": "M0"
+    },
+    "james_laughton_sarah_bate_1698": {
+      "x": 340,
+      "y": 2500,
+      "direct": true,
+      "tier": "mini",
+      "col": "P8"
+    },
+    "richard_sarah_pebody_braunston": {
+      "x": 940,
+      "y": 2282,
+      "direct": true,
+      "tier": "mini",
+      "col": "P7"
+    },
+    "gerald_robson_easley_1848": {
+      "x": 7460,
+      "y": 2296,
+      "direct": false,
+      "tier": "mini",
+      "col": "M3"
+    },
+    "samuel_elizabeth_burch_whalley_1735": {
+      "x": 1540,
+      "y": 3519,
+      "direct": false,
+      "tier": "mini",
+      "col": "P6"
     }
   },
   "FAMILIES": [
@@ -5496,7 +5524,8 @@ window.HERITAGE_LAYOUT = {
         "annie_easley_wallace",
         "alfred_robert_easley",
         "maria_louisa_easley_1839",
-        "emma_easley_1842"
+        "emma_easley_1842",
+        "gerald_robson_easley_1848"
       ],
       "directChild": "eliza_clara_easley",
       "branch": "maternal",
@@ -5506,7 +5535,8 @@ window.HERITAGE_LAYOUT = {
         "annie_easley_wallace",
         "alfred_robert_easley",
         "maria_louisa_easley_1839",
-        "emma_easley_1842"
+        "emma_easley_1842",
+        "gerald_robson_easley_1848"
       ]
     },
     {
@@ -6780,7 +6810,8 @@ window.HERITAGE_LAYOUT = {
     {
       "id": "fam_john_wells_pescoe",
       "parents": [
-        "john_wells_hannah_pescoe"
+        "john_wells_hannah_pescoe",
+        "richard_sarah_pebody_braunston"
       ],
       "children": [
         "william_ann_wells_daventry"
@@ -6936,6 +6967,29 @@ window.HERITAGE_LAYOUT = {
       ],
       "directChild": "seering_hall_elizabeth_matthews",
       "branch": "maternal",
+      "showBox": false
+    },
+    {
+      "id": "fam_laughton_owston_ferry_1698",
+      "parents": [
+        "james_laughton_sarah_bate_1698"
+      ],
+      "children": [
+        "james_ann_laughton_owston"
+      ],
+      "directChild": "james_ann_laughton_owston",
+      "branch": "paternal",
+      "showBox": false
+    },
+    {
+      "id": "fam_whalley_burch_1735",
+      "parents": [
+        "samuel_elizabeth_burch_whalley_1735"
+      ],
+      "children": [
+        "john_burch_whalley"
+      ],
+      "branch": "paternal",
       "showBox": false
     }
   ],

@@ -61,6 +61,8 @@
     [/\bsextant\b|\bmicroscope\b|\bmeredith\b|\bbond street\b|\bold bailey\b/g, 'meredith sextant microscope old bailey sowerby'],
     [/\bjellyfish\b|\bcraspedacusta\b|\bmedusa\b|\bregent.?s park\b/g, 'william sowerby jellyfish craspedacusta'],
     [/\bcroce di guerra\b|\basiago\b|\bpiave\b|\bvittorio veneto\b/g, 'albert cyril calvert croce di guerra italy'],
+    [/\bpatents?\b|\bformaldehyde\b|\bbastian\b|\bevering\b|\belmhurst\b|\bmetropolitan laboratories\b/g, 'george calvert patent formaldehyde bastian evering elmhurst'],
+    [/\bploughman\b|\bchamber idyll\b|\bshoreham\b|\bgold rocks\b|\balfonso\b/g, 'edward calvert blake john calvert albert frederick'],
     [/\bww1\b|\bwwi\b|\bfirst world war\b|\bgreat war\b/g, 'wwi 1914 1915 1916 1917 1918 arras vermelles boisselle larkhill italy'],
     [/\bww2\b|\bwwii\b|\bsecond world war\b|\bpow\b|\bstalag\b/g, 'wwii 1940 1942 1943 1944 1945 athens tobruk alamein gazala cassino stalag vernon home guard']
   ];
@@ -119,8 +121,12 @@
       ids: ['stella_bedford','ideal_rose_bedford','thomas_aris_sr_sandwich','thomas_aris','emily_hall_aris','seering_hall_elizabeth_matthews','seering_hall_mary_penall','thomas_aris_coldbath_1742','john_aris_rn_1843','john_elizabeth_taylor_limehouse','william_ruddiman_tincking','sweet_patience_bedford','violet_bedford','julia_emily_aris'] },
     { rx: /\b(macklam|glasgow|shaw|brancepeth|jackson|caselaw|bees|militia|ushaw|hill top|esh|warder|gilesgate)\b/i,
       ids: ['mary_macklam','james_macklam','anthony_macklam','mary_macklam_sr','james_macklam_1801','john_macklam_1769_scotland','charles_macklam_preston_1855','edwin_ogilvie_macklam','charles_norman_macklam','john_shaw_1781_esh','hannah_jackson_shaw','bartholomew_jackson_1749','john_caselaw_newburn','william_elizabeth_caselaw'] },
-    { rx: /\b(loughton|gedney|owston|dugdale|chapman|mowbray|fens?)\b/i,
-      ids: ['sarah_ann_loughton','james_adlard_loughton','james_loughton_sr','martha_mowbray_chapman','william_loughton_1807','william_laughton_1739','martha_grundy_loughton','harry_blythe_loughton','norman_thomas_loughton_pow'] },
+    { rx: /\b(patent|patents|inventor|formaldehyde|bastian|evering|elmhurst|lawford|ammonia|hydrogenation|disinfector|decarbonis)\b/i,
+      ids: ['george_calvert','ideal_rose_bedford','stella_bedford','richard_burch_1837','frederick_kay_uncle_fred'] },
+    { rx: /\b(edward calvert|shoreham|ploughman|chamber idyll|gold rocks|alfonso|darnley|brixton|appledore|lostwithiel)\b/i,
+      ids: ['edward_calvert_artist','rowland_edward_calvert','john_calvert','albert_frederick_calvert'] },
+    { rx: /\b(loughton|gedney|owston|dugdale|chapman|mowbray|fens?|belton)\b/i,
+      ids: ['sarah_ann_loughton','james_adlard_loughton','james_loughton_sr','martha_mowbray_chapman','william_loughton_1807','william_laughton_1739','james_ann_laughton_owston','james_laughton_sarah_bate_1698','martha_grundy_loughton','harry_blythe_loughton','norman_thomas_loughton_pow'] },
     { rx: /\b(new zealand|murcott|emma colvin|nelson|brightwater)\b/i,
       ids: ['george_murcott_nz','william_murcott_nz','henry_murcott_nz','mary_ann_faulkner_murcott'] },
     { rx: /\b(australia|sydney|png|papua|tobruk|alamein|roebourne|westralia|bondi|collaroy)\b/i,
