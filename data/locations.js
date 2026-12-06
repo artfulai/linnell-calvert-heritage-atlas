@@ -5799,7 +5799,7 @@ window.HERITAGE_LOCATIONS = [
       "Harry Wilfred Linnell (Geoff's father)",
       "Sarah Ann Loughton (Geoff's grandmother)"
     ],
-    "summary": "1921 Census residence of Harry Charles, Sarah Ann, and 16-year-old Harry Wilfred Linnell while working for Loughborough building contractor W. Moss & Son Ltd. (shortly after Harry Charles's April 1920 discharge from the WWI Machine Gun Corps).",
+    "summary": "1921 Census residence of Harry Charles, Sarah Ann, and 16-year-old Harry Wilfred Linnell while working for Loughborough building contractor W. Moss & Son Ltd. (following Harry Charles's April 1919 demobilization from WWI front-line service with the 1st Battalion, Royal Warwickshire Regiment [1914–15 Star Trio] and the 944th Area Employment Artisan Co., Labour Corps).",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.68986,-1.39980",
     "precision": "street",
     "confidence": "[CONFIRMED]",

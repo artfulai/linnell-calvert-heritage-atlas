@@ -53,7 +53,7 @@
   - **Military & CWGC Records (`photos/clippings/`, `scratch/adolph_audit/`, `scratch/phase4/p4_01_derrick_calvert_complete_war.md`):**
     - Capt. Derrick George Calvert (1/4th Essex Regt & 2nd Lothians and Border Horse; La Bassée, Gazala, El Alamein, Monte Cassino Route 6 `0036–0200 hrs`, Athens `19 Dec 1944`, Phaleron War Cemetery Grave `18.B.5`).
     - 2nd Lt. Cecil Frederick Holcombe Calvert, R.E. (179th Tunnelling Co., KIA 14 Sep 1915, La Boisselle; `scratch/adolph_audit/` Google Drive Calvert archive extracts & 58 images in `scratch/adolph_imgs/`).
-    - Pte. Alfred Joseph Macklam (10th DLI, KIA 9 Apr 1917, Arras, Tilloy British Cemetery); Sgt. Charles Norman Macklam (KIA 18 Jul 1944 aged 38, Jerusalem War Cemetery Row B, Grave 12); WO2 Kenneth McCoy (No. 153 Sqn RAF); Pte. Harry Blythe Loughton (8th KOSB, `WO 372/12/140787`, `WO 95/1953/2`, CWGC `251953`, Vermelles II.D.6); T/Col/Sgt. Harry Charles Linnell (MGC `83928`, `WO 329/1749`).
+    - Pte. Alfred Joseph Macklam (10th DLI, KIA 9 Apr 1917, Arras, Tilloy British Cemetery); Sgt. Charles Norman Macklam (KIA 18 Jul 1944 aged 38, Jerusalem War Cemetery Row B, Grave 12); WO2 Kenneth McCoy (No. 153 Sqn RAF); Pte. Harry Blythe Loughton (8th KOSB, `WO 372/12/140787`, `WO 95/1953/2`, CWGC `251953`, Vermelles II.D.6); L.-Cpl. Harry Charles Linnell (1st Bn. Royal Warwickshire Regt. `#11350`, landed France 6 Jul 1915, 1914–15 Star Trio → 944th Area Employment Artisan Co., Labour Corps `#414371`, `WO 329/2837`, `WO 329/1834` & 1918–19 Nuneaton Absent Voters' Lists).
 
 ---
 

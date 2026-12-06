@@ -1,7 +1,7 @@
 /* ============================================================================
    THE LINNELL & CALVERT GRAND FAMILY TREE (TRADITIONAL PARCHMENT EDITION)
    - Center: Geoffrey Frank Linnell & Tessa Mary Ogilvie Calvert (Kristian & Philip)
-   - 576 Individually Placed Nodes (1520–Present, incl. Overnight Marathon & TNA Breakthroughs: Sgt. Harry Charles Linnell M.M., Sandwich Gaol John Harris Aris 1857, 1746 Richard Sowerby Will, 1794 Robert Brettingham De Carle Will, 1684 Keswick Sowerbys, 1724 Goodred Settlement & 150+ collateral kin)
+   - 576 Individually Placed Nodes (1520–Present, incl. Overnight Marathon & TNA Breakthroughs: L.-Cpl. Harry Charles Linnell 1st Royal Warwicks 1914–15 Star Trio, Sandwich Gaol John Harris Aris 1857, 1746 Richard Sowerby Will, 1794 Robert Brettingham De Carle Will, 1684 Keswick Sowerbys, 1724 Goodred Settlement & 150+ collateral kin)
    - 4 Visual Tiers: Featured (double gilded border), Standard, Compact, Mini
    - Elderly-Parent-Friendly Navigation: Drag anywhere + gentle zoom (zero clutter!)
    - Shared Walking World Map Tab (458 verified pins + gold Lunel glass markers + clickable relative links)
