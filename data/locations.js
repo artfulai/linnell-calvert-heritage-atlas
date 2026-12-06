@@ -15437,5 +15437,628 @@ window.HERITAGE_LOCATIONS = [
     "precision": "street",
     "confidence": "[CONFIRMED]",
     "verification_source": "1911 Census + TNA WO 372/11/98853 + OSM Nominatim Caxton Road W12"
+  },
+  {
+    "id": "lon_91_new_bond_st_meredith",
+    "name": "91 New Bond Street, Mayfair, London W1 (Nicholas Meredith Workshop)",
+    "region": "London & Greater London",
+    "lat": 51.51215,
+    "lon": -0.14495,
+    "branch": "maternal",
+    "people": [
+      "Nicholas Meredith (1754–1830)",
+      "Elizabeth (Meredith) Sowerby (b. c.1789)"
+    ],
+    "people_links": [
+      {
+        "id": "nicholas_meredith_bond_st",
+        "name": "Nicholas Meredith",
+        "kinship": "Tessa's 4× great-grandfather",
+        "branch": "maternal"
+      },
+      {
+        "id": "elizabeth_meredith_sowerby",
+        "name": "Elizabeth Meredith",
+        "kinship": "Tessa's 3× great-grandmother",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Georgian workshop of Optical & Mathematical Instrument Maker to the Duke of York Nicholas Meredith (1786–1793), scene of his verbatim 1788 Old Bailey testimony (\"while I was shaving myself\"), his 30 April 1793 wonder-cabinet auction, and the birthplace of daughter Elizabeth Meredith.",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Westminster Rate Books + Old Bailey t17880507-9 + Oxford HSM 1793 Catalogue",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.51215,-0.14495"
+  },
+  {
+    "id": "lon_23_mount_st_lambeth_meredith",
+    "name": "23 Mount Street, Lambeth, London SE1 (Nicholas Meredith’s Publishing Home)",
+    "region": "London & Greater London",
+    "lat": 51.49985,
+    "lon": -0.1149,
+    "branch": "maternal",
+    "people": [
+      "Nicholas Meredith (1754–1830)"
+    ],
+    "people_links": [
+      {
+        "id": "nicholas_meredith_bond_st",
+        "name": "Nicholas Meredith",
+        "kinship": "Tessa's 4× great-grandfather",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "1802–1818 Lambeth home of Nicholas Meredith — literally blocks from James Sowerby at 2 Mead Place! Here Meredith published Rudiments of Chemical Philosophy (1810) one year before daughter Elizabeth wed G. B. Sowerby I in Lambeth.",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Rudiments of Chemical Philosophy (1810) imprint + 1812 Morning Chronicle",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.49985,-0.1149"
+  },
+  {
+    "id": "lon_rmg_greenwich_meredith_sextant",
+    "name": "National Maritime Museum, Greenwich, London SE10 (Meredith c.1791 Brass Sextant)",
+    "region": "London & Greater London",
+    "lat": 51.48105,
+    "lon": -0.00525,
+    "branch": "maternal",
+    "people": [
+      "Nicholas Meredith (1754–1830)"
+    ],
+    "people_links": [
+      {
+        "id": "nicholas_meredith_bond_st",
+        "name": "Nicholas Meredith",
+        "kinship": "Tessa's 4× great-grandfather",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Home to Tessa’s 4× great-grandfather Nicholas Meredith’s surviving c.1791 polished brass sextant (NAV1109, engraved \"Meredith New Bond Street\") and its original mahogany keystone box.",
+    "precision": "exact",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Royal Museums Greenwich NAV1109",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.48105,-0.00525"
+  },
+  {
+    "id": "lon_va_norfolk_house_brettingham",
+    "name": "Victoria & Albert Museum, South Kensington (Brettingham’s Norfolk House Music Room)",
+    "region": "London & Greater London",
+    "lat": 51.49664,
+    "lon": -0.17218,
+    "branch": "maternal",
+    "people": [
+      "Matthew Brettingham the Elder (1699–1769)",
+      "James Sowerby (1757–1822)"
+    ],
+    "people_links": [
+      {
+        "id": "de_carle_brettingham",
+        "name": "Matthew Brettingham",
+        "kinship": "Tessa's 5× great-grandfather",
+        "branch": "maternal"
+      },
+      {
+        "id": "james_sowerby",
+        "name": "James Sowerby",
+        "kinship": "Tessa's 4× great-grandfather",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Preserves Matthew Brettingham the Elder’s surviving gilded 1756 Music Room from Norfolk House (W.70:1-1938) alongside James Sowerby’s 1817 Passion Flower botanical engraving (O1022784).",
+    "precision": "exact",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "V&A Collections W.70:1-1938 & O1022784",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.49664,-0.17218"
+  },
+  {
+    "id": "lon_70_great_russell_st_nash",
+    "name": "70 Great Russell Street, Bloomsbury, London WC1 (John Nash Grade II — G. B. Sowerby I)",
+    "region": "London & Greater London",
+    "lat": 51.51806,
+    "lon": -0.12525,
+    "branch": "maternal",
+    "people": [
+      "George Brettingham Sowerby I (1788–1854)"
+    ],
+    "people_links": [
+      {
+        "id": "gb_sowerby_1",
+        "name": "G. B. Sowerby I",
+        "kinship": "Tessa's 3× great-grandfather",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Grade II Listed Georgian house (Historic England #1330369) built 1777–78 as architect John Nash’s very first London work, opposite the British Museum — home and shell gallery of Charles Darwin’s collaborator G. B. Sowerby I.",
+    "precision": "exact",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Historic England #1330369 + 1854 obituary",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.51806,-0.12525"
+  },
+  {
+    "id": "lon_st_helens_bishopsgate_ruddiman",
+    "name": "St Helen’s Church, Bishopsgate, City of London EC3 (Ruddiman × Tincking 1804)",
+    "region": "London & Greater London",
+    "lat": 51.51478,
+    "lon": -0.0818,
+    "branch": "maternal",
+    "people": [
+      "William Ruddiman (c.1775–1849)",
+      "Elizabeth Margaret Tincking"
+    ],
+    "people_links": [
+      {
+        "id": "william_ruddiman_tincking",
+        "name": "W. Ruddiman & E. Tincking",
+        "kinship": "Tessa's 4× great-grandparents",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Medieval City of London parish church where Tessa’s 4× great-grandparents William Ruddiman and Elizabeth Margaret Tincking wed on 28 October 1804.",
+    "precision": "exact",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Greater London Marriage Index (28 Oct 1804)",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.51478,-0.0818"
+  },
+  {
+    "id": "lon_89_limehouse_causeway",
+    "name": "89½ Limehouse Causeway, Limehouse, London E14 (Taylor Hairdresser Shop)",
+    "region": "London & Greater London",
+    "lat": 51.51055,
+    "lon": -0.0303,
+    "branch": "maternal",
+    "people": [
+      "John Taylor (c.1801–1868)",
+      "Elizabeth (Ruddiman) Taylor (c.1811–1881)",
+      "Sarah Ann (Taylor) Aris"
+    ],
+    "people_links": [
+      {
+        "id": "john_elizabeth_taylor_limehouse",
+        "name": "John Taylor & Eliz. Ruddiman",
+        "kinship": "Tessa's 3× great-grandparents",
+        "branch": "maternal"
+      },
+      {
+        "id": "sarah_a_aris",
+        "name": "Sarah A. Aris",
+        "kinship": "Tessa's 2× great-grandmother",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "1841–1871 family home and hairdresser’s shop of Deptford-born John Taylor and Poplar-born Elizabeth (Ruddiman) Taylor, where widow Elizabeth kept the shop in 1871 while daughters Julia, Emily & Celia worked as milliners.",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "1841–1871 Censuses (RG09/288)",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.51055,-0.0303"
+  },
+  {
+    "id": "se_queenborough_sheppey_hall",
+    "name": "Queenborough & Minster-in-Sheppey, Kent (Hall × Matthews 1796 & Hall × Penall 1773)",
+    "region": "Southern & Eastern England, Wales & Cornwall",
+    "lat": 51.4168,
+    "lon": 0.7453,
+    "branch": "maternal",
+    "people": [
+      "Emily (Hall) Aris (1808–1891)",
+      "Seering Hall & Elizabeth Matthews",
+      "Seering Hall Sr. & Mary Penall"
+    ],
+    "people_links": [
+      {
+        "id": "emily_hall_aris",
+        "name": "Emily (Hall) Aris",
+        "kinship": "Tessa's 3× great-grandmother",
+        "branch": "maternal"
+      },
+      {
+        "id": "seering_hall_elizabeth_matthews",
+        "name": "Seering Hall & E. Matthews",
+        "kinship": "Tessa's 4× great-grandparents",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Isle of Sheppey port where Seering Hall Sr. wed Mary Penall at Saxon Minster Abbey (7 Apr 1773), Seering Hall Jr. wed Elizabeth Matthews (20 Dec 1796), and twin Emmala (\"Emily\") Hall — future Matron of Sandwich Gaol — was born 1 November 1808.",
+    "precision": "town",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "FreeREG Kent + 1851 Census",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.4168,0.7453"
+  },
+  {
+    "id": "mid_atherstone_hitchin_chapel",
+    "name": "Atherstone Independent Chapel, Warwickshire (Rev. Thomas Hitchin, 1805–1809 — 5 mi from Nuneaton!)",
+    "region": "Midlands Core (Northants, Oxon & Warwickshire)",
+    "lat": 52.5781,
+    "lon": -1.5458,
+    "branch": "maternal",
+    "people": [
+      "Rev. Thomas Hitchin (c.1772–1858)",
+      "Susannah Maria Hitchin (c.1771–1841)"
+    ],
+    "people_links": [
+      {
+        "id": "rev_thomas_hitchen",
+        "name": "Rev. Thomas Hitchin",
+        "kinship": "Tessa's 3× great-grandfather",
+        "branch": "maternal"
+      },
+      {
+        "id": "susannah_maria_hitchin",
+        "name": "Susannah Maria Hitchin",
+        "kinship": "Tessa's 3× great-grandmother",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Astonishing cross-tree overlap: Tessa’s maternal 3× great-grandfather Rev. Thomas Hitchin led Atherstone Independent Chapel (1805–1809, TNA RG4/3201) — literally FIVE MILES up Watling Street from Geoff Linnell’s home town of Nuneaton!",
+    "precision": "town",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "TNA RG4/3201 + 1851 Census + The Patriot 26 Mar 1858",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.5781,-1.5458"
+  },
+  {
+    "id": "mid_drayton_daventry_wells",
+    "name": "Drayton & Holy Cross Church, Daventry, Northants (Wells–Pescoe–Shakspear, 1731–1829)",
+    "region": "Midlands Core (Northants, Oxon & Warwickshire)",
+    "lat": 52.2662,
+    "lon": -1.1744,
+    "branch": "paternal",
+    "people": [
+      "Edward Wells (1802)",
+      "Hannah (Shakspear) Wells",
+      "William Wells & Ann Pebody",
+      "John Wells & Hannah Pescoe",
+      "Richard Pescoe & Mary Wills"
+    ],
+    "people_links": [
+      {
+        "id": "edward_hannah_wells",
+        "name": "Edward Wells (1802)",
+        "kinship": "Geoff's 3× great-grandfather",
+        "branch": "paternal"
+      },
+      {
+        "id": "hannah_wells_daventry",
+        "name": "Hannah Shakspear Wells",
+        "kinship": "Geoff's 3× great-grandmother",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "Century-long Daventry/Drayton home of four direct maternal-Linnell generations: Richard Pescoe & Mary Wills (m. 1731) → John Wells & Hannah Pescoe (m. 1760) → Drayton pig-dealer William Wells & Ann Pebody (m. 1789) → Edward Wells & Hannah Shakspear (m. 1 Jun 1826).",
+    "precision": "town",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "FreeREG Daventry Holy Cross & Independent Chapel",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.2662,-1.1744"
+  },
+  {
+    "id": "mid_culworth_tack_smith",
+    "name": "St Mary the Virgin, Culworth, Northamptonshire (Tack–Smith–Whitmell, 1662–1786)",
+    "region": "Midlands Core (Northants, Oxon & Warwickshire)",
+    "lat": 52.1268,
+    "lon": -1.2016,
+    "branch": "paternal",
+    "people": [
+      "Mary (Smyth) Whitmell (1768)",
+      "John Smith & Elizabeth Tack",
+      "John Tack (1704) & Henry Tack (Taylor)"
+    ],
+    "people_links": [
+      {
+        "id": "mary_whitmell_crick",
+        "name": "Mary Smyth Whitmell",
+        "kinship": "Geoff's 4× great-grandmother",
+        "branch": "paternal"
+      },
+      {
+        "id": "john_tack_culworth_1704",
+        "name": "John Tack (1704) & Henry Tack",
+        "kinship": "Geoff's 6× & 7× great-grandparents",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "South Northamptonshire village anchoring four direct paternal generations: tailor Henry Tack & Margaret (1702–22) → John & Mary Tack (1704–53) → John Smith & Elizabeth Tack (m. 1761) → Mary Smyth (b. 1768, m. Thomas Whitmell 1786).",
+    "precision": "exact",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "FreeREG Culworth Parish Registers (1662–1786)",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.1268,-1.2016"
+  },
+  {
+    "id": "ea_boston_stump_blythe",
+    "name": "St Botolph’s Church (\"The Boston Stump\"), Boston, Lincs (Blythe × Henderson 1745 & Chapman 1776)",
+    "region": "East Anglia & Lincolnshire",
+    "lat": 52.97885,
+    "lon": -0.02475,
+    "branch": "paternal",
+    "people": [
+      "Stephen Blythe & Sarah Henderson",
+      "Jane (Blythe) Chapman (1758)",
+      "Thomas Chapman"
+    ],
+    "people_links": [
+      {
+        "id": "stephen_blythe_sarah_henderson",
+        "name": "S. Blythe & S. Henderson (1745)",
+        "kinship": "Geoff's 5× great-grandparents",
+        "branch": "paternal"
+      },
+      {
+        "id": "jane_chapman_old_leake",
+        "name": "Jane Blythe Chapman",
+        "kinship": "Geoff's 4× great-grandmother",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "Iconic Fenland church where Boston porter Stephen Blythe wed Sarah Henderson (26 Feb 1744/5), baptized Jane Blythe (7 Feb 1758), and Jane wed Thomas Chapman (3 Sep 1776) — the exact origin of the family’s \"Blythe\" middle name!",
+    "precision": "exact",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "FreeREG St Botolph Boston Parish Registers",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.97885,-0.02475"
+  },
+  {
+    "id": "nw_14_wilmslow_rd_withington",
+    "name": "14 Wilmslow Road, Withington, Manchester M20 (Frank Kay Ltd. HQ)",
+    "region": "Greater Manchester & Salford",
+    "lat": 53.4336,
+    "lon": -2.2309,
+    "branch": "paternal",
+    "people": [
+      "Frank (\"Uncle Frank\") Kay (1895–1968)",
+      "Millicent (Mallard) Kay (b. 1897)"
+    ],
+    "people_links": [
+      {
+        "id": "frank_kay_uncle_frank",
+        "name": "Uncle Frank Kay",
+        "kinship": "Geoff's uncle",
+        "branch": "paternal"
+      },
+      {
+        "id": "millicent_mallard_kay",
+        "name": "Millicent (Mallard) Kay",
+        "kinship": "Geoff's aunt (m.)",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "Headquarters of Uncle Frank Kay’s property company Frank Kay Ltd. (Tel. DID 2939), where Millicent Mallard worked as bookkeeping clerk in 1939 before marrying Frank in 1947 and naming their Poulton-le-Fylde home \"Withington\".",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "1939 Register RG101/4443C/003/27 + Manchester Evening News",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.4336,-2.2309"
+  },
+  {
+    "id": "nw_farnworth_1950_election",
+    "name": "Farnworth, Lancashire (Uncle Frank Kay’s 1950 Parliamentary Campaign — 14,266 Votes)",
+    "region": "Greater Manchester & Salford",
+    "lat": 53.5453,
+    "lon": -2.3999,
+    "branch": "paternal",
+    "people": [
+      "Frank (\"Uncle Frank\") Kay (1895–1968)"
+    ],
+    "people_links": [
+      {
+        "id": "frank_kay_uncle_frank",
+        "name": "Uncle Frank Kay",
+        "kinship": "Geoff's uncle",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "Lancashire constituency where Uncle Frank Kay stood as Conservative Parliamentary Candidate in the 23 February 1950 General Election against Labour Education Minister George Tomlinson, winning 14,266 votes.",
+    "precision": "town",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Stockport County Express (2 Mar 1950) & Midland Counties Tribune (8 Oct 1948)",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.5453,-2.3999"
+  },
+  {
+    "id": "nw_poulton_farnholme_kay",
+    "name": "\"Withington\", Farnholme Gardens, Moorland Road, Poulton-le-Fylde, Lancs (Frank Kay £46,166)",
+    "region": "Lancashire Coast (Blackpool & Fylde)",
+    "lat": 53.8458,
+    "lon": -2.9901,
+    "branch": "paternal",
+    "people": [
+      "Frank (\"Uncle Frank\") Kay (1895–1968)",
+      "Millicent (Mallard) Kay",
+      "Clifton Kay"
+    ],
+    "people_links": [
+      {
+        "id": "frank_kay_uncle_frank",
+        "name": "Uncle Frank Kay",
+        "kinship": "Geoff's uncle",
+        "branch": "paternal"
+      },
+      {
+        "id": "frank_clifton_kay",
+        "name": "Clifton Kay",
+        "kinship": "Geoff's 1st cousin",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "Seaside retirement home of Uncle Frank & Millicent Kay — named \"Withington\" after Frank’s Manchester office — where Frank died 28 July 1968 aged 73 leaving £46,166, and near where son Clifton wed Annette Pavey (1959).",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "1969 UK Probate Calendar + MEN 21 Jan 1955",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.8458,-2.9901"
+  },
+  {
+    "id": "se_chesham_nashleigh_kayenco",
+    "name": "Nashleigh Works, Chesham, Buckinghamshire (Frederick Kay Engineering — \"Kayenco\" Boilers)",
+    "region": "London & Home Counties",
+    "lat": 51.7163,
+    "lon": -0.6095,
+    "branch": "paternal",
+    "people": [
+      "Frederick (\"Uncle Fred\") Kay (b. 1910)",
+      "Frank (\"Uncle Frank\") Kay (1895–1968)"
+    ],
+    "people_links": [
+      {
+        "id": "frederick_kay_uncle_fred",
+        "name": "Uncle Fred Kay (Kayenco)",
+        "kinship": "Geoff's uncle",
+        "branch": "paternal"
+      },
+      {
+        "id": "frank_kay_uncle_frank",
+        "name": "Uncle Frank Kay",
+        "kinship": "Geoff's uncle",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "Buckinghamshire works of Uncle Fred’s company Frederick Kay (Engineering) Ltd. (co-directed by Uncle Frank!) — hailed in 1960 as \"one of the largest manufacturers of domestic gas boilers in the country\" when acquired by Aga/Rayburn maker Allied Ironfounders — just five miles from Tessa’s birthplace in Berkhamsted!",
+    "precision": "town",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Buckinghamshire Examiner (4 Mar 1960) & London Gazette 43047 (1963)",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.7163,-0.6095"
+  },
+  {
+    "id": "nw_bredbury_stockport_albert_calvert",
+    "name": "19 The Drive, Arden Park, Bredbury & St. Thomas Hospital, Stockport (Capt. A. C. H. Calvert, M.C.)",
+    "region": "Greater Manchester & Salford",
+    "lat": 53.4212,
+    "lon": -2.1185,
+    "branch": "maternal",
+    "people": [
+      "Capt. Albert Cyril Holcombe Calvert, M.C., Croce di Guerra (1896–1965)"
+    ],
+    "people_links": [
+      {
+        "id": "albert_cyril_calvert",
+        "name": "Capt. A. C. H. Calvert, M.C.",
+        "kinship": "Tessa's 1st cousin once removed",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Stockport home and burial parish (St Mark’s, Bredbury) of double-decorated WWI hero Capt. Albert Cyril Holcombe Calvert (Military Cross & Italian Croce di Guerra), who died 8 October 1965 at St. Thomas Hospital, Stockport — right alongside Geoff’s Stockport family!",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "1965 UK Probate Calendar + Manchester Evening News 11 Oct 1965",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.4212,-2.1185"
+  },
+  {
+    "id": "eur_piave_asiago_italy_calvert",
+    "name": "Asiago Plateau & Piave River (Vittorio Veneto), Northern Italy (Capt. A. C. H. Calvert, M.C. 1918)",
+    "region": "Continental Europe & Mediterranean",
+    "lat": 45.8758,
+    "lon": 11.5092,
+    "branch": "maternal",
+    "people": [
+      "Capt. Albert Cyril Holcombe Calvert, M.C., Croce di Guerra (1896–1965)"
+    ],
+    "people_links": [
+      {
+        "id": "albert_cyril_calvert",
+        "name": "Capt. A. C. H. Calvert, M.C.",
+        "kinship": "Tessa's 1st cousin once removed",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "1918 Italian Front battlefields of the 8th Bn. York & Lancaster Regiment (23rd Division, WO 95/4240), where Temp. Capt. Albert Cyril Holcombe Calvert earned BOTH the British Military Cross (1 Jan 1919) and the Italian Croce di Guerra (17 May 1919).",
+    "precision": "region",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "London Gazette 31094 & 31345 + TNA WO 95/4240",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.8758,11.5092"
+  },
+  {
+    "id": "afr_tobruk_john_keith_sowerby",
+    "name": "Tobruk Fortress, Libya (Driver John Keith Sowerby, NX10120 — Rat of Tobruk, Jun–Jul 1941)",
+    "region": "Africa & Middle East",
+    "lat": 32.0761,
+    "lon": 23.9614,
+    "branch": "maternal",
+    "people": [
+      "Driver John Keith Sowerby, 9th Div. AIF (1905–1951)"
+    ],
+    "people_links": [
+      {
+        "id": "john_keith_sowerby_aif",
+        "name": "John Keith Sowerby (Tobruk)",
+        "kinship": "Tessa's 1st cousin once removed",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Besieged North African fortress where Tessa’s Australian cousin Driver John Keith Sowerby (NX10120, 9th Division Ammunition Company) served with 2/13 & 2/15 Battalions in June–July 1941 before fighting at First & Second El Alamein (1942) and New Guinea (1943–44).",
+    "precision": "town",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "NAA B883, NX10120 (Barcode 4847844)",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.0761,23.9614"
+  },
+  {
+    "id": "aus_madang_png_roy_sowerby",
+    "name": "Madang, Papua New Guinea (WOII Roy Austin Sowerby, NGVR / RAAF / ANGAU, d. 11 Oct 1970)",
+    "region": "Australia, New Zealand & Papua New Guinea",
+    "lat": -5.2215,
+    "lon": 145.7869,
+    "branch": "maternal",
+    "people": [
+      "WOII Roy Austin Sowerby (1908–1970)"
+    ],
+    "people_links": [
+      {
+        "id": "roy_austin_sowerby",
+        "name": "WOII Roy Austin Sowerby (PNG)",
+        "kinship": "Tessa's 1st cousin once removed",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Post-war Papua New Guinea home of Tamworth-born WWII veteran Roy Austin Sowerby (NGVR, RAAF #61747, ANGAU WOII NX201884 across Papua, New Guinea & New Britain), who died 11 October 1970 (NAA B883 Notification of Death).",
+    "precision": "town",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "NAA B883, NX201884 p. 11",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-5.2215,145.7869"
+  },
+  {
+    "id": "aus_collaroy_sowerby",
+    "name": "85 Pittwater Road, Collaroy Beach, Sydney NSW (Brett, Roy & James de Carle Sowerby)",
+    "region": "Australia, New Zealand & Papua New Guinea",
+    "lat": -33.7336,
+    "lon": 151.3005,
+    "branch": "maternal",
+    "people": [
+      "Brett Sowerby Sr. (G. B. Sowerby V)",
+      "WOII Roy Austin Sowerby",
+      "James de Carle Sowerby (RANR S/5609)"
+    ],
+    "people_links": [
+      {
+        "id": "brett_sowerby_sr_gbs5",
+        "name": "Brett Sowerby Sr.",
+        "kinship": "Tessa's 1st cousin once removed",
+        "branch": "maternal"
+      },
+      {
+        "id": "james_de_carle_sowerby_ranr",
+        "name": "J. de Carle Sowerby (RANR)",
+        "kinship": "Tessa's 2nd cousin",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "WWII Northern Beaches Sydney home shared by brothers Brett Sowerby Sr. and Roy Austin Sowerby, and listed as home of RANR sailor James de Carle Sowerby (b. 9 May 1924, H.M.A.S. Rushcutter 1941–46).",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "NAA A6770 (4538168) & B883 (5589730)",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-33.7336,151.3005"
+  },
+  {
+    "id": "sco_glasgow_macklam",
+    "name": "Glasgow, Lanarkshire, Scotland (Proven Ancestral Origin of John Macklam, c.1769–1855)",
+    "region": "Scotland",
+    "lat": 55.8642,
+    "lon": -4.2518,
+    "branch": "maternal",
+    "people": [
+      "John Macklam (c.1769–1855)",
+      "James Macklam (1801–1846)"
+    ],
+    "people_links": [
+      {
+        "id": "john_macklam_1769_scotland",
+        "name": "John Macklam (Glasgow)",
+        "kinship": "Tessa's 4× great-grandfather",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Exact Scottish city unlocked in Durham St Oswald’s 1801 Barrington register (\"Father of Glasgow, Scotland\") and echoed by TNA WO 97/489/128 (William Macklam, born Glasgow) — where Tessa’s Macklam whitesmith dynasty began before moving to Durham.",
+    "precision": "town",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "FreeREG Durham St Oswald (13 Sep 1801) & TNA WO 97/489/128",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=55.8642,-4.2518"
   }
 ];

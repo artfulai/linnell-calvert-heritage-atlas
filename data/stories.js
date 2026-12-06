@@ -398,6 +398,42 @@ window.HERITAGE_STORIES = {
           "From <strong>7 to 12 June 1645</strong> — immediately before the decisive <strong>Battle of Naseby (14 June 1645)</strong> — <strong>King Charles I</strong> lodged at The Wheatsheaf Inn in Daventry while his Royalist army camped on Borough Hill and posted guards at <strong>Whilton Bridge, Crick, and Bugbrooke</strong>, the exact Northamptonshire parishes of [[tudor_linnells_1520|Roger Lynnell]] (Whilton, d. 1654) and [[edward_whitmell_1653|Edward Whitmell]] (Crick/Maidford, d. 1652). Six years later (1651–52), on the opposite half of the tree, [[ogilvy_dunnottar_1651|Sir George Ogilvy]] held <strong>Dunnottar Castle</strong> to smuggle Scotland’s Crown Jewels away from <strong>Oliver Cromwell’s</strong> New Model Army.",
           "Two and a half centuries later in China, Sowerby cousin [[rev_arthur_sowerby_china|Rev. Arthur Sowerby]] narrowly escaped Governor Yuxian’s <strong>9 July 1900 Taiyuan Massacre</strong> (ordered under <strong>Empress Dowager Cixi’s</strong> Boxer decree) solely because he was on English furlough; forty-two years later, his explorer son [[arthur_de_carle_sowerby|Arthur de Carle Sowerby]] survived Kempeitai Bridge House interrogation, Shanghai’s strict <strong>Haiphong Road Camp</strong> (alongside <em>Sin City</em> journalist Ralph Shaw), and <strong>Lincoln Avenue Camp</strong> — liberated in August 1945 by the U.S. OSS parachute mission <strong>Operation Sparrow</strong>."
         ]
+      },
+      {
+        "heading": "15. Five Miles from Nuneaton, Stockport Neighbours & Easter Monday at Arras (1805–1965)",
+        "badge": "THREE NEW CROSS-TREE OVERLAPS · WARWICKSHIRE, STOCKPORT & ARRAS",
+        "branch": "shared",
+        "paragraphs": [
+          "<strong>Atherstone, Warwickshire (1805–1809):</strong> Nearly a century and a half before Geoff and Tessa met, Tessa’s maternal 3× great-grandfather <strong>[[rev_thomas_hitchen|Rev. Thomas Hitchin]]</strong> (1772–1858) led the Independent Chapel at <strong>Atherstone, Warwickshire</strong> (<code>TNA RG4/3201</code>) — literally <strong>five miles up Watling Street from Geoff’s home town of Nuneaton</strong>, and barely fifteen miles from Geoff’s Linnell, Whitmell, and Wells forebears in Daventry and Crick!",
+          "<strong>9 April 1917 — The Exact Same Battle of Arras:</strong> On Easter Monday, 9 April 1917 (Day 1 of the Battle of Arras), Geoff’s grandfather <strong>[[harry_charles_linnell|Pte. 11350 Harry Charles Linnell]]</strong> (1st Bn. Royal Warwickshire Regiment, 4th Division — First Battle of the Scarpe) fought in the exact same opening offensive where Tessa’s great-uncle <strong>[[alfred_joseph_macklam|Pte. Alfred Joseph Macklam]]</strong> (10th Bn. Durham Light Infantry) fell at Tilloy-les-Mofflaines!",
+          "<strong>Stockport & Chesham Convergences (1950s–1965):</strong> Double-decorated WWI hero <strong>[[albert_cyril_calvert|Capt. Albert Cyril Holcombe Calvert, M.C.]]</strong> settled at <em>19 The Drive, Arden Park, Bredbury</em> and died on 8 October 1965 at <strong>St. Thomas Hospital, Stockport</strong> — in the exact town where Geoff Linnell grew up alongside his parents and Uncle Frank Kay! Meanwhile, Geoff’s adopted uncle <strong>[[frederick_kay_uncle_fred|Uncle Fred Kay]]</strong> built Britain’s famous <em>Kayenco</em> boilers at <strong>Nashleigh Works, Chesham, Bucks</strong> — barely <strong>five miles from Tessa’s 1944 birthplace in Berkhamsted</strong>!"
+        ],
+        "media": [
+          {
+            "src": "photos/clippings/news_1960_kayenco_allied_ironfounders.jpg",
+            "caption": "Buckinghamshire Examiner (4 Mar 1960): Uncle Fred’s Chesham boiler factory acquired by Allied Ironfounders — right beside news from Berkhamsted, Tessa’s birthplace!"
+          }
+        ]
+      },
+      {
+        "heading": "16. Charles Darwin’s 34 Letters to Our Sowerby Ancestors & The Double Duke of York Royal Link (1767–1868)",
+        "badge": "SCIENTIFIC & ROYAL HISTORY · DARWIN, GREENWICH & THE OLD BAILEY",
+        "branch": "maternal",
+        "paragraphs": [
+          "<strong>34 Surviving Darwin–Sowerby Letters (1844–1868):</strong> Verified directly in the <em>Darwin Correspondence Project</em>: Charles Darwin sat at Tessa’s 3× great-grandfather <strong>[[gb_sowerby_1|G. B. Sowerby I]]</strong>’s table in November 1845 sorting his <strong>HMS <em>Beagle</em></strong> South American &amp; Galápagos fossil shells (paying him <code>£4 10s.</code> on 15 Dec 1845, <code>DCP-LETT-926/934</code>, and getting lightly teased in <code>DCP-LETT-939</code>: <em>\"the latin of Darwin is Darvinius—that of Sowerby—Soverbius\"</em>). Darwin went on to exchange 19 letters with <strong>[[james_de_carle_sowerby|James de Carle Sowerby]]</strong> (1850–51, NHM <code>L MSS SOWERBY COLL/C68</code>) and 5 letters with Tessa’s 2× great-grandfather <strong>[[gb_sowerby_2|G. B. Sowerby II]]</strong> right up to <em>The Descent of Man</em> (1868, <code>DCP-LETT-5887</code>)!",
+          "<strong>The Double Duke of York Royal Connection:</strong> Tessa’s 5× great-grandfather <strong>[[de_carle_brettingham|Matthew Brettingham the Elder]]</strong> designed <strong>His Royal Highness the Duke of York’s Palace in Pall Mall</strong> (British Museum <code>1880,1113.2157</code>) — while Tessa’s 4× great-grandfather <strong>[[nicholas_meredith_bond_st|Nicholas Meredith]]</strong> was appointed <strong>Optical &amp; Mathematical Instrument Maker to HRH the Duke of York</strong> (1789), crafting the gleaming c.1791 brass sextant preserved at Greenwich (<code>NAV1109</code>) and publishing <em>Rudiments of Chemical Philosophy</em> (1810) right next door to James Sowerby in Lambeth!",
+          "<strong>Two Verbatim Spoken Voices at the Old Bailey (1788 &amp; 1838):</strong> We can literally hear two direct maternal ancestors speak under oath at the Old Bailey: <strong>Nicholas Meredith</strong> on 7 May 1788 (<code>t17880507-9</code>: <em>\"the prisoner came in my shop, about eight in the morning, while I was shaving myself\"</em>) and his son-in-law <strong>G. B. Sowerby I</strong> on 2 April 1838 (<code>t18380402-993</code>), returning a rare stolen British Museum shell because his daughter had drawn it: <em>\"I believe I am considerably versed in shells—I never saw such a one as this before.\"</em>"
+        ],
+        "media": [
+          {
+            "src": "photos/historical/meredith_1791_brass_sextant_rmg.jpg",
+            "caption": "National Maritime Museum, Greenwich (NAV1109): Surviving c.1791 brass sextant by Tessa’s 4× great-grandfather Nicholas Meredith, Royal Instrument Maker to the Duke of York."
+          },
+          {
+            "src": "photos/historical/brettingham_york_house_pall_mall_bm.jpg",
+            "caption": "British Museum (1880,1113.2157): Pall Mall Palace of HRH the Duke of York, designed by Tessa’s 5× great-grandfather Matthew Brettingham."
+          }
+        ]
       }
     ]
   },
@@ -444,7 +480,8 @@ window.HERITAGE_STORIES = {
         "branch": "paternal",
         "paragraphs": [
           "On Geoffrey’s maternal-paternal side, the Lancashire Burches, Kays, and Dublin–Manchester Donnavens chased every wave of British technology for nearly two centuries — launching a newly discovered chain of patent-holding inventors. Starting with Heywood’s very first cotton-spinning mill at Wrigley Brook (1777) under [[john_hilton_kay|John Hilton Kay]] of Heywood Hall, his neighbour on Queen Street, Heywood was Gas Works Manager <strong>[[richard_burch_1837|Richard Burch]]</strong> (c.1800–1870, newly unlocked through Winifred Kay’s handbag!) — holder of <strong>British Patent No. 7301 (1837)</strong> for the ingenious oscillating-cylinder opposed-piston steam locomotive! When Richard’s daughter [[mary_ann_burch_kay|Mary Ann Burch]] wed [[hilton_kay|Hilton Kay]] in 1852, Hilton pivoted fearlessly after an 1851 cotton bankruptcy into vulcanized India rubber alongside East London’s Silvertown founder Stephen William Silver (1863). Both surviving sons carried the polymer frontier forward: [[robert_dawson_kay|Robert Dawson Kay]] managed the Garment &amp; Mechanical Departments at Warrington’s Castle Rubber Works (1887), won five British and German patents (including an 1887 German life-saving breathing valve), and weathered a 1901 boiler explosion at Gee Cross’s Alpha Rubber Works, while [[alfred_hilton_kay|Alfred Hilton Kay]] was personally wooed back to Retford’s Victoria Works in 1883 and 1885 by Northern Rubber Co. chief Francis (‘Frank’) Pegler (co-founder of Peglers Valves and grandfather of <em>Flying Scotsman</em> saviour Alan Pegler!).",
-          "Marrying straight into that drive was Dublin machinist [[james_nicholas_donnaven|James Nicholas Donnaven]], who won UK Roller-Skate Patent 1701 at the height of 1876 ‘Rinkomania’, ran Manchester’s Lever Street steam sawmills, and invented the automatic Simplex Bar Tap (1886). His son [[albert_nicholas_donovan|Albert Nicholas Donovan]] founded Donovan (Shopfitters) Ltd. on Slough Trading Estate (1928) before serving as Works Manager to Messrs. Barker at Slough crafting solid-walnut Art Deco store counters — while nephew [[frank_kay_uncle_frank|Uncle Frank Kay]] chaired Frederick Kay (Engineering) Ltd. in Chesham, manufacturing the celebrated cream-enamel ‘Kayenco Superb’ automatic gas-fired central heating boilers across 1950s–60s Britain."
+          "Marrying straight into that drive was Dublin machinist [[james_nicholas_donnaven|James Nicholas Donnaven]], who won UK Roller-Skate Patent 1701 at the height of 1876 ‘Rinkomania’, ran Manchester’s Lever Street steam sawmills, and invented the automatic Simplex Bar Tap (1886). His son [[albert_nicholas_donovan|Albert Nicholas Donovan]] founded Donovan (Shopfitters) Ltd. on Slough Trading Estate (1928) before serving as Works Manager to Messrs. Barker at Slough crafting solid-walnut Art Deco store counters — while nephew [[frank_kay_uncle_frank|Uncle Frank Kay]] chaired Frederick Kay (Engineering) Ltd. in Chesham, manufacturing the celebrated cream-enamel ‘Kayenco Superb’ automatic gas-fired central heating boilers across 1950s–60s Britain.",
+          "<strong>Brothers in Enterprise — Uncle Frank Kay (£46,166) &amp; Uncle Fred’s <em>Kayenco</em> Boilers (1938–1968):</strong> Geoff’s uncle <strong>[[frank_kay_uncle_frank|Frank Kay]]</strong> — the 1913 canal rescuer and 1918 gas-blinded Special Brigade RE chemist — rose to chair <strong>five companies</strong> (Frank Kay Ltd., Walton’s Property Repairing, Townfield Hall Hotel Altrincham, Brearley’s Ice Cream, and co-directing adopted brother <strong>[[frederick_kay_uncle_fred|Uncle Fred Kay]]</strong>’s <em>Frederick Kay Engineering Ltd.</em>), polled <strong>14,266 votes</strong> as 1950 Conservative Parliamentary Candidate for Farnworth against Education Minister George Tomlinson, and left <strong>£46,166</strong> at Poulton-le-Fylde in 1968! Meanwhile Uncle Fred’s <em>Kayenco</em> works at Chesham grew into <em>\"one of the largest manufacturers of domestic gas boilers in the country\"</em> before Aga/Rayburn maker Allied Ironfounders acquired it in 1960 and consolidated it alongside the historic <strong>Coalbrookdale Co. Ltd.</strong> (1963)."
         ],
         "media": [
           {
@@ -462,6 +499,10 @@ window.HERITAGE_STORIES = {
           {
             "src": "photos/historical/slough_trading_estate.jpg",
             "caption": "Slough Trading Estate — home of Albert Nicholas Donovan’s bespoke shopfitting plant and Messrs. Barker’s Slough works."
+          },
+          {
+            "src": "photos/clippings/news_1948_frank_kay_farnworth_candidate.jpg",
+            "caption": "Midland Counties Tribune (8 Oct 1948): Uncle Frank Kay’s 5-company business empire & Parliamentary nomination for Farnworth."
           }
         ]
       },
@@ -792,6 +833,21 @@ window.HERITAGE_STORIES = {
           {
             "src": "photos/historical/camborne_wwi_plaque_cecil_calvert.jpg",
             "caption": "Original brass Camborne Mining School WWI Memorial Plaque literally inscribed ‘C. F. H. CALVERT. S.STF.R.’ (left column, 10th name)."
+          }
+        ]
+      },
+      {
+        "heading": "M7. The Six-Man Aris Prison-Governor Dynasty — Clerkenwell to Sandwich Gaol (1794–1855)",
+        "badge": "MATERNAL THREAD · HOME OFFICE ARCHIVES & HANSARD",
+        "branch": "maternal",
+        "paragraphs": [
+          "Cross-referencing the 1851 Sandwich Gaol Census (revealing Tessa’s 3× great-grandfather <strong>[[thomas_aris_sr_sandwich|Thomas Aris]]</strong> was born c.1804 in <strong>Clerkenwell, Middlesex</strong>) against TNA Home Office papers and Hansard uncovered an astonishing <strong>six-man prison-keeping dynasty</strong> stretching from London’s infamous <strong>Coldbath Fields Prison, Clerkenwell</strong> to Kent’s Cinque Ports!",
+          "As Sir Francis Burdett complained in the House of Commons on <strong>3 July 1812</strong>, Governor <strong>Thomas Aris</strong> of Coldbath Fields (1794–1810) <em>\"had made a sort of family compact of the business\"</em> — employing sons <strong>James Aris</strong> (1800) and <strong>Daniel Aris</strong> (<code>HO 42/108/52</code>), alongside <strong>Benjamin Aris</strong> at Clerkenwell New Prison (1800), <strong>Samuel Aris</strong> as Keeper of St Augustine’s Gaol, Canterbury (1809–1821), and <strong>William Aris</strong> (1842) &amp; our Clerkenwell-born <strong>Thomas Aris</strong> as Governor of Sandwich Gaol (1830–1855) with Queenborough-born Matron <strong>[[emily_hall_aris|Emily (Hall) Aris]]</strong> — raising both Tessa’s 2× great-grandfather <strong>[[thomas_aris|Thomas Aris Jr.]]</strong> (1833) and Royal Navy boy <strong>[[john_aris_rn_1843|John Harris Aris]]</strong> (1843) right inside Sandwich Jail!"
+        ],
+        "media": [
+          {
+            "src": "photos/clippings/tna_adm139_john_harris_aris_1857_sig.jpg",
+            "caption": "TNA ADM 139/348/34723 (26 Oct 1857): Royal Navy consent form for 14-year-old John Harris Aris (\"In the Sandwich Jail, of which his Father was Governor\") signed by Matron Emily Aris."
           }
         ]
       }
