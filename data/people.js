@@ -596,7 +596,8 @@ window.HERITAGE_PEOPLE = [
       "In 1786 he married [[anne_brettingham_de_carle|Anne Brettingham de Carle]], uniting London natural science with Norwich's Huguenot and Palladian artistry. Their sons [[gb_sowerby_1|George Brettingham Sowerby I]] and James de Carle Sowerby (who studied chemistry beside Michael Faraday and co-founded the Royal Botanic Society in Regent's Park) carried his museum and publishing house into the Victorian age.",
       "HISTORICAL INTERSECTION — TWO STREETS FROM WILLIAM BLAKE FOR AN ENTIRE DECADE (1790–1800): Thirty years before [[edward_calvert_artist|Edward Calvert]] and painter John Linnell joined William Blake's circle ('The Ancients'), James Sowerby lived and built his museum at 2 Mead Place, Lambeth (1786–1822) while William Blake lived two streets away at 13 Hercules Buildings, Lambeth (1790–1800) — engraving Songs of Experience and 'The Tyger' barely a four-minute walk from Sowerby's front door.",
       "One of the most extraordinary stories uncovered by the 1710–1855 newspaper sweep is James Sowerby's imperial meteorite sword (Royal Cornwall Gazette, 29 January 1820): in June 1814, during Tsar Alexander I of Russia's triumphal visit to London, Sowerby presented the Emperor with a sword forged from South African meteoric iron inscribed 'This iron having fallen from the heavens...' — and in May 1819 the Tsar rewarded Sowerby with a superb emerald-and-diamond ring. Following James's death on 25 October 1822, his Morning Post obituary (28 October 1822) was syndicated across eleven British newspapers.",
-      "METEORITE SWORD & V&A 1781 JUG PRIMARY ARCHIVES: (1) V&A Museum C.90-1985 (Room 143, Given by Mrs M. J. Miller) preserves the extraordinary 1781 salt-glazed stoneware jug modelled for James Sowerby in Lambeth by future brother-in-law [[robert_de_carle_jr|Robert Brettingham de Carle]], sculpted with a triton-spout and front cartouche 'James Sowerby / 1781'. (2) James Sowerby's own published paper in The Philosophical Magazine (Vol. 55, No. 261, Jan 1820, pp. 49–52) records forging his 2-foot meteorite-iron sword in 10 hours in June 1814 from a 10%-nickel Cape of Good Hope meteorite slice, engraving 'This iron having fallen from the heavens...' beneath the Russian eagle, and receiving Tsar Alexander I's emerald-and-diamond ring via Minister Kosodawlew (16 May 1819). (3) Married 2nd wife [[mary_catherine_reynolds_sowerby|Mary Catherine Reynolds]] on 8 Dec 1819 at Lambeth St Mary (TNA PROB 11/1664/145)."
+      "METEORITE SWORD & V&A 1781 JUG PRIMARY ARCHIVES: (1) V&A Museum C.90-1985 (Room 143, Given by Mrs M. J. Miller) preserves the extraordinary 1781 salt-glazed stoneware jug modelled for James Sowerby in Lambeth by future brother-in-law [[robert_de_carle_jr|Robert Brettingham de Carle]], sculpted with a triton-spout and front cartouche 'James Sowerby / 1781'. (2) James Sowerby's own published paper in The Philosophical Magazine (Vol. 55, No. 261, Jan 1820, pp. 49–52) records forging his 2-foot meteorite-iron sword in 10 hours in June 1814 from a 10%-nickel Cape of Good Hope meteorite slice, engraving 'This iron having fallen from the heavens...' beneath the Russian eagle, and receiving Tsar Alexander I's emerald-and-diamond ring via Minister Kosodawlew (16 May 1819). (3) Married 2nd wife [[mary_catherine_reynolds_sowerby|Mary Catherine Reynolds]] on 8 Dec 1819 at Lambeth St Mary (TNA PROB 11/1664/145).",
+      "LINNEAN SOCIETY ARCHIVES (308 RECORDS): The Linnean Society of London preserves 308 original James Sowerby manuscripts (1790–1826), including his correspondence with Linnean founder Sir James Edward Smith (JES/JS), Fellowship Certificates (DA/ENG/1/CR/3 1790 & CR/6 1793), and original fossil-shell watercolour paintings (DA/ENG/2/SP/1117)."
     ],
     "parents": [
       "john_sowerby_1718"
@@ -767,7 +768,10 @@ window.HERITAGE_PEOPLE = [
       }
     ],
     "tier": "featured",
-    "kinship": "Tessa's 3× great-grandfather"
+    "kinship": "Tessa's 3× great-grandfather",
+    "facts": [
+      "Linnean Society Fellowship Certificate DA/ENG/1/CR/24 (1811) & papers SP/1105 (1818), SP/1106 (1846)"
+    ]
   },
   {
     "id": "edward_calvert_artist",
@@ -1110,7 +1114,8 @@ window.HERITAGE_PEOPLE = [
       "Eldest son of [[gb_sowerby_1|G. B. Sowerby I]], George Brettingham Sowerby II married Margaret Hitchen (daughter of Rev. Thomas Hitchen) on Christmas Day 1835. He achieved scientific immortality as Charles Darwin's trusted illustrator — staying at Down House while engraving the intricate plates for Darwin's barnacle monographs (1851–54) and collaborating directly on woodcuts for The Variation of Animals and Plants under Domestication (1868).",
       "In 1867 he described Lake Nyasa freshwater mussel Anodon subreniformis collected in the Zambezi/Shire basin opened by David Livingstone — one of the twin real historical roots behind our family's 'Livingstone connection.' His monumental Thesaurus Conchyliorum was completed by his son [[gb_sowerby_3|G. B. Sowerby III]].",
       "Widespread obituaries following his July 1884 death at 'Brettingham Cottage, Wood-green' (Herald of Wales, 2 Aug 1884, p. 8; St James's Gazette, 30 Jul 1884; North London News, 9 Aug 1884) celebrated his monumental 'Thesaurus Conchyliorum' (1842–71), 'Popular Guide to the Aquarium' (1857), and his filial devotion in completing the final two parts of his grandfather [[james_sowerby|James Sowerby]] and Dr. Leach's 'Malacostraca' in 1875 — fifty-three years after James's death.",
-      "FIVE SURVIVING LETTERS WITH CHARLES & EMMA DARWIN (1846–1868) & 1884 PROBATE: Collaborated directly with Charles Darwin across twenty-two years (DCP-LETT-969, 13843, 4251, 5250, 5887) — from Geological Observations on South America (1846) and Cirripedia (1850), to Emma & Charles Darwin’s anti-cruelty pamphlet (1863), The Variation of Animals and Plants under Domestication (19 Oct 1866: \"I am much pleased with the whole lot & thank you sincerely\"), and supplying molluscan sexual-dimorphism evidence for The Descent of Man (17 Feb 1868)! Married [[margaret_hitchen_sowerby|Margaret Hitchin]] on Christmas Day 1835 at Totteridge, Herts (witnesses William Hitchin & Sarah Judith Sowerby); in 1861 at 32 Great Russell Street daughters Jane (21) and Ellen (19) hand-coloured Sowerby plates alongside 17-year-old G. B. Sowerby III. Died 25 July 1884 at Brettingham Cottage, Wood Green, leaving Personal Estate £266 to widow Margaret (Proved 6 Sep 1884, folio 436)."
+      "FIVE SURVIVING LETTERS WITH CHARLES & EMMA DARWIN (1846–1868) & 1884 PROBATE: Collaborated directly with Charles Darwin across twenty-two years (DCP-LETT-969, 13843, 4251, 5250, 5887) — from Geological Observations on South America (1846) and Cirripedia (1850), to Emma & Charles Darwin’s anti-cruelty pamphlet (1863), The Variation of Animals and Plants under Domestication (19 Oct 1866: \"I am much pleased with the whole lot & thank you sincerely\"), and supplying molluscan sexual-dimorphism evidence for The Descent of Man (17 Feb 1868)! Married [[margaret_hitchen_sowerby|Margaret Hitchin]] on Christmas Day 1835 at Totteridge, Herts (witnesses William Hitchin & Sarah Judith Sowerby); in 1861 at 32 Great Russell Street daughters Jane (21) and Ellen (19) hand-coloured Sowerby plates alongside 17-year-old G. B. Sowerby III. Died 25 July 1884 at Brettingham Cottage, Wood Green, leaving Personal Estate £266 to widow Margaret (Proved 6 Sep 1884, folio 436).",
+      "EXACT 1884 PROBATE CALENDAR & LINNEAN FELLOWSHIP (DA/ENG/1/CR/57, 1844): Principal Probate Registry (1884, p. 116, fol. 736): \"The Will of George Brettingham Sowerby late of Brettingham Cottage Middleton-road Wood Green in the County of Middlesex Gentleman who died 25 July 1884 at Brettingham Cottage was proved at the Principal Registry by Margaret Sowerby of Brettingham Cottage Widow the Relict the sole Executrix. Personal Estate £266.\""
     ],
     "parents": [
       "gb_sowerby_1"
@@ -1198,7 +1203,10 @@ window.HERITAGE_PEOPLE = [
       }
     ],
     "tier": "featured",
-    "kinship": "Tessa's great-grandfather"
+    "kinship": "Tessa's great-grandfather",
+    "facts": [
+      "Linnean Society Fellowship Certificate DA/ENG/1/CR/101 (1888)"
+    ]
   },
   {
     "id": "eliza_clara_easley",
@@ -1789,7 +1797,8 @@ window.HERITAGE_PEOPLE = [
       "2 MAY 1924 HODGSON & CO. AUCTION OF CAPTAIN COOK'S 1768 LETTER & GWENDOLINE SCHALLEAUX: NZ Papers Past (NZ Herald 21 Apr 1924 p. 9; Auckland Star 13 May 1924 p. 5) confirms John & George Calvert's Australasian library sold at Messrs. Hodgson & Co., Chancery Lane on 2 May 1924 for £1,100 — Captain Cook's 30 Nov 1768 Rio de Janeiro Endeavour letter selling to a Park Lane resident for £36 (alongside Phelps Sydney drawings £86). Separately, June 1937 Oxfordshire press shows George posting £50 bail surety for his 1939 Ludgershall companion Gwendoline J. Schalleaux (1896–1984, ATS stamp collector).",
       "EXACT 1959 PROBATE CALENDAR (001070_calver_1959.pdf, p. 223): Died 11 February 1959 at Stoke Mandeville Hospital, Aylesbury (of \"The Ramblers\", Ludgershall, Bucks); Administration (intestate) granted London 10 April 1959 to surviving daughters Iris Clara and Marjorie Joan Thompson — total estate just £1,889 12s. (explaining why his earlier 1919 philatelic prosperity did not carry down to Mary and Tessa).",
       "OVER FORTY VERIFIED PATENTS ACROSS NINE COUNTRIES (1905–1921): Wave 7 sweeps of Google Patents, Espacenet, The London Gazette, Grace's Guide, and the Science Museum reveal Tessa's grandfather as an extraordinary Edwardian and Great War inventor! After an early electrical & motor-car engineering venture at 12 Woodville Rd, Mildmay Park & 487 Kingsland Rd (1902–03, LG 27518 p.499), he joined electrical pioneer Charles Orme Bastian at The Bastian Meter Co. Ltd., BARTHOLOMEW WORKS, LAWFORD ROAD, KENTISH TOWN (1905–1907) — co-patenting 12 British plus US (US908378A), Swiss, French & Austrian patents on glass-to-conductor seals, mercury-vapour lamps, and electrolytic electricity meters (a surviving Bastian Meter sits in the Science Museum, Object 1953-124). Crucially, Lawford Road was the EXACT street where his future wife [[ideal_rose_bedford|Ideal Rose Bedford]]'s family lived at No. 25 — explaining how George and Ideal Rose met before marrying in October 1906!",
-      "\"THE METROPOLITAN LABORATORIES\" (100 EVERING ROAD, STOKE NEWINGTON, 1907–1917) & \"ELMHURST\" (TWICKENHAM PARK, 1917–1921): Styled \"Scientist\" at The Metropolitan Laboratories, 100 Evering Road, George patented 20+ inventions across Britain, the USA, France, Canada, Australia, Spain, Denmark & Austria — including Mechanical Decarbonising Syndicate engine tools (US967724A, US1053007A, TNA BT 31/32083/113312), catalytic oil hydrogenation (US1123092A, US1142668A), high-pressure catalytic ammonia synthesis (GB191410612A), flameless catalytic formaldehyde manufacture (GB191500814A / US1213740A), synthetic phenol-formaldehyde tannins (GB108262A), and catalytic cyanide via iron carbonyl (GB116365A). From Nov 1917 to 1921 at \"Elmhurst\", Arlington Road, Twickenham Park (just two miles from where Geoff's Uncle Fred Kay later lived!), he patented 11 more wartime & postwar inventions including portable hospital & operating-theatre formaldehyde disinfectors (GB126479A), vitamin-preserving vegetable extracts (GB127950A), 1,100°C Cronite rotary cyanogen retorts (GB140484A), magnetic-flux incandescent lamps (GB150484A), and semi-colloidal coal-in-oil fuels (GB163797A). (Note on Philatector: UK patent audit proved GB522018A \"Philatector\" was filed by Muswell Hill inventor Herman Levy in 1938 and marketed by George's stamp-dealer cousins H. & A. Wallace.)"
+      "\"THE METROPOLITAN LABORATORIES\" (100 EVERING ROAD, STOKE NEWINGTON, 1907–1917) & \"ELMHURST\" (TWICKENHAM PARK, 1917–1921): Styled \"Scientist\" at The Metropolitan Laboratories, 100 Evering Road, George patented 20+ inventions across Britain, the USA, France, Canada, Australia, Spain, Denmark & Austria — including Mechanical Decarbonising Syndicate engine tools (US967724A, US1053007A, TNA BT 31/32083/113312), catalytic oil hydrogenation (US1123092A, US1142668A), high-pressure catalytic ammonia synthesis (GB191410612A), flameless catalytic formaldehyde manufacture (GB191500814A / US1213740A), synthetic phenol-formaldehyde tannins (GB108262A), and catalytic cyanide via iron carbonyl (GB116365A). From Nov 1917 to 1921 at \"Elmhurst\", Arlington Road, Twickenham Park (just two miles from where Geoff's Uncle Fred Kay later lived!), he patented 11 more wartime & postwar inventions including portable hospital & operating-theatre formaldehyde disinfectors (GB126479A), vitamin-preserving vegetable extracts (GB127950A), 1,100°C Cronite rotary cyanogen retorts (GB140484A), magnetic-flux incandescent lamps (GB150484A), and semi-colloidal coal-in-oil fuels (GB163797A). (Note on Philatector: UK patent audit proved GB522018A \"Philatector\" was filed by Muswell Hill inventor Herman Levy in 1938 and marketed by George's stamp-dealer cousins H. & A. Wallace.)",
+      "1924 NEW ZEALAND PRESS ON THE £1,100 CAPTAIN COOK SALE & SCIENCE MUSEUM BASTIAN METER: Contemporary New Zealand reports (New Zealand Herald 21 Apr 1924 p. 9; Auckland Star 13 May 1924 p. 5) detail the 2 May 1924 Hodgson & Co. London auction of \"the collection of books, prints, maps, and sketches... formed originally by the late John Calvert while he lived in Australia, and since augmented by his nephew, George Calvert,\" which realised £1,100 (with Cook's 1768 Endeavour letter bought by a Park Lane collector before eventually entering Auckland Libraries as GMS-184). Meanwhile the Science Museum holds a surviving 1900 electrolytic electricity supply meter manufactured by George's 1905–07 workplace, The Bastian Meter Co. Ltd. (Object 1953-124)."
     ],
     "parents": [
       "gb_sowerby_3",
@@ -1840,6 +1849,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/patent_1906_bastian_calvert_us908378.jpg",
         "caption": "USPTO Patent Blueprint US908378 (filed 19 Oct 1906, patented 29 Dec 1908) — C. O. Bastian & G. Calvert (Bartholomew Works, Lawford Road), Hermetically Sealing Conductors in Glass"
+      },
+      {
+        "src": "photos/historical/bastian_meter_1900_science_museum.jpg",
+        "caption": "Science Museum Object 1953-124 — Electrolytic electricity supply meter manufactured by The Bastian Meter Co. Ltd. (Bartholomew Works, Lawford Road, where George Calvert co-patented 12+ inventions 1905–07)"
+      },
+      {
+        "src": "photos/clippings/nz_1924_auckland_star_calvert_cook_sale.jpg",
+        "caption": "Auckland Star (13 May 1924, p. 5) — \"COOK VOYAGES / JOHN CALVERT'S COLLECTION\": £1,100 London sale of John & George Calvert's Australasiana & Captain Cook 1768 letter"
       }
     ]
   },
@@ -5964,7 +5981,8 @@ window.HERITAGE_PEOPLE = [
       "Geoffrey's notes beneath the Altrincham album confirm both the family oral history verified by our 1921 Census ('adopted son, b. Birmingham') and the name of Uncle Fred's son pictured at his wedding: Bryan.",
       "WINIFRED'S HANDBAG & 1911/1921 CENSUS TRIANGULATION (1910–1925): The original 1911 Census scan for 20 Attleborough Road (RG14PN18464, 2 April 1911) lists Row 10 as 'Freddy Kay, Adopted Son, 11 months, born Warwickshire Birmingham' (with Eliza Ann confirming exactly 7 biological children born and living — ruling out Freddy as her 8th child, while zero 1909–10 Fred Kay civil births exist in Birmingham/Nuneaton, indicating registration under another birth surname). Paired with the 1921 Census (age 11y) and three Liverpool Victoria books (age 10 on 19.6.20, age 14 on 5.4.24, age 15 on 15.8.25), his birth locks to April–May 1910. Struck out of Uncle Frank's 5.4.24 Funeral Expenses book under Section 3 of the Industrial Assurance Act 1923 (though legally retained on grandmother Eliza Ann's & mother Marion's books as Policy N/3 202512), 15-year-old Fred opened his OWN Own-Life monthly policy (4/3 every four weeks, Table 10A) on 15 August 1925 — giving his address as '8 Attleboro Rd Nuneaton' and pinpointing the exact 1924–25 window when widow Eliza Ann moved the family six doors down from No. 20 to No. 8!",
       "OVERNIGHT BIOGRAPHY & KAYENCO EMPIRE CRACKED: 1911 & 1921 Nuneaton censuses (20 Attleborough Rd) identify Frederick ('Freddy') Kay (b. 8 Apr 1910 Birmingham) as 'Adopted son' of Alfred Hilton Kay & Eliza Ann Donnaven; the 1939 Register (60 Rosecroft Gardens, Twickenham, RG101/0935K) lists him as a Certificated Electrical Engineer & Heating/Air Equipment Executive (later remarrying Eve in London). The Buckinghamshire Examiner (12 Aug 1949 p. 1 & 17 Feb 1961 p. 8, 'KAY'S LEAD THE COUNTRY') traces how Managing Director Frederick Kay (with brother [[frank_kay_uncle_frank|Frank Kay]] as Chairman) moved Frederick Kay (Engineering) Ltd. from a converted stable at King's Cross to Nashleigh Works, Chesham in 1949, expanded 20-fold, pioneered welded-steel 'Kayenco' boilers (1951) and flame-failure safety devices exported worldwide, before joining Allied Ironfounders Ltd. in late 1960.",
-      "KAYENCO NATIONAL BREAKTHROUGH (1931–1964): Married first Dorothy F. Liggins in Q2 1931 (Rugby 6D/1735; son [[john_fl_kay_1932|John F. L. Kay]], Q1 1932 Rugby); by the 1939 Register lived at 60 Rosecroft Gardens, Twickenham as \"Certificated Electrical Engineer, Executive Position, Manufacturer Heating & Air [Conditioning]\" — and by December 1945 was noted in family notices as \"Fred & Eve Kay of London\". Backed by elder brother [[frank_kay_uncle_frank|Uncle Frank Kay]] as co-director, Frederick Kay (Engineering) Ltd. launched \"Kayenco\" gas-fired boilers by October 1948 (Coventry Evening Telegraph, 11 Oct 1948) and expanded to Nashleigh Works, Chesham, Buckinghamshire (five miles from Tessa’s birthplace in Berkhamsted!). On 4 March 1960 the Buckinghamshire Examiner reported that Allied Ironfounders Ltd. (makers of Aga and Rayburn) had acquired Frederick Kay (Engineering) Ltd. — praising it as \"one of the largest manufacturers of domestic gas boilers in the country\" — before consolidating it on 24 June 1963 right alongside the historic Coalbrookdale Co. Ltd. (London Gazette 43047, 5 Jul 1963)."
+      "KAYENCO NATIONAL BREAKTHROUGH (1931–1964): Married first Dorothy F. Liggins in Q2 1931 (Rugby 6D/1735; son [[john_fl_kay_1932|John F. L. Kay]], Q1 1932 Rugby); by the 1939 Register lived at 60 Rosecroft Gardens, Twickenham as \"Certificated Electrical Engineer, Executive Position, Manufacturer Heating & Air [Conditioning]\" — and by December 1945 was noted in family notices as \"Fred & Eve Kay of London\". Backed by elder brother [[frank_kay_uncle_frank|Uncle Frank Kay]] as co-director, Frederick Kay (Engineering) Ltd. launched \"Kayenco\" gas-fired boilers by October 1948 (Coventry Evening Telegraph, 11 Oct 1948) and expanded to Nashleigh Works, Chesham, Buckinghamshire (five miles from Tessa’s birthplace in Berkhamsted!). On 4 March 1960 the Buckinghamshire Examiner reported that Allied Ironfounders Ltd. (makers of Aga and Rayburn) had acquired Frederick Kay (Engineering) Ltd. — praising it as \"one of the largest manufacturers of domestic gas boilers in the country\" — before consolidating it on 24 June 1963 right alongside the historic Coalbrookdale Co. Ltd. (London Gazette 43047, 5 Jul 1963).",
+      "TWO VERIFIED BRITISH BOILER PATENTS & \"THE HAVEN, BOURNE END, BUCKINGHAMSHIRE\" (1959–1967): Wave 8 patent research recovered two British patents invented by Uncle Fred: (1) GB899892A (\"Improvements in or relating to sectional boilers\", filed 19 October 1959 from Frederick Kay (Engineering) Ltd., Nashleigh Works, Chesham, pub. 27 June 1962 — transferred under Section 17(1) to Allied Ironfounders Ltd., 28 Brook St, London W.1), featuring a zig-zag combustion-gas passage between opposed sloping water chambers; and (2) GB1081002A (\"Improvements in or relating to heating appliance\", filed 8 January 1965, pub. 31 August 1967), revealing Uncle Fred's exact 1965 Buckinghamshire residence: \"FREDERICK KAY, of The Haven, Bourne End, Buckinghamshire\"!"
     ],
     "parents": [
       "marion_kay_perry"
@@ -5976,7 +5994,16 @@ window.HERITAGE_PEOPLE = [
       }
     ],
     "tier": "featured",
-    "kinship": "Geoff's uncle / cousin"
+    "kinship": "Geoff's uncle / cousin",
+    "facts": [
+      "Patents GB899892A (1959, Chesham sectional boiler) & GB1081002A (1965, \"The Haven, Bourne End, Buckinghamshire\")"
+    ],
+    "gallery": [
+      {
+        "src": "photos/clippings/patent_1959_fred_kay_kayenco_gb899892.jpg",
+        "caption": "British Patent GB899892A (filed 19 Oct 1959) — Frederick Kay (Nashleigh Works, Chesham), Kayenco Zig-Zag Sectional Boiler Blueprint"
+      }
+    ]
   },
   {
     "id": "geoffrey_frank_linnell",
@@ -6408,7 +6435,8 @@ window.HERITAGE_PEOPLE = [
       "THE 'STRANGE LAWYER' UNMASKED (H. J. LONGTON, WARRINGTON — JAN–FEB 1888): Winifred's handbag preserves the complete three-page Bill of Costs (£5 5s. 0d.) of Warrington solicitor Henry John Longton (15 Upper Bank St., Warrington) — proving Longton was the exact 'another lawyer' [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]] fretted over on 11 January 1888! After Alfred Grundy refused to prove [[hilton_kay|Hilton]]'s will without £5 10s. upfront on 11 January, Robert called personally at Longton's Warrington office six times (28 Jan, 1, 2, 6, 7 & 8 Feb 1888), supplied his own birth date for Somerset House succession accounts 'which Mr. Alfred H. Kay was unable to give' (4–6 Feb!), reswore the Probate oath on 8 February, and signed Alfred's £6 7s. 6d. funeral half-share receipt on 16 February 1888 (exact day Chester Probate was granted). With wife [[emily_coulter_kay|Emily Coulter]] he raised four children: [[annie_kay_1879|Annie]] (1879) and London trio [[robert_london_kay_children|Eleanor 'Nellie' (Actress), Hilton (1882–1943) & Ida Louisa (1883)]].",
       "WHY ROBERT SOLD IN JANUARY 1888 — 'TAKING HIS WIFE & FAMILY TO AMERICA': Cousin [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]]'s 21 January 1888 letter reveals that Robert personally offered his Heywood share to her because 'Bob says that he is thinking of taking his Wife & family to America & is so urgent to sell' — receiving £110 cash net equity (half of Eliza Ann's £220 offer over the £400 Grundy mortgage) right ahead of his 1888 crossing on SS City of Chester!",
       "1906 BIRMINGHAM QUARTER SESSIONS TRIAL & ACQUITTAL ('MANAGER GOT TIRED'): Findmypast Newspapers & Home Office Criminal Calendars (HO 140/253) uncover a dramatic forgotten courtroom victory! Managing the 88 Hill Street, Birmingham depot for J. E. Hopkinson & Co. Ltd. (Para Rubber Works, West Drayton), Robert wired on 3 August 1906: 'Please send someone to take charge of depot at once, as I am tired.' Arrested at Shepherd's Bush in Sept 1906 over £11 1s. 2 1/2d. (Birmingham Mail 11 Sep 1906) and tried at Birmingham Quarter Sessions on 29 Oct 1906, he proved he had spent £1/week out of his own pocket chasing orders and entered the sum openly in the books — and the jury acquitted him ('Not Guilty', Birmingham Daily Gazette 1 Nov 1906). Newspapers also confirm two more patents: Patent 14153 (23 Jul 1896, Hyde, inflatable articles) and Patent 14193 (5 Aug 1909, Manchester, advertising).",
-      "1887 GERMAN LIFE-SAVING PATENT (NR. 42,859): Dingler's Polytechnisches Journal (Vol. 273, 1889, pp. 304–305) & Curious Boating Inventions (Fig. 207) detail Robert Dawson Kay of Warrington's waterproof inflatable neck-ring life preserver fitted with a mouth-operated spring pinch-valve to prevent drowning. (Archival verification also confirmed the 1854–57 Accrington fabric patents belonged to distinct namesake Richard Dugdale Kay.)"
+      "1887 GERMAN LIFE-SAVING PATENT (NR. 42,859): Dingler's Polytechnisches Journal (Vol. 273, 1889, pp. 304–305) & Curious Boating Inventions (Fig. 207) detail Robert Dawson Kay of Warrington's waterproof inflatable neck-ring life preserver fitted with a mouth-operated spring pinch-valve to prevent drowning. (Archival verification also confirmed the 1854–57 Accrington fabric patents belonged to distinct namesake Richard Dugdale Kay.)",
+      "SIX VERIFIED INTERNATIONAL PATENTS (1887–1912) — \"RUBBER EXPERT\" OF 248 GOLDHAWK ROAD, SHEPHERD'S BUSH: Wave 8 patent & London Gazette sweeps uncovered six distinct inventions by Geoff's great-uncle across Germany, Britain, Canada, and the USA: (1) DE42859C (14 Aug 1887, Warrington — Valve for an inflatable rubber life-saving collar, illustrated with a mustachioed Victorian gentleman!); (2) GB189321667A (14 Nov 1893, 41 Corporation St, Manchester, with Thomas Rowley & G. O. Hunstone — India-rubber fabric-spreading machine; matching Clayton rubber partnerships LG 26623, 26785, 26955); (3) GB189409669A (17 May 1894, Manchester — Repairing inflatable india-rubber articles); and (4–6) GB190923116A, CA136488A, GB191005781A & US1023693A (1909–1912, \"248 Goldhawk Road, Shepherd's Bush, London W., Rubber Expert\" — Air-filled rubber infant pacifiers/soothers with Shirley Brothers & James Walsh)."
     ],
     "parents": [
       "hilton_kay",
@@ -6433,6 +6461,19 @@ window.HERITAGE_PEOPLE = [
       "Bob Kay",
       "R. D. Kay",
       "Emily Kay"
+    ],
+    "facts": [
+      "6 patents (1887–1912): DE42859C, GB189321667A, GB189409669A, GB190923116A/CA136488A, GB191005781A & US1023693A"
+    ],
+    "gallery": [
+      {
+        "src": "photos/clippings/patent_1887_robert_dawson_kay_de42859.jpg",
+        "caption": "German Imperial Patent DE42859C (14 Aug 1887, Warrington) — Robert Dawson Kay's Valve for Inflatable Rubber Life-Saving Collar"
+      },
+      {
+        "src": "photos/clippings/patent_1910_robert_dawson_kay_us1023693.jpg",
+        "caption": "USPTO Patent Blueprint US1023693 (filed 23 Mar 1910, granted 16 Apr 1912) — J. Walsh & Robert D. Kay (\"248 Goldhawk Road, Shepherd's Bush, Rubber Expert\")"
+      }
     ]
   },
   {
@@ -9493,7 +9534,8 @@ window.HERITAGE_PEOPLE = [
     "bio": [
       "Born 1 January 1827 in Daventry / Preston Capes, Mary Ann Faulkner married Everdon carrier George Murcott (1824–1899) at Preston Capes on 15 January 1849. On 9 March 1856 they sailed aboard the immigrant ship *Emma Colvin* with over forty Northamptonshire neighbours, landing at Nelson, New Zealand on 23 June 1856.",
       "Settling in Waimea East, Aniseed Valley, and Brightwater, Mary Ann died young c.1865–67, leaving four children ([[thomas_lucy_murcott_nz|Thomas, William, Mary Ann Stratford & Lucy Anna]]) who founded a thriving South Island pioneer dynasty.",
-      "1856 EMMA COLVIN VOYAGE & MOONLIT CREEK-STONE HOMESTEAD (PAPERS PAST NZ): Sailed from London with husband George Murcott and young son William (b. 4 Aug 1850, Weedon, Daventry) aboard the 558-ton barque Emma Colvin, landing at Nelson, New Zealand on 23 June 1856 (Nelson Examiner, 25 Jun 1856). Settling first at Waimea East and Martin’s mill in Wairoa Gorge, they acquired Crown Land Grants (1861–62) and applied for a 600-acre lease on the River Lee, Aniseed Valley (1873). As son William’s 21 September 1936 Nelson Evening Mail obituary vividly recalled, their first home at Wairoa Gorge was \"a tent surrounded by fern\", then a thatched mud-and-manuka cottage, and finally a stone homestead built from creek stones carried up the hill by moonlight — before Mary Ann died young leaving two young daughters and two sons (George lived until July 1899)."
+      "1856 EMMA COLVIN VOYAGE & MOONLIT CREEK-STONE HOMESTEAD (PAPERS PAST NZ): Sailed from London with husband George Murcott and young son William (b. 4 Aug 1850, Weedon, Daventry) aboard the 558-ton barque Emma Colvin, landing at Nelson, New Zealand on 23 June 1856 (Nelson Examiner, 25 Jun 1856). Settling first at Waimea East and Martin’s mill in Wairoa Gorge, they acquired Crown Land Grants (1861–62) and applied for a 600-acre lease on the River Lee, Aniseed Valley (1873). As son William’s 21 September 1936 Nelson Evening Mail obituary vividly recalled, their first home at Wairoa Gorge was \"a tent surrounded by fern\", then a thatched mud-and-manuka cottage, and finally a stone homestead built from creek stones carried up the hill by moonlight — before Mary Ann died young leaving two young daughters and two sons (George lived until July 1899).",
+      "1856 NELSON EXAMINER DAVENTRY QUOTE & GEORGE MURCOTT'S 1899 FUNERAL: Barely four weeks after barque Emma Colvin (560 tons, Capt. Nicholson) landed 163 steerage immigrants at Nelson on 23 June 1856 (Nelson Examiner 25 Jun 1856 p. 2), a correspondent wrote in the Nelson Examiner (19 July 1856, p. 2): \"A few facts that I have collected from the 'Emma Colvin' immigrants... Publish this, sir, and send it to Daventry and Preston Capes, and you will have half Northampton out.\" George Murcott died at Wairoa Gorge in late July 1899 (Oddfellows funeral notice, General Cameron Lodge, Colonist 1 Aug 1899 p. 2)."
     ],
     "sources": [
       {
@@ -9911,7 +9953,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Born in the Clarence River district of NSW and trained in outback Queensland, Matron Elizabeth (Kiernan) Sowerby served during WWII as Theatre Sister at Adelaide River Army Hospital treating severe burn victims from the Japanese bombings of Darwin.",
-      "Posted to Papua New Guinea in the late 1940s as Matron of Madang Hospital, she rebuilt a war-ravaged German-era hospital, trained local Papua New Guinean men as surgical orderlies, launched a village Mobile Baby Clinic, married [[roy_austin_sowerby|Roy Austin Sowerby]] in Madang in 1953, and cultivated the renowned *Elizabeth Sowerby Orchid Collection* at Madang Resort Hotel before passing away in Queensland in 1997 aged 93."
+      "Posted to Papua New Guinea in the late 1940s as Matron of Madang Hospital, she rebuilt a war-ravaged German-era hospital, trained local Papua New Guinean men as surgical orderlies, launched a village Mobile Baby Clinic, married [[roy_austin_sowerby|Roy Austin Sowerby]] in Madang in 1953, and cultivated the renowned *Elizabeth Sowerby Orchid Collection* at Madang Resort Hotel before passing away in Queensland in 1997 aged 93.",
+      "EXACT BIRTHDATE & PNG TRAVEL ARCHIVE (NAA): Eleven National Archives of Australia incoming/outgoing passenger cards (1959–1973, incl. A1197 Item 12251993 p. 35) confirm Matron Elizabeth Sowerby was born 18 February 1904 in Australia, lived long-term in Madang, Papua New Guinea, and appears as \"Widowed\" on 17 December 1970 two months after husband [[roy_austin_sowerby|Roy Austin Sowerby]]'s death (11 Oct 1970), departing Madang again on 10 July 1973."
     ],
     "sources": [
       {
@@ -10198,7 +10241,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Succeeding his father [[james_de_carle_sowerby|James de Carle Sowerby]] as Director of the Royal Botanic Society in Regent's Park (1869), William Sowerby spotted tiny pulsating medusae inside the heated *Victoria amazonica* water-lily tank in June 1880 — the first freshwater jellyfish ever known to science, named ***Craspedacusta sowerbii*** in his honour by E. Ray Lankester. His sister Sarah ('Sally', b. 1819) married Geological Survey paleontologist John William Salter.",
-      "ORIGINAL 17 JUNE 1880 NATURE ANNOUNCEMENT & 1906 PROBATE: In Nature (Vol. 22, No. 555, 17 June 1880, pp. 147–148), Prof. E. Ray Lankester announced William Sowerby’s discovery of living freshwater medusae in Regent’s Park’s Victoria regia water-lily tank on 10 June 1880: \"The species may be known as CRASPEDACUSTA SOWERBII, nov. gen. et sp.—I name the species in honour of Mr. Sowerby, who discovered it; and to whose quick observation and courteous kindness zoologists are indebted.\" Died 5 March 1906 aged 79 at \"Gardenhurst\", Baker’s End near Ware, Hertfordshire — Probate London 4 April 1906 (£3,120 4s. 6d.) to successor Royal Botanic Society Secretary James Bryant Sowerby & William Sowerby Baker."
+      "ORIGINAL 17 JUNE 1880 NATURE ANNOUNCEMENT & 1906 PROBATE: In Nature (Vol. 22, No. 555, 17 June 1880, pp. 147–148), Prof. E. Ray Lankester announced William Sowerby’s discovery of living freshwater medusae in Regent’s Park’s Victoria regia water-lily tank on 10 June 1880: \"The species may be known as CRASPEDACUSTA SOWERBII, nov. gen. et sp.—I name the species in honour of Mr. Sowerby, who discovered it; and to whose quick observation and courteous kindness zoologists are indebted.\" Died 5 March 1906 aged 79 at \"Gardenhurst\", Baker’s End near Ware, Hertfordshire — Probate London 4 April 1906 (£3,120 4s. 6d.) to successor Royal Botanic Society Secretary James Bryant Sowerby & William Sowerby Baker.",
+      "EXACT 1906 PROBATE CALENDAR: Principal Probate Registry (1906, p. 167, fol. 551): \"SOWERBY William of 'Gardenhurst' Baker's End near Ware Hertfordshire died 5 March 1906 Probate London 4 April to James Bryant Sowerby secretary to the Royal-botanic-society [his son & successor!] and William Sowerby Salter general-manager Effects £3120 4s. 6d.\""
     ],
     "sources": [
       {
@@ -11222,7 +11266,8 @@ window.HERITAGE_PEOPLE = [
       "In 1827, Richard Burch married '... Hope' at St Michael & All Angels, Ashton-under-Lyne (confirmed by Mother's Maiden Name 'HOPE' on all four civil-registered Heywood sons born 1838–1844). Moving between Bury (where daughters [[mary_ann_burch_kay|Mary Ann]], c.1829, and [[burch_aunts_latham|Jane Elizabeth]], c.1836–37, were born) and Heywood, Richard became Manager of the Heywood Gas Works at Hooley Bridge (1841 Directory) and resided on Queen Street, Heywood (1850 Directory) — mere streets from [[hilton_kay|Hilton Kay, Esq.]] of St. James' Square, directly explaining how Hilton met and married Mary Ann Burch in September 1852!",
       "Even more remarkably, in 1837 'Richard Burch, of Heywood, in the County of Lancaster, Mechanist' secured British Patent No. 7301 for 'Certain improvements in locomotive steam engines to be used either upon rail or other roads; which improvements are also applicable to marine and stationary steam engines' — the ingenious Burch Oscillating-Cylinder Opposed-Piston Steam Locomotive, illustrated in The London Journal of Arts & Sciences (Vol. XI, 1838) and profiled in Douglas Self's Museum of Retro Technology! He signed in person as 'Richard Burch, Gas Engineer' at daughter Jane Elizabeth's 22 December 1864 wedding at St Paul's, Halliwell, Bolton, and probably died in Q1 1870 aged 70 in Stockport RD (the exact district & adjacent page to his tin-plate-worker son Alfred Burch of 46 Hyde Lane, Hyde, d. 4 March 1873).",
       "Findmypast newspaper sweeps (1837–1861) reveal Richard Burch as a three-time Victorian industrial inventor rather than a single-patent mechanist: alongside his February 1837 locomotive steam-engine patent (No. 7301, Morning Advertiser 2 Mar 1837, p. 3), he obtained a second patent in November 1837 for improvements in manufacturing coal gas (Nottingham Journal 8 Dec 1837; Railway Times 19 May 1838), and in August 1851 co-patented power-loom weaving improvements directly alongside famous Oldham machinery titan John Platt (Nottingham Journal 8 Aug 1851, p. 7). Like many pioneering inventors, commercial fortune proved volatile: London Gazette bankruptcy notices in October 1854 and September 1861 record him as a 'bobbin maker and grocer, late of Heywood' and Bury.",
-      "OVERNIGHT FULL RECONSTRUCTION: Baptised 8 February 1801 at St Mary & All Saints, Whalley, Lancashire (son of [[john_burch_whalley|John Burch]], Keeper of Broken Brow Turnpike Bar, and [[mary_burch_1775|Mary Burch]], b. c.1775); married [[mrs_burch_hope_1827|Ann Hope]] on 5 July 1827 at Ashton-under-Lyne (wit. James Moss, Daniel Slater). Managed the Heywood Gas Light & Coke Co. (Hooley Bridge), held English (16 Feb 1837 #7301) and Scottish (14 Apr 1837) patents for a 4-cylinder oscillating locomotive without connecting rods (illustrated in London Journal of Arts & Sciences Vol. XI 1838 Plate XV), patented a coal-gas retort damper (2 Nov 1837 #7454), and co-patented an endless tappet-chain fancy power loom with Oldham textile giant John Platt (3 Jul 1851 #13,677). In July 1857 he wrote a signed technical letter to The Engineer (24 Jul 1857, p. 60) recalling George Stephenson's 1829 Rocket era 'as if only yesterday.' Enumerated at Hyde Lane, Hyde in 1861 (ironmonger, gasfitter & tinplate worker employing 8 men and 1 lad, visited by 6-year-old granddaughter Annie Kay), he died Q1 1870 in Stockport aged 70 (8A/16); his widow Ann retired to Witton Street, Northwich (d. Apr 1875 aged 70)."
+      "OVERNIGHT FULL RECONSTRUCTION: Baptised 8 February 1801 at St Mary & All Saints, Whalley, Lancashire (son of [[john_burch_whalley|John Burch]], Keeper of Broken Brow Turnpike Bar, and [[mary_burch_1775|Mary Burch]], b. c.1775); married [[mrs_burch_hope_1827|Ann Hope]] on 5 July 1827 at Ashton-under-Lyne (wit. James Moss, Daniel Slater). Managed the Heywood Gas Light & Coke Co. (Hooley Bridge), held English (16 Feb 1837 #7301) and Scottish (14 Apr 1837) patents for a 4-cylinder oscillating locomotive without connecting rods (illustrated in London Journal of Arts & Sciences Vol. XI 1838 Plate XV), patented a coal-gas retort damper (2 Nov 1837 #7454), and co-patented an endless tappet-chain fancy power loom with Oldham textile giant John Platt (3 Jul 1851 #13,677). In July 1857 he wrote a signed technical letter to The Engineer (24 Jul 1857, p. 60) recalling George Stephenson's 1829 Rocket era 'as if only yesterday.' Enumerated at Hyde Lane, Hyde in 1861 (ironmonger, gasfitter & tinplate worker employing 8 men and 1 lad, visited by 6-year-old granddaughter Annie Kay), he died Q1 1870 in Stockport aged 70 (8A/16); his widow Ann retired to Witton Street, Northwich (d. Apr 1875 aged 70).",
+      "OFFICIAL PATENT OFFICE GRANTS (1837 & 1851) — CO-PATENTED WITH JOHN PLATT OF OLDHAM: Bennet Woodcroft's official Patent Office Chronological Index preserves verbatim all three pre-1852 grants to Geoff's 2× great-grandfather: (1) Patent 7301 (16 Feb 1837, \"mechanist\" — locomotive, marine & stationary steam engines); (2) Patent 7454 (2 Nov 1837, \"engineer\" — manufacturing gas from coal); and (3) Patent 13,677 (3 July 1851 — \"John Platt, of Oldham, engineer, and Richard Burch, of Heywood, manager — Certain improvements in looms for weaving\"), partnering directly with John Platt (co-founder of Platt Brothers, the world's largest Victorian textile-machinery manufacturer)!"
     ],
     "sources": [
       {
@@ -11245,6 +11290,9 @@ window.HERITAGE_PEOPLE = [
         "label": "Nottingham Journal (8 Aug 1851, p. 7) — Platt & Burch Loom Patent",
         "url": "https://www.findmypast.co.uk/image-viewer?issue=BL%2F0002131%2F18510808&page=7&article=078"
       }
+    ],
+    "facts": [
+      "Patent 13,677 (3 Jul 1851): Co-patented power looms with industrial titan John Platt of Platt Brothers, Oldham!"
     ]
   },
   {
@@ -15054,7 +15102,8 @@ window.HERITAGE_PEOPLE = [
       "Married [[thomas_aris_sr_sandwich|Thomas Aris Sr.]] at St Clement, Sandwich on 2 July 1832. The Kent Herald (18 October 1855, p. 3) confirms that 'Mrs. Aris' served officially alongside her husband as Matron of Sandwich Gaol, Kent.",
       "OFFICIAL MATRON OF SANDWICH GAOL: Born c.1811 in Queenborough, Isle of Sheppey, Kent; married Thomas Aris 2 Jul 1832 at Sandwich St Clement (U3/17/1/5 p. 39); Kent Herald (18 Oct 1855) & Kentish Gazette (16 Oct 1855) confirm Mrs. Anne Hill was elected 'matron, in the room of Mrs. Aris.' Widowed at New Street, Sandwich St Peter (1861–81), raising grandsons Robert & Walter Aris; died Q1 1891 Eastry.",
       "SURVIVING 1857 SIGNATURE (TNA ADM 139/348/34723): Two years after Governor [[thomas_aris_sr_sandwich|Thomas Aris]]'s death, Emily was living at New Street, Sandwich when she signed her bold handwritten consent (\"Emily Aris, Mother\") on 26 October 1857 for her 14-year-old son [[john_aris_rn_1843|John Harris Aris]] — explicitly recorded as born \"In the Sandwich Jail, of which his Father was Governor\" — to enter H.M.S. Southampton.",
-      "QUEENBOROUGH TWIN & OFFICIAL GAOL MATRON: Born 1 November and baptized 3 November 1808 (\"Emmala Hall\", twin of L. Hall — the sole Emily/Emmala Hall in Queenborough 1808–1816!) at Queenborough Bethel Independent Chapel, Isle of Sheppey, daughter of [[seering_hall_elizabeth_matthews|Seering Hall & Elizabeth Matthews]]. Married Sandwich Gaol Governor [[thomas_aris_sr_sandwich|Thomas Aris]] on 2 July 1832 at St Clement, Sandwich (double-confirmed by GRO Eastry births of Hannah Middleton 1838, Elizabeth Middleton 1841, and RN boy John Harris Aris 1843, MMN Hall). Served officially as Matron of Sandwich Gaol until October 1855 (Kent Herald, 18 Oct 1855) and lived in Sandwich until 1891."
+      "QUEENBOROUGH TWIN & OFFICIAL GAOL MATRON: Born 1 November and baptized 3 November 1808 (\"Emmala Hall\", twin of L. Hall — the sole Emily/Emmala Hall in Queenborough 1808–1816!) at Queenborough Bethel Independent Chapel, Isle of Sheppey, daughter of [[seering_hall_elizabeth_matthews|Seering Hall & Elizabeth Matthews]]. Married Sandwich Gaol Governor [[thomas_aris_sr_sandwich|Thomas Aris]] on 2 July 1832 at St Clement, Sandwich (double-confirmed by GRO Eastry births of Hannah Middleton 1838, Elizabeth Middleton 1841, and RN boy John Harris Aris 1843, MMN Hall). Served officially as Matron of Sandwich Gaol until October 1855 (Kent Herald, 18 Oct 1855) and lived in Sandwich until 1891.",
+      "QUEENBOROUGH MIDNIGHT-CROSSING TWINS & ORPHANED AT SIX (FREEREG KENT): Queenborough Bethel Independent Chapel records reveal a deeply moving childhood behind Sandwich Gaol's future Matron: \"Emmala [Emily] Hall\" was born 1 November 1808 — across midnight from twin sister \"L. Hall\" (born 31 October 1808) — and both twins were baptised urgently together on 3 November 1808 (\"The preceeding (L Hall) And Emmala are twins\"). Four days later, on 7 November 1808 (bur. 10 Nov age 33), her mother [[seering_hall_elizabeth_matthews|Elizabeth (Matthews) Hall]] died in childbed; her father [[seering_hall_elizabeth_matthews|Seering Hall Jr.]] remarried Frances Springate in 1810 (having a second pair of twins, Robert & Frances, 10 May 1811) before dying himself aged 39 in December 1814 (bur. 27 Dec) — leaving six-year-old Emily an orphan."
     ],
     "parents": [],
     "sources": [],
@@ -21035,7 +21084,8 @@ window.HERITAGE_PEOPLE = [
     "tagline": "Married 20 December 1796 at Holy Trinity, Queenborough, Isle of Sheppey; parents of nine children including twin Emmala (\"Emily\") Hall (born 1 November 1808, later Matron of Sandwich Gaol).",
     "bio": [
       "Seering Hall (born 13 February / bp. 17 February 1776 at Queenborough, son of [[seering_hall_mary_penall|Seering Hall Sr. & Mary Penall]]) married Elizabeth Matthews at Holy Trinity, Queenborough on 20 December 1796.",
-      "They baptized nine children across Queenborough Holy Trinity and Bethel Independent Chapel — including twin [[emily_hall_aris|Emmala (\"Emily\") Hall]] (born 1 November / bp. 3 November 1808, sole Emily/Emmala Hall in Queenborough 1808–1816). Seering Hall died young and was buried at Queenborough on 27 December 1814 aged 39."
+      "They baptized nine children across Queenborough Holy Trinity and Bethel Independent Chapel — including twin [[emily_hall_aris|Emmala (\"Emily\") Hall]] (born 1 November / bp. 3 November 1808, sole Emily/Emmala Hall in Queenborough 1808–1816). Seering Hall died young and was buried at Queenborough on 27 December 1814 aged 39.",
+      "EXACT DATES & 1804 MATTHEWS PROOF: Born 13 Feb 1776 (bp. 17 Feb, Holy Trinity Queenborough; bur. 27 Dec 1814 age 39), Seering Hall Jr. married Elizabeth Matthews (c.1775 – d. 7 Nov 1808 age 33, childbed after delivering midnight-crossing twins L. Hall [31 Oct] & Emily Hall [1 Nov]) on 20 Dec 1796; son Thomas's 2 Jun 1804 Bethel Independent baptism confirms Elizabeth was \"the daughter of [[john_matthews_queenborough|John Matthews]]\"."
     ],
     "photos": [],
     "locations": [
@@ -21086,7 +21136,7 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "james_de_carle_sowerby_ranr",
-    "name": "James de Carle Sowerby, RANR (b. 9 May 1924, Bondi)",
+    "name": "AB James de Carle (\"Jim\") Sowerby, RANR (b. 9 May 1924, Bondi)",
     "shortName": "J. de Carle Sowerby (RANR)",
     "gen": 0,
     "branch": "maternal",
@@ -21094,11 +21144,12 @@ window.HERITAGE_PEOPLE = [
     "tier": "mini",
     "dates": "b. 9 May 1924, Bondi NSW · RANR S/5609",
     "roleShort": "WWII Royal Australian Navy Veteran",
-    "relation": "Tessa's maternal 2nd cousin (Australian Sowerby branch)",
-    "kinship": "Tessa's 2nd cousin",
-    "tagline": "Son of Brett Sowerby Sr. (85 Pittwater Road, Collaroy, NSW); enlisted in the Royal Australian Navy Reserve (S/5609, H.M.A.S. Rushcutter, 1941–1946), carrying the ancient Norwich de Carle name into the WWII Pacific fleet.",
+    "relation": "Youngest son of George Brettingham Sowerby IV (85 Pittwater Rd, Collaroy)",
+    "kinship": "Tessa's 1st cousin once removed (youngest son of G. B. Sowerby IV)",
+    "tagline": "WWII Royal Australian Navy Able Seaman (RANR S/5609) aboard HMAS Napier, Nile & destroyer HMAS Stuart (1941–46).",
     "bio": [
-      "NAA WWII Service File A6770 (Barcode 4538168) reveals a newly discovered Australian WWII serviceman carrying the ancient 1565 Norwich de Carle surname: James de Carle Sowerby (born 9 May 1924 at Bondi, NSW), listing next of kin \"Father: George Brettingham Sowerby, 85 Pittwater Rd, Collaroy\" ([[brett_sowerby_sr_gbs5|Brett Sowerby Sr.]], the exact same Collaroy home as Uncle Roy Austin Sowerby!). He enlisted 30 June 1941 aged 17 at H.M.A.S. Rushcutter and served in the RANR until 28 February 1946."
+      "Digitised National Archives of Australia WWII Royal Australian Naval Reserve file NAA: A6770, SOWERBY J D (Item ID 4538168, 2 pages) identifies youngest Sydney son James de Carle (\"Jim\") Sowerby — born 9 May 1924 at Bondi, NSW, Next of Kin: \"Father, George Brettingham Sowerby [IV], 85 Pittwater Rd, Collaroy\" (5 ft 8¾ in, brown hair, blue eyes).",
+      "Mobilised aged 17 on 30 June 1941 at HMAS Rushcutter (Official No. S/5609), he rose to Able Seaman (Good Conduct Badge 9 May 1945), serving across HMAS Kuttabul, Brisbane, Penguin, Napier, Nile (Alexandria/Mediterranean), Cairns, and the famed WWII destroyer HMAS Stuart (Aug 1944–Jan 1946) before demobilisation on 14 February 1946 (£184 10s. War Gratuity)."
     ],
     "photos": [],
     "locations": [
@@ -21112,6 +21163,12 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [
       "brett_sowerby_sr_gbs5"
+    ],
+    "gallery": [
+      {
+        "src": "photos/clippings/naa_james_de_carle_sowerby_ranr.jpg",
+        "caption": "NAA: A6770, SOWERBY J D (Item 4538168) — Ink-signed WWII RANR Record of Mobilised Service for AB James de Carle Sowerby (S/5609, HMAS Stuart)"
+      }
     ]
   },
   {
@@ -21195,6 +21252,64 @@ window.HERITAGE_PEOPLE = [
     "facts": [
       "Marriage: 15 Apr 1735, St Mary & All Saints, Whalley (Lancashire OPC)",
       "Children at Brookhouses, Whalley: Ann (1735), John (1736), Miles (1738), William (1740/1)"
+    ]
+  },
+  {
+    "id": "john_matthews_queenborough",
+    "name": "John Matthews of Queenborough, Kent (fl. 1775–1804)",
+    "shortName": "John Matthews (Queenborough)",
+    "dates": "fl. 1775–1804 · Queenborough, Isle of Sheppey",
+    "branch": "maternal",
+    "direct": true,
+    "tier": "mini",
+    "kinship": "Tessa's 5× great-grandfather (Queenborough, Kent)",
+    "relation": "Tessa's 5× great-grandfather (father of Elizabeth Matthews Hall)",
+    "tagline": "Proved explicitly by the 1804 Queenborough Bethel Independent register as father of Elizabeth (Matthews) Hall.",
+    "bio": [
+      "Wave 8 FreeREG Kent parish reconstruction unlocked Tessa's 5× great-grandfather in Queenborough, Isle of Sheppey: when [[seering_hall_elizabeth_matthews|Seering Hall Jr. & Elizabeth Matthews]] baptised their son Thomas Hall on 2 June 1804 at Queenborough Bethel Independent Chapel, the minister recorded explicitly: \"Mother was the daughter of John Matthews.\"",
+      "Earlier, \"Jno Matthews\" and \"Ann Matthews\" had signed as wedding witnesses when Seering Hall Jr. married Elizabeth Matthews by banns at Holy Trinity, Queenborough on 20 December 1796."
+    ],
+    "facts": [
+      "2 Jun 1804 Queenborough Bethel Independent register: \"Mother was the daughter of John Matthews\"",
+      "20 Dec 1796 Queenborough wedding witnesses: Jno Matthews & Ann Matthews"
+    ]
+  },
+  {
+    "id": "john_caselaw_margaret_dow_1752",
+    "name": "John Caselaw & Margaret (Dow) Caselaw (m. 1752, Chester-le-Street)",
+    "shortName": "John & Margaret Caselaw (1752)",
+    "dates": "m. 26 Apr 1752 · Chester-le-Street, Co. Durham",
+    "branch": "maternal",
+    "direct": true,
+    "tier": "mini",
+    "kinship": "Tessa's 5× great-grandparents (probable — Chester-le-Street)",
+    "relation": "Probable parents of Chester-le-Street-born William Caselaw (b. c.1762)",
+    "tagline": "Earliest verified Caselaw marriage in Chester-le-Street — ten years before Militiaman William Caselaw was born there.",
+    "bio": [
+      "FreeREG County Durham (St Mary & St Cuthbert, Chester-le-Street, line 1267) records the marriage of John Caselaw and Margaret Dow on 26 April 1752 — right in the exact parish where Tessa's 4× great-grandfather [[william_elizabeth_caselaw|William Caselaw]] (Northumberland Militia, TNA WO 119/18/75) was born around 1762 (during a 1755–1764 Chester-le-Street baptism transcription gap)."
+    ],
+    "facts": [
+      "Marriage: 26 Apr 1752, St Mary & St Cuthbert, Chester-le-Street (FreeREG line 1267)",
+      "Exact birth parish of Militiaman William Caselaw (b. c.1762)"
+    ]
+  },
+  {
+    "id": "ralph_jackson_jane_dormond_1715",
+    "name": "Ralph Jackson & Jane (Dormond) Jackson (m. 1715, Esh)",
+    "shortName": "Ralph & Jane Jackson (1715)",
+    "dates": "m. 13 Jun 1715 – 1741 · St Michael, Esh, Co. Durham",
+    "branch": "maternal",
+    "direct": false,
+    "tier": "mini",
+    "kinship": "Early Hill Top, Esh Jackson lineage (1715–1741)",
+    "relation": "Parents of Bartholomew Jackson (1723–1784) of Hill Top, Esh",
+    "tagline": "Married 13 June 1715 at St Michael, Esh — pushing the Hill Top Jackson lineage back to early Georgian Durham.",
+    "bio": [
+      "FreeREG County Durham (St Michael, Esh) records Ralph Jackson marrying Jane Dormond on 13 June 1715, baptising son [[bartholomew_jackson_1749|Bartholomew Jackson]] on 24 September 1723 (born 24 August 1723), and Ralph's burial at Esh on 14 July 1741. (Note: Wave 8 FreeREG also revealed that Bartholomew's granddaughter Hannah Jackson of Hill Top, bp. 13 Apr 1783, died as an infant on 28 Oct 1784 two days before Bartholomew himself — proving [[hannah_jackson_shaw|Hannah Jackson]] who wed John Shaw in 1806 belonged to the closely allied Brancepeth branch 3 miles south, as stated verbatim in four Esh Barrington entries: \"A Native of Brancepeth\"!)"
+    ],
+    "facts": [
+      "Marriage: 13 Jun 1715, St Michael, Esh, Co. Durham (FreeREG)",
+      "Son Bartholomew Jackson b. 24 Aug, bp. 24 Sep 1723, Esh; Ralph bur. 14 Jul 1741"
     ]
   }
 ];

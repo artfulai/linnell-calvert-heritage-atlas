@@ -16364,5 +16364,150 @@ window.HERITAGE_LOCATIONS = [
     "precision": "verified",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.20890,-1.08460",
     "canonical_url": "https://www.google.com/maps/search/?api=1&query=52.20890,-1.08460"
+  },
+  {
+    "id": "loc_the_haven_bourne_end_bucks",
+    "name": "\"The Haven\", Bourne End, Buckinghamshire (Uncle Fred Kay 1965 Patent)",
+    "region": "London & South East",
+    "branch": "paternal",
+    "lat": 51.5775,
+    "lon": -0.7131,
+    "people": [
+      "Frederick (\"Uncle Fred\") Kay"
+    ],
+    "people_links": [
+      {
+        "id": "frederick_kay_uncle_fred",
+        "name": "Frederick (\"Uncle Fred\") Kay"
+      }
+    ],
+    "summary": "Thames-side Buckinghamshire residence printed on Uncle Fred Kay's British heating-appliance patent GB1081002A (filed 8 January 1965) after Allied Ironfounders absorbed Kayenco Boilers.",
+    "photo": "photos/clippings/patent_1959_fred_kay_kayenco_gb899892.jpg",
+    "precision": "verified",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.57750,-0.71310",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.57750,-0.71310"
+  },
+  {
+    "id": "loc_248_goldhawk_rd_shepherds_bush",
+    "name": "248 Goldhawk Road, Shepherd's Bush, London W12 (Robert Dawson Kay)",
+    "region": "London & South East",
+    "branch": "paternal",
+    "lat": 51.5015,
+    "lon": -0.2335,
+    "people": [
+      "Robert Dawson Kay (1858–1924)"
+    ],
+    "people_links": [
+      {
+        "id": "robert_dawson_kay",
+        "name": "Robert Dawson Kay (1858–1924)"
+      }
+    ],
+    "summary": "West London address printed on Geoff's great-uncle Robert Dawson Kay's 1909–1912 British, Canadian & US rubber patents (GB190923116A, CA136488A, US1023693A), styling him \"Rubber Expert\".",
+    "photo": "photos/clippings/patent_1910_robert_dawson_kay_us1023693.jpg",
+    "precision": "verified",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.50150,-0.23350",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.50150,-0.23350"
+  },
+  {
+    "id": "loc_41_corporation_st_manchester",
+    "name": "41 Corporation Street, Manchester (Robert Dawson Kay Rubber Patents)",
+    "region": "North West England",
+    "branch": "paternal",
+    "lat": 53.4856,
+    "lon": -2.2414,
+    "people": [
+      "Robert Dawson Kay (1858–1924)"
+    ],
+    "people_links": [
+      {
+        "id": "robert_dawson_kay",
+        "name": "Robert Dawson Kay (1858–1924)"
+      }
+    ],
+    "summary": "Manchester commercial address of India-rubber manufacturers Robert Dawson Kay & Thomas Rowley on 1893–94 UK patents GB189321667A & GB189409669A.",
+    "photo": "photos/clippings/patent_1887_robert_dawson_kay_de42859.jpg",
+    "precision": "verified",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.48560,-2.24140",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=53.48560,-2.24140"
+  },
+  {
+    "id": "loc_middleton_rd_wood_green_gbs2",
+    "name": "\"Brettingham Cottage\", Middleton Road, Wood Green, London N22",
+    "region": "London & South East",
+    "branch": "maternal",
+    "lat": 51.6054,
+    "lon": -0.1145,
+    "people": [
+      "George Brettingham Sowerby II",
+      "Margaret (Hitchin) Sowerby"
+    ],
+    "people_links": [
+      {
+        "id": "gb_sowerby_2",
+        "name": "George Brettingham Sowerby II"
+      },
+      {
+        "id": "margaret_hitchen_sowerby",
+        "name": "Margaret (Hitchin) Sowerby"
+      }
+    ],
+    "summary": "Exact final residence named in the 1884 Principal Probate Registry Calendar (\"Brettingham Cottage, Middleton-road, Wood Green\") where Charles Darwin's barnacle illustrator G. B. Sowerby II died on 25 July 1884 (£266).",
+    "precision": "verified",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.60540,-0.11450",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.60540,-0.11450"
+  },
+  {
+    "id": "loc_gardenhurst_bakers_end_ware",
+    "name": "\"Gardenhurst\", Baker's End, near Ware, Hertfordshire (William Sowerby)",
+    "region": "London & South East",
+    "branch": "maternal",
+    "lat": 51.8398,
+    "lon": -0.0112,
+    "people": [
+      "William Sowerby (1827–1906)"
+    ],
+    "people_links": [
+      {
+        "id": "william_sowerby_jellyfish",
+        "name": "William Sowerby (1827–1906)"
+      }
+    ],
+    "summary": "Hertfordshire retirement villa of Regent's Park Royal Botanic Society Secretary & freshwater-jellyfish discoverer William Sowerby (Craspedacusta sowerbii), who died here 5 March 1906 leaving £3,120 4s. 6d.",
+    "photo": "photos/clippings/nature_1880_william_sowerby_jellyfish.jpg",
+    "precision": "verified",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.83980,-0.01120",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.83980,-0.01120"
+  },
+  {
+    "id": "loc_bethel_chapel_queenborough",
+    "name": "Bethel Independent Chapel, Queenborough, Isle of Sheppey, Kent",
+    "region": "London & South East",
+    "branch": "maternal",
+    "lat": 51.4163,
+    "lon": 0.7438,
+    "people": [
+      "Emily (Hall) Aris (1808–post-1871)",
+      "Seering Hall (1776–1814) & Elizabeth (Matthews) Hall",
+      "John Matthews of Queenborough"
+    ],
+    "people_links": [
+      {
+        "id": "emily_hall_aris",
+        "name": "Emily (Hall) Aris"
+      },
+      {
+        "id": "seering_hall_elizabeth_matthews",
+        "name": "Seering & Elizabeth Hall"
+      },
+      {
+        "id": "john_matthews_queenborough",
+        "name": "John Matthews"
+      }
+    ],
+    "summary": "Nonconformist chapel on the Isle of Sheppey where midnight-crossing twins L. Hall (b. 31 Oct 1808) & future Sandwich Gaol Matron Emily (\"Emmala\") Hall (b. 1 Nov 1808) were baptised together on 3 Nov 1808, four days before their mother Elizabeth died in childbed.",
+    "precision": "verified",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.41630,0.74380",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.41630,0.74380"
   }
 ];
