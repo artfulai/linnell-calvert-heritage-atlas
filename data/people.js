@@ -7191,8 +7191,8 @@ window.HERITAGE_PEOPLE = [
     "direct": true,
     "tier": "standard",
     "dates": "fl. 1793",
-    "roleShort": "Newburn Forebears",
-    "relation": "Tessa's maternal 4× great-grandparents",
+    "roleShort": "Newburn Forebear",
+    "relation": "Tessa's maternal 4× great-grandfather",
     "tagline": "Northumberland parents who baptized Stella Merchant Tailor John Caselaw at Newburn on 31 March 1793.",
     "photos": [
       {
@@ -7209,7 +7209,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [],
-    "kinship": "Tessa's 4× great-grandparents"
+    "kinship": "Tessa's 4× great-grandfather"
   },
   {
     "id": "janet_bell_1750",
@@ -12732,7 +12732,7 @@ window.HERITAGE_PEOPLE = [
     "shortName": "Hannah Wells",
     "gen": 0,
     "branch": "paternal",
-    "direct": false,
+    "direct": true,
     "dates": "fl. 1827",
     "roleShort": "Daventry Labourer & Wife",
     "relation": "Geoff's 3× great-grandparents",
@@ -13847,7 +13847,7 @@ window.HERITAGE_PEOPLE = [
     "shortName": "Lancelot Brettingham",
     "gen": 1,
     "branch": "maternal",
-    "direct": false,
+    "direct": true,
     "dates": "c.1664 – 1727, Norwich",
     "roleShort": "Norwich Master Mason",
     "relation": "6×–8× Great-Grandparents (Maternal Sowerby Line)",
@@ -14019,10 +14019,10 @@ window.HERITAGE_PEOPLE = [
     "shortName": "Elizabeth Caselaw",
     "gen": 0,
     "branch": "maternal",
-    "direct": false,
+    "direct": true,
     "dates": "fl. 1793",
-    "roleShort": "Newburn Forebears",
-    "relation": "Tessa's maternal 4× great-grandparents",
+    "roleShort": "Newburn Forebear",
+    "relation": "Tessa's maternal 4× great-grandmother",
     "tagline": "Mother of [[john_caselaw_newburn|John Caselaw]] (bap. 31 March 1793 at Newburn, Northumberland).",
     "photos": [],
     "locations": [
@@ -14035,7 +14035,7 @@ window.HERITAGE_PEOPLE = [
     "parents": [],
     "sources": [],
     "tier": "mini",
-    "kinship": "Tessa's 4× great-grandparents"
+    "kinship": "Tessa's 4× great-grandmother"
   },
   {
     "id": "mary_eliza_macklam_1887",
@@ -17959,7 +17959,7 @@ window.HERITAGE_PEOPLE = [
     "shortName": "Thomas Perkins (1626)",
     "gen": 0,
     "branch": "paternal",
-    "direct": false,
+    "direct": true,
     "dates": "fl. 1626, Hellidon",
     "roleShort": "Stuart Hellidon Forebear",
     "relation": "",
@@ -17980,7 +17980,7 @@ window.HERITAGE_PEOPLE = [
     "shortName": "Ann Perkins (1626)",
     "gen": 0,
     "branch": "paternal",
-    "direct": false,
+    "direct": true,
     "dates": "fl. 1626, Hellidon",
     "roleShort": "Stuart Hellidon Forebear",
     "relation": "",
@@ -20160,7 +20160,7 @@ window.HERITAGE_PEOPLE = [
     "shortName": "1561–1633 Norfolk Roots",
     "gen": 7,
     "branch": "maternal",
-    "direct": false,
+    "direct": true,
     "tier": "mini",
     "dates": "1561 & 1633–34, Norwich / Norfolk",
     "roleShort": "Earliest Verified Decarle & Brettingham Records",

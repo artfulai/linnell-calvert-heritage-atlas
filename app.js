@@ -85,9 +85,10 @@
     if (id === 'CENTER_GEOFF' || id === 'CENTER_TESSA') return 66;
     const pos = LAYOUT[id];
     const t = pos ? pos.tier : 'standard';
+    const isDir = !!(pos && pos.direct);
     if (t === 'featured') return 50;
-    if (t === 'mini') return 23;
-    if (t === 'compact') return 36;
+    if (t === 'mini') return isDir ? 24 : 15;
+    if (t === 'compact') return isDir ? 36 : 20;
     return 44;
   }
 
@@ -368,15 +369,15 @@
 
         // Single clean feeder from parent trunkStart to cSpineX + vertical comb + crisp horizontal tines!
         const feederD = orthoPath([[trunkStartX, trunkStartY], [cSpineX, trunkStartY]], 0);
-        emitSvg(`<path class="line-collateral" d="${feederD}" fill="none" stroke="${sibColor}" stroke-width="1.35" opacity="0.62" />`, trunkStartX, trunkStartY, cSpineX, trunkStartY, false);
+        emitSvg(`<path class="line-collateral" d="${feederD}" fill="none" stroke="${sibColor}" stroke-width="1.55" opacity="0.76" />`, trunkStartX, trunkStartY, cSpineX, trunkStartY, false);
         if (cyMax - cyMin > 1) {
           const vertD = `M ${cSpineX} ${cyMin} L ${cSpineX} ${cyMax}`;
-          emitSvg(`<path class="line-collateral" d="${vertD}" fill="none" stroke="${sibColor}" stroke-width="1.35" opacity="0.62" />`, cSpineX, cyMin, cSpineX, cyMax, false);
+          emitSvg(`<path class="line-collateral" d="${vertD}" fill="none" stroke="${sibColor}" stroke-width="1.55" opacity="0.76" />`, cSpineX, cyMin, cSpineX, cyMax, false);
         }
         collatKids.forEach(({ pt }) => {
           const targetEdgeX = dir > 0 ? pt.edgeL : pt.edgeR;
           const tineD = `M ${cSpineX} ${pt.y} L ${targetEdgeX} ${pt.y}`;
-          emitSvg(`<path class="line-collateral" d="${tineD}" fill="none" stroke="${sibColor}" stroke-width="1.35" opacity="0.64" />`, cSpineX, pt.y, targetEdgeX, pt.y, false);
+          emitSvg(`<path class="line-collateral" d="${tineD}" fill="none" stroke="${sibColor}" stroke-width="1.55" opacity="0.78" />`, cSpineX, pt.y, targetEdgeX, pt.y, false);
         });
       }
     });
@@ -412,7 +413,7 @@
         const yMin = Math.min(p1.y, p2.y), yMax = Math.max(p1.y, p2.y);
         const mx = claimSpineX(`EXG_${Math.round(p1.x / 40)}_${Math.round(p2.x / 40)}`, idealMX, yMin, yMax, dir, Math.min(e1, e2) + 18, Math.max(e1, e2) - 18);
         const d = orthoPath([[e1, p1.y], [mx, p1.y], [mx, p2.y], [e2, p2.y]], 6);
-        emitSvg(`<path class="line-collateral" d="${d}" fill="none" stroke="#8a6c45" stroke-width="1.25" stroke-dasharray="4 4" opacity="0.58" />`, Math.min(e1, e2, mx), yMin, Math.max(e1, e2, mx), yMax, false);
+        emitSvg(`<path class="line-collateral" d="${d}" fill="none" stroke="#8a6c45" stroke-width="1.45" stroke-dasharray="4 4" opacity="0.72" />`, Math.min(e1, e2, mx), yMin, Math.max(e1, e2, mx), yMax, false);
       }
     });
 
