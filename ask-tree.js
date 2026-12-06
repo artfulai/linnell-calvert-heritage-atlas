@@ -164,7 +164,7 @@
       `- Tessa's parents: [[derrick_george_calvert|Capt. Derrick George Calvert]] (1909–28 Dec 1944, KIA Athens) & [[mary_macklam|Mary Macklam]] (27 Feb 1911–6 Mar 1963, Derry & Toms Kensington; later m. Alan Baker → half-sister [[rosemary_anne_baker|Rosemary Anne Baker]]).`,
       `- Tessa's grandparents: [[george_calvert|George Calvert, F.R.P.S.L.]] (1878–1959, biological son of [[gb_sowerby_3|G. B. Sowerby III]] & [[eliza_clara_easley|Eliza Clara Easley]]) & [[ideal_rose_bedford|Ideal Rose Bedford]] (1889–1952, d/o [[stella_bedford|Alice Aris / Stella Bedford]]); [[james_macklam|James Macklam]] (1878–1951, Ushaw College bootmaker, s/o [[anthony_macklam|Anthony Macklam]] & [[sarah_livingston_ogilvie|Sarah Livingston Ogilvie]]) & [[marie_tobin|Marie Tobin]] (1882–1952).`,
       `- Geoff's parents: [[harry_wilfred_linnell|Harry Wilfred Linnell]] (1905–1986) & [[winifred_kay|Winifred Kay]] (1905–1994, 4 Alford Rd Stockport; elder son [[harry_donovan_linnell|Harry Donovan 'Don' Linnell]] 1937–2012).`,
-      `- Geoff's grandparents: [[harry_charles_linnell|Sgt. Harry Charles Linnell, M.M.]] (1881–1951, Nuneaton Master Builder, awarded the Military Medal in France with 19th Bn. Machine Gun Corps #83928, WO 372/23/133911) & [[sarah_ann_loughton|Sarah Ann Loughton]] (1886–1960); [[alfred_hilton_kay|Alfred Hilton Kay]] (1864–1924, Northern Rubber / Lister's Mills) & [[eliza_ann_donnaven|Eliza Ann Donnaven]] (1868–1929, Certificated Midwife; wed 18 Oct 1889 New York City Hall).`
+      `- Geoff's grandparents: [[harry_charles_linnell|L.-Cpl. Harry Charles Linnell]] (1881–1951, Nuneaton Master Builder, early WWI volunteer landing in France 6 July 1915 with 1st Bn. Royal Warwickshire Regt. #11350 [1914–15 Star Trio] → L.-Cpl. 414371, 944th Area Employment Artisan Co., Labour Corps, 22 Bracebridge St Absent Voters' List 1918–19) & [[sarah_ann_loughton|Sarah Ann Loughton]] (1886–1960); [[alfred_hilton_kay|Alfred Hilton Kay]] (1864–1924, Northern Rubber / Lister's Mills) & [[eliza_ann_donnaven|Eliza Ann Donnaven]] (1868–1929, Certificated Midwife; wed 18 Oct 1889 New York City Hall).`
     ].join('\n');
   }
 
@@ -394,7 +394,7 @@
     const STARTERS = [
       'Where does the middle name Ogilvie come from?',
       'Tell me about Capt. Derrick Calvert',
-      'Tell me about Sgt. Harry Charles Linnell, M.M.',
+      'Tell me about Harry Charles Linnell in WWI',
       'How is the family connected to Charles Darwin’s illustrators?',
       'Who in the tree worked alongside Francis Crick?',
       'Tell me about Winifred Kay’s handbag and Uncle Frank Kay'

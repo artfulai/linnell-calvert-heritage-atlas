@@ -355,7 +355,8 @@ window.HERITAGE_PEOPLE = [
       "se_norwich_walloon_church",
       "se_9_st_augustines_norwich",
       "lon_coade_manufactory_lambeth",
-      "se_sandwich_kent"
+      "se_sandwich_kent",
+      "se_st_augustines_church_norwich"
     ],
     "bio": [
       "Every time a Sowerby or Calvert carried the regal middle name 'Brettingham' — down to [[george_calvert|George Calvert]] (born George Bretenham Sowerby in 1878) — they echoed Norwich master mason Lancelot Brettingham (c.1664–1727) and his wife Elizabeth Hillwell (d. 1729), rooted in rural Norfolk back to Hempstead-near-Holt in 1565.",
@@ -567,7 +568,8 @@ window.HERITAGE_PEOPLE = [
       "lon_2_mead_place",
       "lon_british_museum",
       "lon_natural_history_museum",
-      "lon_kew_gardens"
+      "lon_kew_gardens",
+      "lon_23_manor_place_walworth"
     ],
     "bio": [
       "Son of Fleet Street lapidary [[john_sowerby_1718|John Sowerby]], James Sowerby trained at the Royal Academy and turned Lambeth's Mead Place into an Enlightenment powerhouse of science and art. Backed by Sir Joseph Banks, he engraved and hand-coloured 2,592 plates for the 36-volume English Botany (1790–1814), pioneered British palaeontology in Mineral Conchology, built a 3D colour-theory pyramid, and in 1804 scientifically described Sowerby's Beaked Whale (Mesoplodon bidens) from a Moray Firth stranding.",
@@ -697,7 +699,8 @@ window.HERITAGE_PEOPLE = [
       "lon_british_museum",
       "lon_natural_history_museum",
       "lon_old_bailey",
-      "lon_91_new_bond_st"
+      "lon_91_new_bond_st",
+      "lon_23_manor_place_walworth"
     ],
     "bio": [
       "Second son of [[james_sowerby|James Sowerby]] and [[anne_brettingham_de_carle|Anne de Carle]], George Brettingham Sowerby I married Elizabeth Meredith (daughter of Bond Street scientific instrument maker Nicholas Meredith) in 1811 and became Britain's pre-eminent conchologist.",
@@ -4376,20 +4379,24 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "harry_charles_linnell",
-    "name": "Sgt. Harry Charles Linnell, M.M. (1881–1951)",
-    "shortName": "Harry Charles Linnell, M.M.",
+    "name": "L.-Cpl. Harry Charles Linnell (1881–1951)",
+    "shortName": "Harry Charles Linnell",
     "gen": 4,
     "branch": "paternal",
     "direct": true,
     "war": true,
     "dates": "19 Jun 1881 – 22 Sep 1951",
-    "roleShort": "Military Medal · 19th Bn M.G.C. & Builder",
+    "roleShort": "1914–15 Star Veteran (1st R. War. Rgt. / Labour Corps) & Builder",
     "relation": "Geoff's Paternal Grandfather",
-    "tagline": "Awarded the Military Medal (M.M.) in France with the 19th Battalion Machine Gun Corps (Segt./A.CQMS 83928, Peace Gazette 23 July 1919) before returning as a Nuneaton Master Builder.",
+    "tagline": "Early WWI volunteer who landed in France on 6 July 1915 with 1st Bn. Royal Warwickshire Regiment (#11350, earning the 1914–15 Star Trio) before serving as L.-Cpl. 414371 in 944th Artisan Company, Labour Corps — and returning as a Nuneaton Master Builder.",
     "photos": [
       {
-        "src": "photos/clippings/tna_wo372_harry_charles_linnell_mm.jpg",
-        "caption": "PRIMARY TNA RECORD (WO 372/23/133911) · Awarded the \"Military Medal\" — FRANCE: Segt. (A/CQMS) Harry Charles Linnell, No. 83928, 19th Bn. Machine Gun Corps (Registered Paper 68/121/856, Schedule No. 248173)."
+        "src": "photos/clippings/wwi_harry_charles_linnell_11350_414371_mic.jpg",
+        "caption": "PRIMARY WWI MEDAL INDEX CARD (TNA WO 372 / WO 329/2837 & 1834) · Harry C. Linnell: Pte. 11350, 1st Bn. Royal Warwickshire Regiment → 414371, Labour Corps — entered France 6 July 1915, earning the 1914–15 Star, British War Medal & Victory Medal (Class Z Reserve, 20 April 1919)."
+      },
+      {
+        "src": "photos/clippings/wwi_1918_nuneaton_avl_harry_charles_linnell.jpg",
+        "caption": "PRIMARY RECORD · 1918 Absent Voters' List, Nuneaton Division (Chilvers Coton East Ward, Bracebridge Street, Entry 2361): \"Linnell, Harry Charles · 22 [Bracebridge St] · 414371 L.-Cpl. 944 A.E. (Art. Co.), L.C.\" — proving 100% identity at his exact family home."
       },
       {
         "src": "photos/harry_charles_linnell_1951_death_cert.jpg",
@@ -4423,13 +4430,13 @@ window.HERITAGE_PEOPLE = [
       "mid_all_saints_coton",
       "mid_deacon_st_nuneaton",
       "mid_st_marys_nuneaton",
-      "mid_75_greenmoor_rd"
+      "mid_75_greenmoor_rd",
+      "eur_beaumont_hamel_1rwar_1915"
     ],
     "bio": [
-      "Son of [[henry_linnell|Henry & Annie Linnell]], Harry Charles married [[sarah_ann_loughton|Sarah Ann Loughton]] on 15 September 1904 at St Mary's Abbey Church, Nuneaton. The censuses and military rolls revealed a far more eventful life than previously known: in 1911 he took the family to 12 Havelock Street, Llanelli, Wales on a major building contract; in WWI he served as Temporary Colour Sergeant 83928 in the Machine Gun Corps (WO 329/1749, earning the British War & Victory Medals, discharged April 1920); and in 1921 worked in Ibstock, Leicestershire for Loughborough contractor W. Moss & Son Ltd.",
-      "Returning home to Nuneaton (22 Bracebridge St, 75 Greenmoor Rd in 1939, and 53 Toler Rd), he ran H. C. Linnell & Son as Master Builder and fathered [[harry_wilfred_linnell|Harry Wilfred]], [[elsie_ruth_linnell|Elsie Ruth]] (1906), and [[neville_charles_linnell|Neville Charles]] (1922). His surviving family death certificate confirms he passed away on 22 September 1951 aged 70 at Central Hospital, Hatton, Warwick from a gastric ulcer haemorrhage.",
-      "TNA DISCOVERY WWI MEDAL CARDS: Confirmed under both WO 372/12/98617 (D3684767) and WO 372/23/133911 (D6187212) as Serjeant & Acting Company Quarter Master Serjeant Harry Charles Linnell, Service No. 83928, Machine Gun Corps.",
-      "GALLANTRY BREAKTHROUGH — THE MILITARY MEDAL (TNA WO 372/23/133911): Examination of his original War Office award card at The National Archives revealed a family secret never previously known — Geoff's grandfather was decorated with the Military Medal (\"Awarded the Military Medal\", stamped FRANCE) while serving as Serjeant (Acting Company Quartermaster Serjeant) No. 83928 in the 19th Battalion, Machine Gun Corps (19th Western Division). Filed under Registered Paper 68/121/856 (Schedule Number 248173, Peace Gazette batch of 23 July 1919)."
+      "Son of [[henry_linnell|Henry & Annie Linnell]], Harry Charles married [[sarah_ann_loughton|Sarah Ann Loughton]] on 15 September 1904 at St Mary's Abbey Church, Nuneaton. The 1911–1921 censuses and verified WWI rolls revealed an active, wide-ranging life: as a boy/young bricklayer he laid the final brick of Nuneaton Cottage Hospital (after his father Henry laid the first brick in April 1893, Midland Counties Tribune 23 Feb 1934); in 1911 he took the family to 12 Havelock Street, Llanelli, Wales as a builder and contractor erecting tinplate works; and by early war years the family lived at 22 Bracebridge Street, Nuneaton.",
+      "VERIFIED FRONT-LINE WWI SERVICE (1914–15 STAR TRIO — TNA WO 329/2837, WO 329/1834 & 1918–19 NUNEATON ABSENT VOTERS' LISTS): Volunteering early in the First World War, Harry Charles entered France on 6 July 1915 as Private 11350 in the 1st Battalion, The Royal Warwickshire Regiment (10th Brigade, 4th Division — serving through the Ypres Salient and the 1916 Somme/Beaumont-Hamel sector!) and earned the coveted 1914–15 Star, British War Medal, and Victory Medal. Later transferring his master-builder skills into the 944th Area Employment (Artisan) Company, Labour Corps as Lance-Corporal 414371 — locked directly to his exact family home (\"22 Bracebridge Street\", Entry 2361) on both the 1918 and 1919 Nuneaton Absent Voters' Lists — he was demobilized to Class Z Reserve on 20 April 1919. (Archival Identity Note: A different Northamptonshire namesake born c.1892 at Ivydale, Silver St, Walgrave — husband of Olive Rosetta Barton — served as 83928 Sgt. 19th Bn. Machine Gun Corps, M.M., WO 363; the 1918–19 Bracebridge St voters' lists cleanly separate the two men.)",
+      "In 1921 he worked as Builders' Foreman in Ibstock, Leicestershire for Loughborough contractor W. Moss & Son Ltd. Returning home to Nuneaton (22 Bracebridge St, 75 Greenmoor Rd in 1939, and 53 Toler Rd), he ran H. C. Linnell & Son as Master Builder and fathered [[harry_wilfred_linnell|Harry Wilfred]], [[elsie_ruth_linnell|Elsie Ruth]] (1906), and [[neville_charles_linnell|Neville Charles]] (1922). His surviving family death certificate confirms he passed away on 22 September 1951 aged 70 at Central Hospital, Hatton, Warwick from a gastric ulcer haemorrhage."
     ],
     "parents": [
       "henry_linnell"
@@ -4439,16 +4446,20 @@ window.HERITAGE_PEOPLE = [
     ],
     "sources": [
       {
-        "label": "Findmypast: WWI Machine Gun Corps Medal Roll (WO 329)",
-        "url": "https://www.findmypast.co.uk/transcript?id=GBM%2FWO329%2FWWI%2FCM%2F3476946"
+        "label": "Findmypast: WWI 1914–15 Star Roll (WO 329/2837, 1st R. War. Rgt. 11350 / LC 414371)",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBM%2FWO329%2FWWI%2FCM%2F6029405"
+      },
+      {
+        "label": "Findmypast: WWI BWM & Victory Medal Roll (WO 329/1834)",
+        "url": "https://www.findmypast.co.uk/transcript?id=GBM%2FWO329%2FWWI%2FCM%2F3697543"
+      },
+      {
+        "label": "1918 & 1919 Nuneaton Absent Voters' Lists (22 Bracebridge St, Entry 2361)",
+        "url": "https://www.findmypast.co.uk/"
       },
       {
         "label": "TNA Hospital Record 722: Central Hospital, Hatton",
         "url": "https://www.nationalarchives.gov.uk/hospital-records/hospitals/722/"
-      },
-      {
-        "label": "TNA WO 372/23/133911 (Military Medal Award Card)",
-        "url": "https://discovery.nationalarchives.gov.uk/details/r/D6187212"
       }
     ],
     "tier": "featured",
@@ -13183,25 +13194,32 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "hilton_kay_1882",
-    "name": "Hilton Kay (1882–1943)",
+    "name": "Pte. Hilton Kay (1882–1943) — R.A.S.C. Mechanical Transport",
     "shortName": "Hilton Kay (1882)",
     "gen": 1,
     "branch": "paternal",
     "direct": false,
-    "dates": "1882 – 1943",
-    "roleShort": "WWI R.A.S.C. (Silver War Badge)",
+    "dates": "Q1 1882 (West Ham) – Q2 1943 (Uxbridge)",
+    "roleShort": "Motor Engineer & WWI R.A.S.C. (Silver War Badge #516394)",
     "relation": "Children of Robert Dawson Kay & Emily Coulter (Geoff's 1st Cousins Once Removed)",
-    "tagline": "Son of [[robert_dawson_kay|Robert Dawson Kay]] (London branch); carried the four-generation Hilton Kay name and served in WWI as Pte. M/346757, R.A.S.C., awarded the Silver War Badge (TNA WO 372/11/98853).",
-    "photos": [],
+    "tagline": "Son of [[robert_dawson_kay|Robert Dawson Kay]] & [[emily_coulter_kay|Emily Coulter]] — Shepherd's Bush patrol motor engineer who served in WWI R.A.S.C. Mechanical Transport (Pte. M/346757) and earned Silver War Badge #516394.",
+    "photos": [
+      {
+        "src": "photos/clippings/wwi_hilton_kay_m346757_swb_mic.jpg",
+        "caption": "PRIMARY WWI MEDAL CARD (TNA WO 372/11/98853) · Pte. Hilton Kay, M/346757, Royal Army Service Corps (Mechanical Transport) — Silver War Badge List RASC/5227 (Badge #516394)."
+      }
+    ],
     "locations": [
       "lon_20_wyleu_street_lewisham",
       "lon_248_goldhawk_road_hammersmith",
       "lon_54_chesterton_road_kensington",
-      "nth_retford_victoria"
+      "nth_retford_victoria",
+      "lon_13_caxton_rd_shepherds_bush"
     ],
     "bio": [
-      "Son of [[robert_dawson_kay|Robert Dawson Kay]] (London branch); carried the family's four-generation Hilton Kay name.",
-      "PRIMARY TNA WWI MEDAL CARD (WO 372/11/98853): Private Hilton Kay, Service No. M/346757, Royal Army Service Corps — recorded on Silver War Badge List RASC/5227 for honourable medical discharge during First World War service."
+      "Born in Q1 1882 in West Ham, Essex (MMN Coulter) as the son of London rubber-trade traveller [[robert_dawson_kay|Robert Dawson Kay]] and [[emily_coulter_kay|Emily Coulter]], Hilton Kay was the ONLY child born in all of England & Wales (1837–1911) with the exact first name \"Hilton\" and surname \"Kay\" — carrying forward the family's four-generation Lancashire name.",
+      "He married Jessie Dennis (Q4 1909, Aston), fathered son Hilton R. Kay (Q4 1912, St Giles, London), and appears in the 1911 Census at 13 Caxton Road, Shepherd's Bush, Hammersmith aged 29 working as a \"Patrol motor engineer\" — directly matching his WWI Mechanical Transport (\"M/\") enlistment.",
+      "PRIMARY WWI RECORD (TNA WO 372/11/98853 & SWB ROLL RASC/5227): Enlisted 24 June 1916 as Private M/346757 in the Royal Army Service Corps (Mechanical Transport), serving on the home front until honourably discharged on 10 April 1918 due to sickness (KR 392 xvi) and awarded Silver War Badge #516394 (issued 14 January 1921). He passed away in Q2 1943 in Uxbridge, Middlesex aged 61."
     ],
     "parents": [
       "robert_dawson_kay",
@@ -13217,7 +13235,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://discovery.nationalarchives.gov.uk/details/r/D3190364"
       }
     ],
-    "tier": "mini",
+    "tier": "compact",
     "kinship": "Geoff's 1st cousins once removed (Winifred's London cousins)",
     "war": true
   },
@@ -14803,7 +14821,8 @@ window.HERITAGE_PEOPLE = [
       "se_sandwich_gaol_guildhall",
       "se_st_clements_sandwich",
       "se_queenborough_kent",
-      "se_new_street_sandwich"
+      "se_new_street_sandwich",
+      "se_st_peters_sandwich"
     ],
     "bio": [
       "Married [[thomas_aris_sr_sandwich|Thomas Aris Sr.]] at St Clement, Sandwich on 2 July 1832. The Kent Herald (18 October 1855, p. 3) confirms that 'Mrs. Aris' served officially alongside her husband as Matron of Sandwich Gaol, Kent.",
@@ -15186,7 +15205,8 @@ window.HERITAGE_PEOPLE = [
       }
     ],
     "locations": [
-      "lon_coade_manufactory_lambeth"
+      "lon_coade_manufactory_lambeth",
+      "se_yoxford_suffolk_davy"
     ],
     "bio": [
       "Brother of [[anne_brettingham_de_carle|Anne Brettingham de Carle]] and creator of the 1781 stoneware harvest jug inscribed for James Sowerby now in the V&A. The Norfolk Chronicle (8 Sep 1792) reveals he was 'an eminent modeller, whose skill was unrivalled' at Coade's Artificial Stone Manufactory in Lambeth — directly explaining how Norwich-born Anne met Lambeth's James Sowerby before their 1786 wedding!",
@@ -15218,7 +15238,8 @@ window.HERITAGE_PEOPLE = [
     "tagline": "Son of Palladian architect [[de_carle_brettingham|Matthew Brettingham the Elder]] (1699–1769). On 5 September 1772 (Oxford Journal & Kentish Weekly Post), Matthew Brettingham, Esq. was appointed Collector of the Customs in the Port and Town of Sandwich, Kent — the exact Cinque Port where Tessa's unrelated maternal [[thomas_aris_sr_sandwich|Aris ancestors]] later served as Sandwich Gaol Governor & Customs Gauger!",
     "photos": [],
     "locations": [
-      "se_sandwich_kent"
+      "se_sandwich_kent",
+      "se_st_augustines_church_norwich"
     ],
     "bio": [
       "Son of Palladian architect [[de_carle_brettingham|Matthew Brettingham the Elder]] (1699–1769). On 5 September 1772 (Oxford Journal & Kentish Weekly Post), Matthew Brettingham, Esq. was appointed Collector of the Customs in the Port and Town of Sandwich, Kent — the exact Cinque Port where Tessa's unrelated maternal [[thomas_aris_sr_sandwich|Aris ancestors]] later served as Sandwich Gaol Governor & Customs Gauger!",
@@ -20035,7 +20056,9 @@ window.HERITAGE_PEOPLE = [
       "PRIMARY ROYAL NAVY MANUSCRIPT (TNA ADM 139/348/34723, pp. 1–7): His original 1857 Continuous Service Engagement (#34723) records his full name as John Harris Aris (explaining why his niece [[stella_bedford|Stella Bedford]]'s daughters later carried the maiden name \"Harris\" on GRO registrations!). Born 6 July 1843 \"In the Sandwich Jail, of which his Father was Governor\", he resided at New Street, Sandwich as a labourer recommended by Sandwich antiquarian Mr W. H. Rolfe. Aged 14, he stood 5 feet tall, fair complexion, brown hair, grey eyes, no marks — certified \"a well grown, stout lad... active, and intelligent\" — and entered H.M.S. Southampton on 24 October 1857 as Boy 2nd Class for ten years' service from age 18. On 26 October 1857 his widowed mother [[emily_hall_aris|Emily Aris]] signed her sweeping handwritten consent alongside his boyish signature, witnessed by Horace Gilder, Rector of St Peter's, Sandwich, and Asst. Paymaster James S. Bignell."
     ],
     "locations": [
-      "se_new_street_sandwich"
+      "se_new_street_sandwich",
+      "se_sandwich_gaol_guildhall",
+      "se_st_peters_sandwich"
     ],
     "parents": [
       "thomas_aris_sr_sandwich",
@@ -20096,7 +20119,8 @@ window.HERITAGE_PEOPLE = [
       "ARCHIVAL CORRECTION: Early catalogue summaries misread the probate clause of the preceding will on the same folio (\"Mary Smith Spinster\"); the full TNA manuscript confirms the executrix was Richard's widow Mary (née Polland, m. 1740 St George Bloomsbury)."
     ],
     "locations": [
-      "lon_st_andrew_holborn"
+      "lon_st_andrew_holborn",
+      "lon_beaufort_buildings_strand"
     ],
     "parents": [],
     "sources": [

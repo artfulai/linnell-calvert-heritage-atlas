@@ -2475,7 +2475,7 @@ window.HERITAGE_LOCATIONS = [
       "Pte. Harry Loughton (KIA 1916) (Geoff's great-uncle (KIA 1916))",
       "Sarah Ann Loughton (Geoff's grandmother)"
     ],
-    "summary": "Longtime home of master builder Harry Charles Linnell and Sarah Ann Loughton, cited on Pte. Harry Blythe Loughton's 1916 WWI Roll of Honour; Bracebridge Street was hit in the 24–25 June 1941 Blitz.",
+    "summary": "WWI family home of Harry Charles & Sarah Ann Linnell (and late brother-in-law Pte. Harry Blythe Loughton, KIA Vermelles 1916). Confirmed verbatim on the 1918 & 1919 Nuneaton Absent Voters' Lists (Entry 2361): \"Linnell, Harry Charles · 22 Bracebridge St · 414371 L.-Cpl. 944 A.E. (Art. Co.), L.C.\" (earlier 1st Bn. Royal Warwickshire Regt., #11350, France 6 July 1915).",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.52061,-1.47496",
     "precision": "building",
     "confidence": "[CONFIRMED]",
@@ -7951,9 +7951,11 @@ window.HERITAGE_LOCATIONS = [
     "lon": 1.33855,
     "people": [
       "Thomas Aris (Tessa's 2× great-grandfather)",
-      "Thomas Aris Sr. (1804) (Tessa's 3× great-grandfather)"
+      "Thomas Aris Sr. (1804) (Tessa's 3× great-grandfather)",
+      "John Harris Aris (b. 6 Jul 1843 inside Sandwich Gaol)",
+      "Emily (Hall) Aris (Matron of Sandwich Gaol)"
     ],
-    "summary": "Historic civic heart of Sandwich where Thomas Aris Sr. (c.1804–1855, Stella Bedford's grandfather) served for two decades as Governor of Sandwich Gaol (1832–1851).",
+    "summary": "Historic civic heart of Sandwich where Thomas Aris Sr. (c.1800–13 Aug 1855) served as Governor of Sandwich Gaol beside wife Emily Hall as official Matron — and where their son John Harris Aris was explicitly recorded on TNA ADM 139/348/34723 as born \"In the Sandwich Jail, of which his Father was Governor\" (6 July 1843).",
     "precision": "rooftop",
     "verified_by": "ArcGIS PostalExt (score 88.93) -> CT13 9AH, Sandwich, England",
     "people_links": [
@@ -7967,6 +7969,16 @@ window.HERITAGE_LOCATIONS = [
         "id": "thomas_aris_sr_sandwich",
         "name": "Thomas Aris Sr. (1804)",
         "kinship": "Tessa's 3× great-grandfather",
+        "branch": "maternal"
+      },
+      {
+        "id": "john_aris_rn_1843",
+        "name": "John Harris Aris RN (1843)",
+        "branch": "maternal"
+      },
+      {
+        "id": "emily_hall_aris",
+        "name": "Emily (Hall) Aris",
         "branch": "maternal"
       }
     ],
@@ -14229,7 +14241,7 @@ window.HERITAGE_LOCATIONS = [
     "people": [
       "Richard Sowerby (Looking Glass Maker, d. 1746)",
       "John Sowerby (1718–c.1766)",
-      "Mary Smith (née Sowerby)"
+      "Mary (Polland) Sowerby (2nd wife & sole executrix, 1746)"
     ],
     "people_links": [
       {
@@ -14241,9 +14253,14 @@ window.HERITAGE_LOCATIONS = [
         "id": "john_sowerby_1718",
         "name": "John Sowerby",
         "branch": "maternal"
+      },
+      {
+        "id": "mary_polland_sowerby",
+        "name": "Mary (Polland) Sowerby",
+        "branch": "maternal"
       }
     ],
-    "summary": "Dwelling house and looking-glass workshop of Richard Sowerby (PROB 11/747/136, proved 14 May 1746 by daughter Mary Smith, leaving one-third of his personal estate to son John Sowerby); his stock of pier glasses, chimney glasses, and carved gilt sconces was auctioned here in Dec 1746.",
+    "summary": "Dwelling house and looking-glass workshop of Richard Sowerby (TNA PROB 11/747/136, signed 11 May 1746, proved 14 May 1746 by widow Mary Sowerby née Polland, leaving one-third of his personal estate to son John Sowerby and two-thirds to widow Mary); his stock of pier glasses, chimney glasses, and carved gilt sconces was auctioned here in Dec 1746.",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.510034,-0.119276",
     "precision": "rooftop",
     "confidence": "high",
@@ -14315,16 +14332,22 @@ window.HERITAGE_LOCATIONS = [
     "lon": 1.339723,
     "branch": "maternal",
     "people": [
-      "Emily (Hall) Aris (Matron of Sandwich Gaol, 1861–1881)"
+      "Emily (Hall) Aris (Matron of Sandwich Gaol, 1861–1881)",
+      "John Harris Aris (RN Boy 2nd Class, 1857)"
     ],
     "people_links": [
       {
         "id": "emily_hall_aris",
         "name": "Emily (Hall) Aris",
         "branch": "maternal"
+      },
+      {
+        "id": "john_aris_rn_1843",
+        "name": "John Harris Aris RN (1843)",
+        "branch": "maternal"
       }
     ],
-    "summary": "Widowhood residence of former Sandwich Gaol Matron Emily (Hall) Aris across the 1861–1881 censuses, where she raised grandsons Robert and Walter Aris after Governor Thomas Aris's death in 1855.",
+    "summary": "Widowhood residence of former Sandwich Gaol Matron Emily (Hall) Aris (1857–1881): on 26 October 1857 she signed her original sweeping handwritten consent (\"Emily Aris, Mother\") here for 14-year-old son John Harris Aris to enter H.M.S. Southampton (TNA ADM 139/348/34723, recommended by Sandwich antiquarian W. H. Rolfe).",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.274372,1.339723",
     "precision": "street",
     "confidence": "high",
@@ -15250,5 +15273,169 @@ window.HERITAGE_LOCATIONS = [
         "branch": "maternal"
       }
     ]
+  },
+  {
+    "id": "lon_23_manor_place_walworth",
+    "name": "23 Manor Place, Walworth (St Mary Newington), London SE17",
+    "region": "London & Greater London",
+    "lat": 51.4893,
+    "lon": -0.09702,
+    "branch": "maternal",
+    "people": [
+      "James Sowerby, F.L.S. (Tessa's 4× great-grandfather)",
+      "George Brettingham Sowerby I, F.L.S. (Tessa's 3× great-grandfather)"
+    ],
+    "people_links": [
+      {
+        "id": "james_sowerby",
+        "name": "James Sowerby, F.L.S.",
+        "branch": "maternal"
+      },
+      {
+        "id": "gb_sowerby_1",
+        "name": "George Brettingham Sowerby I, F.L.S.",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "South London house named in James Sowerby's 21 October 1822 PCC Will (TNA PROB 11/1664/145, proved 22 Nov 1822): left at the absolute disposal of his 2nd wife Maria Catharina Sowerby and designated as the security from which his son George Brettingham Sowerby I's £100 legacy (or 5% interest) was to be raised.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.48930,-0.09702",
+    "canonical_url": "https://discovery.nationalarchives.gov.uk/details/r/D211882",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "TNA PROB 11/1664/145 + OSM Nominatim Manor Place, Walworth SE17"
+  },
+  {
+    "id": "se_st_augustines_church_norwich",
+    "name": "St Augustine's Church, St Augustine's Street, Norwich NR3",
+    "region": "Southern & Eastern England, Wales & Cornwall",
+    "lat": 52.63717,
+    "lon": 1.29252,
+    "branch": "maternal",
+    "people": [
+      "Matthew Brettingham the Elder (1699–1769)",
+      "Matthew Brettingham the Younger (1725–1803)"
+    ],
+    "people_links": [
+      {
+        "id": "de_carle_brettingham",
+        "name": "Matthew Brettingham the Elder",
+        "branch": "maternal"
+      },
+      {
+        "id": "matthew_brettingham_sandwich_1772",
+        "name": "Matthew Brettingham the Younger",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Parish church containing the brick vault of Holkham Hall executive architect Matthew Brettingham the Elder (d. 1769). His transcribed PCC Will (TNA PROB 11/951/256, proving \"my Sister Decarle\") asked to be carried here by six tenants of his St Augustine's Gates cottages—each given \"a good Blue Surtout Coat, Hat and Gloves\"—with £5 in bread for the parish poor.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.63717,1.29252",
+    "canonical_url": "https://discovery.nationalarchives.gov.uk/details/r/D484863",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "TNA PROB 11/951/256 + OSM Nominatim St Augustine's Church, Norwich"
+  },
+  {
+    "id": "se_yoxford_suffolk_davy",
+    "name": "Yoxford, East Suffolk (Samuel Davy — 1794 De Carle Will)",
+    "region": "Southern & Eastern England, Wales & Cornwall",
+    "lat": 52.2652,
+    "lon": 1.50967,
+    "branch": "maternal",
+    "people": [
+      "Robert Brettingham De Carle (Coade Stone Sculptor, prob. 1794)"
+    ],
+    "people_links": [
+      {
+        "id": "robert_de_carle_jr",
+        "name": "Robert Brettingham De Carle",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Suffolk village of butcher Samuel Davy, named in Coade-stone sculptor Robert Brettingham De Carle's 1794 PCC Will & Codicil (TNA PROB 11/1250/240): Robert left £10 to Samuel Davy's son (his godson) and designated Samuel Davy one of the exact six mourners to receive a 1-guinea mourning ring alongside James, Anne, John, and Arabella Sowerby.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.26520,1.50967",
+    "canonical_url": "https://discovery.nationalarchives.gov.uk/details/r/D335870",
+    "precision": "village",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "TNA PROB 11/1250/240 + OSM Nominatim Yoxford, Suffolk"
+  },
+  {
+    "id": "se_st_peters_sandwich",
+    "name": "St Peter's Church, Market Street, Sandwich, Kent CT13",
+    "region": "Southern & Eastern England, Wales & Cornwall",
+    "lat": 51.2749,
+    "lon": 1.34032,
+    "branch": "maternal",
+    "people": [
+      "John Harris Aris (b. 6 Jul 1843, Sandwich Gaol)",
+      "Emily (Hall) Aris (Matron of Sandwich Gaol)"
+    ],
+    "people_links": [
+      {
+        "id": "john_aris_rn_1843",
+        "name": "John Harris Aris RN (1843)",
+        "branch": "maternal"
+      },
+      {
+        "id": "emily_hall_aris",
+        "name": "Emily (Hall) Aris",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Medieval Sandwich church whose Rector, Horace Gilder, formally witnessed the 26 October 1857 Royal Navy engagement signatures of widowed Matron Emily Aris and her 14-year-old son John Harris Aris (\"In the Sandwich Jail, of which his Father was Governor\", TNA ADM 139/348/34723).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.27490,1.34032",
+    "canonical_url": "https://discovery.nationalarchives.gov.uk/details/r/D7682150",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "TNA ADM 139/348/34723 + OSM Nominatim St Peter's Church, Sandwich"
+  },
+  {
+    "id": "eur_beaumont_hamel_1rwar_1915",
+    "name": "Beaumont-Hamel & Somme Sector, France (1st Bn. Royal Warwickshire Regt. — 1915–16)",
+    "region": "Continental Europe & Mediterranean",
+    "lat": 50.08393,
+    "lon": 2.65674,
+    "branch": "paternal",
+    "people": [
+      "L.-Cpl. Harry Charles Linnell (Geoff's grandfather, 1881–1951)"
+    ],
+    "people_links": [
+      {
+        "id": "harry_charles_linnell",
+        "name": "L.-Cpl. Harry Charles Linnell",
+        "kinship": "Geoff's grandfather",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "Western Front sector of the 1st Battalion, The Royal Warwickshire Regiment (10th Brigade, 4th Division), which Geoff's grandfather Harry Charles Linnell (#11350) joined in France on 6 July 1915 — earning the coveted 1914–15 Star Trio before transferring as L.-Cpl. 414371 to the 944th Area Employment (Artisan) Company, Labour Corps (TNA WO 329/2837 & 1918 Nuneaton Absent Voters' List).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.08393,2.65674",
+    "canonical_url": "https://www.findmypast.co.uk/transcript?id=GBM%2FWO329%2FWWI%2FCM%2F6029405",
+    "precision": "village",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "TNA WO 329/2837 + 1918 Nuneaton AVL + OSM Nominatim Beaumont-Hamel, Somme"
+  },
+  {
+    "id": "lon_13_caxton_rd_shepherds_bush",
+    "name": "13 Caxton Road, Shepherd's Bush, Hammersmith, London W12",
+    "region": "London & Greater London",
+    "lat": 51.50547,
+    "lon": -0.22172,
+    "branch": "paternal",
+    "people": [
+      "Pte. Hilton Kay (1882–1943, Geoff's 1st cousin once removed)"
+    ],
+    "people_links": [
+      {
+        "id": "hilton_kay_1882",
+        "name": "Pte. Hilton Kay (1882)",
+        "kinship": "Geoff's 1st cousin once removed",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "1911 Census residence of London motor engineer Hilton Kay (b. 1882 West Ham, son of Robert Dawson Kay & Emily Coulter) with wife Jessie Dennis — shortly before his WWI Mechanical Transport service as Pte. M/346757, R.A.S.C. (1916–18, Silver War Badge #516394, TNA WO 372/11/98853).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.50547,-0.22172",
+    "canonical_url": "https://discovery.nationalarchives.gov.uk/details/r/D3190364",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "1911 Census + TNA WO 372/11/98853 + OSM Nominatim Caxton Road W12"
   }
 ];
