@@ -16,6 +16,7 @@
   const CX = HL.CX;
   const CY = HL.CY;
   const COL_X = HL.COL_X || {};
+  const COL_BOUNDS = HL.COL_BOUNDS || {};
   const LAYOUT = HL.LAYOUT || {};
   const FAMILIES = HL.FAMILIES || [];
   const EXTRA_LINKS = HL.EXTRA_LINKS || [];
@@ -36,11 +37,26 @@
 
   const viewport = document.getElementById('parchment-viewport');
   const stage = document.getElementById('tree-stage');
+  const coreVignette = document.getElementById('core-vignette');
   const groupsWrap = document.getElementById('tree-groups');
   const svgLines = document.getElementById('tree-lines');
   const nodesWrap = document.getElementById('tree-nodes');
   const drawer = document.getElementById('person-drawer');
   const ancientDrawer = document.getElementById('ancient-drawer');
+
+  // Mild vertical vignette distance attenuation: keeps the key horizontal core band crisp (1.0)
+  // while gently softening the furthest upper/lower collateral fringes without hurting legibility.
+  const MAX_VERT_SPAN = Math.max(CY - 120, STAGE_H - CY - 120, 1200);
+  function verticalFadeFor(y, isDirect, isFeatured) {
+    if (isDirect) return 1;
+    const clearBand = 430;
+    const dy = Math.abs(y - CY);
+    if (dy <= clearBand) return 1;
+    const t = Math.min(1, (dy - clearBand) / Math.max(1, MAX_VERT_SPAN - clearBand));
+    const eased = Math.pow(t, 1.22);
+    const maxDrop = isFeatured ? 0.22 : 0.40;
+    return Number((1 - eased * maxDrop).toFixed(3));
+  }
 
   function initialsOf(name) {
     const cleaned = String(name || '')
@@ -164,7 +180,7 @@
     // Subtle proximal ribbon labels immediately above Parents & Grandparents so the core reads instantly!
     const ribbonTopByCol = {};
     Object.entries(LAYOUT).forEach(([id, pos]) => {
-      if (!pos.direct) return;
+      if (!pos.direct && !(pos.role === 'inlaw' && Math.abs(pos.y - CY) < 360)) return;
       const top = pos.y - cardHalfHeight(id);
       if (ribbonTopByCol[pos.col] === undefined || top < ribbonTopByCol[pos.col]) ribbonTopByCol[pos.col] = top;
     });
@@ -200,18 +216,19 @@
       if (!fam.showBox) return;
       const kids = (fam.boxMembers || fam.children).filter(c => LAYOUT[c]);
       if (kids.length < 2) return;
-      const xs = kids.map(c => LAYOUT[c].x);
+      const minL = Math.min(...kids.map(c => LAYOUT[c].x - cardHalfWidth(c)));
+      const maxR = Math.max(...kids.map(c => LAYOUT[c].x + cardHalfWidth(c)));
       const topY = Math.min(...kids.map(c => LAYOUT[c].y - cardHalfHeight(c)));
       const botY = Math.max(...kids.map(c => LAYOUT[c].y + cardHalfHeight(c)));
-      const centerX = xs[0];
-      const maxHW = Math.max(...kids.map(c => cardHalfWidth(c)));
       const padX = 14;
       const box = document.createElement('div');
       box.className = `sibling-group-box sgb-${fam.branch}`;
-      box.style.left = `${centerX - maxHW - padX}px`;
+      box.style.left = `${minL - padX}px`;
       box.style.top = `${topY - 26}px`;
-      box.style.width = `${(maxHW + padX) * 2}px`;
+      box.style.width = `${(maxR - minL) + padX * 2}px`;
       box.style.height = `${(botY - topY) + 38}px`;
+      const midY = (topY + botY) / 2;
+      box.style.opacity = String(Number((verticalFadeFor(midY, false, false) * 0.95).toFixed(3)));
       if (fam.label) {
         box.innerHTML = `<span class="sibling-group-label">${escapeHtml(fam.label)}</span>`;
       }
@@ -295,32 +312,35 @@
       const hasDirectChild = !!(fam.directChild && cPts.some(c => c.id === fam.directChild));
       const parentLineCls = hasDirectChild ? 'line-direct' : 'line-collateral';
 
-      // Parent anchor & non-overlapping gold couple marriage bar
+      // Parent anchor & non-overlapping gold couple marriage bar (stagger-safe across partial columns!)
       let trunkStartX, trunkStartY;
+      const parentCol = LAYOUT[pPts[0].id] ? LAYOUT[pPts[0].id].col : null;
+      const childCol = LAYOUT[cPts[0].id] ? LAYOUT[cPts[0].id].col : null;
       const parentColX = pPts[0].pt.x;
-      const maxParentHW = Math.max(...pPts.map(p => cardHalfWidth(p.id)));
 
       if (pPts.length === 2) {
         const pA = pPts[0].pt, pB = pPts[1].pt;
         const yTop = Math.min(pA.y, pB.y), yBot = Math.max(pA.y, pB.y);
         const yMid = (yTop + yBot) / 2;
         const isNonMarital = fam.id === 'fam_gbs3_eliza_calvert';
-        const idealCoupleX = parentColX + dir * (maxParentHW + (isNonMarital ? 26 : 18));
-        const colKey = `C_${Math.round(parentColX / 20)}_${dir}`;
+        const farParentEdge = dir > 0 ? Math.max(pA.edgeR, pB.edgeR) : Math.min(pA.edgeL, pB.edgeL);
+        const idealCoupleX = farParentEdge + dir * (isNonMarital ? 26 : 18);
+        const colKey = `C_${parentCol || Math.round(parentColX / 40)}_${dir}`;
         const coupleX = claimCoupleX(colKey, idealCoupleX, yTop, yBot, dir);
         const edgeA = dir > 0 ? pA.edgeR : pA.edgeL;
         const edgeB = dir > 0 ? pB.edgeR : pB.edgeL;
+        const cOp = hasDirectChild ? 0.96 : Number((0.86 * verticalFadeFor(yMid, false, false)).toFixed(2));
 
-        emitSvg(`<path class="${parentLineCls}" d="M ${edgeA} ${pA.y} L ${coupleX} ${pA.y}" fill="none" stroke="${goldColor}" stroke-width="1.9" />`, edgeA, pA.y, coupleX, pA.y, hasDirectChild);
-        emitSvg(`<path class="${parentLineCls}" d="M ${edgeB} ${pB.y} L ${coupleX} ${pB.y}" fill="none" stroke="${goldColor}" stroke-width="1.9" />`, edgeB, pB.y, coupleX, pB.y, hasDirectChild);
+        emitSvg(`<path class="${parentLineCls}" d="M ${edgeA} ${pA.y} L ${coupleX} ${pA.y}" fill="none" stroke="${goldColor}" stroke-width="1.85" opacity="${cOp}" />`, edgeA, pA.y, coupleX, pA.y, hasDirectChild);
+        emitSvg(`<path class="${parentLineCls}" d="M ${edgeB} ${pB.y} L ${coupleX} ${pB.y}" fill="none" stroke="${goldColor}" stroke-width="1.85" opacity="${cOp}" />`, edgeB, pB.y, coupleX, pB.y, hasDirectChild);
 
         if (isNonMarital) {
           emitSvg(`<path class="${parentLineCls}" d="M ${coupleX} ${yTop} L ${coupleX} ${yBot}" fill="none" stroke="${directColor}" stroke-width="1.8" stroke-dasharray="5 4" opacity="0.85" />`, coupleX, yTop, coupleX, yBot, true);
         } else {
-          emitSvg(`<path class="${parentLineCls}" d="M ${coupleX - 2.1} ${yTop} L ${coupleX - 2.1} ${yBot}" fill="none" stroke="${goldColor}" stroke-width="1.5" />`, coupleX, yTop, coupleX, yBot, hasDirectChild);
-          emitSvg(`<path class="${parentLineCls}" d="M ${coupleX + 2.1} ${yTop} L ${coupleX + 2.1} ${yBot}" fill="none" stroke="${goldColor}" stroke-width="1.5" />`, coupleX, yTop, coupleX, yBot, hasDirectChild);
+          emitSvg(`<path class="${parentLineCls}" d="M ${coupleX - 2.1} ${yTop} L ${coupleX - 2.1} ${yBot}" fill="none" stroke="${goldColor}" stroke-width="1.5" opacity="${cOp}" />`, coupleX, yTop, coupleX, yBot, hasDirectChild);
+          emitSvg(`<path class="${parentLineCls}" d="M ${coupleX + 2.1} ${yTop} L ${coupleX + 2.1} ${yBot}" fill="none" stroke="${goldColor}" stroke-width="1.5" opacity="${cOp}" />`, coupleX, yTop, coupleX, yBot, hasDirectChild);
         }
-        emitSvg(`<circle class="${parentLineCls}" cx="${coupleX}" cy="${yMid}" r="4.2" fill="#fff9eb" stroke="${goldColor}" stroke-width="1.9" />`, coupleX - 5, yMid - 5, coupleX + 5, yMid + 5, hasDirectChild);
+        emitSvg(`<circle class="${parentLineCls}" cx="${coupleX}" cy="${yMid}" r="4.2" fill="#fff9eb" stroke="${goldColor}" stroke-width="1.85" opacity="${cOp}" />`, coupleX - 5, yMid - 5, coupleX + 5, yMid + 5, hasDirectChild);
         trunkStartX = coupleX + dir * 4.2;
         trunkStartY = yMid;
       } else {
@@ -329,13 +349,30 @@
         trunkStartY = pA.y;
       }
 
-      const childX = cPts[0].pt.x;
-      const maxChildHW = Math.max(...cPts.map(c => cardHalfWidth(c.id)));
+      // Compute obstacle-free open gutter bounds between parentCol and childCol (NEVER passes behind staggered cards!)
       const boxMargin = fam.showBox ? 16 : 0;
-      const childNearEdge = childX - dir * (maxChildHW + boxMargin + 14);
-      const minGutterX = Math.min(trunkStartX + dir * 24, childNearEdge);
-      const maxGutterX = Math.max(trunkStartX + dir * 24, childNearEdge);
-      const gutterKey = `${Math.round(parentColX / 40)}_${Math.round(childX / 40)}`;
+      const pBnd = parentCol ? COL_BOUNDS[parentCol] : null;
+      const cBnd = childCol ? COL_BOUNDS[childCol] : null;
+      const childNearEdge = dir > 0
+        ? Math.min(...cPts.map(c => c.pt.edgeL)) - boxMargin - 14
+        : Math.max(...cPts.map(c => c.pt.edgeR)) + boxMargin + 14;
+
+      let gLo, gHi;
+      if (dir > 0) {
+        gLo = Math.max(trunkStartX + 18, pBnd ? pBnd.maxR + 30 : trunkStartX + 18);
+        gHi = cBnd ? Math.min(childNearEdge, cBnd.minL - 16) : childNearEdge;
+      } else {
+        gLo = cBnd ? Math.max(childNearEdge, cBnd.maxR + 16) : childNearEdge;
+        gHi = Math.min(trunkStartX - 18, pBnd ? pBnd.minL - 30 : trunkStartX - 18);
+      }
+      if (gLo > gHi) {
+        const mid = (gLo + gHi) / 2;
+        gLo = mid - 12;
+        gHi = mid + 12;
+      }
+      const minGutterX = gLo;
+      const maxGutterX = gHi;
+      const gutterKey = `${parentCol || Math.round(parentColX / 40)}_${childCol || 'CTR'}`;
 
       // A) Direct Bloodline Trunk: razor-clean, horizontal-first in the central open gutter!
       const dc = fam.directChild ? cPts.find(c => c.id === fam.directChild) : null;
@@ -344,9 +381,9 @@
         if (Math.abs(trunkStartY - dc.pt.y) <= 2) {
           // Pure straight horizontal trunk (e.g., Geoff's Parents -> Geoff, Tessa's Parents -> Tessa!)
           const d = `M ${trunkStartX} ${trunkStartY} L ${targetEdgeX} ${dc.pt.y}`;
-          emitSvg(`<path class="line-direct" d="${d}" fill="none" stroke="${directColor}" stroke-width="2.7" opacity="0.95" />`, trunkStartX, trunkStartY, targetEdgeX, dc.pt.y, true);
+          emitSvg(`<path class="line-direct" d="${d}" fill="none" stroke="${directColor}" stroke-width="2.7" opacity="0.96" />`, trunkStartX, trunkStartY, targetEdgeX, dc.pt.y, true);
         } else {
-          const idealDirectX = trunkStartX + (targetEdgeX - trunkStartX) * 0.42;
+          const idealDirectX = minGutterX + (maxGutterX - minGutterX) * (dir > 0 ? 0.36 : 0.64);
           const dSpineX = claimSpineX(gutterKey + '_D', idealDirectX, Math.min(trunkStartY, dc.pt.y), Math.max(trunkStartY, dc.pt.y), dir, minGutterX, maxGutterX);
           const d = orthoPath([
             [trunkStartX, trunkStartY],
@@ -354,66 +391,81 @@
             [dSpineX, dc.pt.y],
             [targetEdgeX, dc.pt.y]
           ], 8);
-          emitSvg(`<path class="line-direct" d="${d}" fill="none" stroke="${directColor}" stroke-width="2.5" opacity="0.94" />`, Math.min(trunkStartX, dSpineX, targetEdgeX), Math.min(trunkStartY, dc.pt.y), Math.max(trunkStartX, dSpineX, targetEdgeX), Math.max(trunkStartY, dc.pt.y), true);
+          emitSvg(`<path class="line-direct" d="${d}" fill="none" stroke="${directColor}" stroke-width="2.55" opacity="0.95" />`, Math.min(trunkStartX, dSpineX, targetEdgeX), Math.min(trunkStartY, dc.pt.y), Math.max(trunkStartX, dSpineX, targetEdgeX), Math.max(trunkStartY, dc.pt.y), true);
         }
       }
 
-      // B) Collateral Wing Tributaries: dedicated outer spine right beside the collateral children!
+      // B) Collateral Wing Tributaries: dedicated spine cleanly inside the obstacle-free gutter!
       const collatKids = cPts.filter(c => c.id !== fam.directChild);
       if (collatKids.length) {
         const allColYs = [trunkStartY, ...collatKids.map(c => c.pt.y)];
         const cyMin = Math.min(...allColYs), cyMax = Math.max(...allColYs);
-        // Place collateral tributary cleanly near the children's side of the wide 340px gutter!
-        const idealColSpine = childX - dir * (maxChildHW + boxMargin + 28);
+        const colFade = verticalFadeFor((cyMin + cyMax) / 2, false, false);
+        const lineOp = Number((0.76 * colFade).toFixed(2));
+        const idealColSpine = dir > 0
+          ? Math.max(minGutterX, maxGutterX - 24)
+          : Math.min(maxGutterX, minGutterX + 24);
         const cSpineX = claimSpineX(gutterKey + '_C', idealColSpine, cyMin, cyMax, dir, minGutterX, maxGutterX);
 
         // Single clean feeder from parent trunkStart to cSpineX + vertical comb + crisp horizontal tines!
         const feederD = orthoPath([[trunkStartX, trunkStartY], [cSpineX, trunkStartY]], 0);
-        emitSvg(`<path class="line-collateral" d="${feederD}" fill="none" stroke="${sibColor}" stroke-width="1.55" opacity="0.76" />`, trunkStartX, trunkStartY, cSpineX, trunkStartY, false);
+        emitSvg(`<path class="line-collateral" d="${feederD}" fill="none" stroke="${sibColor}" stroke-width="1.5" opacity="${lineOp}" />`, trunkStartX, trunkStartY, cSpineX, trunkStartY, false);
         if (cyMax - cyMin > 1) {
           const vertD = `M ${cSpineX} ${cyMin} L ${cSpineX} ${cyMax}`;
-          emitSvg(`<path class="line-collateral" d="${vertD}" fill="none" stroke="${sibColor}" stroke-width="1.55" opacity="0.76" />`, cSpineX, cyMin, cSpineX, cyMax, false);
+          emitSvg(`<path class="line-collateral" d="${vertD}" fill="none" stroke="${sibColor}" stroke-width="1.5" opacity="${lineOp}" />`, cSpineX, cyMin, cSpineX, cyMax, false);
         }
         collatKids.forEach(({ pt }) => {
           const targetEdgeX = dir > 0 ? pt.edgeL : pt.edgeR;
           const tineD = `M ${cSpineX} ${pt.y} L ${targetEdgeX} ${pt.y}`;
-          emitSvg(`<path class="line-collateral" d="${tineD}" fill="none" stroke="${sibColor}" stroke-width="1.55" opacity="0.78" />`, cSpineX, pt.y, targetEdgeX, pt.y, false);
+          emitSvg(`<path class="line-collateral" d="${tineD}" fill="none" stroke="${sibColor}" stroke-width="1.5" opacity="${lineOp}" />`, cSpineX, pt.y, targetEdgeX, pt.y, false);
         });
       }
     });
 
-    // 4. Draw sanitized non-parental spouse / companion / adjacent-column kin links (with lane allocation!)
+    // 4. Draw sanitized non-parental spouse / companion / adjacent-column kin links (stagger-safe!)
     EXTRA_LINKS.forEach(ex => {
       const p1 = ptOf(ex.from), p2 = ptOf(ex.to);
       if (!p1 || !p2) return;
-      const sameCol = Math.abs(p1.x - p2.x) < 40;
+      const col1 = LAYOUT[ex.from] ? LAYOUT[ex.from].col : null;
+      const col2 = LAYOUT[ex.to] ? LAYOUT[ex.to].col : null;
+      const sameCol = !!(col1 && col1 === col2);
       const isSpouseLike = ex.style === 'spouse' || ex.kind === 'companion';
       const strokeCol = isSpouseLike ? '#b08434' : '#8a6c45';
       const strokeDash = isSpouseLike && ex.kind !== 'companion' ? '' : 'stroke-dasharray="4 4"';
+      const exOp = Number((0.78 * verticalFadeFor((p1.y + p2.y) / 2, false, false)).toFixed(2));
 
       if (sameCol) {
         if (Math.abs(p1.y - p2.y) > 320) return; // safety guard against any long vertical overlap
-        const sideDir = p1.x < CX ? 1 : -1; // face inward toward the children side, cleanly allocated!
-        const idealBX = p1.x + sideDir * (Math.max(cardHalfWidth(ex.from), cardHalfWidth(ex.to)) + 16);
+        const sideDir = col1.startsWith('P') ? 1 : -1;
+        const farEdge = sideDir > 0 ? Math.max(p1.edgeR, p2.edgeR) : Math.min(p1.edgeL, p2.edgeL);
+        const idealBX = farEdge + sideDir * 16;
         const yMin = Math.min(p1.y, p2.y), yMax = Math.max(p1.y, p2.y);
-        const bx = claimCoupleX(`EX_${Math.round(p1.x / 20)}_${sideDir}`, idealBX, yMin, yMax, sideDir);
+        const bx = claimCoupleX(`EX_${col1}_${sideDir}`, idealBX, yMin, yMax, sideDir);
         const e1 = sideDir > 0 ? p1.edgeR : p1.edgeL;
         const e2 = sideDir > 0 ? p2.edgeR : p2.edgeL;
         const d = orthoPath([[e1, p1.y], [bx, p1.y], [bx, p2.y], [e2, p2.y]], 6);
-        emitSvg(`<path class="line-collateral" d="${d}" fill="none" stroke="${strokeCol}" stroke-width="1.5" ${strokeDash} opacity="0.78" />`, Math.min(e1, e2, bx), yMin, Math.max(e1, e2, bx), yMax, false);
+        emitSvg(`<path class="line-collateral" d="${d}" fill="none" stroke="${strokeCol}" stroke-width="1.5" ${strokeDash} opacity="${exOp}" />`, Math.min(e1, e2, bx), yMin, Math.max(e1, e2, bx), yMax, false);
         if (ex.label) {
           const ly = (p1.y + p2.y) / 2;
-          emitSvg(`<text class="line-collateral" x="${bx + sideDir * 6}" y="${ly + 3}" text-anchor="${sideDir > 0 ? 'start' : 'end'}" fill="#7a5e39" font-family="EB Garamond, serif" font-style="italic" font-size="11">${escapeHtml(ex.label)}</text>`, bx - 60, ly - 10, bx + 90, ly + 10, false);
+          emitSvg(`<text class="line-collateral" x="${bx + sideDir * 6}" y="${ly + 3}" text-anchor="${sideDir > 0 ? 'start' : 'end'}" fill="#7a5e39" font-family="EB Garamond, serif" font-style="italic" font-size="11" opacity="${exOp}">${escapeHtml(ex.label)}</text>`, bx - 60, ly - 10, bx + 90, ly + 10, false);
         }
       } else {
         const dir = p2.x > p1.x ? 1 : -1;
         const e1 = dir > 0 ? p1.edgeR : p1.edgeL;
         const e2 = dir > 0 ? p2.edgeL : p2.edgeR;
-        const idealMX = (e1 + e2) / 2;
+        const b1 = col1 ? COL_BOUNDS[col1] : null;
+        const b2 = col2 ? COL_BOUNDS[col2] : null;
+        let gLo = Math.min(e1, e2) + 18, gHi = Math.max(e1, e2) - 18;
+        if (b1 && b2) {
+          if (dir > 0) { gLo = Math.max(gLo, b1.maxR + 22); gHi = Math.min(gHi, b2.minL - 16); }
+          else { gLo = Math.max(gLo, b2.maxR + 16); gHi = Math.min(gHi, b1.minL - 22); }
+        }
+        if (gLo > gHi) { const m = (gLo + gHi) / 2; gLo = m - 8; gHi = m + 8; }
+        const idealMX = (gLo + gHi) / 2;
         const yMin = Math.min(p1.y, p2.y), yMax = Math.max(p1.y, p2.y);
-        const mx = claimSpineX(`EXG_${Math.round(p1.x / 40)}_${Math.round(p2.x / 40)}`, idealMX, yMin, yMax, dir, Math.min(e1, e2) + 18, Math.max(e1, e2) - 18);
+        const mx = claimSpineX(`EXG_${col1 || Math.round(p1.x / 40)}_${col2 || Math.round(p2.x / 40)}`, idealMX, yMin, yMax, dir, gLo, gHi);
         const d = orthoPath([[e1, p1.y], [mx, p1.y], [mx, p2.y], [e2, p2.y]], 6);
-        emitSvg(`<path class="line-collateral" d="${d}" fill="none" stroke="#8a6c45" stroke-width="1.45" stroke-dasharray="4 4" opacity="0.72" />`, Math.min(e1, e2, mx), yMin, Math.max(e1, e2, mx), yMax, false);
+        emitSvg(`<path class="line-collateral" d="${d}" fill="none" stroke="#8a6c45" stroke-width="1.45" stroke-dasharray="4 4" opacity="${exOp}" />`, Math.min(e1, e2, mx), yMin, Math.max(e1, e2, mx), yMax, false);
       }
     });
 
@@ -470,11 +522,13 @@
       const p = peopleById[id];
       if (!p) return;
       const tier = pos.tier || p.tier || 'standard';
+      const role = pos.role || (pos.direct ? 'direct' : 'sibling');
       const el = document.createElement('div');
-      el.className = `tree-node branch-${p.branch} tier-${tier} ${pos.direct ? 'is-direct' : 'is-collateral'}`;
+      el.className = `tree-node branch-${p.branch} tier-${tier} role-${role} ${pos.direct ? 'is-direct' : 'is-collateral'}`;
       el.dataset.pid = id;
       el.style.left = `${pos.x}px`;
       el.style.top = `${pos.y}px`;
+      el.style.setProperty('--v-fade', String(verticalFadeFor(pos.y, !!pos.direct, tier === 'featured')));
 
       const photos = p.photos || [];
       const locs = p.locations || [];
@@ -580,9 +634,9 @@
 
   function getDefaultScale() {
     const r = viewport.getBoundingClientRect();
-    if (r.width < 720) return Math.max(0.26, Math.min(0.40, r.width / 1450));
-    if (r.width < 1180) return 0.36;
-    return Math.max(0.40, Math.min(0.46, r.width / 3380));
+    if (r.width < 720) return Math.max(0.24, Math.min(0.38, r.width / 1600));
+    if (r.width < 1180) return 0.34;
+    return Math.max(0.38, Math.min(0.45, r.width / 3560));
   }
 
   function clampScale(s) {
@@ -591,6 +645,26 @@
 
   function applyTransform() {
     stage.style.transform = `translate(${tx}px, ${ty}px) scale(${scale})`;
+    if (coreVignette) {
+      const vh = viewport.clientHeight || 800;
+      const coreScreenY = ty + CY * scale;
+      // Clear corridor keeps the horizontal key family line bright & unobstructed while
+      // mildly feathering the furthest vertical upper & lower edges into warm parchment.
+      const clearHalf = Math.max(105, Math.min(vh * 0.42, 430 * scale));
+      const featherSpan = Math.max(140, Math.min(vh * 0.65, 1150 * scale));
+      const topOuter = Math.round(coreScreenY - clearHalf - featherSpan);
+      const topInner = Math.round(coreScreenY - clearHalf);
+      const botInner = Math.round(coreScreenY + clearHalf);
+      const botOuter = Math.round(coreScreenY + clearHalf + featherSpan);
+      coreVignette.style.background =
+        `linear-gradient(180deg,` +
+        ` rgba(154, 122, 76, 0.30) ${topOuter}px,` +
+        ` rgba(176, 146, 98, 0.12) ${Math.round((topOuter + topInner) / 2)}px,` +
+        ` rgba(176, 146, 98, 0) ${topInner}px,` +
+        ` rgba(176, 146, 98, 0) ${botInner}px,` +
+        ` rgba(176, 146, 98, 0.12) ${Math.round((botInner + botOuter) / 2)}px,` +
+        ` rgba(154, 122, 76, 0.30) ${botOuter}px)`;
+    }
   }
 
   function stopAnim() {
@@ -819,6 +893,7 @@
     btnDirectOnly.addEventListener('click', (e) => {
       e.stopPropagation();
       const on = stage.classList.toggle('direct-only');
+      viewport.classList.toggle('direct-only-mode', on);
       btnDirectOnly.classList.toggle('active', on);
       btnDirectOnly.setAttribute('aria-pressed', on ? 'true' : 'false');
       btnDirectOnly.textContent = on ? 'Show Full Family' : 'Direct Line Only';

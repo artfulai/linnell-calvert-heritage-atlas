@@ -496,11 +496,24 @@ body {
   font-family: 'EB Garamond', Georgia, serif;
   font-size: 11.5px;
   font-style: italic;
-  font-weight: 600;
-  color: rgba(74, 52, 26, 0.86);
+  font-weight: 400;
+  color: rgba(74, 52, 26, 0.84);
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+}
+
+/* Mild vertical parchment vignette: keeps the central horizontal core line crystal clear
+   while softly drawing the eye away from the furthest upper/lower vertical fringes */
+.core-vignette {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 12;
+  transition: opacity 0.25s ease;
+}
+.parchment-viewport.direct-only-mode .core-vignette {
+  opacity: 0;
 }
 
 .tree-lines {
@@ -616,7 +629,8 @@ body {
   display: flex;
   align-items: center;
   gap: 8px;
-  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+  opacity: var(--v-fade, 1);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease, opacity 0.2s ease;
   z-index: 8;
 }
 
@@ -651,10 +665,17 @@ body {
   padding: 5px 8px 6px;
 }
 
+/* Subtle non-bold visual distinction for married-in in-laws on their dedicated partial column */
+.tree-node.is-collateral.role-inlaw:not(.tier-featured) {
+  background: #f9eed8;
+  border-color: rgba(176, 132, 52, 0.52);
+  border-top-color: #b08434;
+}
+
 .node-rel {
   font-size: 12.6px;
   font-style: italic;
-  font-weight: 500;
+  font-weight: 400;
   line-height: 1.2;
   color: var(--ink-soft);
   margin-top: 1px;
@@ -670,6 +691,7 @@ body {
   transform: translate(-50%, -50%) scale(1.055);
   border-color: var(--gold);
   box-shadow: 0 8px 22px rgba(36, 25, 16, 0.22), 0 0 0 2px rgba(165, 122, 46, 0.35);
+  opacity: 1 !important;
   z-index: 25;
 }
 
@@ -686,7 +708,7 @@ body {
   background: var(--parchment);
   font-family: 'Cinzel', serif;
   font-size: 11px;
-  font-weight: 700;
+  font-weight: 400;
   color: var(--ink-soft);
 }
 .branch-paternal .node-avatar { background: var(--paternal-bg); color: var(--paternal); }
@@ -704,16 +726,30 @@ body {
   flex: 1;
 }
 
+/* Regular weight on all non-highlighted cards; bold reserved STRICTLY for highlighted cards! */
 .node-name {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 13.3px;
-  font-weight: 700;
+  font-family: 'EB Garamond', Georgia, serif;
+  font-size: 13.6px;
+  font-weight: 400;
   line-height: 1.16;
   color: var(--ink);
   display: -webkit-box;
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
   overflow: hidden;
+}
+
+.tree-node.is-direct .node-name,
+.tree-node.tier-featured .node-name,
+.tree-node:hover .node-name,
+.tree-node.active .node-name {
+  font-weight: 700;
+}
+.tree-node.is-direct .node-avatar,
+.tree-node.tier-featured .node-avatar,
+.tree-node:hover .node-avatar,
+.tree-node.active .node-avatar {
+  font-weight: 700;
 }
 
 .node-meta {
@@ -752,7 +788,7 @@ body {
 }
 .gen-ribbon-watermark {
   font-size: 11px;
-  font-weight: 700;
+  font-weight: 400;
   letter-spacing: 0.14em;
   color: rgba(74, 50, 22, 0.78);
   background: rgba(251, 244, 228, 0.72);
@@ -1483,8 +1519,13 @@ body {
   font-size: 10px;
 }
 .tree-node.tier-compact .node-name {
-  font-size: 12px;
-  font-weight: 600;
+  font-size: 12.2px;
+  font-weight: 400;
+}
+.tree-node.is-direct.tier-compact .node-name,
+.tree-node.tier-compact:hover .node-name,
+.tree-node.tier-compact.active .node-name {
+  font-weight: 700;
 }
 .tree-node.tier-compact .node-rel {
   font-size: 11.8px;
@@ -1540,13 +1581,18 @@ body {
   flex-shrink: 0;
 }
 .tree-node.tier-mini .node-name {
-  font-size: 10.6px;
-  font-weight: 600;
+  font-size: 10.9px;
+  font-weight: 400;
   line-height: 1.1;
   display: block;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+}
+.tree-node.is-direct.tier-mini .node-name,
+.tree-node.tier-mini:hover .node-name,
+.tree-node.tier-mini.active .node-name {
+  font-weight: 700;
 }
 .tree-node.tier-mini .node-rel {
   font-size: 10px;
