@@ -292,9 +292,8 @@
       .replace(/"/g, '&quot;');
   }
 
-  function formatAnswerHtml(rawText) {
-    let html = escapeHtml(rawText || '');
-
+  function formatInline(text) {
+    let html = text;
     // Replace valid [[id|Name]] tokens with clickable heirloom pills; strip unknown IDs cleanly!
     html = html.replace(/\[\[([^|\]]+)\|([^\]]+)\]\]/g, (_, id, label) => {
       const cleanId = id.trim();
@@ -303,13 +302,15 @@
       }
       return `<strong>${label}</strong>`;
     });
-
-    // Bold & italic markdown
+    // Bold before italic, avoiding stray bullets
     html = html.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
-    html = html.replace(/\*([^*]+)\*/g, '<em>$1</em>');
+    html = html.replace(/(^|[\s(—–-])\*([^*\n]+)\*(?=$|[\s.,;:!?)'"—–-])/g, '$1<em>$2</em>');
+    return html;
+  }
 
-    // Convert bullet lines and paragraphs
-    const lines = html.split('\n');
+  function formatAnswerHtml(rawText) {
+    const escaped = escapeHtml(rawText || '');
+    const lines = escaped.split('\n');
     const out = [];
     let inList = false;
     for (const line of lines) {
@@ -321,10 +322,10 @@
       const bulletMatch = t.match(/^(?:[-•*]|\d+\.)\s+(.*)$/);
       if (bulletMatch) {
         if (!inList) { out.push('<ul class="ask-list">'); inList = true; }
-        out.push(`<li>${bulletMatch[1]}</li>`);
+        out.push(`<li>${formatInline(bulletMatch[1])}</li>`);
       } else {
         if (inList) { out.push('</ul>'); inList = false; }
-        out.push(`<p>${t}</p>`);
+        out.push(`<p>${formatInline(t)}</p>`);
       }
     }
     if (inList) out.push('</ul>');
@@ -449,7 +450,7 @@
 
       <form id="ask-form" class="ask-form" autocomplete="off">
         <button id="ask-mic-btn" class="ask-mic-btn hidden" type="button" title="Tap and speak your question" aria-label="Speak your question">🎤</button>
-        <textarea id="ask-input" class="ask-input" rows="1" placeholder="Ask anything about our family…" aria-label="Ask a question about the family tree"></textarea>
+        <textarea id="ask-input" class="ask-input" rows="1" placeholder="Ask a question…" aria-label="Ask a question about the family tree"></textarea>
         <button id="ask-send-btn" class="ask-send-btn" type="submit">Ask</button>
       </form>
       <div id="ask-voice-status" class="ask-voice-status hidden">🎤 Listening… speak your question now</div>
