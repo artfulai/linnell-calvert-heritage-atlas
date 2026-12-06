@@ -13670,5 +13670,979 @@ window.HERITAGE_LOCATIONS = [
         "branch": "maternal"
       }
     ]
+  },
+  {
+    "id": "eur_stalag_xxa_thorn",
+    "name": "Stalag XXA Thorn (Fort XI, Toruń, Poland) — WWII POW Camp",
+    "region": "Continental Europe",
+    "lat": 52.985715,
+    "lon": 18.573155,
+    "branch": "paternal",
+    "people": [
+      "Pte. Charles Frank Hilton Cure (POW #12024, captured 12 Jun 1940 Ypres)"
+    ],
+    "people_links": [
+      {
+        "id": "charles_frank_hilton_cure",
+        "name": "Pte. Charles Frank Hilton Cure"
+      }
+    ],
+    "summary": "WWII German prisoner-of-war camp at the 19th-century Prussian forts of Toruń (Thorn), Poland, where Pte. Charles Frank Hilton Cure (5112127, 7th Bn. Royal Warwickshire Regt.) was held as POW #12024 after his capture at Ypres on 12 June 1940 (TNA WO 416/85/244).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.985715,18.573155",
+    "precision": "site",
+    "confidence": "high",
+    "verification_source": "TNA WO 416/85/244 German POW Record Card + OSM Nominatim (Fort XI, Toruń)",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=52.985715,18.573155",
+    "audit_note": "Overnight Marathon verified POW camp coordinates."
+  },
+  {
+    "id": "eur_stalag_viiib_lamsdorf",
+    "name": "Stalag VIIIB / 344 Lamsdorf (Łambinowice, Poland) — WWII POW Camp",
+    "region": "Continental Europe",
+    "lat": 50.538442,
+    "lon": 17.559639,
+    "branch": "paternal",
+    "people": [
+      "Pte. Norman Thomas Loughton (POW #32527, captured 12 Sep 1943 Italy)"
+    ],
+    "people_links": [
+      {
+        "id": "norman_thomas_loughton_pow",
+        "name": "Pte. Norman Thomas Loughton"
+      }
+    ],
+    "summary": "One of the largest WWII German prisoner-of-war complexes in Silesia, where Pte. Norman Thomas Loughton (5260711, Sherwood Foresters, b. 1 Nov 1920 Polesworth) was imprisoned as POW #32527 after capture in Italy on 12 September 1943 (TNA WO 416/228/70).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.538442,17.559639",
+    "precision": "site",
+    "confidence": "high",
+    "verification_source": "TNA WO 416/228/70 German POW Record Card + OSM Nominatim (Łambinowice)",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=50.538442,17.559639",
+    "audit_note": "Overnight Marathon verified POW camp coordinates."
+  },
+  {
+    "id": "se_hms_vernon_leigh_park",
+    "name": "H.M.S. 'Vernon' Mine Design Department, Leigh Park House, Havant, Hampshire PO9",
+    "region": "South & South East England",
+    "lat": 50.867628,
+    "lon": -0.986964,
+    "branch": "maternal",
+    "people": [
+      "Paul John Calvert, BA (Temporary Experimental Officer, seniority 9 Oct 1939)"
+    ],
+    "people_links": [
+      {
+        "id": "paul_john_calvert_1907",
+        "name": "Paul John Calvert, BA"
+      }
+    ],
+    "summary": "Secret WWII Royal Navy mine and torpedo warfare design establishment where Paul John Calvert, BA served from 9 October 1939 under Sir Harrie Massey, FRS — listed in the October 1943 Navy List (p. 1978) just seven lines above future DNA Nobel laureate F. H. C. Crick, BSc (18 Dec 1939).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.867628,-0.986964",
+    "precision": "rooftop",
+    "confidence": "high",
+    "verification_source": "The Navy List Oct 1943 p. 1978 & Jul 1945 p. 2307 + postcodes.io PO9 5BG",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=50.867628,-0.986964",
+    "audit_note": "Verified PO9 5BG via postcodes.io."
+  },
+  {
+    "id": "lon_beaufort_buildings_strand",
+    "name": "Beaufort Buildings, The Strand, London WC2 (Richard Sowerby, Looking Glass Maker, d. 1746)",
+    "region": "London & Home Counties",
+    "lat": 51.510034,
+    "lon": -0.119276,
+    "branch": "maternal",
+    "people": [
+      "Richard Sowerby (Looking Glass Maker, d. 1746)",
+      "John Sowerby (1718–c.1766)",
+      "Mary Smith (née Sowerby)"
+    ],
+    "people_links": [
+      {
+        "id": "richard_sowerby_holborn",
+        "name": "Richard Sowerby (d. 1746)"
+      },
+      {
+        "id": "john_sowerby_1718",
+        "name": "John Sowerby"
+      }
+    ],
+    "summary": "Dwelling house and looking-glass workshop of Richard Sowerby (PROB 11/747/136, proved 14 May 1746 by daughter Mary Smith, leaving one-third of his personal estate to son John Sowerby); his stock of pier glasses, chimney glasses, and carved gilt sconces was auctioned here in Dec 1746.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.510034,-0.119276",
+    "precision": "rooftop",
+    "confidence": "high",
+    "verification_source": "TNA PROB 11/747/136 + Dictionary of English Furniture Makers + postcodes.io WC2R 0BL",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.510034,-0.119276",
+    "audit_note": "Verified WC2R 0BL via postcodes.io."
+  },
+  {
+    "id": "lon_coldbath_fields_clerkenwell",
+    "name": "Coldbath Fields Prison & Cold Bath Square, Clerkenwell, London EC1",
+    "region": "London & Home Counties",
+    "lat": 51.525722,
+    "lon": -0.110023,
+    "branch": "maternal",
+    "people": [
+      "Thomas Aris (Governor of Coldbath Fields Prison, 1790–1810)",
+      "Thomas Aris Sr. (b. c.1800 Clerkenwell, Governor of Sandwich Gaol)"
+    ],
+    "people_links": [
+      {
+        "id": "thomas_aris_coldbath_1742",
+        "name": "Thomas Aris (Coldbath Fields)"
+      },
+      {
+        "id": "thomas_aris_sr_sandwich",
+        "name": "Thomas Aris Sr."
+      }
+    ],
+    "summary": "Site of the Middlesex House of Correction governed from 1790 to 1810 by Thomas Aris (c.1742–post-1840) — satirised by Coleridge & Southey in The Devil's Thoughts (1799) — and adjacent to Clerkenwell New Prison (Benjamin Aris, HO 42/50) and the birthplace of Sandwich Gaol Governor Thomas Aris Sr.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.525722,-0.110023",
+    "precision": "rooftop",
+    "confidence": "high",
+    "verification_source": "TNA TS 11/1066/4908, HO 42/50 + Sun Fire MS 11936 + postcodes.io EC1R 4RP",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.525722,-0.110023",
+    "audit_note": "Verified EC1R 4RP via postcodes.io."
+  },
+  {
+    "id": "se_queenborough_kent",
+    "name": "Queenborough, Isle of Sheppey, Kent ME11 (Birthplace of Matron Emily Hall Aris)",
+    "region": "South & South East England",
+    "lat": 51.416973,
+    "lon": 0.741865,
+    "branch": "maternal",
+    "people": [
+      "Emily (Hall) Aris (c.1811–1891, Matron of Sandwich Gaol)"
+    ],
+    "people_links": [
+      {
+        "id": "emily_hall_aris",
+        "name": "Emily (Hall) Aris"
+      }
+    ],
+    "summary": "Historic Isle of Sheppey port and birthplace of Emily Hall (c.1811–1891), who married Thomas Aris at St Clement, Sandwich on 2 July 1832 and served beside him as Matron of Sandwich Gaol until his death in August 1855.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.416973,0.741865",
+    "precision": "village",
+    "confidence": "high",
+    "verification_source": "1851 Census HO107/1631/168/42 + postcodes.io ME11 5AA",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.416973,0.741865",
+    "audit_note": "Verified ME11 5AA via postcodes.io."
+  },
+  {
+    "id": "se_new_street_sandwich",
+    "name": "New Street, Sandwich St Peter, Kent CT13 (Widowhood Home of Emily Hall Aris)",
+    "region": "South & South East England",
+    "lat": 51.274372,
+    "lon": 1.339723,
+    "branch": "maternal",
+    "people": [
+      "Emily (Hall) Aris (Matron of Sandwich Gaol, 1861–1881)"
+    ],
+    "people_links": [
+      {
+        "id": "emily_hall_aris",
+        "name": "Emily (Hall) Aris"
+      }
+    ],
+    "summary": "Widowhood residence of former Sandwich Gaol Matron Emily (Hall) Aris across the 1861–1881 censuses, where she raised grandsons Robert and Walter Aris after Governor Thomas Aris's death in 1855.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.274372,1.339723",
+    "precision": "street",
+    "confidence": "high",
+    "verification_source": "1861–1881 Censuses + postcodes.io CT13 9AB",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.274372,1.339723",
+    "audit_note": "Verified CT13 9AB via postcodes.io."
+  },
+  {
+    "id": "se_prittlewell_southend_aris",
+    "name": "36 Ashburnham Rd & 39 Wimborne Rd, Prittlewell, Southend-on-Sea, Essex SS2",
+    "region": "South & South East England",
+    "lat": 51.542319,
+    "lon": 0.720708,
+    "branch": "maternal",
+    "people": [
+      "Thomas Aris Jr. (1832–1915, Customs Officer)",
+      "Sarah Ann (Taylor) Aris (1836–1920)",
+      "Julia Emily Aris (1873–1960)"
+    ],
+    "people_links": [
+      {
+        "id": "thomas_aris",
+        "name": "Thomas Aris Jr."
+      },
+      {
+        "id": "sarah_a_aris",
+        "name": "Sarah Ann (Taylor) Aris"
+      },
+      {
+        "id": "julia_emily_aris",
+        "name": "Julia Emily Aris"
+      }
+    ],
+    "summary": "Seaside retirement homes of Examining Officer of Customs Thomas Aris Jr. and Sarah Ann Taylor (1901 at 36 Ashburnham Rd; 1911–1915 at 39 Wimborne Rd with daughter Julia Emily Aris), where Thomas died on 10 May 1915 and Sarah Ann in Q2 1920.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.542319,0.720708",
+    "precision": "rooftop",
+    "confidence": "high",
+    "verification_source": "1901 RG13/1679 & 1911 Census + 1915 Probate + postcodes.io SS2 5JF",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.542319,0.720708",
+    "audit_note": "Verified SS2 5JF via postcodes.io."
+  },
+  {
+    "id": "se_glamis_ave_bournemouth",
+    "name": "'Tring', Glamis Avenue, Bournemouth, Dorset BH7 (Julia Emily Aris / Hendriks)",
+    "region": "South & South East England",
+    "lat": 50.732024,
+    "lon": -1.834712,
+    "branch": "maternal",
+    "people": [
+      "Julia Emily (Aris) Hendriks (1873–1960)"
+    ],
+    "people_links": [
+      {
+        "id": "julia_emily_aris",
+        "name": "Julia Emily (Aris) Hendriks"
+      }
+    ],
+    "summary": "Final home of Stella Bedford's younger sister Julia Emily Aris (who married Philip Hendriks in Bournemouth Q2 1936, was widowed in Jan 1938, enumerated here in 1939, and died 16 July 1960).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.732024,-1.834712",
+    "precision": "rooftop",
+    "confidence": "high",
+    "verification_source": "1939 Register & 1960 Probate + postcodes.io BH7 6JB",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=50.732024,-1.834712",
+    "audit_note": "Verified BH7 6JB via postcodes.io."
+  },
+  {
+    "id": "lon_36_kensal_rd_w10",
+    "name": "36 Kensal Road, Westbourne, Paddington, London W10 (Julia Emily Aris, 1919–30)",
+    "region": "London & Home Counties",
+    "lat": 51.525174,
+    "lon": -0.215167,
+    "branch": "maternal",
+    "people": [
+      "Julia Emily Aris (1873–1960)"
+    ],
+    "people_links": [
+      {
+        "id": "julia_emily_aris",
+        "name": "Julia Emily Aris"
+      }
+    ],
+    "summary": "London electoral-roll home of Julia Emily Aris across 1919–1930 between her years at 25 Camden Square / Prittlewell and her 1936 marriage in Bournemouth.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.525174,-0.215167",
+    "precision": "rooftop",
+    "confidence": "high",
+    "verification_source": "London Electoral Registers 1919–1930 + postcodes.io W10 5BQ",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.525174,-0.215167",
+    "audit_note": "Verified W10 5BQ via postcodes.io."
+  },
+  {
+    "id": "mid_7_birmingham_rd_redditch",
+    "name": "7 Birmingham Road, Redditch, Worcestershire B97 (Celia Aris & Thomas Baker)",
+    "region": "Midlands",
+    "lat": 52.311569,
+    "lon": -1.940409,
+    "branch": "maternal",
+    "people": [
+      "Celia (Aris) Baker (b. 1864)",
+      "Thomas Baker (Austin Motor clerk)",
+      "Pte. Cyril Thomas Baker (1899–1978, RASC)"
+    ],
+    "people_links": [
+      {
+        "id": "celia_aris_baker",
+        "name": "Celia (Aris) Baker"
+      },
+      {
+        "id": "cyril_thomas_baker_1899",
+        "name": "Pte. Cyril Thomas Baker"
+      }
+    ],
+    "summary": "1911–1921 home of Stella Bedford's sister Celia Aris and husband Thomas Baker (wages clerk for Austin Motor Co.) with WWI RASC veteran Cyril Thomas Baker, Celia Doris, and Stanley Hubert.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.311569,-1.940409",
+    "precision": "rooftop",
+    "confidence": "high",
+    "verification_source": "1911 & 1921 Censuses + postcodes.io B97 6DY",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=52.311569,-1.940409",
+    "audit_note": "Verified B97 6DY via postcodes.io."
+  },
+  {
+    "id": "sw_209_brooklyn_rd_cheltenham",
+    "name": "209 Brooklyn Road, Cheltenham, Gloucestershire GL51 (Cyril Thomas Baker)",
+    "region": "South West England",
+    "lat": 51.902977,
+    "lon": -2.110353,
+    "branch": "maternal",
+    "people": [
+      "Pte. Cyril Thomas Baker (1899–1978, RASC)"
+    ],
+    "people_links": [
+      {
+        "id": "cyril_thomas_baker_1899",
+        "name": "Pte. Cyril Thomas Baker"
+      }
+    ],
+    "summary": "1939 Register home of WWI RASC veteran and sheet metal worker Cyril Thomas Baker (son of Celia Aris & Thomas Baker) and wife Gladys Maud.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.902977,-2.110353",
+    "precision": "rooftop",
+    "confidence": "high",
+    "verification_source": "1939 Register + postcodes.io GL51 8DT",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.902977,-2.110353",
+    "audit_note": "Verified GL51 8DT via postcodes.io."
+  },
+  {
+    "id": "ne_st_giles_gilesgate_durham",
+    "name": "St Giles Church & 70a Gilesgate, Durham City DH1 (Macklam 1797–1940 Anchor)",
+    "region": "North East England",
+    "lat": 54.778662,
+    "lon": -1.561512,
+    "branch": "maternal",
+    "people": [
+      "John Macklam (c.1769–1855)",
+      "Elizabeth Foster (c.1780–1837)",
+      "James Macklam (1801–1846)",
+      "Anthony Macklam (1845–1921)",
+      "Elizabeth Hannah Macklam (1844–1940)",
+      "Georgina Macklam"
+    ],
+    "people_links": [
+      {
+        "id": "john_macklam_1769_scotland",
+        "name": "John Macklam (1769–1855)"
+      },
+      {
+        "id": "james_macklam_1801",
+        "name": "James Macklam (1801–1846)"
+      },
+      {
+        "id": "anthony_macklam",
+        "name": "Anthony Macklam"
+      },
+      {
+        "id": "elizabeth_hannah_macklam_1844",
+        "name": "Elizabeth Hannah Macklam"
+      }
+    ],
+    "summary": "Four-generation Durham Macklam parish anchor: 7 Mar 1797 marriage & 1837/1855 burials of Scottish whitesmith John Macklam & Elizabeth Foster; 1844–46 baptisms of Elizabeth Hannah & Anthony Macklam and 24 May 1846 burial of joiner James Macklam; and 70a Gilesgate boarding house of 95-year-old Elizabeth Hannah Macklam & niece Georgina (1921–1940).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=54.778662,-1.561512",
+    "precision": "rooftop",
+    "confidence": "high",
+    "verification_source": "Durham BT DDR/EA/PBT/2/82 + 1841/1921/1939 + postcodes.io DH1 1HY",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=54.778662,-1.561512",
+    "audit_note": "Verified DH1 1HY via postcodes.io."
+  },
+  {
+    "id": "ne_old_elvet_water_lane_durham",
+    "name": "Water Lane, 2 Hallgarth St & 44–45 Old Elvet, Durham City DH1 (Macklam Quarter)",
+    "region": "North East England",
+    "lat": 54.775057,
+    "lon": -1.571205,
+    "branch": "maternal",
+    "people": [
+      "John Macklam (1769–1855)",
+      "William Henry Macklam (b. 1818)",
+      "Chief Warder Charles Macklam (1855–1935)",
+      "Elizabeth Hannah Macklam (1844–1940)"
+    ],
+    "people_links": [
+      {
+        "id": "john_macklam_1769_scotland",
+        "name": "John Macklam"
+      },
+      {
+        "id": "william_henry_macklam_1818",
+        "name": "William Henry Macklam"
+      },
+      {
+        "id": "charles_macklam_preston_1855",
+        "name": "Chief Warder Charles Macklam"
+      }
+    ],
+    "summary": "Heart of the Durham Macklam whitesmith dynasty: New Elvet & Water Lane workshops of Scottish patriarch John Macklam (1841–1855); Old Elvet Wesleyan Chapel & 2 Hallgarth St of son William Henry Macklam (father of Preston Acting Governor Charles Macklam); and 44–45 Old Elvet boarding house of Elizabeth Hannah Macklam (1891–1911).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=54.775057,-1.571205",
+    "precision": "rooftop",
+    "confidence": "high",
+    "verification_source": "1841–1911 Censuses + TNA RG4/1235 + postcodes.io DH1 3HL",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=54.775057,-1.571205",
+    "audit_note": "Verified DH1 3HL via postcodes.io."
+  },
+  {
+    "id": "nth_hm_prison_preston",
+    "name": "H.M. Prison Preston, Ribbleton Lane, Preston, Lancashire PR1 (Charles Macklam)",
+    "region": "North West England",
+    "lat": 53.761477,
+    "lon": -2.689363,
+    "branch": "maternal",
+    "people": [
+      "Chief Warder & Acting Governor Charles Macklam (1855–1935)"
+    ],
+    "people_links": [
+      {
+        "id": "charles_macklam_preston_1855",
+        "name": "Chief Warder Charles Macklam"
+      }
+    ],
+    "summary": "Final 46-year prison-service post of Anthony Macklam's first cousin Charles Macklam (Chief Warder & Acting Governor of Preston Gaol), who serialized his dramatic condemned-cell memoirs ('Forty-Three Years a Warder') in the Dundee Weekly News in Jan 1920.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.761477,-2.689363",
+    "precision": "rooftop",
+    "confidence": "high",
+    "verification_source": "Dundee Weekly News 24 Jan 1920 p. 6 + postcodes.io PR1 5AB",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=53.761477,-2.689363",
+    "audit_note": "Verified PR1 5AB via postcodes.io."
+  },
+  {
+    "id": "ne_harpsdale_birtley_ogilvie",
+    "name": "Harpsdale House, Durham Road, Birtley, County Durham DH3 (Dr. John H. Ogilvie)",
+    "region": "North East England",
+    "lat": 54.904171,
+    "lon": -1.583591,
+    "branch": "maternal",
+    "people": [
+      "Dr. John Hovelle Ogilvie (1855–1936)",
+      "Jessie Fisher Ogilvie (1854–1934)"
+    ],
+    "people_links": [
+      {
+        "id": "dr_j_h_ogilvie_birtley",
+        "name": "Dr. John Hovelle Ogilvie"
+      }
+    ],
+    "summary": "Birtley medical practice and home of Arbroath-born physician Dr. John Hovelle Ogilvie, from which he wrote his remarkable 7 January 1905 British Medical Journal letter proposing a sailing-ship 'Sanatorium for Consumptives Afloat' cruising the South Atlantic.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=54.904171,-1.583591",
+    "precision": "rooftop",
+    "confidence": "high",
+    "verification_source": "1911 Census RG14PN30123 + BMJ 7 Jan 1905 p. 52 + postcodes.io DH3 1JE",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=54.904171,-1.583591",
+    "audit_note": "Verified DH3 1JE via postcodes.io."
+  },
+  {
+    "id": "sw_queen_charlton_keynsham_ogilvie",
+    "name": "Queen Charlton & Keynsham, Somerset BS31 (Dr. John H. Ogilvie Retirement & Grave)",
+    "region": "South West England",
+    "lat": 51.401898,
+    "lon": -2.52596,
+    "branch": "maternal",
+    "people": [
+      "Dr. John Hovelle Ogilvie (1855–1936)",
+      "Jessie Fisher Ogilvie (1854–1934)"
+    ],
+    "people_links": [
+      {
+        "id": "dr_j_h_ogilvie_birtley",
+        "name": "Dr. John Hovelle Ogilvie"
+      }
+    ],
+    "summary": "Somerset retirement parishes of Dr. John Hovelle Ogilvie (Park House Lane, Keynsham; Saltford; and Queen Charlton, where he died aged 82 in Dec 1936 and was buried at Keynsham Cemetery on 9 Dec 1936).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.401898,-2.525960",
+    "precision": "village",
+    "confidence": "high",
+    "verification_source": "Western Daily Press 9 Dec 1936 p. 7 + postcodes.io BS31 2SJ",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.401898,-2.525960",
+    "audit_note": "Verified BS31 2SJ via postcodes.io."
+  },
+  {
+    "id": "nth_2_harrogate_st_openshaw",
+    "name": "2 Harrogate Street, Openshaw, Manchester M11 (David Aitken Ogilvie Jr.)",
+    "region": "North West England",
+    "lat": 53.474848,
+    "lon": -2.202133,
+    "branch": "maternal",
+    "people": [
+      "David Aitken Ogilvie Jr. (1868–1946, GCR Ironmoulder & Trade Union Secretary)"
+    ],
+    "people_links": [
+      {
+        "id": "david_aitken_ogilvie_jr_1868",
+        "name": "David Aitken Ogilvie Jr."
+      }
+    ],
+    "summary": "1921–1946 Manchester home of Blaydon-born David Aitken Ogilvie Jr., ironmoulder at the Great Central Railway Works (Gorton) and Trade Union Secretary, with Cornish-born wife Annie and sons William & David Atkin Ogilvie.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.474848,-2.202133",
+    "precision": "rooftop",
+    "confidence": "high",
+    "verification_source": "1921 Census RG15/19054 & 1939 Register + postcodes.io M11 2DL",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=53.474848,-2.202133",
+    "audit_note": "Verified M11 2DL via postcodes.io."
+  },
+  {
+    "id": "nth_whalley_broken_brow_burch",
+    "name": "St Mary & All Saints & Broken Brow Turnpike Bar, Whalley, Lancashire BB7",
+    "region": "North West England",
+    "lat": 53.821519,
+    "lon": -2.407869,
+    "branch": "paternal",
+    "people": [
+      "John Burch (Keeper of Broken Brow Turnpike Bar, fl. 1797–1801)",
+      "Richard Burch (bp. 8 Feb 1801, 3-Patent Inventor)",
+      "Hugh Burch (1797)",
+      "Maria Burch (1798)"
+    ],
+    "people_links": [
+      {
+        "id": "john_burch_whalley",
+        "name": "John Burch (Turnpike Bar Keeper)"
+      },
+      {
+        "id": "richard_burch_1837",
+        "name": "Richard Burch (1801–1870)"
+      }
+    ],
+    "summary": "Ribble Valley parish where John Burch served as Keeper of the Broken Brow Turnpike Bar and baptised Hugh (1797), Maria (1798), and future locomotive, coal-gas, and power-loom patentee Richard Burch on 8 February 1801.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.821519,-2.407869",
+    "precision": "rooftop",
+    "confidence": "high",
+    "verification_source": "Lancashire OPC Whalley Baptisms 1791–1806 + postcodes.io BB7 9SY",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=53.821519,-2.407869",
+    "audit_note": "Verified BB7 9SY via postcodes.io."
+  },
+  {
+    "id": "nth_vale_st_heywood_burch",
+    "name": "Vale Street, Heap, Heywood, Lancashire OL10 (Vocalist Mary Ann Burch, 1851)",
+    "region": "North West England",
+    "lat": 53.595162,
+    "lon": -2.20508,
+    "branch": "paternal",
+    "people": [
+      "Mary Ann Burch / Kay (c.1829–1867, Soprano Vocalist)"
+    ],
+    "people_links": [
+      {
+        "id": "mary_ann_burch_kay",
+        "name": "Mary Ann Burch ('Vocalist')"
+      }
+    ],
+    "summary": "1851 Census address where 22-year-old unmarried Mary Ann Burch lived independently as a professional 'Vocalist' while singing soprano solos for the Manchester Gentlemen's Glee Club and St James's, Heywood, a year before marrying Hilton Kay.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.595162,-2.205080",
+    "precision": "street",
+    "confidence": "high",
+    "verification_source": "1851 Census HO107/2213 f.435 p.5 + postcodes.io OL10 4DU",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=53.595162,-2.205080",
+    "audit_note": "Verified OL10 4DU via postcodes.io."
+  },
+  {
+    "id": "nth_hyde_lane_burch",
+    "name": "Hyde Lane, Hyde, Cheshire SK14 (Richard & Alfred Burch Ironmongers/Gasfitters)",
+    "region": "North West England",
+    "lat": 53.450402,
+    "lon": -2.077582,
+    "branch": "paternal",
+    "people": [
+      "Richard Burch (1801–1870)",
+      "Ann (Hope) Burch (1805–1875)",
+      "Alfred Burch (1841–1873)",
+      "George Burch (1844–1907)",
+      "Annie Kay (granddaughter, age 6)"
+    ],
+    "people_links": [
+      {
+        "id": "richard_burch_1837",
+        "name": "Richard Burch"
+      },
+      {
+        "id": "alfred_burch_1841",
+        "name": "Alfred Burch"
+      }
+    ],
+    "summary": "1861–1873 Cheshire workshop and home of inventor Richard Burch (ironmonger, gasfitter & tinplate worker employing 8 men and 1 lad; visited in 1861 by 6-year-old granddaughter Annie Kay) and son Alfred Burch (d. 4 Mar 1873 aged 31).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.450402,-2.077582",
+    "precision": "street",
+    "confidence": "high",
+    "verification_source": "1861 Census RG09/2557 & 1871 Census RG10/3652 + postcodes.io SK14 1LU",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=53.450402,-2.077582",
+    "audit_note": "Verified SK14 1LU via postcodes.io."
+  },
+  {
+    "id": "nth_witton_st_northwich_burch",
+    "name": "Witton Street, Northwich, Cheshire CW9 (Widow Ann Hope Burch, 1871–75)",
+    "region": "North West England",
+    "lat": 53.26206,
+    "lon": -2.513518,
+    "branch": "paternal",
+    "people": [
+      "Ann (Hope) Burch (1805–1875)",
+      "Jane Elizabeth (Burch) Latham (1836–1912)",
+      "Sarah Burch (b. 1830)"
+    ],
+    "people_links": [
+      {
+        "id": "mrs_burch_hope_1827",
+        "name": "Ann (Hope) Burch"
+      },
+      {
+        "id": "jane_elizabeth_burch_latham",
+        "name": "Jane Elizabeth (Burch) Latham"
+      }
+    ],
+    "summary": "Cheshire home of tallow-chandler's wife Jane Elizabeth (Burch) Latham, where Richard Burch's widow Ann (née Hope) and daughter Sarah Burch retired after Richard's 1870 death; Ann died here aged 70 in April 1875.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.262060,-2.513518",
+    "precision": "street",
+    "confidence": "high",
+    "verification_source": "1871 Census RG10/3697 + Crewe Guardian 10 Apr 1875 + postcodes.io CW9 5DE",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=53.262060,-2.513518",
+    "audit_note": "Verified CW9 5DE via postcodes.io."
+  },
+  {
+    "id": "nth_40_henry_st_ancoats",
+    "name": "40 Henry Street, Ancoats, Manchester M4 (Donnaven & Mary Ann Smith, 1871)",
+    "region": "North West England",
+    "lat": 53.484199,
+    "lon": -2.230206,
+    "branch": "paternal",
+    "people": [
+      "James Nicholas Donnaven (1851–1907)",
+      "Elizabeth (Smith) Donnaven (1852–1891)",
+      "Mary Ann Smith (b. c.1817)",
+      "Eliza Ann Donnaven (1868–1929)",
+      "Florence Donnaven (1871–1874)"
+    ],
+    "people_links": [
+      {
+        "id": "james_nicholas_donnaven",
+        "name": "James Nicholas Donnaven"
+      },
+      {
+        "id": "elizabeth_smith_donnaven",
+        "name": "Elizabeth (Smith) Donnaven"
+      },
+      {
+        "id": "mary_ann_smith_ancoats",
+        "name": "Mary Ann Smith"
+      }
+    ],
+    "summary": "1871 Ancoats household of widowed Manchester needlewoman Mary Ann Smith (54), sheltering daughter Elizabeth, machine-joiner son-in-law James Nicholas ('Michael') Donnaven (20), and infant granddaughters Eliza Ann (2) and Florence (9 months).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.484199,-2.230206",
+    "precision": "rooftop",
+    "confidence": "high",
+    "verification_source": "1871 Census RG10/4028 f.44 p.29 + postcodes.io M4 5DD",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=53.484199,-2.230206",
+    "audit_note": "Verified M4 5DD via postcodes.io."
+  },
+  {
+    "id": "mid_blucher_st_birmingham",
+    "name": "Blucher Street, St Thomas, Birmingham B1 (Donnaven 1891 Home)",
+    "region": "Midlands",
+    "lat": 52.474714,
+    "lon": -1.903461,
+    "branch": "paternal",
+    "people": [
+      "James Nicholas Donnaven (1851–1907)",
+      "Elizabeth (Smith) Donnaven (1852–1891)"
+    ],
+    "people_links": [
+      {
+        "id": "james_nicholas_donnaven",
+        "name": "James Nicholas Donnaven"
+      },
+      {
+        "id": "elizabeth_smith_donnaven",
+        "name": "Elizabeth (Smith) Donnaven"
+      }
+    ],
+    "summary": "1891 Birmingham home of foreman wood machinist Nicholas Donovan (James Nicholas Donnaven) and wife Elizabeth with five children; Elizabeth died in Birmingham just weeks later in Q2 1891 aged 39.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.474714,-1.903461",
+    "precision": "street",
+    "confidence": "high",
+    "verification_source": "1891 Census RG12/2378 + GRO Death Q2 1891 6D/47 + postcodes.io B1 1QU",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=52.474714,-1.903461",
+    "audit_note": "Verified B1 1QU via postcodes.io."
+  },
+  {
+    "id": "nth_everton_liverpool_donnaven",
+    "name": "57 Phoebe Ann St & 98 Kilshaw St, Everton, Liverpool L6 (Donnaven 1901–1911)",
+    "region": "North West England",
+    "lat": 53.413847,
+    "lon": -2.962545,
+    "branch": "paternal",
+    "people": [
+      "James Nicholas Donnaven (1851–1907)",
+      "Edith Alice (Walker) Donovan / Crowder",
+      "Arthur Nicholas Donovan (b. 1900)"
+    ],
+    "people_links": [
+      {
+        "id": "james_nicholas_donnaven",
+        "name": "James Nicholas Donnaven"
+      },
+      {
+        "id": "edith_alice_walker_donovan",
+        "name": "Edith Alice (Walker) Donovan"
+      }
+    ],
+    "summary": "Final Everton, Liverpool homes of wood machinist and inventor James Nicholas Donnaven (d. Q1 1907 West Derby aged 56) and 2nd wife Edith Alice Walker with Liverpool-born half-siblings Blanche, Arthur Nicholas, Edmund Martin, and Walter.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.413847,-2.962545",
+    "precision": "rooftop",
+    "confidence": "high",
+    "verification_source": "1901 RG13/3485 & 1911 RG14PN22539 + GRO Q1 1907 8B/340 + postcodes.io L6 1AX",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=53.413847,-2.962545",
+    "audit_note": "Verified L6 1AX via postcodes.io."
+  },
+  {
+    "id": "mid_owston_ferry_laughton",
+    "name": "Owston Ferry, Isle of Axholme, Lincolnshire DN9 (William Laughton & Martha Grundy, 1739–66)",
+    "region": "Midlands",
+    "lat": 53.492479,
+    "lon": -0.779401,
+    "branch": "paternal",
+    "people": [
+      "William Laughton / Loughton (1739–1803)",
+      "Martha (Grundy) Laughton (c.1740–1808)",
+      "James & Ann Laughton"
+    ],
+    "people_links": [
+      {
+        "id": "william_laughton_1739",
+        "name": "William Laughton (1739–1803)"
+      },
+      {
+        "id": "martha_grundy_loughton",
+        "name": "Martha Grundy (c.1740–1808)"
+      }
+    ],
+    "summary": "Trentside Isle of Axholme origin of Philip's Loughton line: site of William Laughton's 16 May 1739 baptism (s/o James & Ann Laughton) and 26 February 1766 marriage to Martha Grundy before their family's south-Lincolnshire journey to Fotherby, Holbeach, and Gedney.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.492479,-0.779401",
+    "precision": "village",
+    "confidence": "high",
+    "verification_source": "Lincolnshire Archives Owston Ferry Registers 1739 & 1766 + postcodes.io DN9 1RE",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=53.492479,-0.779401",
+    "audit_note": "Verified DN9 1RE via postcodes.io."
+  },
+  {
+    "id": "mid_fotherby_loughton",
+    "name": "Fotherby, Lincolnshire LN11 (1772–1774 Loughton Waystation)",
+    "region": "Midlands",
+    "lat": 53.414933,
+    "lon": -0.028022,
+    "branch": "paternal",
+    "people": [
+      "William Laughton (1739–1803)",
+      "Martha Grundy",
+      "Samuel Loughton (bp. 1772)",
+      "Henry Loughton (bp. 1774)"
+    ],
+    "people_links": [
+      {
+        "id": "william_laughton_1739",
+        "name": "William Laughton"
+      },
+      {
+        "id": "henry_loughton_1774",
+        "name": "Henry Loughton"
+      }
+    ],
+    "summary": "Lincolnshire Wolds village where William & Martha Loughton baptised sons Samuel (14 Jun 1772) and Henry (10 Apr 1774) — the exact 1851 Census birthplace of Henry Loughton that unlocked the Owston Ferry-to-Gedney migration chain.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.414933,-0.028022",
+    "precision": "village",
+    "confidence": "high",
+    "verification_source": "Lincolnshire Baptisms 1772–74 + 1851 Census HO107/2097 + postcodes.io LN11 0TG",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=53.414933,-0.028022",
+    "audit_note": "Verified LN11 0TG via postcodes.io."
+  },
+  {
+    "id": "mid_preston_capes_murcott",
+    "name": "Preston Capes, Northamptonshire NN11 (1824 Birthplace of NZ Pioneer George Murcott)",
+    "region": "Midlands",
+    "lat": 52.18753,
+    "lon": -1.186816,
+    "branch": "paternal",
+    "people": [
+      "George Murcott (1824–1899, NZ Pioneer)",
+      "George Higham & Sarah Murcott"
+    ],
+    "people_links": [
+      {
+        "id": "george_murcott_nz",
+        "name": "George Murcott (1824–1899)"
+      },
+      {
+        "id": "george_higham_sarah_murcott",
+        "name": "George Higham & Sarah Murcott"
+      }
+    ],
+    "summary": "Northamptonshire hilltop village where George Murcott was baptised on 16 February 1824 (son of Sarah Murcott and George Higham) before marrying Mary Ann Faulkner in 1849 and sailing aboard Emma Colvin to Nelson, New Zealand in 1856.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.187530,-1.186816",
+    "precision": "village",
+    "confidence": "high",
+    "verification_source": "Northamptonshire Baptisms 16 Feb 1824 + postcodes.io NN11 3SZ",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=52.187530,-1.186816",
+    "audit_note": "Verified NN11 3SZ via postcodes.io."
+  },
+  {
+    "id": "anz_wairoa_gorge_murcott_nz",
+    "name": "Wairoa Gorge & Lee Valley, Brightwater, Nelson, New Zealand (Murcott's Homestead)",
+    "region": "Australia & New Zealand",
+    "lat": -41.408366,
+    "lon": 173.125913,
+    "branch": "paternal",
+    "people": [
+      "George Murcott (1824–1899)",
+      "William Murcott (1850–1936)",
+      "Henry ('Harry') Murcott (1888–1951)"
+    ],
+    "people_links": [
+      {
+        "id": "george_murcott_nz",
+        "name": "George Murcott"
+      },
+      {
+        "id": "william_murcott_nz",
+        "name": "William Murcott (1850–1936)"
+      },
+      {
+        "id": "henry_murcott_nz",
+        "name": "Henry Murcott"
+      }
+    ],
+    "summary": "Pioneer hill homestead at the mouth of Wairoa Gorge and Lee Valley carved from fern scrub by Northamptonshire emigrants George & Mary Ann (Faulkner) Murcott after landing from Emma Colvin (23 Jun 1856) — first a tent, then mud-and-manuka thatched with rushes, then a stone house built from creek stones young William carried up on moonlight nights.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-41.408366,173.125913",
+    "precision": "site",
+    "confidence": "high",
+    "verification_source": "Nelson Evening Mail 21 Sep 1936 p. 4 + Colonist 1 Aug 1899 + OSM Nominatim",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=-41.408366,173.125913",
+    "audit_note": "Verified Wairoa Gorge Rd via OSM Nominatim."
+  },
+  {
+    "id": "lon_242_cable_st_curnock",
+    "name": "242 Cable Street, St George in the East, London E1 (Rev. George Curnock Manse, 1881)",
+    "region": "London & Home Counties",
+    "lat": 51.510931,
+    "lon": -0.060036,
+    "branch": "paternal",
+    "people": [
+      "Rev. George Curnock (1818–1887)",
+      "Eliza Ann (Nuttall) Curnock (1834–1917)"
+    ],
+    "people_links": [
+      {
+        "id": "rev_george_curnock",
+        "name": "Rev. George Curnock"
+      },
+      {
+        "id": "eliza_ann_nuttall_curnock",
+        "name": "Eliza Ann (Nuttall) Curnock"
+      }
+    ],
+    "summary": "1881 East End Wesleyan Manse of Rev. George Curnock (1818 Bristol–1887) and wife Eliza Ann Nuttall (Hilton Kay's benefactor cousin), living with Wesleyan local-preacher son George D. Curnock.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.510931,-0.060036",
+    "precision": "rooftop",
+    "confidence": "high",
+    "verification_source": "1881 Census RG11/457 f.56 p.18 + postcodes.io E1 0BL",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.510931,-0.060036",
+    "audit_note": "Verified E1 0BL via postcodes.io."
+  },
+  {
+    "id": "usa_astoria_london_rubber_co",
+    "name": "Astoria Waterfront (London Rubber Clothing Co., 1888–90), Queens, New York",
+    "region": "North America",
+    "lat": 40.772014,
+    "lon": -73.930267,
+    "branch": "paternal",
+    "people": [
+      "Alfred Hilton Kay (1864–1924)",
+      "Eliza Ann (Donnaven) Kay (1868–1929)"
+    ],
+    "people_links": [
+      {
+        "id": "alfred_hilton_kay",
+        "name": "Alfred Hilton Kay"
+      },
+      {
+        "id": "eliza_ann_donnaven",
+        "name": "Eliza Ann (Donnaven) Kay"
+      }
+    ],
+    "summary": "East River waterfront rubber-clothing hub in Astoria, Long Island where the London Rubber Clothing Company recruited skilled Manchester waterproofers in 1889 (triggering a Dec 1889 Alien Contract Labor investigation & a 30 Dec 1889 waterfront fire) — the exact Manchester-to-Astoria rubber pipeline that brought Alfred Hilton Kay & Eliza Ann Donnaven to Astoria (1888–90).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.772014,-73.930267",
+    "precision": "district",
+    "confidence": "high",
+    "verification_source": "The Baltimore Sun & US Press Dec 1889 + OSM Nominatim (Astoria, Queens)",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=40.772014,-73.930267",
+    "audit_note": "Verified Astoria, Queens via OSM Nominatim."
+  },
+  {
+    "id": "usa_manhattan_1889_kay_wedding",
+    "name": "Manhattan, New York City (18 October 1889 Wedding of Alfred Kay & Eliza Donnaven)",
+    "region": "North America",
+    "lat": 40.713282,
+    "lon": -74.006978,
+    "branch": "paternal",
+    "people": [
+      "Alfred Hilton Kay (1864–1924)",
+      "Eliza Ann (Donnaven) Kay (1868–1929)"
+    ],
+    "people_links": [
+      {
+        "id": "alfred_hilton_kay",
+        "name": "Alfred Hilton Kay"
+      },
+      {
+        "id": "eliza_ann_donnaven",
+        "name": "Eliza Ann (Donnaven) Kay"
+      }
+    ],
+    "summary": "Site of the 18 October 1889 Manhattan civil marriage (Certificate #11934) of Alfred Kay (26, son of Hilton Kay & Mary Ann Burch) and Eliza Donnaven (22, daughter of James Nicholas Donnaven & Elizabeth Smith) — the documentary bridge uniting both Manchester inventor lines.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.713282,-74.006978",
+    "precision": "district",
+    "confidence": "high",
+    "verification_source": "NYC Marriage Index cn 11934 (FS/MAR/39321649/1) + OSM Nominatim",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=40.713282,-74.006978",
+    "audit_note": "Verified Lower Manhattan via OSM Nominatim."
+  },
+  {
+    "id": "loc_keswick_cumberland_sowerby",
+    "name": "Keswick, Cumberland (Charles Sowerby, Clothworker, pre-1684)",
+    "lat": 54.601812,
+    "lng": -3.140542,
+    "country": "United Kingdom",
+    "region": "Cumberland (Cumbria)",
+    "side": "maternal",
+    "era": "1640–1684",
+    "people": [
+      "charles_sowerby_keswick",
+      "richard_sowerby_holborn"
+    ],
+    "story": "The 1684 City of London Haberdashers' Company apprentice binding (CLC/L/HA/C/011/MS15860/007, fol. 164) locks four continuous generations of Tessa's Sowerby line back to Keswick, Cumberland: Richard Sowerby is explicitly entered as the son of Charles Sowerby of Keswick, Cumberland, Clothworker (deceased), bound apprentice to London Haberdasher John Glover before gaining his Freedom in 1691."
+  },
+  {
+    "id": "loc_st_katharine_cree_goodred",
+    "name": "St Katharine Cree Church, Leadenhall St, City of London (Goodred Settlement, 1724)",
+    "lat": 51.513437,
+    "lng": -0.079545,
+    "country": "United Kingdom",
+    "region": "City of London",
+    "side": "maternal",
+    "era": "1717–1724",
+    "people": [
+      "john_goodred_westminster",
+      "elizabeth_goodred_westminster",
+      "arabella_goodred_1741"
+    ],
+    "story": "Middlesex Sessions Papers (LMA MJ/SP/1724/08, 27 Jun 1724) & St Martin-in-the-Fields Poor Law Examinations record Elizabeth Goodred (aged 34, wife of John Goodred) and her three young children — Elizabeth (7), John (5), and two-year-old Arabella Goodred (b. c.1722, future mother of naturalist James Sowerby) — removed to their last legal settlement at St Katharine Cree Church, City of London."
+  },
+  {
+    "id": "loc_st_benet_pauls_wharf_sowerby",
+    "name": "St Benet Paul's Wharf, City of London (John Sowerby × Arabella Goodred Wedding, 1741)",
+    "lat": 51.511873,
+    "lng": -0.09444,
+    "country": "United Kingdom",
+    "region": "City of London",
+    "side": "maternal",
+    "era": "1741",
+    "people": [
+      "john_sowerby_1718",
+      "arabella_goodred_1741"
+    ],
+    "story": "Following a Faculty Office Marriage Licence issued 12 November 1741, John Sowerby (bachelor, of St Michael, Wood Street) married Arabella Goodred (spinster, of St Margaret, Westminster) at St Benet Paul's Wharf on 13 November 1741 — founding the London Sowerby natural-history dynasty."
+  },
+  {
+    "id": "loc_58_london_wall_wallace",
+    "name": "58 London Wall, City of London (Wallace Bros Stamp Dealers, 1921)",
+    "lat": 51.516861,
+    "lng": -0.086535,
+    "country": "United Kingdom",
+    "region": "City of London",
+    "side": "maternal",
+    "era": "1921",
+    "people": [
+      "john_alfred_wallace",
+      "herbert_albert_wallace",
+      "albert_alfred_wallace_1903"
+    ],
+    "story": "The 1921 Census records postage-stamp dealer John Alfred Grace Wallace trading at 58 London Wall, E.C.2 alongside his two eldest sons Herbert John Wallace (20) and Albert Alfred Wallace (18) under the style 'Wallace Bros' — directly preceding their famous City of London firm H. & A. Wallace (Philatelists) Ltd. at 94 Old Broad Street."
   }
 ];
