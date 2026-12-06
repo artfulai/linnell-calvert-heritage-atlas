@@ -1157,6 +1157,7 @@
       setTimeout(() => switchToStory(sk), 80);
     }
   }
+  window.heritageJumpToPerson = jumpToPerson;
   window.addEventListener('hashchange', handleHash);
   handleHash();
 })();

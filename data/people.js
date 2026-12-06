@@ -18186,8 +18186,6 @@ window.HERITAGE_PEOPLE = [
     "name": "Elizabeth (Hodgkin) Sowerby (m. 1703, Holborn)",
     "shortName": "Elizabeth (Hodgkin) Sowerby",
     "dates": "m. 1703, Gray's Inn Chapel, Holborn",
-    "side": "maternal",
-    "rel": "Tessa's 5× great-grandmother",
     "tier": "mini",
     "portrait": "",
     "tagline": "Married London Haberdasher & looking-glass maker [[richard_sowerby_holborn|Richard Sowerby]] in 1703 at Gray's Inn Chapel, Holborn (Boyd's Marriage Indexes); mother of [[john_sowerby_1718|John Sowerby]] (bp. 30 Nov 1718, Holborn).",
@@ -18203,7 +18201,14 @@ window.HERITAGE_PEOPLE = [
     "locations": [
       "loc_strand_sowerby_1746"
     ],
-    "clippings": []
+    "branch": "maternal",
+    "kinship": "Tessa's 5× great-grandmother",
+    "photos": [],
+    "sources": [],
+    "direct": true,
+    "gen": 7,
+    "roleShort": "Tessa's 5× great-grandmother",
+    "relation": "Tessa's 5× great-grandmother"
   },
   {
     "id": "reginald_thompson_croydon",
@@ -18857,7 +18862,8 @@ window.HERITAGE_PEOPLE = [
     "parents": [],
     "sources": [
       "Lancashire OPC St Mary & All Saints Whalley Baptisms 1791–1806 (LDS 1068755/1471099)"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "mary_burch_1775",
@@ -18881,7 +18887,8 @@ window.HERITAGE_PEOPLE = [
     "parents": [],
     "sources": [
       "1841 Census HO107/539/6 & 1851 Census Heap, Heywood"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "hugh_burch_1797",
@@ -18908,7 +18915,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "sources": [
       "Lancashire OPC Whalley Baptisms 1791–1806"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "maria_burch_1798",
@@ -18935,7 +18943,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "sources": [
       "Lancashire OPC Whalley Baptisms 1791–1806"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "george_burch_1844",
@@ -18962,7 +18971,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "sources": [
       "St Luke Heywood Bap 1844; 1861 RG09/2557; 1901 RG13/3805"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "sarah_sidley_burch",
@@ -18986,7 +18996,8 @@ window.HERITAGE_PEOPLE = [
     "parents": [],
     "sources": [
       "Godley Marriages 1866; 1871 RG10/3652; Chester Probate 1873"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "william_laughton_1739",
@@ -19013,7 +19024,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "sources": [
       "Lincolnshire Archives Owston Ferry Marriages 1766, Fotherby/Holbeach/Lutton Baptisms, Gedney Burials 1803"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "martha_grundy_loughton",
@@ -19037,7 +19049,8 @@ window.HERITAGE_PEOPLE = [
     "parents": [],
     "sources": [
       "Lincolnshire Archives Owston Ferry 1766 & Gedney Burials 1808"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "james_ann_laughton_owston",
@@ -19061,7 +19074,8 @@ window.HERITAGE_PEOPLE = [
     "parents": [],
     "sources": [
       "Lincolnshire Archives Owston Ferry Parish Registers 1706–1755"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "henry_loughton_1774",
@@ -19088,7 +19102,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "sources": [
       "Gedney Marriage Reg 1804 #129–130; 1851 Census HO107/2097"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "sarah_loughton_1781",
@@ -19115,7 +19130,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "sources": [
       "Lutton Baptisms 1781; Gedney Marriages 1804 & 1808"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "samuel_loughton_1772",
@@ -19142,7 +19158,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "sources": [
       "Lincolnshire Baptisms & Burials 1767–1783"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "elizabeth_wilson_loughton",
@@ -19166,7 +19183,8 @@ window.HERITAGE_PEOPLE = [
     "parents": [],
     "sources": [
       "Lincolnshire Archives Gedney Marriages 1804 & Burials 1805"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "william_lorton_tomlinson_1812",
@@ -19190,7 +19208,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "sources": [
       "Lincolnshire Archives Gedney Baptisms 1812 & Marriages 1830"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "nelson_loughton_1819",
@@ -19214,7 +19233,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "sources": [
       "Lincolnshire Archives Gedney Baptisms 1819 & Burials 1817"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "samuel_kay_innkeeper_1753",
@@ -19236,7 +19256,8 @@ window.HERITAGE_PEOPLE = [
     "parents": [],
     "sources": [
       "Cheshire Marriage Licence Bonds 1777 & 1783 (#2205); Manchester Mercury 1780–1792"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "mary_ann_smith_ancoats",
@@ -19260,7 +19281,8 @@ window.HERITAGE_PEOPLE = [
     "parents": [],
     "sources": [
       "1871 Census RG10/4028 f.44 p.29"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "florence_donnaven_1871",
@@ -19287,7 +19309,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "sources": [
       "1871 Census RG10/4028; GRO Death Q4 1874 8C/432"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "charles_albert_donnaven_1875",
@@ -19314,7 +19337,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "sources": [
       "Irish Deaths 1876 Dublin North 2/491; Ardwick Cemetery RG37/94 p.198"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "edith_alice_walker_donovan",
@@ -19338,7 +19362,8 @@ window.HERITAGE_PEOPLE = [
     "parents": [],
     "sources": [
       "GRO Online Birth Index 1898–1906; 1901/1911/1921 Censuses"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "arthur_nicholas_donovan_1900",
@@ -19365,7 +19390,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "sources": [
       "GRO Online 1898–1906; 1901–1921 Everton Censuses"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "thomas_betty_nuttall_bury",
@@ -19387,7 +19413,8 @@ window.HERITAGE_PEOPLE = [
     "parents": [],
     "sources": [
       "Bury Parish Registers 1790, 1801, 1852; 1841/1851 Censuses"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "carl_nuttall_waterhouse_1877",
@@ -19409,7 +19436,8 @@ window.HERITAGE_PEOPLE = [
     "parents": [],
     "sources": [
       "GRO Birth Index Q3 1877 Lutterworth 7A/9"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "george_higham_sarah_murcott",
@@ -19433,7 +19461,8 @@ window.HERITAGE_PEOPLE = [
     "parents": [],
     "sources": [
       "Preston Capes Baptisms 1824 & Marriages 1831; Everdon Marriages 1846"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "john_macklam_1769_scotland",
@@ -19459,7 +19488,8 @@ window.HERITAGE_PEOPLE = [
     "parents": [],
     "sources": [
       "Durham BT DDR/EA/PBT/2/82 (1797 Mar, 1855 Bur); 1841 & 1851 Censuses; ScotlandsPeople Free OPR Index"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "elizabeth_foster_macklam",
@@ -19484,7 +19514,8 @@ window.HERITAGE_PEOPLE = [
     "parents": [],
     "sources": [
       "Durham BT DDR/EA/PBT/2/82 (1797 & 1837)"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "james_macklam_1801",
@@ -19512,7 +19543,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "sources": [
       "St Oswald Shincliffe Bap 1801; Durham BT St Giles 1844–46; GRO Q1 1844 24/127 & Q2 1846 24/59"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "john_shaw_1781_esh",
@@ -19534,7 +19566,8 @@ window.HERITAGE_PEOPLE = [
     "parents": [],
     "sources": [
       "Lanchester Marriages 16 Jun 1806; Esh & Esh Laude RC Baptisms 1807–30; 1851 HO107/2389"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "hannah_jackson_shaw",
@@ -19558,7 +19591,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "sources": [
       "Esh Baptisms 1782/83; Lanchester Marriages 1806; 1851 Census"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "ralph_sarah_jackson_1752",
@@ -19582,7 +19616,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "sources": [
       "Esh Parish Register 1567–1812 p. 32 (College of Arms)"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "bartholomew_jackson_1749",
@@ -19604,7 +19639,8 @@ window.HERITAGE_PEOPLE = [
     "parents": [],
     "sources": [
       "Lanchester Marriages 2 May 1749; Esh Baptisms 12 May 1752"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "elizabeth_hannah_macklam_1844",
@@ -19632,7 +19668,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "sources": [
       "St Giles Bap 1844; 1891–1939 Censuses; Newcastle Evening Chronicle 26 Jan 1940"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "william_henry_macklam_1818",
@@ -19659,7 +19696,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "sources": [
       "TNA RG4/1235; St Oswald Durham Registers"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "charles_macklam_preston_1855",
@@ -19719,7 +19757,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "sources": [
       "St Giles Durham Bap 1829; DPR/I/1/1846/M1; 1881 RG11/1082"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "john_james_macklam_1832",
@@ -19745,7 +19784,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "sources": [
       "St Giles Durham Bap 1832; 1861–71 Sheffield Censuses; GRO Q3 1890 9C/265"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "elizabeth_macklam_mcqueen",
@@ -19772,7 +19812,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "sources": [
       "1851 Census HO107/2390 f.317 p.45"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "kenneth_gibson_macklam_hg",
@@ -19794,7 +19835,8 @@ window.HERITAGE_PEOPLE = [
     "parents": [],
     "sources": [
       "TNA WO 409/27/29/239; 1939 Register RG101/2712E"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "douglas_thomas_macklam_hg",
@@ -19816,7 +19858,8 @@ window.HERITAGE_PEOPLE = [
     "parents": [],
     "sources": [
       "TNA WO 409/27/61/704; 1871–1921 Hartlepool Censuses"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "anthony_newton_1787",
@@ -19838,7 +19881,8 @@ window.HERITAGE_PEOPLE = [
     "parents": [],
     "sources": [
       "Durham BT Tanfield Baptisms DDR/EA/PBT/2/248 (8 Jul 1787)"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "thomas_aris_coldbath_1742",
@@ -19863,7 +19907,8 @@ window.HERITAGE_PEOPLE = [
     "parents": [],
     "sources": [
       "TNA TS 11/1066/4908, HO 42/50; Morning Post 30 Oct 1810; London Evening Standard 29 Mar 1839"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "emily_elizabeth_aris_1835",
@@ -19890,7 +19935,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "sources": [
       "1841 & 1851 Sandwich Gaol Censuses"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "hannah_middleton_aris_1838",
@@ -19917,7 +19963,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "sources": [
       "GRO Q1 1838 Eastry 5/143; 1851 Census HO107/1631"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "mary_ann_elizabeth_aris_1839",
@@ -19944,7 +19991,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "sources": [
       "1851 Census HO107/1631/168/42–43"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "john_aris_rn_1843",
@@ -19971,7 +20019,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "sources": [
       "TNA ADM 139/348/34723 (D7883300); GRO Q3 1843 Eastry; 1851 Census"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "john_elizabeth_taylor_limehouse",
@@ -19993,7 +20042,8 @@ window.HERITAGE_PEOPLE = [
     "parents": [],
     "sources": [
       "1851 Census Causeway, St Anne Limehouse, Stepney"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "mary_smith_sowerby_1746",
@@ -20019,7 +20069,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "sources": [
       "TNA PROB 11/747/136 (D514504)"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "mary_catherine_reynolds_sowerby",
@@ -20041,7 +20092,8 @@ window.HERITAGE_PEOPLE = [
     "parents": [],
     "sources": [
       "Lambeth St Mary Marriages 1819; TNA PROB 11/1664/145; 1841 Census"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "launcelot_brettingham_1664",
@@ -20063,7 +20115,8 @@ window.HERITAGE_PEOPLE = [
     "parents": [],
     "sources": [
       "Wearing, Georgian Norwich (1926); Colvin, British Architects"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "john_decarle_1633_norwich",
@@ -20085,7 +20138,8 @@ window.HERITAGE_PEOPLE = [
     "parents": [],
     "sources": [
       "Norwich Rate Book 1633–34 p. 59; Consistory Court of Norwich Wills 1561; Norwich Poll Book 1734"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "jessie_fisher_ogilvie",
@@ -20110,15 +20164,14 @@ window.HERITAGE_PEOPLE = [
     "parents": [],
     "sources": [
       "1911 Census RG14PN30123; GRO Death Q1 1934 Keynsham 5C/779"
-    ]
+    ],
+    "photos": []
   },
   {
     "id": "charles_sowerby_keswick",
     "name": "Charles Sowerby of Keswick, Cumberland (pre-1684)",
     "shortName": "Charles Sowerby (Keswick)",
     "dates": "fl. mid-1600s – d. pre-1684, Keswick",
-    "side": "maternal",
-    "rel": "Tessa's 6× great-grandfather",
     "tier": "compact",
     "portrait": "",
     "tagline": "Clothworker of Keswick, Cumberland (deceased by 1684) — proven father of London Haberdasher & looking-glass maker [[richard_sowerby_holborn|Richard Sowerby]] via the 1684 Haberdashers' Company binding.",
@@ -20134,15 +20187,20 @@ window.HERITAGE_PEOPLE = [
     "locations": [
       "loc_keswick_cumberland_sowerby"
     ],
-    "clippings": []
+    "branch": "maternal",
+    "kinship": "Tessa's 6× great-grandfather",
+    "photos": [],
+    "sources": [],
+    "direct": true,
+    "gen": 8,
+    "roleShort": "Tessa's 6× great-grandfather",
+    "relation": "Tessa's 6× great-grandfather"
   },
   {
     "id": "john_goodred_westminster",
     "name": "John Goodred (fl. 1717–1724, Westminster)",
     "shortName": "John Goodred (1724)",
     "dates": "fl. 1717–1724, Westminster / London",
-    "side": "maternal",
-    "rel": "Tessa's 5× great-grandfather",
     "tier": "mini",
     "portrait": "",
     "tagline": "Westminster householder ('Jno Goodred', 1723 Rate Books) and husband of [[elizabeth_goodred_westminster|Elizabeth Goodred]] — father of [[arabella_goodred_1741|Arabella Goodred]] (b. c.1722), mother of [[james_sowerby|James Sowerby]].",
@@ -20158,15 +20216,20 @@ window.HERITAGE_PEOPLE = [
     "locations": [
       "loc_st_katharine_cree_goodred"
     ],
-    "clippings": []
+    "branch": "maternal",
+    "kinship": "Tessa's 5× great-grandfather",
+    "photos": [],
+    "sources": [],
+    "direct": true,
+    "gen": 7,
+    "roleShort": "Tessa's 5× great-grandfather",
+    "relation": "Tessa's 5× great-grandfather"
   },
   {
     "id": "elizabeth_goodred_westminster",
     "name": "Elizabeth Goodred (b. c.1690, London)",
     "shortName": "Elizabeth Goodred (b. c.1690)",
     "dates": "b. c.1690, London (aged 34 in Jun 1724)",
-    "side": "maternal",
-    "rel": "Tessa's 5× great-grandmother",
     "tier": "mini",
     "portrait": "",
     "tagline": "Wife of [[john_goodred_westminster|John Goodred]]; examined aged 34 in June 1724 (LMA MJ/SP/1724/08) with children Elizabeth (7), John (5), and two-year-old [[arabella_goodred_1741|Arabella Goodred]].",
@@ -20182,6 +20245,13 @@ window.HERITAGE_PEOPLE = [
     "locations": [
       "loc_st_katharine_cree_goodred"
     ],
-    "clippings": []
+    "branch": "maternal",
+    "kinship": "Tessa's 5× great-grandmother",
+    "photos": [],
+    "sources": [],
+    "direct": true,
+    "gen": 7,
+    "roleShort": "Tessa's 5× great-grandmother",
+    "relation": "Tessa's 5× great-grandmother"
   }
 ];
