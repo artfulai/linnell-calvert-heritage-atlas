@@ -1,7 +1,7 @@
 /* ============================================================================
    THE LINNELL & CALVERT GRAND FAMILY TREE (TRADITIONAL PARCHMENT EDITION)
    - Center: Geoffrey Frank Linnell & Tessa Mary Ogilvie Calvert (Kristian & Philip)
-   - 579 Individually Placed Nodes (1520–Present, incl. Overnight Marathon Breakthroughs: 1684 Keswick Sowerbys, 1724 Goodred Settlement, 1749 Hill Top Macklam–Shaw–Jackson Line, 1739 Owston Ferry Loughtons, HMS Vernon Calvert–Crick & 150+ collateral kin)
+   - 576 Individually Placed Nodes (1520–Present, incl. Overnight Marathon & TNA Breakthroughs: Sgt. Harry Charles Linnell M.M., Sandwich Gaol John Harris Aris 1857, 1746 Richard Sowerby Will, 1794 Robert Brettingham De Carle Will, 1684 Keswick Sowerbys, 1724 Goodred Settlement & 150+ collateral kin)
    - 4 Visual Tiers: Featured (double gilded border), Standard, Compact, Mini
    - Elderly-Parent-Friendly Navigation: Drag anywhere + gentle zoom (zero clutter!)
    - Shared Walking World Map Tab (458 verified pins + gold Lunel glass markers + clickable relative links)
@@ -123,36 +123,64 @@
   function renderTree() {
     stage.style.width = `${STAGE_W}px`;
     stage.style.height = `${STAGE_H}px`;
-    svgLines.setAttribute('width', STAGE_W);
-    svgLines.setAttribute('height', STAGE_H);
-    svgLines.setAttribute('viewBox', `0 0 ${STAGE_W} ${STAGE_H}`);
+    svgLines.style.width = `${STAGE_W}px`;
+    svgLines.style.height = `${STAGE_H}px`;
 
-    // Generation etched watermarks aligned directly above true generation columns
+    // Generation etched watermarks aligned cleanly above true generation columns (P8..P0 & M0..M9)
     const genHeaders = [
-      { x: COL_X.P0, label: 'Siblings & 1st Cousins' },
-      { x: COL_X.P1, label: 'Parents & Aunts / Uncles' },
-      { x: COL_X.P2, label: 'Grandparents & Siblings' },
-      { x: COL_X.P3, label: 'Great-Grandparents' },
-      { x: COL_X.P4, label: '2× Great-Grandparents' },
-      { x: COL_X.P5, label: '3× Great-Grandparents' },
-      { x: COL_X.P6, label: '4× Great · 1600s–1700s' },
-      { x: COL_X.P7, label: '1500s Tudor Roots' },
-      { x: COL_X.M0, label: 'Half-Sister & 1st Cousins' },
-      { x: COL_X.M1, label: 'Parents, Aunts / Uncles & Cousins' },
-      { x: COL_X.M2, label: 'Grandparents & Siblings' },
-      { x: COL_X.M3, label: 'Great-Grandparents' },
-      { x: COL_X.M4, label: '2× Great-Grandparents' },
-      { x: COL_X.M5, label: '3× Great · 1600s–1800s' },
-      { x: COL_X.M6, label: '4× Great · 1650–1790' },
-      { x: COL_X.M7, label: '5×–6× Great · 1565–1750' }
+      { col: 'PM1', x: COL_X.PM1, label: '2nd Cousins & Modern Kin', collat: true },
+      { col: 'P0',  x: COL_X.P0,  label: 'Siblings & 1st Cousins', collat: true },
+      { col: 'P1',  x: COL_X.P1,  label: "Geoff's Parents & Aunts / Uncles" },
+      { col: 'P2',  x: COL_X.P2,  label: "Geoff's Grandparents" },
+      { col: 'P3',  x: COL_X.P3,  label: 'Great-Grandparents' },
+      { col: 'P4',  x: COL_X.P4,  label: '2× Great-Grandparents' },
+      { col: 'P5',  x: COL_X.P5,  label: '3× Great-Grandparents' },
+      { col: 'P6',  x: COL_X.P6,  label: '4× Great · 1650s–1790s' },
+      { col: 'P7',  x: COL_X.P7,  label: '5× Great · 1520s–1740s' },
+      { col: 'P8',  x: COL_X.P8,  label: 'Medieval & Tudor Roots' },
+      { col: 'MM1', x: COL_X.MM1, label: '2nd Cousins & Modern Kin', collat: true },
+      { col: 'M0',  x: COL_X.M0,  label: 'Half-Sister & 1st Cousins', collat: true },
+      { col: 'M1',  x: COL_X.M1,  label: "Tessa's Parents & Aunts / Uncles" },
+      { col: 'M2',  x: COL_X.M2,  label: "Tessa's Grandparents" },
+      { col: 'M3',  x: COL_X.M3,  label: 'Great-Grandparents' },
+      { col: 'M4',  x: COL_X.M4,  label: '2× Great-Grandparents' },
+      { col: 'M5',  x: COL_X.M5,  label: '3× Great · 1760s–1850s' },
+      { col: 'M6',  x: COL_X.M6,  label: '4× Great · 1740s–1820s' },
+      { col: 'M7',  x: COL_X.M7,  label: '5× Great · 1699–1796' },
+      { col: 'M8',  x: COL_X.M8,  label: '6× Great · 1565–1746' },
+      { col: 'M9',  x: COL_X.M9,  label: '7× Great & Medieval Roots' }
     ];
     genHeaders.forEach(g => {
       if (!g.x) return;
       const el = document.createElement('div');
-      el.className = 'gen-watermark';
+      el.className = `gen-watermark${g.collat ? ' is-collateral-col' : ''}`;
       el.style.left = `${g.x}px`;
-      el.style.top = `72px`;
+      el.style.top = `68px`;
       el.textContent = g.label;
+      nodesWrap.appendChild(el);
+    });
+
+    // Subtle proximal ribbon labels immediately above Parents & Grandparents so the core reads instantly!
+    const ribbonTopByCol = {};
+    Object.entries(LAYOUT).forEach(([id, pos]) => {
+      if (!pos.direct) return;
+      const top = pos.y - cardHalfHeight(id);
+      if (ribbonTopByCol[pos.col] === undefined || top < ribbonTopByCol[pos.col]) ribbonTopByCol[pos.col] = top;
+    });
+    [
+      { col: 'P1', label: "Geoff's Parents" },
+      { col: 'P2', label: "Geoff's Grandparents" },
+      { col: 'P3', label: "Geoff's Great-Grandparents" },
+      { col: 'M1', label: "Tessa's Parents" },
+      { col: 'M2', label: "Tessa's Grandparents" },
+      { col: 'M3', label: "Tessa's Great-Grandparents" }
+    ].forEach(r => {
+      if (!COL_X[r.col] || ribbonTopByCol[r.col] === undefined) return;
+      const el = document.createElement('div');
+      el.className = 'gen-watermark gen-ribbon-watermark';
+      el.style.left = `${COL_X[r.col]}px`;
+      el.style.top = `${ribbonTopByCol[r.col] - 32}px`;
+      el.textContent = r.label;
       nodesWrap.appendChild(el);
     });
 
@@ -165,11 +193,11 @@
       return { x: p.x, y: p.y, edgeL: p.x - hw, edgeR: p.x + hw };
     };
 
-    // 1. Render Heirloom Sibling Group Frames behind sibling clusters
+    // 1. Render Heirloom Sibling Group Frames behind collateral wing sibling clusters ONLY
     if (groupsWrap) groupsWrap.innerHTML = '';
     FAMILIES.forEach(fam => {
       if (!fam.showBox) return;
-      const kids = fam.children.filter(c => LAYOUT[c]);
+      const kids = (fam.boxMembers || fam.children).filter(c => LAYOUT[c]);
       if (kids.length < 2) return;
       const xs = kids.map(c => LAYOUT[c].x);
       const topY = Math.min(...kids.map(c => LAYOUT[c].y - cardHalfHeight(c)));
@@ -189,63 +217,110 @@
       if (groupsWrap) groupsWrap.appendChild(box);
     });
 
-    // 2. Draw Traditional Orthogonal Family-Tree Brackets (Couples = Gold Double Bar + Sibling Comb)
-    const svgBack = [];
-    const svgFront = [];
-    // Track vertical spine lanes per (gutterKey) to prevent overlapping vertical lines
-    const usedSpines = {};
-    function claimSpineX(gutterKey, idealX, yMin, yMax, dir) {
-      const list = usedSpines[gutterKey] || (usedSpines[gutterKey] = []);
+    // 2. GPU-Safe Tiled SVG Collector (2000x2000px tiles -> NEVER hits 8192px Retina GPU texture limit!)
+    const TILE_SIZE = 2000;
+    const colsT = Math.ceil(STAGE_W / TILE_SIZE);
+    const rowsT = Math.ceil(STAGE_H / TILE_SIZE);
+    const tiles = [];
+    for (let r = 0; r < rowsT; r++) {
+      for (let c = 0; c < colsT; c++) {
+        tiles.push({
+          x: c * TILE_SIZE,
+          y: r * TILE_SIZE,
+          w: Math.min(TILE_SIZE, STAGE_W - c * TILE_SIZE),
+          h: Math.min(TILE_SIZE, STAGE_H - r * TILE_SIZE),
+          back: [],
+          front: []
+        });
+      }
+    }
+    function emitSvg(markup, x1, y1, x2, y2, isFront = false) {
+      const pad = 28;
+      const minX = Math.min(x1, x2) - pad, maxX = Math.max(x1, x2) + pad;
+      const minY = Math.min(y1, y2) - pad, maxY = Math.max(y1, y2) + pad;
+      const c0 = Math.max(0, Math.floor(minX / TILE_SIZE));
+      const c1 = Math.min(colsT - 1, Math.floor(maxX / TILE_SIZE));
+      const r0 = Math.max(0, Math.floor(minY / TILE_SIZE));
+      const r1 = Math.min(rowsT - 1, Math.floor(maxY / TILE_SIZE));
+      for (let r = r0; r <= r1; r++) {
+        for (let c = c0; c <= c1; c++) {
+          const t = tiles[r * colsT + c];
+          if (isFront) t.front.push(markup);
+          else t.back.push(markup);
+        }
+      }
+    }
+
+    // Lane allocators to guarantee ZERO overlapping couple bars and ZERO overlapping gutter spines!
+    const usedCouples = {};
+    function claimCoupleX(colKey, idealX, yMin, yMax, dir) {
+      const list = usedCouples[colKey] || (usedCouples[colKey] = []);
       let x = idealX;
-      for (let tries = 0; tries < 24; tries++) {
-        const clash = list.some(s => Math.abs(s.x - x) < 12 && !(yMax < s.yMin - 8 || yMin > s.yMax + 8));
+      for (let tries = 0; tries < 20; tries++) {
+        const clash = list.some(s => Math.abs(s.x - x) < 13 && !(yMax < s.yMin - 6 || yMin > s.yMax + 6));
         if (!clash) break;
-        const step = Math.ceil((tries + 1) / 2) * 13 * (tries % 2 === 0 ? -dir : dir);
-        x = idealX + step;
+        x = idealX + dir * ((tries + 1) * 14);
       }
       list.push({ x, yMin, yMax });
       return x;
     }
 
+    const usedSpines = {};
+    function claimSpineX(gutterKey, idealX, yMin, yMax, dir, minBound, maxBound) {
+      const list = usedSpines[gutterKey] || (usedSpines[gutterKey] = []);
+      let x = Math.max(minBound, Math.min(maxBound, idealX));
+      for (let tries = 0; tries < 36; tries++) {
+        const clash = list.some(s => Math.abs(s.x - x) < 11 && !(yMax < s.yMin - 8 || yMin > s.yMax + 8));
+        if (!clash) break;
+        const step = Math.ceil((tries + 1) / 2) * 12 * (tries % 2 === 0 ? -dir : dir);
+        const cand = idealX + step;
+        if (cand >= minBound && cand <= maxBound) x = cand;
+      }
+      list.push({ x, yMin, yMax });
+      return x;
+    }
+
+    // 3. Draw Traditional Orthogonal Family-Tree Brackets (Direct Core Trunks separated from Collateral Wing Tributaries!)
     FAMILIES.forEach(fam => {
       const pPts = fam.parents.map(id => ({ id, pt: ptOf(id) })).filter(x => x.pt);
       const cPts = fam.children.map(id => ({ id, pt: ptOf(id) })).filter(x => x.pt);
       if (!pPts.length || !cPts.length) return;
 
       const isPaternal = fam.branch === 'paternal';
-      const dir = isPaternal ? 1 : -1; // +1 = paternal parents left -> children right; -1 = maternal right -> left
+      const dir = isPaternal ? 1 : -1;
       const directColor = isPaternal ? '#1e4d3b' : '#7e2629';
-      const sibColor = '#8a642e';
+      const sibColor = '#8f6a33';
       const goldColor = '#b08434';
+      const hasDirectChild = !!(fam.directChild && cPts.some(c => c.id === fam.directChild));
+      const parentLineCls = hasDirectChild ? 'line-direct' : 'line-collateral';
 
-      // Parent anchor & couple marriage bar
+      // Parent anchor & non-overlapping gold couple marriage bar
       let trunkStartX, trunkStartY;
       const parentColX = pPts[0].pt.x;
+      const maxParentHW = Math.max(...pPts.map(p => cardHalfWidth(p.id)));
 
       if (pPts.length === 2) {
         const pA = pPts[0].pt, pB = pPts[1].pt;
         const yTop = Math.min(pA.y, pB.y), yBot = Math.max(pA.y, pB.y);
         const yMid = (yTop + yBot) / 2;
         const isNonMarital = fam.id === 'fam_gbs3_eliza_calvert';
-        const coupleOffset = isNonMarital ? 164 : 142;
-        const coupleX = parentColX + dir * coupleOffset;
+        const idealCoupleX = parentColX + dir * (maxParentHW + (isNonMarital ? 26 : 18));
+        const colKey = `C_${Math.round(parentColX / 20)}_${dir}`;
+        const coupleX = claimCoupleX(colKey, idealCoupleX, yTop, yBot, dir);
         const edgeA = dir > 0 ? pA.edgeR : pA.edgeL;
         const edgeB = dir > 0 ? pB.edgeR : pB.edgeL;
 
-        // Horizontal ticks from both parents into the couple bar
-        svgFront.push(`<path d="M ${edgeA} ${pA.y} L ${coupleX} ${pA.y}" fill="none" stroke="${goldColor}" stroke-width="2" />`);
-        svgFront.push(`<path d="M ${edgeB} ${pB.y} L ${coupleX} ${pB.y}" fill="none" stroke="${goldColor}" stroke-width="2" />`);
+        emitSvg(`<path class="${parentLineCls}" d="M ${edgeA} ${pA.y} L ${coupleX} ${pA.y}" fill="none" stroke="${goldColor}" stroke-width="1.9" />`, edgeA, pA.y, coupleX, pA.y, hasDirectChild);
+        emitSvg(`<path class="${parentLineCls}" d="M ${edgeB} ${pB.y} L ${coupleX} ${pB.y}" fill="none" stroke="${goldColor}" stroke-width="1.9" />`, edgeB, pB.y, coupleX, pB.y, hasDirectChild);
 
         if (isNonMarital) {
-          // Single refined dashed lineage bar for non-marital parents (GBS III & Eliza Clara)
-          svgBack.push(`<path d="M ${coupleX} ${yTop} L ${coupleX} ${yBot}" fill="none" stroke="${directColor}" stroke-width="1.8" stroke-dasharray="5 4" opacity="0.82" />`);
+          emitSvg(`<path class="${parentLineCls}" d="M ${coupleX} ${yTop} L ${coupleX} ${yBot}" fill="none" stroke="${directColor}" stroke-width="1.8" stroke-dasharray="5 4" opacity="0.85" />`, coupleX, yTop, coupleX, yBot, true);
         } else {
-          // Traditional gold DOUBLE marriage bar (=) + wedding knot dot
-          svgFront.push(`<path d="M ${coupleX - 2.2} ${yTop} L ${coupleX - 2.2} ${yBot}" fill="none" stroke="${goldColor}" stroke-width="1.6" />`);
-          svgFront.push(`<path d="M ${coupleX + 2.2} ${yTop} L ${coupleX + 2.2} ${yBot}" fill="none" stroke="${goldColor}" stroke-width="1.6" />`);
+          emitSvg(`<path class="${parentLineCls}" d="M ${coupleX - 2.1} ${yTop} L ${coupleX - 2.1} ${yBot}" fill="none" stroke="${goldColor}" stroke-width="1.5" />`, coupleX, yTop, coupleX, yBot, hasDirectChild);
+          emitSvg(`<path class="${parentLineCls}" d="M ${coupleX + 2.1} ${yTop} L ${coupleX + 2.1} ${yBot}" fill="none" stroke="${goldColor}" stroke-width="1.5" />`, coupleX, yTop, coupleX, yBot, hasDirectChild);
         }
-        svgFront.push(`<circle cx="${coupleX}" cy="${yMid}" r="4.5" fill="#fff9eb" stroke="${goldColor}" stroke-width="2" />`);
-        trunkStartX = coupleX + dir * 4.5;
+        emitSvg(`<circle class="${parentLineCls}" cx="${coupleX}" cy="${yMid}" r="4.2" fill="#fff9eb" stroke="${goldColor}" stroke-width="1.9" />`, coupleX - 5, yMid - 5, coupleX + 5, yMid + 5, hasDirectChild);
+        trunkStartX = coupleX + dir * 4.2;
         trunkStartY = yMid;
       } else {
         const pA = pPts[0].pt;
@@ -253,79 +328,110 @@
         trunkStartY = pA.y;
       }
 
-      // Compute orthogonal sibling comb spine cleanly in the gutter right beside the children
       const childX = cPts[0].pt.x;
       const maxChildHW = Math.max(...cPts.map(c => cardHalfWidth(c.id)));
       const boxMargin = fam.showBox ? 16 : 0;
-      const gutterMid = (trunkStartX + (childX - dir * (maxChildHW + boxMargin))) / 2;
-      const idealSpineX = cPts.length > 1
-        ? (childX - dir * (maxChildHW + boxMargin + 26))
-        : gutterMid;
+      const childNearEdge = childX - dir * (maxChildHW + boxMargin + 14);
+      const minGutterX = Math.min(trunkStartX + dir * 24, childNearEdge);
+      const maxGutterX = Math.max(trunkStartX + dir * 24, childNearEdge);
+      const gutterKey = `${Math.round(parentColX / 40)}_${Math.round(childX / 40)}`;
 
-      const allYs = [trunkStartY, ...cPts.map(c => c.pt.y)];
-      const yMin = Math.min(...allYs);
-      const yMax = Math.max(...allYs);
-      const gutterKey = `${Math.round(parentColX / 100)}_${Math.round(childX / 100)}`;
-      const spineX = claimSpineX(gutterKey, idealSpineX, yMin, yMax, dir);
-
-      // Draw sibling comb branches (collateral/sibling tines first in antique bronze)
-      cPts.forEach(({ id, pt }) => {
-        const isDirect = id === fam.directChild;
-        if (isDirect) return;
-        const targetEdgeX = dir > 0 ? pt.edgeL : pt.edgeR;
-        const d = orthoPath([
-          [trunkStartX, trunkStartY],
-          [spineX, trunkStartY],
-          [spineX, pt.y],
-          [targetEdgeX, pt.y]
-        ], 7);
-        svgBack.push(`<path d="${d}" fill="none" stroke="${sibColor}" stroke-width="1.6" opacity="0.72" />`);
-      });
-
-      // Draw the direct-line path on top in crisp rich Forest Green / Heritage Burgundy!
-      if (fam.directChild) {
-        const dc = cPts.find(c => c.id === fam.directChild);
-        if (dc) {
-          const targetEdgeX = dir > 0 ? dc.pt.edgeL : dc.pt.edgeR;
+      // A) Direct Bloodline Trunk: razor-clean, horizontal-first in the central open gutter!
+      const dc = fam.directChild ? cPts.find(c => c.id === fam.directChild) : null;
+      if (dc) {
+        const targetEdgeX = dir > 0 ? dc.pt.edgeL : dc.pt.edgeR;
+        if (Math.abs(trunkStartY - dc.pt.y) <= 2) {
+          // Pure straight horizontal trunk (e.g., Geoff's Parents -> Geoff, Tessa's Parents -> Tessa!)
+          const d = `M ${trunkStartX} ${trunkStartY} L ${targetEdgeX} ${dc.pt.y}`;
+          emitSvg(`<path class="line-direct" d="${d}" fill="none" stroke="${directColor}" stroke-width="2.7" opacity="0.95" />`, trunkStartX, trunkStartY, targetEdgeX, dc.pt.y, true);
+        } else {
+          const idealDirectX = trunkStartX + (targetEdgeX - trunkStartX) * 0.42;
+          const dSpineX = claimSpineX(gutterKey + '_D', idealDirectX, Math.min(trunkStartY, dc.pt.y), Math.max(trunkStartY, dc.pt.y), dir, minGutterX, maxGutterX);
           const d = orthoPath([
             [trunkStartX, trunkStartY],
-            [spineX, trunkStartY],
-            [spineX, dc.pt.y],
+            [dSpineX, trunkStartY],
+            [dSpineX, dc.pt.y],
             [targetEdgeX, dc.pt.y]
-          ], 7);
-          svgFront.push(`<path d="${d}" fill="none" stroke="${directColor}" stroke-width="2.4" opacity="0.92" />`);
+          ], 8);
+          emitSvg(`<path class="line-direct" d="${d}" fill="none" stroke="${directColor}" stroke-width="2.5" opacity="0.94" />`, Math.min(trunkStartX, dSpineX, targetEdgeX), Math.min(trunkStartY, dc.pt.y), Math.max(trunkStartX, dSpineX, targetEdgeX), Math.max(trunkStartY, dc.pt.y), true);
         }
+      }
+
+      // B) Collateral Wing Tributaries: dedicated outer spine right beside the collateral children!
+      const collatKids = cPts.filter(c => c.id !== fam.directChild);
+      if (collatKids.length) {
+        const allColYs = [trunkStartY, ...collatKids.map(c => c.pt.y)];
+        const cyMin = Math.min(...allColYs), cyMax = Math.max(...allColYs);
+        // Place collateral tributary cleanly near the children's side of the wide 340px gutter!
+        const idealColSpine = childX - dir * (maxChildHW + boxMargin + 28);
+        const cSpineX = claimSpineX(gutterKey + '_C', idealColSpine, cyMin, cyMax, dir, minGutterX, maxGutterX);
+
+        // Single clean feeder from parent trunkStart to cSpineX + vertical comb + crisp horizontal tines!
+        const feederD = orthoPath([[trunkStartX, trunkStartY], [cSpineX, trunkStartY]], 0);
+        emitSvg(`<path class="line-collateral" d="${feederD}" fill="none" stroke="${sibColor}" stroke-width="1.35" opacity="0.62" />`, trunkStartX, trunkStartY, cSpineX, trunkStartY, false);
+        if (cyMax - cyMin > 1) {
+          const vertD = `M ${cSpineX} ${cyMin} L ${cSpineX} ${cyMax}`;
+          emitSvg(`<path class="line-collateral" d="${vertD}" fill="none" stroke="${sibColor}" stroke-width="1.35" opacity="0.62" />`, cSpineX, cyMin, cSpineX, cyMax, false);
+        }
+        collatKids.forEach(({ pt }) => {
+          const targetEdgeX = dir > 0 ? pt.edgeL : pt.edgeR;
+          const tineD = `M ${cSpineX} ${pt.y} L ${targetEdgeX} ${pt.y}`;
+          emitSvg(`<path class="line-collateral" d="${tineD}" fill="none" stroke="${sibColor}" stroke-width="1.35" opacity="0.64" />`, cSpineX, pt.y, targetEdgeX, pt.y, false);
+        });
       }
     });
 
-    // 3. Draw 5 subtle non-parental collateral/companion connectors (e.g. Gwendoline Housekeeper)
+    // 4. Draw sanitized non-parental spouse / companion / adjacent-column kin links (with lane allocation!)
     EXTRA_LINKS.forEach(ex => {
       const p1 = ptOf(ex.from), p2 = ptOf(ex.to);
       if (!p1 || !p2) return;
       const sameCol = Math.abs(p1.x - p2.x) < 40;
+      const isSpouseLike = ex.style === 'spouse' || ex.kind === 'companion';
+      const strokeCol = isSpouseLike ? '#b08434' : '#8a6c45';
+      const strokeDash = isSpouseLike && ex.kind !== 'companion' ? '' : 'stroke-dasharray="4 4"';
+
       if (sameCol) {
-        // Gentle short vertical dotted bracket on outer side of same column
-        const sideDir = p1.x < CX ? -1 : 1;
-        const bx = p1.x + sideDir * (Math.max(cardHalfWidth(ex.from), cardHalfWidth(ex.to)) + 18);
+        if (Math.abs(p1.y - p2.y) > 320) return; // safety guard against any long vertical overlap
+        const sideDir = p1.x < CX ? 1 : -1; // face inward toward the children side, cleanly allocated!
+        const idealBX = p1.x + sideDir * (Math.max(cardHalfWidth(ex.from), cardHalfWidth(ex.to)) + 16);
+        const yMin = Math.min(p1.y, p2.y), yMax = Math.max(p1.y, p2.y);
+        const bx = claimCoupleX(`EX_${Math.round(p1.x / 20)}_${sideDir}`, idealBX, yMin, yMax, sideDir);
         const e1 = sideDir > 0 ? p1.edgeR : p1.edgeL;
         const e2 = sideDir > 0 ? p2.edgeR : p2.edgeL;
         const d = orthoPath([[e1, p1.y], [bx, p1.y], [bx, p2.y], [e2, p2.y]], 6);
-        svgBack.push(`<path d="${d}" fill="none" stroke="#8a6c45" stroke-width="1.4" stroke-dasharray="4 4" opacity="0.75" />`);
+        emitSvg(`<path class="line-collateral" d="${d}" fill="none" stroke="${strokeCol}" stroke-width="1.5" ${strokeDash} opacity="0.78" />`, Math.min(e1, e2, bx), yMin, Math.max(e1, e2, bx), yMax, false);
         if (ex.label) {
           const ly = (p1.y + p2.y) / 2;
-          svgFront.push(`<text x="${bx + sideDir * 6}" y="${ly + 3}" text-anchor="${sideDir > 0 ? 'start' : 'end'}" fill="#7a5e39" font-family="EB Garamond, serif" font-style="italic" font-size="11">${escapeHtml(ex.label)}</text>`);
+          emitSvg(`<text class="line-collateral" x="${bx + sideDir * 6}" y="${ly + 3}" text-anchor="${sideDir > 0 ? 'start' : 'end'}" fill="#7a5e39" font-family="EB Garamond, serif" font-style="italic" font-size="11">${escapeHtml(ex.label)}</text>`, bx - 60, ly - 10, bx + 90, ly + 10, false);
         }
       } else {
         const dir = p2.x > p1.x ? 1 : -1;
         const e1 = dir > 0 ? p1.edgeR : p1.edgeL;
         const e2 = dir > 0 ? p2.edgeL : p2.edgeR;
-        const mx = (e1 + e2) / 2;
+        const idealMX = (e1 + e2) / 2;
+        const yMin = Math.min(p1.y, p2.y), yMax = Math.max(p1.y, p2.y);
+        const mx = claimSpineX(`EXG_${Math.round(p1.x / 40)}_${Math.round(p2.x / 40)}`, idealMX, yMin, yMax, dir, Math.min(e1, e2) + 18, Math.max(e1, e2) - 18);
         const d = orthoPath([[e1, p1.y], [mx, p1.y], [mx, p2.y], [e2, p2.y]], 6);
-        svgBack.push(`<path d="${d}" fill="none" stroke="#8a6c45" stroke-width="1.4" stroke-dasharray="4 4" opacity="0.72" />`);
+        emitSvg(`<path class="line-collateral" d="${d}" fill="none" stroke="#8a6c45" stroke-width="1.25" stroke-dasharray="4 4" opacity="0.58" />`, Math.min(e1, e2, mx), yMin, Math.max(e1, e2, mx), yMax, false);
       }
     });
 
-    svgLines.innerHTML = svgBack.join('') + svgFront.join('');
+    // Mount ONLY non-empty 2000x2000 SVG tiles!
+    svgLines.innerHTML = '';
+    const svgFrag = document.createDocumentFragment();
+    tiles.forEach(t => {
+      if (!t.back.length && !t.front.length) return;
+      const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+      svg.setAttribute('class', 'tree-lines-tile');
+      svg.setAttribute('width', t.w);
+      svg.setAttribute('height', t.h);
+      svg.setAttribute('viewBox', `${t.x} ${t.y} ${t.w} ${t.h}`);
+      svg.style.left = `${t.x}px`;
+      svg.style.top = `${t.y}px`;
+      svg.innerHTML = t.back.join('') + t.front.join('');
+      svgFrag.appendChild(svg);
+    });
+    svgLines.appendChild(svgFrag);
 
     // 4. Render Center Cartouche: Geoffrey & Tessa (noting Kristian & Philip)
     const center = document.createElement('div');
@@ -473,8 +579,9 @@
 
   function getDefaultScale() {
     const r = viewport.getBoundingClientRect();
-    if (r.width < 720) return Math.max(0.32, Math.min(0.46, r.width / 1200));
-    return 0.56;
+    if (r.width < 720) return Math.max(0.26, Math.min(0.40, r.width / 1450));
+    if (r.width < 1180) return 0.36;
+    return Math.max(0.40, Math.min(0.46, r.width / 3380));
   }
 
   function clampScale(s) {
@@ -693,6 +800,8 @@
 
   const btnZoomIn = document.getElementById('btn-zoom-in');
   const btnZoomOut = document.getElementById('btn-zoom-out');
+  const btnDirectOnly = document.getElementById('btn-direct-only');
+  const btnRecenter = document.getElementById('btn-recenter');
   if (btnZoomIn) {
     btnZoomIn.addEventListener('mousedown', e => e.stopPropagation());
     btnZoomIn.addEventListener('touchstart', e => e.stopPropagation(), { passive: true });
@@ -702,6 +811,22 @@
     btnZoomOut.addEventListener('mousedown', e => e.stopPropagation());
     btnZoomOut.addEventListener('touchstart', e => e.stopPropagation(), { passive: true });
     btnZoomOut.addEventListener('click', (e) => { e.stopPropagation(); zoomAroundCenter(1 / 1.28); });
+  }
+  if (btnDirectOnly) {
+    btnDirectOnly.addEventListener('mousedown', e => e.stopPropagation());
+    btnDirectOnly.addEventListener('touchstart', e => e.stopPropagation(), { passive: true });
+    btnDirectOnly.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const on = stage.classList.toggle('direct-only');
+      btnDirectOnly.classList.toggle('active', on);
+      btnDirectOnly.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btnDirectOnly.textContent = on ? 'Show Full Family' : 'Direct Line Only';
+    });
+  }
+  if (btnRecenter) {
+    btnRecenter.addEventListener('mousedown', e => e.stopPropagation());
+    btnRecenter.addEventListener('touchstart', e => e.stopPropagation(), { passive: true });
+    btnRecenter.addEventListener('click', (e) => { e.stopPropagation(); centerDefault(true); });
   }
 
   viewport.addEventListener('click', (e) => {
@@ -845,6 +970,14 @@
       return;
     }
     const pos = LAYOUT[pid] || { x: CX, y: CY };
+    if (!pos.direct && stage.classList.contains('direct-only')) {
+      stage.classList.remove('direct-only');
+      if (btnDirectOnly) {
+        btnDirectOnly.classList.remove('active');
+        btnDirectOnly.setAttribute('aria-pressed', 'false');
+        btnDirectOnly.textContent = 'Direct Line Only';
+      }
+    }
     centerOn(pos.x, pos.y, Math.max(0.82, scale), true);
     openPerson(pid, true);
   }

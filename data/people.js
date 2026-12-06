@@ -362,7 +362,8 @@ window.HERITAGE_PEOPLE = [
       "Lancelot trained two extraordinary sons who both became Freemen of Norwich on 3 May 1719: Robert Brettingham (1695–1786), Sheriff of Norwich, and Matthew Brettingham the Elder (1699–1769), one of Georgian Britain's supreme Neo-Palladian architects, who spent thirty years building Holkham Hall in Norfolk as well as Norfolk House in St James's Square.",
       "Meanwhile, Lancelot's daughter Elizabeth Brettingham (1692–1767) married Norwich Huguenot mason John de Carle (1692–1746). Their son Robert de Carle I (1724–1796) and wife Ann Carr raised sculptor Robert Brettingham de Carle (1748–1791) — who introduced his sister [[anne_brettingham_de_carle|Anne Brettingham de Carle]] to his Royal Academy classmate [[james_sowerby|James Sowerby]].",
       "Eighteenth-century newspapers uncover both an astonishing cross-tree geographic coincidence and the precise Norwich-to-Lambeth bridge: on 5 September 1772 (Oxford Journal & Kentish Weekly Post), Matthew Brettingham, Esq. was appointed Collector of the Customs in the Port and Town of Sandwich, Kent — the exact Cinque Port where Tessa's unrelated maternal [[thomas_aris_sr_sandwich|Aris ancestors]] later served as Sandwich Gaol Governor, Matron, and Customs Gauger! Meanwhile, the Norfolk Chronicle (8 Sep 1792 & Dec 1796) documents Robert De Carle's death at Heigham on 30 November 1796 and celebrates his son Robert De Carle Jr. (d. Feb 1791) as 'an eminent modeller, whose skill was unrivalled' at Coade's Artificial Stone Manufactory in Lambeth.",
-      "NORWICH ARCHIVES (1561–1769): Son of St Giles bricklayer [[launcelot_brettingham_1664|Launcelot Brettingham]] (1664–1727); Matthew and elder brother Robert both took up the Freedom of Norwich on the same day in 1719 as their father's apprentices (Wearing, Georgian Norwich, 1926); TNA PROB 11/951/256 (23 Sep 1769) preserves Matthew's PCC Will."
+      "NORWICH ARCHIVES (1561–1769): Son of St Giles bricklayer [[lancelot_brettingham_1664|Launcelot Brettingham]] (1664–1727); Matthew and elder brother Robert both took up the Freedom of Norwich on the same day in 1719 as their father's apprentices (Wearing, Georgian Norwich, 1926); TNA PROB 11/951/256 (23 Sep 1769) preserves Matthew's PCC Will.",
+      "PRIMARY PCC WILL TRANSCRIBED (TNA PROB 11/951/256, signed 25 Jul 1764, proved 23 Sep 1769): Directly proves the Brettingham–De Carle kinship with the clause \"I give to my Sister Decarle five pounds per annum during her Life.\" Requesting a humble funeral, he asked to be carried to his brick vault in St Augustine's Church, Norwich by six tenants of his St Augustine's Gates cottages — each rewarded with \"a good Blue Surtout Coat, Hat and Gloves\" — plus £5 in bread for the parish poor and a plain marble epitaph (\"I was Matthew Brettingham in hope of a Joyful Resurrection to the Just... What sort of man I was that Day will discover\"). Names sons Matthew, Robert, William, daughters Elizabeth, Sarah, Ann, Mary, granddaughters Martha Ann & Pleasant Haught, brother Robert (£200 bond), his Coston Norfolk estate, St Clement's Norwich house, and London leasehold held under the late Earl of Leicester (Holkham Hall's patron)."
     ],
     "parents": [
       "ancient_sowerby_ogilvie_macklam"
@@ -379,6 +380,10 @@ window.HERITAGE_PEOPLE = [
       {
         "label": "Public Sculpture of Britain: de Carle",
         "url": "https://pssauk.org/public-sculpture-of-britain/biography/de-carle-robert-brettingham/"
+      },
+      {
+        "label": "TNA PROB 11/951/256 (PCC Will, 23 Sep 1769)",
+        "url": "https://discovery.nationalarchives.gov.uk/details/r/D484863"
       }
     ],
     "tier": "featured",
@@ -593,6 +598,10 @@ window.HERITAGE_PEOPLE = [
       {
         "label": "Royal Cornwall Gazette (29 Jan 1820) — Sowerby Meteorite Sword & Tsar's Ring",
         "url": "https://www.findmypast.co.uk/image-viewer?issue=BL%2F0000180%2F18200129"
+      },
+      {
+        "label": "TNA PROB 11/1664/145 (PCC Will, 22 Nov 1822)",
+        "url": "https://discovery.nationalarchives.gov.uk/details/r/D211882"
       }
     ],
     "tier": "featured",
@@ -695,7 +704,8 @@ window.HERITAGE_PEOPLE = [
       "When Charles Darwin returned from the voyage of HMS Beagle, it was G. B. Sowerby I who formally named and described Darwin's South American Tertiary fossil shells in Geological Observations on South America (1846). Even more vividly, on 2 April 1838 he testified at the Old Bailey after spotting a stolen British Museum shell in a Holborn dealer's window — identifying it on the spot by a tiny pinhole sketched in his own daughter's drawing! He rests in West Highgate Cemetery, succeeded by his son [[gb_sowerby_2|G. B. Sowerby II]].",
       "HISTORICAL INTERSECTION — KARL MARX ACROSS THE STREET & IN HIGHGATE CEMETERY (1850–1884): From 1850 to 1875, Karl Marx spent virtually every weekday writing Das Kapital in the British Museum Reading Room on Great Russell Street — directly across the road from 50 Great Russell Street, the home and shell shop of G. B. Sowerby I, [[gb_sowerby_2|G. B. Sowerby II]], and [[gb_sowerby_3|G. B. Sowerby III]]. In March 1883 Marx was buried in Highgate Cemetery — the exact same Victorian hillside cemetery where James Sowerby (1822), G. B. Sowerby I (1854), and G. B. Sowerby II (1884, one year after Marx) lie buried.",
       "Unfiltered London newspaper sweeps reveal the financial pressures behind G. B. Sowerby I's immense publishing output: after auctioning 'about 80,000 Specimens, of about 4,000 Species' from the joint stock of George Humphrey and himself (Public Ledger, 22 May 1827, p. 1), he executed a formal Creditors' Assignment Indenture on 25 June 1831 at 156 Regent Street (Morning Herald, 30 June 1831, p. 1), placing his estate in trust with Stevens Wade Henslow, Robert James Butt, and fellow naturalist Henry Rowe Stutchbury. Upon his death in July 1854, even the Northampton Mercury (5 Aug 1854, p. 3 — the Linnells' own county paper!) carried his obituary.",
-      "TNA MEPO 4 & OLD BAILEY (2 APR 1838): Metropolitan Police Daily Report (MEPO 4, Folio 157 Marlborough St, C21110268) logs a break-in & theft of coat and keys at G. B. Sowerby's Regent Street warehouse; Old Bailey Proceedings (2 Apr 1838) preserve his courtroom testimony catching a stolen British Museum specimen shell."
+      "TNA MEPO 4 & OLD BAILEY (2 APR 1838): Metropolitan Police Daily Report (MEPO 4, Folio 157 Marlborough St, C21110268) logs a break-in & theft of coat and keys at G. B. Sowerby's Regent Street warehouse; Old Bailey Proceedings (2 Apr 1838) preserve his courtroom testimony catching a stolen British Museum specimen shell.",
+      "CHILDHOOD INHERITANCE (TNA PROB 11/1250/240): When still a child aged six, George Brettingham Sowerby was named sole residuary heir to the entire estate of his uncle, Coade Stone sculptor [[robert_de_carle_jr|Robert Brettingham De Carle]] (proved 29 October 1794), and later received a £100 legacy out of 23 Manor Place, Walworth under his father [[james_sowerby|James Sowerby]]'s 1822 will (PROB 11/1664/145)."
     ],
     "parents": [
       "james_sowerby",
@@ -3020,6 +3030,10 @@ window.HERITAGE_PEOPLE = [
     "tagline": "Westminster School archives unlocked all four younger brothers of fallen tunneller Cecil Calvert — spanning the Military Cross, the Bank of England, Cornish bulbs, and Admiralty WWII science.",
     "photos": [
       {
+        "src": "photos/clippings/tna_wo372_cyril_calvert_mc.jpg",
+        "caption": "PRIMARY TNA RECORD (WO 372/3/242191) · WWI Medal Index Card of 2/Lt. & Capt. Albert Cyril Holcombe Calvert, M.C. (York & Lancaster Regt.), confirming first Theatre of War entry: Egypt, 4 January 1916."
+      },
+      {
         "src": "photos/clippings/gazette_cyril_calvert_1919_mc.jpg",
         "caption": "PRIMARY CLIPPING · The Edinburgh Gazette (Issue 13380, Jan 1919): Military Cross award for 'T./Capt. Albert Cyril Holcombe Calvert, 8th Bn., York & Lanc. R.'"
       },
@@ -3037,7 +3051,8 @@ window.HERITAGE_PEOPLE = [
       "While eldest brother [[cecil_f_h_calvert|Cecil]] attended Harrow, all four younger sons of [[albert_frederick_calvert|Albert Frederick Calvert]] and Florence Holcombe attended Westminster School (Grant's House): Captain Albert Cyril Holcombe Calvert (1896–1965), Adjutant of 8th Bn. York & Lancaster Regt., fought in Egypt, Flanders, Italy, and Fiume, winning the Military Cross (Jan 1919) and Italian Croce di Guerra.",
       "Leonard Edward Lawrence Calvert (b. 1899, named for his late uncle [[leonard_cecil_calvert|Leonard]]) became a Bank of England clerk; and identical-day twins born 31 August 1907 served Britain's WWII home front — Roderick Frank Calvert (1907–1953) as a Cornish bulb grower managing Ministry of Food factories, and Paul John Calvert (1907–1963) as an electrical engineer in the Admiralty Scientific Research Department.",
       "Phase 7 archival research cracked Cyril's post-war life: he married Vera Stokes (Q4 1938 Basford), raised [[pamela_neil_calvert|Pamela V. (1940) & Neil H. Calvert (1947)]], and — in an uncanny overlap — died aged 69 on 9 October 1965 in **Stockport, Cheshire**, Geoffrey Frank Linnell's exact hometown!",
-      "TNA WWI OFFICER FILE & MEDAL CARD: Catalogued at Kew under WO 339/41298 (C1095192) & WO 372/3/242191 (D6561861) — Captain Albert Cyril Holcombe Calvert, The York and Lancaster Regiment (1915–1920)."
+      "TNA WWI OFFICER FILE & MEDAL CARD: Catalogued at Kew under WO 339/41298 (C1095192) & WO 372/3/242191 (D6561861) — Captain Albert Cyril Holcombe Calvert, The York and Lancaster Regiment (1915–1920).",
+      "PRIMARY TNA MEDAL INDEX CARD (WO 372/3/242191): Confirms 2nd Lt. / Capt. Albert Cyril Holcombe Calvert, M.C. (York & Lancaster Regt.) first entered a Theatre of War in Egypt on 4 January 1916 (just four days after the 1914–15 Star cut-off!), earning the British War & Victory Medals (Roll Off/128, p. 41; issued Oct 1921)."
     ],
     "parents": [
       "albert_frederick_calvert"
@@ -3050,6 +3065,10 @@ window.HERITAGE_PEOPLE = [
       {
         "label": "TNA Officer File WO 339/41298",
         "url": "https://discovery.nationalarchives.gov.uk/details/r/C1095192"
+      },
+      {
+        "label": "TNA WO 372/3/242191 (WWI Medal Index Card)",
+        "url": "https://discovery.nationalarchives.gov.uk/details/r/D6561861"
       }
     ],
     "tier": "standard",
@@ -4357,17 +4376,21 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "harry_charles_linnell",
-    "name": "Harry Charles Linnell (1881–1951)",
-    "shortName": "Harry Charles Linnell",
+    "name": "Sgt. Harry Charles Linnell, M.M. (1881–1951)",
+    "shortName": "Harry Charles Linnell, M.M.",
     "gen": 4,
     "branch": "paternal",
     "direct": true,
     "war": true,
     "dates": "19 Jun 1881 – 22 Sep 1951",
-    "roleShort": "WWI Machine Gun Corps & Builder",
+    "roleShort": "Military Medal · 19th Bn M.G.C. & Builder",
     "relation": "Geoff's Paternal Grandfather",
-    "tagline": "Findmypast revealed his WWI service as T/Col/Sgt. 83928 in the Machine Gun Corps and his journeys across Llanelli and Ibstock before returning as a Nuneaton Master Builder.",
+    "tagline": "Awarded the Military Medal (M.M.) in France with the 19th Battalion Machine Gun Corps (Segt./A.CQMS 83928, Peace Gazette 23 July 1919) before returning as a Nuneaton Master Builder.",
     "photos": [
+      {
+        "src": "photos/clippings/tna_wo372_harry_charles_linnell_mm.jpg",
+        "caption": "PRIMARY TNA RECORD (WO 372/23/133911) · Awarded the \"Military Medal\" — FRANCE: Segt. (A/CQMS) Harry Charles Linnell, No. 83928, 19th Bn. Machine Gun Corps (Registered Paper 68/121/856, Schedule No. 248173)."
+      },
       {
         "src": "photos/harry_charles_linnell_1951_death_cert.jpg",
         "caption": "Original 1951 Death Certificate of Harry Charles Linnell (22 Sept 1951, Central Hospital Hatton, late of 53 Toler Road, Nuneaton, Master Builder)."
@@ -4405,7 +4428,8 @@ window.HERITAGE_PEOPLE = [
     "bio": [
       "Son of [[henry_linnell|Henry & Annie Linnell]], Harry Charles married [[sarah_ann_loughton|Sarah Ann Loughton]] on 15 September 1904 at St Mary's Abbey Church, Nuneaton. The censuses and military rolls revealed a far more eventful life than previously known: in 1911 he took the family to 12 Havelock Street, Llanelli, Wales on a major building contract; in WWI he served as Temporary Colour Sergeant 83928 in the Machine Gun Corps (WO 329/1749, earning the British War & Victory Medals, discharged April 1920); and in 1921 worked in Ibstock, Leicestershire for Loughborough contractor W. Moss & Son Ltd.",
       "Returning home to Nuneaton (22 Bracebridge St, 75 Greenmoor Rd in 1939, and 53 Toler Rd), he ran H. C. Linnell & Son as Master Builder and fathered [[harry_wilfred_linnell|Harry Wilfred]], [[elsie_ruth_linnell|Elsie Ruth]] (1906), and [[neville_charles_linnell|Neville Charles]] (1922). His surviving family death certificate confirms he passed away on 22 September 1951 aged 70 at Central Hospital, Hatton, Warwick from a gastric ulcer haemorrhage.",
-      "TNA DISCOVERY WWI MEDAL CARDS: Confirmed under both WO 372/12/98617 (D3684767) and WO 372/23/133911 (D6187212) as Serjeant & Acting Company Quarter Master Serjeant Harry Charles Linnell, Service No. 83928, Machine Gun Corps."
+      "TNA DISCOVERY WWI MEDAL CARDS: Confirmed under both WO 372/12/98617 (D3684767) and WO 372/23/133911 (D6187212) as Serjeant & Acting Company Quarter Master Serjeant Harry Charles Linnell, Service No. 83928, Machine Gun Corps.",
+      "GALLANTRY BREAKTHROUGH — THE MILITARY MEDAL (TNA WO 372/23/133911): Examination of his original War Office award card at The National Archives revealed a family secret never previously known — Geoff's grandfather was decorated with the Military Medal (\"Awarded the Military Medal\", stamped FRANCE) while serving as Serjeant (Acting Company Quartermaster Serjeant) No. 83928 in the 19th Battalion, Machine Gun Corps (19th Western Division). Filed under Registered Paper 68/121/856 (Schedule Number 248173, Peace Gazette batch of 23 July 1919)."
     ],
     "parents": [
       "henry_linnell"
@@ -4421,6 +4445,10 @@ window.HERITAGE_PEOPLE = [
       {
         "label": "TNA Hospital Record 722: Central Hospital, Hatton",
         "url": "https://www.nationalarchives.gov.uk/hospital-records/hospitals/722/"
+      },
+      {
+        "label": "TNA WO 372/23/133911 (Military Medal Award Card)",
+        "url": "https://discovery.nationalarchives.gov.uk/details/r/D6187212"
       }
     ],
     "tier": "featured",
@@ -7511,7 +7539,8 @@ window.HERITAGE_PEOPLE = [
     "bio": [
       "Presided over Sandwich Gaol in Kent from at least 1832 through 1851, baptizing son [[thomas_aris|Thomas Aris Jr.]] (later London Customs Gauger) at Norman St Clement's Church, Sandwich — the furthest verifiable anchor of the Aris / Bedford line.",
       "Kentish newspapers pin down both his exact death and his wife's official role: the Dover Telegraph (25 August 1855, p. 8) announces 'Aug. 13, of apoplexy, Mr. Thomas Aris, Governor of Sandwich Prison, aged 55 years' (fixing his birth around 1800), while the Kent Herald (18 October 1855, p. 3) confirms that Mrs. Aris served officially alongside him as Matron of Sandwich Gaol. Earlier Quarter Sessions and Assizes reports (1830, 1841, 1843) record Thomas testifying as gaoler. (Note: he is entirely distinct from his namesake Thomas Aris, Governor of Coldbath Fields Prison in London, 1797–1839.)",
-      "EXACT DEATH & COLDBATH FIELDS DYNASTY LINK: Dover Telegraph (25 Aug 1855, p. 8) records: 'Aug. 13, of apoplexy, Mr. Thomas Aris, Governor of Sandwich Prison, aged 55 years.' TNA HO 18/137/51 (1844) records his transfer of insane prisoner Edward Curling to Hoxton House Asylum, while HO 18/86/36 (1842) cites 'William Aris, keeper of Sandwich Gaol.' Born c.1800 in Clerkenwell during the tenure of notorious Coldbath Fields Governor [[thomas_aris_coldbath_1742|Thomas Aris]] (1790–1810)."
+      "EXACT DEATH & COLDBATH FIELDS DYNASTY LINK: Dover Telegraph (25 Aug 1855, p. 8) records: 'Aug. 13, of apoplexy, Mr. Thomas Aris, Governor of Sandwich Prison, aged 55 years.' TNA HO 18/137/51 (1844) records his transfer of insane prisoner Edward Curling to Hoxton House Asylum, while HO 18/86/36 (1842) cites 'William Aris, keeper of Sandwich Gaol.' Born c.1800 in Clerkenwell during the tenure of notorious Coldbath Fields Governor [[thomas_aris_coldbath_1742|Thomas Aris]] (1790–1810).",
+      "TNA ROYAL NAVY CONFIRMATION (ADM 139/348/34723): His son [[john_aris_rn_1843|John Harris Aris]]'s 1857 Royal Navy engagement paper explicitly records his birthplace as \"In the Sandwich Jail, of which his Father was Governor\", witnessed by Rector Horace Gilder of St Peter's, Sandwich."
     ],
     "parents": [],
     "sources": [],
@@ -7537,7 +7566,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Married [[john_sowerby_1718|John Sowerby]] at Wren's church of St Benet Paul's Wharf on 13 November 1741, becoming the mother of [[james_sowerby|James Sowerby, F.L.S.]] and matriarch of five generations of British naturalists.",
-      "Long a complete brick wall, Arabella Goodred's exact childhood and parents were cracked in June 1724 Middlesex Sessions Papers (LMA MJ/SP/1724/08) and St Martin-in-the-Fields Poor Law Examinations: she was aged 2 (b. c.1722), youngest of three children of [[john_goodred_westminster|John Goodred]] & [[elizabeth_goodred_westminster|Elizabeth Goodred]] (aged 34, with siblings Elizabeth aged 7 & John aged 5), removed to their legal settlement at St Katharine Cree Church, City of London. At ~19 she married [[john_sowerby_1718|John Sowerby]] on 13 November 1741 at St Benet Paul's Wharf (spinster of St Margaret, Westminster; Faculty Office Licence 12 Nov 1741)."
+      "Long a complete brick wall, Arabella Goodred's exact childhood and parents were cracked in June 1724 Middlesex Sessions Papers (LMA MJ/SP/1724/08) and St Martin-in-the-Fields Poor Law Examinations: she was aged 2 (b. c.1722), youngest of three children of [[john_goodred_westminster|John Goodred]] & [[elizabeth_goodred_westminster|Elizabeth Goodred]] (aged 34, with siblings Elizabeth aged 7 & John aged 5), removed to their legal settlement at St Katharine Cree Church, City of London. At ~19 she married [[john_sowerby_1718|John Sowerby]] on 13 November 1741 at St Benet Paul's Wharf (spinster of St Margaret, Westminster; Faculty Office Licence 12 Nov 1741).",
+      "TNA CODICIL PROOF (PROB 11/1250/240): Named (\"Arabella Sowerby\", alongside \"Jn° Sowerby\") among the exact six mourners designated to receive a 1-guinea mourning ring in [[robert_de_carle_jr|Robert Brettingham De Carle]]'s codicil, proving her enduring place in the Lambeth Sowerby–De Carle circle."
     ],
     "parents": [],
     "sources": [],
@@ -7583,7 +7613,7 @@ window.HERITAGE_PEOPLE = [
     "shortName": "Border Reiver Robsons (1500s)",
     "gen": 0,
     "branch": "maternal",
-    "direct": false,
+    "direct": true,
     "tier": "compact",
     "dates": "1500s – 1603",
     "roleShort": "One of Tynedale's 'Four Graynes'",
@@ -7611,7 +7641,7 @@ window.HERITAGE_PEOPLE = [
     "shortName": "Scottish Macklams (1607–1777)",
     "gen": 0,
     "branch": "maternal",
-    "direct": false,
+    "direct": true,
     "tier": "standard",
     "dates": "1607 – 1777",
     "roleShort": "Dumfries · Kilmarnock · Baldernock · Drymen",
@@ -7643,7 +7673,7 @@ window.HERITAGE_PEOPLE = [
     "shortName": "Clan Ogilvy · Dunnottar (1651)",
     "gen": 0,
     "branch": "maternal",
-    "direct": false,
+    "direct": true,
     "tier": "standard",
     "dates": "1172 – 1652",
     "roleShort": "Guardians of Scotland's Crown Jewels",
@@ -8427,7 +8457,7 @@ window.HERITAGE_PEOPLE = [
     "shortName": "Hellidon Perkins (1626)",
     "gen": 0,
     "branch": "paternal",
-    "direct": false,
+    "direct": true,
     "tier": "mini",
     "dates": "1626 – 1711",
     "roleShort": "Early Stuart Parish Root",
@@ -8450,7 +8480,7 @@ window.HERITAGE_PEOPLE = [
     "shortName": "Fenland Loughtons & Chapmans (1560)",
     "gen": 0,
     "branch": "paternal",
-    "direct": false,
+    "direct": true,
     "tier": "mini",
     "dates": "1560 – 1633",
     "roleShort": "South Lincolnshire Elloe Marshlands",
@@ -8476,7 +8506,7 @@ window.HERITAGE_PEOPLE = [
     "shortName": "Tudor Kays of Bury (1598)",
     "gen": 0,
     "branch": "paternal",
-    "direct": false,
+    "direct": true,
     "tier": "mini",
     "dates": "1598 – 1760",
     "roleShort": "Lancashire Yeomen & Clothiers",
@@ -13159,9 +13189,9 @@ window.HERITAGE_PEOPLE = [
     "branch": "paternal",
     "direct": false,
     "dates": "1882 – 1943",
-    "roleShort": "London Actress",
+    "roleShort": "WWI R.A.S.C. (Silver War Badge)",
     "relation": "Children of Robert Dawson Kay & Emily Coulter (Geoff's 1st Cousins Once Removed)",
-    "tagline": "Son of [[robert_dawson_kay|Robert Dawson Kay]] (London branch); carried the family's four-generation Hilton Kay name.",
+    "tagline": "Son of [[robert_dawson_kay|Robert Dawson Kay]] (London branch); carried the four-generation Hilton Kay name and served in WWI as Pte. M/346757, R.A.S.C., awarded the Silver War Badge (TNA WO 372/11/98853).",
     "photos": [],
     "locations": [
       "lon_20_wyleu_street_lewisham",
@@ -13170,7 +13200,8 @@ window.HERITAGE_PEOPLE = [
       "nth_retford_victoria"
     ],
     "bio": [
-      "Son of [[robert_dawson_kay|Robert Dawson Kay]] (London branch); carried the family's four-generation Hilton Kay name."
+      "Son of [[robert_dawson_kay|Robert Dawson Kay]] (London branch); carried the family's four-generation Hilton Kay name.",
+      "PRIMARY TNA WWI MEDAL CARD (WO 372/11/98853): Private Hilton Kay, Service No. M/346757, Royal Army Service Corps — recorded on Silver War Badge List RASC/5227 for honourable medical discharge during First World War service."
     ],
     "parents": [
       "robert_dawson_kay",
@@ -13180,10 +13211,15 @@ window.HERITAGE_PEOPLE = [
       {
         "label": "1901 Lewisham, 1911 Hammersmith & 1921 Kensington Censuses (Findmypast)",
         "url": "https://www.findmypast.co.uk/"
+      },
+      {
+        "label": "TNA WO 372/11/98853 (Silver War Badge Card)",
+        "url": "https://discovery.nationalarchives.gov.uk/details/r/D3190364"
       }
     ],
     "tier": "mini",
-    "kinship": "Geoff's 1st cousins once removed (Winifred's London cousins)"
+    "kinship": "Geoff's 1st cousins once removed (Winifred's London cousins)",
+    "war": true
   },
   {
     "id": "ida_louisa_kay_1883",
@@ -13797,7 +13833,7 @@ window.HERITAGE_PEOPLE = [
     "dates": "c.1664 – 1727, Norwich",
     "roleShort": "Norwich Master Mason",
     "relation": "6×–8× Great-Grandparents (Maternal Sowerby Line)",
-    "tagline": "Father of Palladian architect Matthew Brettingham the Elder (1699–1769) and great-grandfather of [[anne_brettingham_de_carle|Anne Brettingham de Carle]].",
+    "tagline": "St Giles, Norwich master bricklayer/mason whose sons Robert (1696–1768) and Holkham Hall architect [[de_carle_brettingham|Matthew Brettingham the Elder]] (1699–1769) both took their Freedom of Norwich on the same day in 1719 as his apprentices.",
     "photos": [],
     "locations": [
       "se_norwich",
@@ -13808,7 +13844,8 @@ window.HERITAGE_PEOPLE = [
       "se_sandwich_kent"
     ],
     "bio": [
-      "Father of Palladian architect Matthew Brettingham the Elder (1699–1769) and great-grandfather of [[anne_brettingham_de_carle|Anne Brettingham de Carle]]."
+      "Father of Palladian architect Matthew Brettingham the Elder (1699–1769) and great-grandfather of [[anne_brettingham_de_carle|Anne Brettingham de Carle]].",
+      "Documented in Stanley J. Wearing, Georgian Norwich; Its Builders (1926, pp. 1–10) and Howard Colvin, Biographical Dictionary of British Architects."
     ],
     "parents": [
       "ancient_sowerby_ogilvie_macklam"
@@ -14755,7 +14792,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Matron of Sandwich Gaol",
     "relation": "3× Great-Grandmother (Maternal Aris Line)",
     "tagline": "Married [[thomas_aris_sr_sandwich|Thomas Aris Sr.]] at St Clement, Sandwich on 2 July 1832. The Kent Herald (18 October 1855, p. 3) confirms that 'Mrs. Aris' served officially alongside her husband as Matron of Sandwich Gaol, Kent.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/clippings/tna_adm139_john_harris_aris_1857_sig.jpg",
+        "caption": "ORIGINAL HANDWRITTEN SIGNATURE (26 Oct 1857, TNA ADM 139/348/34723 p. 5) · Matron Emily Aris (\"Mother\") signing Royal Navy consent at New Street, Sandwich for her 14-year-old son John Harris Aris."
+      }
+    ],
     "locations": [
       "se_sandwich_kent",
       "se_sandwich_gaol_guildhall",
@@ -14765,7 +14807,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Married [[thomas_aris_sr_sandwich|Thomas Aris Sr.]] at St Clement, Sandwich on 2 July 1832. The Kent Herald (18 October 1855, p. 3) confirms that 'Mrs. Aris' served officially alongside her husband as Matron of Sandwich Gaol, Kent.",
-      "OFFICIAL MATRON OF SANDWICH GAOL: Born c.1811 in Queenborough, Isle of Sheppey, Kent; married Thomas Aris 2 Jul 1832 at Sandwich St Clement (U3/17/1/5 p. 39); Kent Herald (18 Oct 1855) & Kentish Gazette (16 Oct 1855) confirm Mrs. Anne Hill was elected 'matron, in the room of Mrs. Aris.' Widowed at New Street, Sandwich St Peter (1861–81), raising grandsons Robert & Walter Aris; died Q1 1891 Eastry."
+      "OFFICIAL MATRON OF SANDWICH GAOL: Born c.1811 in Queenborough, Isle of Sheppey, Kent; married Thomas Aris 2 Jul 1832 at Sandwich St Clement (U3/17/1/5 p. 39); Kent Herald (18 Oct 1855) & Kentish Gazette (16 Oct 1855) confirm Mrs. Anne Hill was elected 'matron, in the room of Mrs. Aris.' Widowed at New Street, Sandwich St Peter (1861–81), raising grandsons Robert & Walter Aris; died Q1 1891 Eastry.",
+      "SURVIVING 1857 SIGNATURE (TNA ADM 139/348/34723): Two years after Governor [[thomas_aris_sr_sandwich|Thomas Aris]]'s death, Emily was living at New Street, Sandwich when she signed her bold handwritten consent (\"Emily Aris, Mother\") on 26 October 1857 for her 14-year-old son [[john_aris_rn_1843|John Harris Aris]] — explicitly recorded as born \"In the Sandwich Jail, of which his Father was Governor\" — to enter H.M.S. Southampton."
     ],
     "parents": [],
     "sources": [],
@@ -15127,27 +15170,38 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "robert_de_carle_jr",
-    "name": "Robert De Carle Jr. (d. Feb 1791) — Coade Stone Modeller",
+    "name": "Robert Brettingham De Carle (d. 1791/94) — Coade Stone Sculptor",
     "shortName": "Robert De Carle Jr.",
     "gen": 2,
     "branch": "maternal",
     "direct": false,
-    "dates": "d. Feb 1791, Lambeth",
+    "dates": "d. Feb 1791 (prob. 29 Oct 1794, Lambeth)",
     "roleShort": "Coade Stone Master Modeller",
     "relation": "Brother of Anne Brettingham de Carle",
-    "tagline": "Brother of [[anne_brettingham_de_carle|Anne Brettingham de Carle]] and creator of the 1781 stoneware harvest jug inscribed for James Sowerby now in the V&A. The Norfolk Chronicle (8 Sep 1792) reveals he was 'an eminent modeller, whose skill was unrivalled' at Coade's Artificial Stone Manufactory in Lambeth — directly explaining how Norwich-born Anne met Lambeth's James Sowerby before their 1786 wedding!",
-    "photos": [],
+    "tagline": "Celebrated Coade Stone sculptor and brother of Anne Sowerby; cut off his brother John De Carle with one shilling and left his ENTIRE residuary estate to young George Brettingham Sowerby I.",
+    "photos": [
+      {
+        "src": "photos/clippings/tna_prob11_robert_de_carle_1794_will.jpg",
+        "caption": "PRIMARY TNA PCC WILL (PROB 11/1250/240, p. 1) · Will of Robert Brettingham De Carle (\"As to my Carcass — the vehicle of ye sins I have committed I am careless about...\"), leaving his entire residuary estate to young George Brettingham Sowerby."
+      }
+    ],
     "locations": [
       "lon_coade_manufactory_lambeth"
     ],
     "bio": [
       "Brother of [[anne_brettingham_de_carle|Anne Brettingham de Carle]] and creator of the 1781 stoneware harvest jug inscribed for James Sowerby now in the V&A. The Norfolk Chronicle (8 Sep 1792) reveals he was 'an eminent modeller, whose skill was unrivalled' at Coade's Artificial Stone Manufactory in Lambeth — directly explaining how Norwich-born Anne met Lambeth's James Sowerby before their 1786 wedding!",
-      "TNA PROB 11/1250/240 (29 OCT 1794) & V&A C.90-1985: Newly located PCC Will of 'Robert Brettingham De Carle of Durham, Durham' (D317210) links the maker of the V&A's 1781 James Sowerby stoneware jug directly to County Durham — the exact county of Tessa's Macklam/Ogilvie/Caselaw ancestors! NHM Sowerby Archive Box 25 also preserves 33 De Carle family letters (1788–1840)."
+      "TNA PROB 11/1250/240 (29 OCT 1794) & V&A C.90-1985: Newly located PCC Will of 'Robert Brettingham De Carle of Durham, Durham' (D317210) links the maker of the V&A's 1781 James Sowerby stoneware jug directly to County Durham — the exact county of Tessa's Macklam/Ogilvie/Caselaw ancestors! NHM Sowerby Archive Box 25 also preserves 33 De Carle family letters (1788–1840).",
+      "EXTRAORDINARY PCC WILL & CODICIL (TNA PROB 11/1250/240, proved 29 October 1794): Written in unforgettable Georgian prose — \"As to my Carcass — the vehicle of ye sins I have committed I am careless about — let it be put into ye ground with as little expence as possible, the less the more agreeable to my will\" — he left £10 to his godson (son of Samuel Davy of Yoxford, Suffolk, butcher), cut off his own brother \"John De Carle Stone Mason of Norwich\" with ONE SHILLING, and bequeathed \"the remainder of my property of what kind soever\" directly to his young nephew [[gb_sowerby_1|George Brettingham Sowerby]] (Tessa's 3× great-grandfather!), naming brother-in-law [[james_sowerby|James Sowerby]] sole executor. In his codicil he asked for \"not more than six nor less than six\" mourners, each given a 1-guinea mourning ring: James Sowerby, Anne Sowerby, Jn° Sowerby, [[arabella_goodred_1741|Arabella Sowerby]], Samuel Davy, and John De Carle. Because the will was undated and unwitnessed, probate required the formal consent of his father [[robert_de_carle_sr_1796|Robert De Carle Sr.]], \"the natural and lawful father of the deceased\"."
     ],
     "parents": [
       "robert_de_carle_sr_1796"
     ],
-    "sources": [],
+    "sources": [
+      {
+        "label": "TNA PROB 11/1250/240 (PCC Will & Codicil, 29 Oct 1794)",
+        "url": "https://discovery.nationalarchives.gov.uk/details/r/D335870"
+      }
+    ],
     "tier": "standard",
     "kinship": "Tessa's 4× great-uncle"
   },
@@ -15167,12 +15221,18 @@ window.HERITAGE_PEOPLE = [
       "se_sandwich_kent"
     ],
     "bio": [
-      "Son of Palladian architect [[de_carle_brettingham|Matthew Brettingham the Elder]] (1699–1769). On 5 September 1772 (Oxford Journal & Kentish Weekly Post), Matthew Brettingham, Esq. was appointed Collector of the Customs in the Port and Town of Sandwich, Kent — the exact Cinque Port where Tessa's unrelated maternal [[thomas_aris_sr_sandwich|Aris ancestors]] later served as Sandwich Gaol Governor & Customs Gauger!"
+      "Son of Palladian architect [[de_carle_brettingham|Matthew Brettingham the Elder]] (1699–1769). On 5 September 1772 (Oxford Journal & Kentish Weekly Post), Matthew Brettingham, Esq. was appointed Collector of the Customs in the Port and Town of Sandwich, Kent — the exact Cinque Port where Tessa's unrelated maternal [[thomas_aris_sr_sandwich|Aris ancestors]] later served as Sandwich Gaol Governor & Customs Gauger!",
+      "PRIMARY PCC WILL & 4 CODICILS (TNA PROB 11/1390/252, signed 6 Nov 1802, proved 27 Apr 1803): Confirms his Sandwich Customs deputies (Mr. Johnson succeeding Mr. Oglethorpe) and catalogues his Grand Tour art heirlooms at St Clement's, Norwich — leaving two India Cabinets, his Herculaneum Prints, and his \"small collection of Books with the Book Cases and Maps the Gift of Mr. Edwards on my return from Italy\" to nephews Richard Brettingham and [[robert_furze_brettingham|Robert Furze otherwise Brettingham]]. Also left his Bungay house and £40/yr to sister Elizabeth Kingsbury, and by codicil of 21 Dec 1802 gave brother William a £50 Exchequer Bill to set up housekeeping in their father's old house outside St Austin's Gates."
     ],
     "parents": [
       "de_carle_brettingham"
     ],
-    "sources": [],
+    "sources": [
+      {
+        "label": "TNA PROB 11/1390/252 (PCC Will & Codicils, 27 Apr 1803)",
+        "url": "https://discovery.nationalarchives.gov.uk/details/r/D260586"
+      }
+    ],
     "tier": "standard",
     "kinship": "Brettingham architectural kin"
   },
@@ -18020,54 +18080,6 @@ window.HERITAGE_PEOPLE = [
     "kinship": "Brettingham architectural kin"
   },
   {
-    "id": "philip_linnell_node",
-    "name": "Philip Lucas Calvert Linnell (b. Oct 1987)",
-    "shortName": "Philip Linnell",
-    "gen": 6,
-    "branch": "maternal",
-    "direct": true,
-    "dates": "b. Oct 1987, Camden",
-    "roleShort": "Son of Geoff & Tessa",
-    "relation": "",
-    "tagline": "Younger son of Geoffrey Frank Linnell & Tessa Mary Ogilvie Calvert-Linnell, carrying both the Calvert and Linnell family names and curating this heritage atlas and archival edition.",
-    "photos": [],
-    "locations": [],
-    "bio": [
-      "Younger son of Geoffrey Frank Linnell & Tessa Mary Ogilvie Calvert-Linnell, carrying both the Calvert and Linnell family names and curating this heritage atlas and archival edition."
-    ],
-    "parents": [
-      "geoffrey_frank_linnell",
-      "tessa_mary_calvert"
-    ],
-    "sources": [],
-    "tier": "featured",
-    "kinship": "Son (Atlas Curator)"
-  },
-  {
-    "id": "kristian_linnell_node",
-    "name": "Kristian Calvert Linnell (b. 1984)",
-    "shortName": "Kristian Linnell",
-    "gen": 6,
-    "branch": "paternal",
-    "direct": true,
-    "dates": "b. 1984",
-    "roleShort": "Son of Geoff & Tessa",
-    "relation": "",
-    "tagline": "Elder son of Geoffrey Frank Linnell & Tessa Mary Ogilvie Calvert-Linnell, carrying both the Calvert and Linnell family names.",
-    "photos": [],
-    "locations": [],
-    "bio": [
-      "Elder son of Geoffrey Frank Linnell & Tessa Mary Ogilvie Calvert-Linnell, carrying both the Calvert and Linnell family names."
-    ],
-    "parents": [
-      "geoffrey_frank_linnell",
-      "tessa_mary_calvert"
-    ],
-    "sources": [],
-    "tier": "featured",
-    "kinship": "Elder Son"
-  },
-  {
     "id": "elizabeth_meredith_sowerby",
     "name": "Elizabeth (Meredith) Sowerby (m. 1811)",
     "shortName": "Elizabeth Meredith",
@@ -18157,12 +18169,17 @@ window.HERITAGE_PEOPLE = [
     "shortName": "Richard Sowerby",
     "gen": 0,
     "branch": "maternal",
-    "direct": false,
+    "direct": true,
     "dates": "c.1669 – May 1746 (Keswick → Holborn & Strand)",
     "roleShort": "Yorkshire Border Origin",
     "relation": "Probable 6× great-grandfather",
-    "tagline": "Son of Keswick clothworker [[charles_sowerby_keswick|Charles Sowerby]]; bound London Haberdasher apprentice in 1684, Freeman 1691, Strand looking-glass maker (PROB 11/747/136) & grandfather of [[james_sowerby|James Sowerby, F.L.S.]].",
-    "photos": [],
+    "tagline": "Strand looking-glass maker (son of Charles Sowerby of Keswick, m. 1st 1703 Elizabeth Hodgkin, m. 2nd 1740 Mary Polland); his 11 May 1746 PCC will left one-third to son John Sowerby and two-thirds to widow Mary.",
+    "photos": [
+      {
+        "src": "photos/clippings/tna_prob11_richard_sowerby_1746_will.jpg",
+        "caption": "PRIMARY TNA PCC WILL (PROB 11/747/136, p. 1) · Will of Richard Sowerby of the Strand, Looking Glass Maker, signed 11 May 1746 and proved 14 May 1746 by widow Mary Sowerby (leaving 1/3 to son John Sowerby)."
+      }
+    ],
     "locations": [
       "lon_beaufort_buildings_strand",
       "loc_keswick_cumberland_sowerby"
@@ -18170,11 +18187,17 @@ window.HERITAGE_PEOPLE = [
     "bio": [
       "City of London Haberdashers' Company records prove Richard Sowerby was the son of [[charles_sowerby_keswick|Charles Sowerby]] of Keswick, Cumberland, Clothworker (deceased): bound apprentice to Master John Glover in 1684 (CLC/L/HA/C/011/MS15860/007, fol. 164), admitted Freeman in 1691 (MS15857/002, fol. 239), and active as Master Haberdasher and glassmaker at Holborn (1701), Fetter Lane (1708), and St Andrew Holborn (1725, 1732 — binding his own son [[john_sowerby_1718|John Sowerby]] in 1732). He married [[elizabeth_hodgkin_sowerby|Elizabeth Hodgkin]] in 1703 at Gray's Inn Chapel, Holborn (and later Mary Polland in 1740 Bloomsbury).",
       "Probable father of Fleet Street lapidary [[john_sowerby_1718|John Sowerby]] (b. 17 Nov 1718, St Andrew Holborn), descending from 'an old Yorkshire Border family' alongside wife Elizabeth Foster.",
-      "TNA PROB 11/747/136 (D514504, 14 May 1746) & DICTIONARY OF ENGLISH FURNITURE MAKERS (1660–1840): Proves Richard Sowerby was a master cabinetmaker and looking-glass maker near Beaufort Buildings, The Strand, London. Proved by sole executrix daughter [[mary_smith_sowerby_1746|Mary Smith]], his will bequeaths verbatim 'to my son John Sowerby one third part of my personal estate.' By December 1746 his household goods and workshop stock ('a large Sortment of Pier, Chimney Glasses and Sconces, in carv'd, gilt and other Frames, variety of Dressing Glasses') were auctioned at his late dwelling house near Beaufort Buildings — establishing an unbroken 3-generation craft ascent from Strand Looking Glass Maker -> Fleet Street Lapidary -> Lambeth Scientific Artist!"
+      "TNA PROB 11/747/136 (D514504, 14 May 1746) & DICTIONARY OF ENGLISH FURNITURE MAKERS (1660–1840): Proves Richard Sowerby was a master cabinetmaker and looking-glass maker near Beaufort Buildings, The Strand, London. Proved by sole executrix daughter [[mary_polland_sowerby|Mary (Polland) Sowerby]], his will bequeaths verbatim 'to my son John Sowerby one third part of my personal estate.' By December 1746 his household goods and workshop stock ('a large Sortment of Pier, Chimney Glasses and Sconces, in carv'd, gilt and other Frames, variety of Dressing Glasses') were auctioned at his late dwelling house near Beaufort Buildings — establishing an unbroken 3-generation craft ascent from Strand Looking Glass Maker -> Fleet Street Lapidary -> Lambeth Scientific Artist!",
+      "PRIMARY PCC WILL TRANSCRIBED (TNA PROB 11/747/136, signed 11 May 1746, proved 14 May 1746): Describing himself as \"Richard Sowerby of the Strand in the County of Middlesex Looking Glass Maker\", infirm of body but of sound mind, he bequeathed \"unto my Son [[john_sowerby_1718|John Sowerby]] one third part of my personal Estate and Effects\" and left the entire remaining two-thirds and real/personal residue \"unto my dear Wife [[mary_polland_sowerby|Mary]]\" as full and sole executrix (witnessed by Samuel Longden and Clement Pollard; proved 14 May 1746 by \"Mary Sowerby Widow the Relict\"). Crucially, inspection of the original register folio proved that the \"Mary Smith Spinster\" probate clause at the top of page 1 belonged to the preceding will — confirming 100% that Richard Sowerby of Holborn (who married 2nd Mary Polland in Bloomsbury in 1740) and the Strand looking-glass maker of 1746 are one and the exact same man!"
     ],
     "parents": [],
-    "sources": [],
-    "tier": "mini",
+    "sources": [
+      {
+        "label": "TNA PROB 11/747/136 (PCC Will, 14 May 1746)",
+        "url": "https://discovery.nationalarchives.gov.uk/details/r/D548653"
+      }
+    ],
+    "tier": "compact",
     "kinship": "Probable 6× great-grandfather",
     "facts": [
       "1684 & 1691 — Bound Haberdashers' apprentice to John Glover (son of Charles Sowerby of Keswick, Clothworker, dec'd); Freeman 1691",
@@ -19996,8 +20019,8 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "john_aris_rn_1843",
-    "name": "John Aris (b. 6 Jul 1843, Sandwich) — Royal Navy CS 34723",
-    "shortName": "John Aris RN (1843)",
+    "name": "John Harris Aris (b. 6 Jul 1843, Sandwich Gaol) — Royal Navy CS 34723",
+    "shortName": "John Harris Aris RN (1843)",
     "gen": 4,
     "branch": "maternal",
     "direct": false,
@@ -20006,9 +20029,10 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Royal Navy Boy Seaman (Age 14)",
     "relation": "Tessa's 2× great-granduncle",
     "kinship": "Tessa's 2× great-granduncle",
-    "tagline": "Youngest son of Governor [[thomas_aris_sr_sandwich|Thomas Aris Sr.]] & Matron [[emily_hall_aris|Emily Hall]] (GRO Q3 1843 Eastry, MMN Hall): just two years after his father's sudden death, volunteered for the Royal Navy on 24 Oct 1857 aged 14 (TNA ADM 139/348/34723)!",
+    "tagline": "Born 6 July 1843 \"In the Sandwich Jail, of which his Father was Governor\" — entered H.M.S. Southampton aged 14 (24 Oct 1857) with his mother Emily Aris's surviving handwritten signature.",
     "bio": [
-      "Born 6 July 1843 in Sandwich, Kent (GRO Q3 1843 Eastry, MMN Hall; enumerated aged 7 in 1851 Sandwich Gaol); TNA Royal Navy Continuous Service register ADM 139/348/34723 (D7883300) proves he volunteered on 24 October 1857 aged 14 under Continuous Service Number 34723."
+      "Born 6 July 1843 in Sandwich, Kent (GRO Q3 1843 Eastry, MMN Hall; enumerated aged 7 in 1851 Sandwich Gaol); TNA Royal Navy Continuous Service register ADM 139/348/34723 (D7883300) proves he volunteered on 24 October 1857 aged 14 under Continuous Service Number 34723.",
+      "PRIMARY ROYAL NAVY MANUSCRIPT (TNA ADM 139/348/34723, pp. 1–7): His original 1857 Continuous Service Engagement (#34723) records his full name as John Harris Aris (explaining why his niece [[stella_bedford|Stella Bedford]]'s daughters later carried the maiden name \"Harris\" on GRO registrations!). Born 6 July 1843 \"In the Sandwich Jail, of which his Father was Governor\", he resided at New Street, Sandwich as a labourer recommended by Sandwich antiquarian Mr W. H. Rolfe. Aged 14, he stood 5 feet tall, fair complexion, brown hair, grey eyes, no marks — certified \"a well grown, stout lad... active, and intelligent\" — and entered H.M.S. Southampton on 24 October 1857 as Boy 2nd Class for ten years' service from age 18. On 26 October 1857 his widowed mother [[emily_hall_aris|Emily Aris]] signed her sweeping handwritten consent alongside his boyish signature, witnessed by Horace Gilder, Rector of St Peter's, Sandwich, and Asst. Paymaster James S. Bignell."
     ],
     "locations": [
       "se_new_street_sandwich"
@@ -20018,9 +20042,18 @@ window.HERITAGE_PEOPLE = [
       "emily_hall_aris"
     ],
     "sources": [
-      "TNA ADM 139/348/34723 (D7883300); GRO Q3 1843 Eastry; 1851 Census"
+      "TNA ADM 139/348/34723 (D7883300); GRO Q3 1843 Eastry; 1851 Census",
+      {
+        "label": "TNA ADM 139/348/34723 (RN Continuous Service Engagement)",
+        "url": "https://discovery.nationalarchives.gov.uk/details/r/D7682150"
+      }
     ],
-    "photos": []
+    "photos": [
+      {
+        "src": "photos/clippings/tna_adm139_john_harris_aris_1857_sig.jpg",
+        "caption": "PRIMARY TNA RECORD (ADM 139/348/34723, p. 5) · 26 October 1857 Royal Navy consent form for 14-year-old John Harris Aris (\"Place where born: In the Sandwich Jail, of which his Father was Governor\"), bearing the original handwritten signatures of his mother Emily Aris and John Aris."
+      }
+    ]
   },
   {
     "id": "john_elizabeth_taylor_limehouse",
@@ -20046,29 +20079,31 @@ window.HERITAGE_PEOPLE = [
     "photos": []
   },
   {
-    "id": "mary_smith_sowerby_1746",
-    "name": "Mary Smith (née Sowerby, fl. 1746) — Executrix",
-    "shortName": "Mary Smith (1746)",
+    "id": "mary_polland_sowerby",
+    "name": "Mary (Polland) Sowerby (m. 1740, Executrix 1746)",
+    "shortName": "Mary (Polland) Sowerby",
     "gen": 7,
     "branch": "maternal",
     "direct": false,
     "tier": "mini",
-    "dates": "fl. 1746, The Strand, London",
-    "roleShort": "Sister of John Sowerby (1718)",
-    "relation": "Tessa's 5× great-grandaunt",
-    "kinship": "Tessa's 5× great-grandaunt",
-    "tagline": "Daughter and sole executrix of Strand looking-glass maker [[richard_sowerby_holborn|Richard Sowerby]], proving his PCC Will (PROB 11/747/136) on 14 May 1746 alongside the one-third bequest to brother [[john_sowerby_1718|John Sowerby]].",
+    "dates": "m. 1740 Bloomsbury · fl. May 1746, Strand",
+    "roleShort": "2nd Wife & Sole Executrix of Richard Sowerby",
+    "relation": "Stepmother of John Sowerby (1718)",
+    "kinship": "2nd wife of Richard Sowerby (d. 1746)",
+    "tagline": "Married [[richard_sowerby_holborn|Richard Sowerby]] at St George Bloomsbury in 1740 and proved his Strand looking-glass maker will (PROB 11/747/136) on 14 May 1746 as \"Mary Sowerby Widow the Relict and sole Executrix\".",
     "bio": [
-      "Named as 'Mary Smith, spinster', daughter and sole executrix in TNA PROB 11/747/136 (14 May 1746)."
+      "On 11 May 1746, [[richard_sowerby_holborn|Richard Sowerby]] of the Strand left one-third of his personal estate to his son [[john_sowerby_1718|John Sowerby]] (by his 1st wife [[elizabeth_hodgkin_sowerby|Elizabeth Hodgkin]]) and the entire remaining two-thirds and residuary real and personal estate to \"my dear Wife Mary\", naming her sole executrix. She proved the will in the Prerogative Court of Canterbury three days later on 14 May 1746 (TNA PROB 11/747/136).",
+      "ARCHIVAL CORRECTION: Early catalogue summaries misread the probate clause of the preceding will on the same folio (\"Mary Smith Spinster\"); the full TNA manuscript confirms the executrix was Richard's widow Mary (née Polland, m. 1740 St George Bloomsbury)."
     ],
     "locations": [
-      "lon_beaufort_buildings_strand"
+      "lon_st_andrew_holborn"
     ],
-    "parents": [
-      "richard_sowerby_holborn"
-    ],
+    "parents": [],
     "sources": [
-      "TNA PROB 11/747/136 (D514504)"
+      {
+        "label": "TNA PROB 11/747/136 (14 May 1746)",
+        "url": "https://discovery.nationalarchives.gov.uk/details/r/D548653"
+      }
     ],
     "photos": []
   },
@@ -20092,29 +20127,6 @@ window.HERITAGE_PEOPLE = [
     "parents": [],
     "sources": [
       "Lambeth St Mary Marriages 1819; TNA PROB 11/1664/145; 1841 Census"
-    ],
-    "photos": []
-  },
-  {
-    "id": "launcelot_brettingham_1664",
-    "name": "Launcelot Brettingham (1664–1727) — Norwich Master Mason",
-    "shortName": "Launcelot Brettingham",
-    "gen": 7,
-    "branch": "maternal",
-    "direct": false,
-    "tier": "mini",
-    "dates": "1664 – 1727, St Giles, Norwich",
-    "roleShort": "Father of Holkham Hall's Architect",
-    "relation": "Great-grandfather of Anne Brettingham de Carle",
-    "kinship": "Brettingham patriarch (Norwich)",
-    "tagline": "St Giles, Norwich master bricklayer/mason whose sons Robert (1696–1768) and Holkham Hall architect [[de_carle_brettingham|Matthew Brettingham]] (1699–1769) both took their Freedom of Norwich on the same day in 1719 as his apprentices.",
-    "bio": [
-      "Documented in Stanley J. Wearing, Georgian Norwich; Its Builders (1926, pp. 1–10) and Howard Colvin, Biographical Dictionary of British Architects."
-    ],
-    "locations": [],
-    "parents": [],
-    "sources": [
-      "Wearing, Georgian Norwich (1926); Colvin, British Architects"
     ],
     "photos": []
   },

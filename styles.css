@@ -51,19 +51,22 @@ body {
 .top-bar {
   position: relative;
   flex-shrink: 0;
-  min-height: 54px;
+  min-height: 50px;
   height: auto;
   z-index: 500;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 8px 14px;
-  padding: 6px 16px;
+  flex-wrap: nowrap;
+  gap: 8px 10px;
+  padding: 5px 12px;
   background: linear-gradient(180deg, rgba(251, 244, 228, 0.98), rgba(242, 229, 200, 0.96));
   border-bottom: 1.5px solid var(--gold-soft);
   box-shadow: 0 2px 12px rgba(36, 25, 16, 0.08);
   backdrop-filter: blur(6px);
+}
+@media (max-width: 1180px) {
+  .top-bar { flex-wrap: wrap; }
 }
 
 .brand,
@@ -95,9 +98,9 @@ body {
 .site-title {
   margin: 0;
   font-family: 'Cinzel', serif;
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 700;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.04em;
   line-height: 1.2;
   color: var(--ink);
   white-space: nowrap;
@@ -127,12 +130,12 @@ body {
 .mode-btn {
   border: none;
   background: transparent;
-  padding: 5px 9.5px;
+  padding: 5px 8px;
   border-radius: 999px;
   font-family: 'Cinzel', serif;
-  font-size: 10.2px;
+  font-size: 9.8px;
   font-weight: 600;
-  letter-spacing: 0.025em;
+  letter-spacing: 0.02em;
   color: var(--ink-soft);
   cursor: pointer;
   transition: all 0.18s ease;
@@ -159,13 +162,13 @@ body {
 }
 
 .search-wrap input {
-  width: 160px;
+  width: 148px;
   padding: 5px 10px;
   border-radius: 999px;
   border: 1px solid var(--gold-soft);
   background: rgba(255, 252, 244, 0.9);
   font-family: 'EB Garamond', serif;
-  font-size: 13.5px;
+  font-size: 13px;
   color: var(--ink);
   outline: none;
 }
@@ -293,6 +296,16 @@ body {
 }
 .tz-btn:active {
   transform: scale(0.97);
+}
+.tz-btn.tz-toggle.active {
+  background: var(--ink);
+  color: var(--parchment-light);
+  border-color: var(--gold);
+  box-shadow: 0 2px 8px rgba(36, 25, 16, 0.25);
+}
+.tz-btn.tz-subtle {
+  padding: 6px 13px;
+  font-size: 12px;
 }
 
 .parchment-viewport.dragging,
@@ -433,15 +446,22 @@ body {
 }
 .nav-pill:hover { background: #3b2919; }
 
+/* Pure zero-paint transform wrapper so wide 11,400px stages NEVER hit 8192px Retina GPU texture limits! */
 .tree-stage {
   position: absolute;
   top: 0;
   left: 0;
   transform-origin: 0 0;
-  background: rgba(248, 238, 214, 0.36);
-  border: 3px solid rgba(145, 104, 38, 0.65);
-  border-radius: 6px;
-  box-shadow: 0 18px 55px rgba(42, 26, 10, 0.28), inset 0 0 0 14px rgba(253, 247, 232, 0.14), inset 0 0 0 16px rgba(145, 104, 38, 0.44);
+  background: none;
+  border: none;
+  box-shadow: none;
+}
+
+.tree-stage.direct-only .tree-node.is-collateral,
+.tree-stage.direct-only .sibling-group-box,
+.tree-stage.direct-only .line-collateral,
+.tree-stage.direct-only .gen-watermark.is-collateral-col {
+  display: none !important;
 }
 
 .tree-groups {
@@ -488,7 +508,12 @@ body {
   top: 0;
   left: 0;
   pointer-events: none;
-  overflow: visible;
+}
+
+.tree-lines-tile {
+  position: absolute;
+  pointer-events: none;
+  overflow: hidden;
 }
 
 .tree-nodes {
@@ -704,6 +729,16 @@ body {
   padding-bottom: 3px;
   pointer-events: none;
   white-space: nowrap;
+}
+.gen-ribbon-watermark {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: rgba(74, 50, 22, 0.78);
+  background: rgba(251, 244, 228, 0.72);
+  padding: 2px 10px 3px;
+  border-radius: 999px;
+  border: 1px solid rgba(165, 122, 46, 0.32);
 }
 
 /* ==========================================================================

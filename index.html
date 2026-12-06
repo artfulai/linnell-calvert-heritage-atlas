@@ -35,24 +35,26 @@
 
     <div class="top-controls" id="tree-controls">
       <div class="search-wrap">
-        <input id="tree-search" type="search" placeholder="Find any relative or mention…" autocomplete="off" />
+        <input id="tree-search" type="search" placeholder="Find any relative…" autocomplete="off" />
         <div id="search-results" class="search-dropdown hidden"></div>
       </div>
     </div>
   </header>
 
-  <!-- VIEW 1: TRADITIONAL PARCHMENT GRAND FAMILY TREE (579 INDIVIDUAL PLACED NODES, 1520-PRESENT) -->
+  <!-- VIEW 1: TRADITIONAL PARCHMENT GRAND FAMILY TREE (576 INDIVIDUAL PLACED NODES, 1520-PRESENT) -->
   <main id="tree-view" class="tree-view">
     <div id="parchment-viewport" class="parchment-viewport">
-      <!-- Simple Top-Center Zoom Controls -->
-      <div class="top-center-zoom" aria-label="Zoom Controls">
+      <!-- Simple Top-Center Zoom & Focus Controls -->
+      <div class="top-center-zoom" aria-label="Zoom and Lineage Controls">
         <button id="btn-zoom-in" class="tz-btn" type="button" title="Zoom In">Zoom In +</button>
         <button id="btn-zoom-out" class="tz-btn" type="button" title="Zoom Out">Zoom Out −</button>
+        <button id="btn-direct-only" class="tz-btn tz-toggle" type="button" title="Toggle between Direct Ancestors Only and Full Extended Family" aria-pressed="false">Direct Line Only</button>
+        <button id="btn-recenter" class="tz-btn tz-subtle" type="button" title="Re-centre on Geoffrey &amp; Tessa">Centre</button>
       </div>
 
       <div id="tree-stage" class="tree-stage">
         <div id="tree-groups" class="tree-groups" aria-hidden="true"></div>
-        <svg id="tree-lines" class="tree-lines" aria-hidden="true"></svg>
+        <div id="tree-lines" class="tree-lines" aria-hidden="true"></div>
         <div id="tree-nodes" class="tree-nodes"></div>
       </div>
     </div>
