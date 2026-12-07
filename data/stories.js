@@ -1,4 +1,220 @@
 window.HERITAGE_STORIES = {
+  "highlights": {
+    "kicker": "Start Here · A Plain-English Guided Tour for Geoff, Tessa, Philip & Kristian",
+    "title": "Our Twelve Best Family Stories",
+    "subtitle": "Nine centuries of real family history told simply and clearly — from Tessa’s mother’s newly found 1961 will and Derrick’s wartime heroism to Charles Darwin’s illustrators, Victorian inventors, prison governors, and a medieval murder accusation. Click any highlighted name to jump straight to them on the family tree.",
+    "filterable": true,
+    "leadQuote": {
+      "text": "Every single story below comes straight from real wills, letters, photographs, court papers, and newspapers — gathered into one place so you can enjoy the highlights without wading through archive jargon.",
+      "cite": "The Linnell & Calvert Family Heritage Atlas · Updated December 2026"
+    },
+    "blocks": [
+      {
+        "branch": "maternal",
+        "badge": "Story 1 · Tessa's Mother · Newly Unlocked 1961 Will",
+        "heading": "Mary Calvert Baker’s Last Wishes — Leaving Everything to Tessa",
+        "paragraphs": [
+          "In October 1961, sixteen months before she passed away at St Mary’s Hospital, Paddington, Tessa’s mother [[mary_macklam|Mary]] visited a solicitor in St Albans to write her will. Even though she had remarried and divorced Alan Baker, she signed her name in clear, graceful handwriting as <strong>Mary Calvert Baker</strong> — keeping her first husband Derrick’s surname right at the heart of her own name.",
+          "She left every keepsake, personal possession, and penny she had outright to nineteen-year-old [[tessa_mary_calvert|Tessa]]. In a special final paragraph — which she personally initialled in the margin — she explained with quiet care why she had not left anything to Tessa’s younger half-sister [[rosemary_anne_baker|Rosemary]]: <em>“she is being adequately provided for by her Father my former Husband.”</em> Having lost Derrick in the war when Tessa was a baby, Mary made sure her eldest daughter had everything she could leave her."
+        ],
+        "media": [
+          {
+            "src": "photos/clippings/hmcts_1961_mary_calvert_baker_will_p2_sig.jpg",
+            "caption": "Mary’s original will (23 October 1961), showing Clause 8 initialled ‘MCB’ and her handwritten signature ‘Mary Calvert Baker’."
+          },
+          {
+            "src": "photos/historical/st_albans_1906_street_abbey.jpg",
+            "caption": "Historic St Albans — near the solicitor’s chambers on St Peter’s Street where Mary signed her will."
+          }
+        ]
+      },
+      {
+        "branch": "maternal",
+        "badge": "Story 2 · World War II · Dunkirk, Monte Cassino & Athens",
+        "heading": "Captain Derrick Calvert: Facing Rommel, Fighting at Cassino & Churchill’s Athens",
+        "paragraphs": [
+          "Before the war, Tessa’s father [[derrick_george_calvert|Derrick Calvert]] grew up in Wood Green and spent a full year managing operations in the Gold Coast (modern Ghana). When war broke out in August 1939, he joined The Essex Regiment right on his 30th birthday and commanded a 25mm anti-tank platoon in France — where an official Imperial War Museum photograph caught his exact battalion’s anti-tank gun dug in at Meurchin just days before Rommel’s tanks arrived. Derrick’s gun knocked out a German armoured vehicle with three shots before he escaped from Dunkirk.",
+          "After marrying [[mary_macklam|Mary]] in 1943 and welcoming baby [[tessa_mary_calvert|Tessa]] in March 1944, Derrick fought in Egypt, led a daring midnight ambush at Monte Cassino (capturing three German soldiers single-handedly with a submachine gun), and was rushed by troopship to Athens in December 1944 — remarkably aboard a third vessel run by the exact same Liverpool shipping line (Elder Dempster) that had carried him to and from West Africa! He was killed in action in southern Athens on 28 December 1944 — the exact day Winston Churchill closed his emergency peace conference in the same besieged city. Derrick’s youngest brother [[aubrey_cecil_calvert|Aubrey]] had already fallen facing Rommel in the Libyan desert in June 1942."
+        ],
+        "media": [
+          {
+            "src": "photos/historical/iwm_f4117_2nd_essex_25mm_meurchin_1940.jpg",
+            "caption": "Derrick’s exact 2nd Bn. Essex Regiment anti-tank gun at Meurchin, France, photographed on 27 April 1940."
+          },
+          {
+            "src": "photos/historical/iwm_na20515_athens_dec1944_troops.jpg",
+            "caption": "British soldiers fighting street-by-street in Athens, December 1944 — the campaign where Derrick fell."
+          }
+        ]
+      },
+      {
+        "branch": "maternal",
+        "badge": "Story 3 · Tessa's Middle Name · Scotland to County Durham",
+        "heading": "Why Tessa’s Middle Name Is “Ogilvie”",
+        "paragraphs": [
+          "For years, Tessa wondered where her unusual middle name came from. Scottish parish registers and censuses traced it cleanly back across seven unbroken generations: [[mary_macklam|Mary Macklam]] named baby [[tessa_mary_calvert|Tessa]] after Mary’s own Scottish grandmother, [[sarah_livingston_ogilvie|Sarah Livingston Ogilvie]] (born in Blairgowrie, Perthshire in 1848), who moved south to County Durham and married into the Macklam family.",
+          "Behind Sarah Livingston Ogilvie stood five more Scottish generations stretching all the way back to Coupar Angus and Arbroath in the early 1700s — including her father [[david_aitken_ogilvie|David Aitken Ogilvie]] (a master painter employing five men in Blairgowrie), a Fife linen weaver who served in the Napoleonic Wars militia, and a Blairgowrie great-aunt [[aunt_sarah_livingston_1817|Sarah Livingston Ogilvie]] (baptised 1817)."
+        ],
+        "media": [
+          {
+            "src": "photos/clippings/scot_1854_perth_ogilvie_will_sig.jpg",
+            "caption": "1854 Perthshire testament of Blairgowrie master painter David Aitken Ogilvie — Tessa’s 2× great-grandfather."
+          }
+        ]
+      },
+      {
+        "branch": "maternal",
+        "badge": "Story 4 · Scandal & Redemption · 1794–1855",
+        "heading": "The Aris Prison-Governor Dynasty — “The London Bastille” to Respectability",
+        "paragraphs": [
+          "Tessa’s mother’s great-grandmother [[stella_bedford|Stella Bedford]] was really born Sarah Aris — daughter of a respected London Customs officer, [[thomas_aris|Thomas Aris Jr.]], who had been born inside Sandwich Gaol in Kent! Going back one step further revealed an extraordinary six-man family dynasty of Georgian and Victorian prison governors.",
+          "At the top stood notorious [[thomas_aris_coldbath_1742|Governor Thomas Aris]] of Coldbath Fields Prison in Clerkenwell (1794–1810) — nicknamed ‘the English Bastille’, lampooned in a famous 1799 James Gillray cartoon showing Aris himself holding giant keys at the prison gate, and mocked in a poem by Samuel Taylor Coleridge as an inspiration to the Devil! After Aris and his sons were finally sacked in 1810 when a Bank of England forger escaped through nine unlocked doors, kinsman Samuel Aris ran Canterbury Gaol, and Tessa’s direct ancestor [[thomas_aris_sr_sandwich|Thomas Aris]] (with wife [[emily_hall_aris|Matron Emily]]) ran Sandwich Borough Gaol so strictly and honestly from 1831 to 1855 that he refused to hire a single turnkey and kept scales on hand so prisoners could verify every loaf of bread. His son left the prison world altogether for HM Customs — completing the climb into quiet respectability."
+        ],
+        "media": [
+          {
+            "src": "photos/historical/gillray_1799_coldbath_bastille_aris.jpg",
+            "caption": "James Gillray’s 1799 British Museum cartoon showing Governor Thomas Aris himself peering out from the studded door of Coldbath Fields."
+          },
+          {
+            "src": "photos/historical/coldbath_fields_1798_rijksmuseum.jpg",
+            "caption": "Coldbath Fields Prison in 1798 during Thomas Aris’s governorship, with St Paul’s Cathedral on the horizon."
+          }
+        ]
+      },
+      {
+        "branch": "maternal",
+        "badge": "Story 5 · Natural Science · 1757–1921",
+        "heading": "Charles Darwin’s Favourite Illustrators — The Sowerby Dynasty",
+        "paragraphs": [
+          "Tessa’s grandfather [[george_calvert|George Calvert]] was actually registered at birth as George Brettingham Sowerby — biological son of the famous shell dealer [[gb_sowerby_3|George Brettingham Sowerby III]]. That connects Tessa directly to one of the greatest scientific-illustration dynasties in British history.",
+          "Four generations earlier, [[james_sowerby|James Sowerby]] (1757–1822) illustrated every wildflower in Britain, received a meteorite from the Tsar of Russia, and had a beaked whale named after him. His son [[gb_sowerby_1|G. B. Sowerby I]] described Charles Darwin’s fossils from the HMS Beagle voyage, and his grandson [[gb_sowerby_2|G. B. Sowerby II]] drew the exquisite engravings for Darwin’s famous four-volume work on barnacles — leaving 34 surviving letters exchanged directly with Darwin!"
+        ],
+        "media": [
+          {
+            "src": "photos/historical/james_sowerby_1816_portrait.jpg",
+            "caption": "James Sowerby (1757–1822) — botanical artist, mineralogist, and patriarch of the Sowerby dynasty."
+          },
+          {
+            "src": "photos/clippings/darwin_letter_gbsowerby2_5250.jpg",
+            "caption": "Original letter from Charles Darwin to Tessa’s 2× great-grandfather G. B. Sowerby II."
+          }
+        ]
+      },
+      {
+        "branch": "maternal",
+        "badge": "Story 6 · Invention & Rare Books · 1905–1926",
+        "heading": "George Calvert: 40+ Patents, Royal Stamp Fellow & Captain Cook’s Letter",
+        "paragraphs": [
+          "In the 1921 census at 8 White Hart Lane, Wood Green, Tessa’s grandfather [[george_calvert|George Calvert]] modestly called himself a ‘Bookseller at Home’. In reality, he had lived a breathtaking double life: across 1905–1921 he filed over forty patents across nine countries — working alongside electrical pioneer Charles Bastian on the very street where he met his future wife [[ideal_rose_bedford|Ideal Rose Bedford]], inventing a high-pressure wartime ammonia reactor with an electric motor sealed inside it (Britain’s answer to Germany’s Haber-Bosch process), building a compact single-pipe formaldehyde factory, and designing a portable WWI hospital room disinfector.",
+          "At the exact same time, he was elected Fellow of the Royal Philatelic Society London in the same May 1919 class as the future King Edward VIII, owned one of Britain’s finest stamp collections, and inherited a world-famous Australian book library from his uncle [[john_calvert|John Calvert]] — including an original handwritten 1768 letter written by Captain James Cook aboard HMS Endeavour in Rio de Janeiro (now a national treasure in Auckland Libraries!)."
+        ],
+        "media": [
+          {
+            "src": "photos/clippings/cook_1768_endeavour_letter_gms184.jpg",
+            "caption": "Captain James Cook’s original 30 November 1768 HMS Endeavour letter — owned by George Calvert until his 1924 London auction."
+          },
+          {
+            "src": "photos/historical/bastian_meter_1900_science_museum.jpg",
+            "caption": "A surviving Bastian electrolytic electricity meter in the Science Museum — from the Kentish Town works where George co-patented 12 inventions and met Ideal Rose."
+          }
+        ]
+      },
+      {
+        "branch": "maternal",
+        "badge": "Story 7 · Family Mystery Solved · 1920s–1959",
+        "heading": "Why the Victorian Fortunes Never Filtered Down to Tessa",
+        "paragraphs": [
+          "When you see relatives owning Captain Cook letters, £21,000 stamp businesses, and stately Camden Square townhouses, it is natural to ask: where did all the money go? Our newly arrived paid wills and probate records finally answer the question completely.",
+          "Because [[george_calvert|George Calvert]] was born outside [[gb_sowerby_3|G. B. Sowerby III]]’s legal marriage, none of the Kew shell estate went to him. George himself liquidated his stamps and rare books in 1921–1924, retired to Buckinghamshire in the late 1920s, and left just £1,889 when he died in 1959. Meanwhile, [[stella_bedford|Stella Bedford]]’s newly obtained December 1945 three-line homemade will proves she left every penny of her £3,814 Camden Square estate (~£150,000 today) fifty-fifty to her two younger daughters [[sweet_patience_bedford|Patience]] and [[violet_bedford|Violet]], leaving nothing at all to Tessa’s grandmother [[ideal_rose_bedford|Ideal Rose]]. And Violet’s second husband [[charles_george_robinson|Charles Robinson]] left an ordinary £31,002 Brighton home in 1981 (an earlier scan typo had misread it as £231,002!)."
+        ],
+        "media": [
+          {
+            "src": "photos/clippings/hmcts_1945_stella_bedford_will.jpg",
+            "caption": "Stella Bedford’s stark three-line homemade will (12 December 1945), splitting everything between Patience and Violet and bypassing Ideal Rose."
+          }
+        ]
+      },
+      {
+        "branch": "paternal",
+        "badge": "Story 8 · Industrial Revolution · 1837–1851",
+        "heading": "Richard Burch: Geoff’s Three-Patent Lancashire Mechanical Genius",
+        "paragraphs": [
+          "On Geoff’s mother’s side, three generations back in Heywood, Lancashire stood [[richard_burch_1837|Richard Burch]] (1801–1870) — a self-taught ‘mechanist’ and gas-works manager who held three genuine Industrial Revolution patents right at the dawn of the railway and factory age.",
+          "In February 1837 he patented a clever four-cylinder oscillating steam locomotive that drove every wheel directly without connecting rods and reversed instantly with a single lever. Nine months later he patented an iron coal-retort baffle that stopped Heywood’s gas pipes choking solid while turning waste tar into extra gas. And in July 1851 he teamed up with Oldham textile-machinery giant John Platt to patent a programmable multi-colour fancy power loom — using two synchronized metal tappet chains (like early mechanical punched cards!) to weave striped and checked cloth automatically."
+        ],
+        "media": [
+          {
+            "src": "photos/clippings/overnight_richard_burch_1838_locomotive_plate.jpg",
+            "caption": "Original 1838 engineering plate of Richard Burch’s four-cylinder oscillating steam locomotive (UK Patent No. 7301)."
+          },
+          {
+            "src": "photos/historical/wellcome_power_loom_elevation.jpg",
+            "caption": "Mid-Victorian Lancashire power-loom engineering plate from the exact era of Platt & Burch’s 1851 patent."
+          }
+        ]
+      },
+      {
+        "branch": "paternal",
+        "badge": "Story 9 · World War I & Winifred's Handbag Archive · 1914–1918",
+        "heading": "Geoff’s Family in the Great War — From the Somme to the Handbag Letters",
+        "paragraphs": [
+          "On the paternal side, Geoff’s grandfather [[harry_charles_linnell|Lance-Corporal Harry Charles Linnell]] of 22 Bracebridge Street, Nuneaton landed in France in July 1915 with the 1st Battalion, Royal Warwickshire Regiment — marching straight into the opening day of the Somme on 1 July 1916 and surviving through to the end of the war, earning the 1914–15 Star, British War Medal, and Victory Medal.",
+          "Meanwhile, on Geoff’s mother Winifred’s side, her handbag preserved original WWI letters and army envelopes from her father [[alfred_hilton_kay|Alfred Hilton Kay]] (who served in his fifties guarding vital home-front depots in the Royal Defence Corps), her brother [[frank_kay_uncle_frank|Uncle Frank Kay]] (a Royal Engineers sapper in France, after whom Geoff’s middle name ‘Frank’ was chosen!), and her cousins fighting in France and Gallipoli — including young [[harry_blythe_loughton|Harry Blythe Loughton]], who fell on the Western Front."
+        ],
+        "media": [
+          {
+            "src": "photos/clippings/handbag9_1918_alfred_longbridge_p1.jpg",
+            "caption": "Alfred Hilton Kay’s original pencil letter written from Longbridge Camp on 10 August 1918 — preserved for a century inside Winifred’s handbag."
+          }
+        ]
+      },
+      {
+        "branch": "paternal",
+        "badge": "Story 10 · Medieval Crime Drama · 1181–1391",
+        "heading": "The House of Lunel & the 1379 Medieval Murder Petition",
+        "paragraphs": [
+          "Geoff’s surname ‘Linnell’ descends from the medieval Northamptonshire manor of Farthingstone, held by [[walter_lunel_1181|Walter Lunel]] as far back as 1181 (with one descendant, [[hugh_lunel_1254|Hugh Lunel]], raised as the ward of his uncle Silvester de Everdon, Lord Chancellor of England!).",
+          "The family’s wildest medieval drama broke out in 1378–1379 when heiress Katherine Lunel’s first husband, Giles de Brunnesleye, was murdered at Farthingstone. Giles’s furious sister Nichola petitioned King Richard II twice, accusing Katherine, her new husband Henry de Sydenhale (whose Warwickshire coat of arms bore three severed silver right hands on a blood-red shield!), and even the local Farthingstone parish priest of murdering Giles, framing Nichola into Northampton Castle gaol, stealing her horse, and smashing open her deed chest! King Richard II ordered two royal inquiries — putting Queen Elizabeth Woodville’s great-grandfather on the first panel — yet Katherine and Henry never stood trial, almost certainly protected because kinsman Thomas Sydenhale served inside the royal palace as valet to Queen Anne of Bohemia."
+        ],
+        "media": [
+          {
+            "src": "photos/historical/farthingstone_church.jpg",
+            "caption": "St Mary’s Church, Farthingstone, Northamptonshire — heart of the medieval Lunel manor since 1181."
+          }
+        ]
+      },
+      {
+        "branch": "paternal",
+        "badge": "Story 11 · Emigration & Shipwreck · 1856–1863",
+        "heading": "The Burmese-Teak Ship ‘Emma Colvin’ & Our New Zealand Pioneers",
+        "paragraphs": [
+          "In March 1856, forty neighbours from Daventry and Preston Capes — including [[george_murcott_nz|George Murcott]] and his wife [[mary_ann_faulkner_murcott|Mary Ann Faulkner]] (a granddaughter of [[elisha_linnell_sr|Elisha Linnell Sr.]]) — boarded the 560-ton Burmese-teak sailing ship <em>Emma Colvin</em> in London and spent 106 days sailing around the world to Nelson, New Zealand. In an extraordinary surname coincidence, the London shipping partners who owned the <em>Emma Colvin</em> were literally named <strong>Calvert Toulmin</strong> and <strong>Jasper Livingston</strong>!",
+          "The family thrived in Nelson’s Waimea valleys, clearing bush by moonlight to build their first creek-stone cottage — and young grandson [[henry_murcott_nz|Henry Murcott]] later became a celebrated local hero rescuing a stranded climber from a rock ledge. Seven years after landing them safely, the <em>Emma Colvin</em> herself struck New Caledonia’s outer barrier reef in November 1863 carrying 202 cattle — losing ship and cargo, though every single person aboard escaped safely in the boats."
+        ],
+        "media": [
+          {
+            "src": "photos/clippings/nz_1936_william_murcott_pioneer_obit.jpg",
+            "caption": "1936 Nelson Evening Mail obituary of Daventry-born pioneer William Murcott recalling the 1856 voyage of the Emma Colvin."
+          }
+        ]
+      },
+      {
+        "branch": "both",
+        "badge": "Story 12 · Uncanny Coincidences · Both Families",
+        "heading": "When Geoff’s and Tessa’s Families Nearly Met — Decades Before They Did",
+        "paragraphs": [
+          "Long before [[geoffrey_frank_linnell|Geoff]] and [[tessa_mary_calvert|Tessa]] ever met, their two family trees crossed paths in uncanny places across Britain. In 1917–1921, Tessa’s grandfather [[george_calvert|George Calvert]] ran his chemical laboratory in Twickenham Park — just two miles from where Geoff’s Uncle Fred Kay later made his home. In 1898, George’s cousins and Geoff’s Kay great-uncles lived within minutes of each other in East London’s West Ham and Forest Gate.",
+          "Even more remarkably, in 1940 and 1942 Tessa’s father [[derrick_george_calvert|Derrick]] and uncle [[aubrey_cecil_calvert|Aubrey]] both fought directly against Field Marshal Erwin Rommel’s panzers (while Australian cousin [[john_keith_sowerby_aif|John Keith Sowerby]] fought Rommel at El Alamein) — and back in 1638 and 1788, two separate Northamptonshire Linnell constables were violently attacked a century and a half apart simply for trying to serve local tax warrants! Explore the <strong>Overlapping Families</strong> and <strong>World Map</strong> tabs above to see all 511 places where both families walked."
+        ],
+        "media": [
+          {
+            "src": "photos/historical/iwm_d26811_ss_banfora_troopship.jpg",
+            "caption": "SS / HMT Banfora — one of three Elder Dempster-managed ships that carried Derrick Calvert across peacetime West Africa and wartime Europe."
+          }
+        ]
+      }
+    ]
+  },
   "why_ogilvy": {
     "kicker": "Tessa's Central Question · Answered Across Seven Generations",
     "title": "Why “Ogilvie”?",

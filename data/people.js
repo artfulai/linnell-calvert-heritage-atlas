@@ -56,7 +56,8 @@ window.HERITAGE_PEOPLE = [
     "bio": [
       "Geoffrey Frank Linnell's surname rises from a tight six-mile ring of West Northamptonshire villages — Farthingstone, Kislingbury, Whilton, Maidford, Bugbrooke, Litchborough, and Daventry — where Pipe Roll 28 Henry II (1181–82, p. 134) records bare 'Walterus Lunel' suing over three-quarters of a knight's fee under Ralph de Keynes (de Cahaignes) of Dodford. What about Lunel in southern France (Hérault, Languedoc)? That celebrated medieval Occitan barony (home to the 12th-century Tibbonid Jewish Academy and Pescalunes moon-fishers legend) bore strikingly parallel blue-and-crescent arms, and later sent post-1685 Huguenot Lunell bankers to Dublin and Bristol (ancestors of novelist Joyce Cary) — yet primary Norman rolls reveal a sharper origin for Geoff's 1181 knights.",
       "In Thomas Stapleton's 1198 Great Roll of the Exchequer of Normandy (Vol. 2, p. 378), 'Rob[ertus] Lunel' appears with zero territorial 'de' prefix in Lower Normandy's Bessin bailiwick (Bayeux / Saint-Pierre-de-Semilly) — barely 17 km (10.5 miles) from Cahagnes (Calvados), ancestral Norman homeland of Walter Lunel's exact 1181 overlord Ralph de Keynes! Meanwhile English court clerks struggled with identical 12th-century pen strokes ('minims' for u/v/n), writing Lunel, Luvel, and Nuel interchangeably — until TNA Chancery suit C 3/217/85 (1579–87, Maidford) catches the vowel shift live as 'Henry Lunell (otherwise Henry Lynnell)'!",
-      "Walter's heir Hugh Lunel — who witnessed medieval charters in Emma Piercy's later village of Litchborough (TNA E 326/1931) — grew up as ward of Lord Chancellor Silvester de Everdon (buried in Temple Church, 1254). Coroner Richard Lunel (1314–32) united Lunell Manor (1329), lawyer Philip Lunel bore three golden crescents on blue, and heiress Katherine Lunel's 1380 Farthingstone murder petitions (SC 8/212/10591) reached King Richard II. Cadet yeomen flourished in Daventry (1520 will), Bugbrooke (Rev. John 1531), Whilton Manor (1625), and Barnstable, Massachusetts (1638), bridging straight to [[elisha_linnell_sr|Elisha Linnell Sr.]] and [[charles_linnell|Charles Linnell]]."
+      "Walter's heir Hugh Lunel — who witnessed medieval charters in Emma Piercy's later village of Litchborough (TNA E 326/1931) — grew up as ward of Lord Chancellor Silvester de Everdon (buried in Temple Church, 1254). Coroner Richard Lunel (1314–32) united Lunell Manor (1329), lawyer Philip Lunel bore three golden crescents on blue, and heiress Katherine Lunel's 1380 Farthingstone murder petitions (SC 8/212/10591) reached King Richard II. Cadet yeomen flourished in Daventry (1520 will), Bugbrooke (Rev. John 1531), Whilton Manor (1625), and Barnstable, Massachusetts (1638), bridging straight to [[elisha_linnell_sr|Elisha Linnell Sr.]] and [[charles_linnell|Charles Linnell]].",
+      "1379–1391 FARTHINGSTONE MURDER CONSPIRACY CRACKED (TNA SC 8/212/10591, SC 8/215/10727 & CPR RICHARD II): Direct National Archives & Patent Roll extraction uncovered a previously missed FIRST Royal Commission on 12 February 1379 (CPR Ric. II Vol. I p. 359 — pushing Giles de Brunnesleye's murder back to 1378/79 and placing Richard Wedevill of Grafton Regis, great-grandfather of Queen Elizabeth Woodville, on King Richard II's inquiry panel!). Both Anglo-Norman petitions reveal Giles's sister Nichola accusing Katherine Lunel, her new husband Henry de Sydenhale of Tanworth-in-Arden (whose chilling Warwickshire coat of arms bore three severed silver right hands on a blood-red shield!), Farthingstone parson Henry Beek (unmasked as Sir Henry de Botheby alias Beek, who escaped hanging and became Rector of Stowe Nine Churches in 1407!), Thomas Tewe of Welton, and John fitz Raaf of Kislingbury of murdering Giles, framing Nichola into Northampton Castle gaol, stealing her 20s. horse, smashing open her charter chest, and hounding her with debt lawsuits into May 1390 (Close Roll, William Mallory). Why did Katherine and Henry escape Richard II's justice? TNA SC 8/181/9021 reveals kinsman/heir Thomas Sydenhale (who inherited Farthingstone in 1414–1426) was a royal valet serving Queen Anne of Bohemia for seven years and Queen Isabella directly inside King Richard II's court!"
     ],
     "sources": [
       {
@@ -1520,6 +1521,18 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/overnight_bedford_1891_lawford_rd.jpg",
         "caption": "PRIMARY CENSUS · 1891 Census (RG12/139, 25 Lawford Road, St Pancras): Walter Bedford ('Traveller, Manchester Goods', b. Bow), Alice (28, b. Bow), Ideal R. (2), Sweet P. (5m), and domestic servant Hannah M. Nuthall (Long Acre)."
+      },
+      {
+        "src": "photos/clippings/hmcts_1945_stella_bedford_will.jpg",
+        "caption": "PRIMARY WILL · Stella Bedford's stark three-line homemade Will (12 December 1945, proved at Winchester 25 August 1950), splitting her entire 25 Camden Square estate equally between daughters Patience and Violet Bedford."
+      },
+      {
+        "src": "photos/clippings/hmcts_1950_stella_bedford_grant.jpg",
+        "caption": "PRIMARY PROBATE GRANT · Winchester District Probate Registry (25 August 1950): Letters of Administration with Will (£3,814 3s. 8d. gross) granted to Patience Bedford of 'Dysart', Woodlands Grove, Weybridge and Violet Pickworth, widow, of 17 Clifton Road, Brighton."
+      },
+      {
+        "src": "photos/historical/st_pauls_camden_square_1849_bm.jpg",
+        "caption": "HISTORIC CAMDEN SQUARE · Early Victorian lithograph (c.1849, British Museum) of St Paul's Church, Camden Square — consecrated directly across from Stella's 50-year home at No. 25 and later destroyed in the 1940 Blitz."
       }
     ],
     "locations": [
@@ -1532,7 +1545,8 @@ window.HERITAGE_PEOPLE = [
       "Family memory once wondered if 'Stella' was a fourth Bedford sister. The 1901, 1921, and 1939 records cracked the riddle completely: Stella was actually the mother — Bow-born Alice Aris, daughter of Customs Gauger [[thomas_aris|Thomas Aris]], who lived with [[walter_bedford|Walter Bedford]] at 25 Lawford Road in 1891 before shedding 'Alice' (and shaving up to 20 years off her recorded age in 1939!) to reign as 'Stella Bedford' at 25 Camden Square for fifty years.",
       "In 1901 she shared No. 25 with sister Julia E. Aris; in 1921 she lived there with 7-year-old granddaughter Marjorie Stella; in 1939 she ran the stately house 'Setting Apartments.' Dying at 25 Camden Square on 13 March 1950, she left £3,814 3s. 8d. administered by daughters [[sweet_patience_bedford|Sweet Patience]] and [[violet_bedford|Violet]] — bypassing [[ideal_rose_bedford|Ideal Rose]].",
       "1921 SIGNATURE & 1891 LAWFORD ROAD ORIGINAL SCAN PROOF: Original 1921 Census scan (RG15/00719, Sched. 340, 25 Camden Square) proves the bottom-right signature reads 'S Bedford' (cursive S mis-indexed 'Mr Bedford'), with granddaughter Marjorie C. Bedford (b. Q4 1912 Marylebone, MMN Bedford). Born Sarah Aris (Q1 1863 Mile End Old Town 1C/575, MMN Taylor), enumerated as 'Alice Bedford' at 25 Lawford Road (1891 RG12/139) with husband Walter Bedford ('Traveller, Manchester Goods'), daughters Ideal R. & Sweet P., and domestic servant Hannah M. Nuthall (57, b. Long Acre).",
-      "BIRTH IDENTITY & 1950 PROBATE SOLVED: Sarah Ann Aris’s 1920 Probate names her explicitly as \"Sarah Alice Bedford, widow\", locking her to GRO birth \"SARAH ARIS\" (Q1 1863, Mile End Old Town 1C/575, MMN Taylor — born after infant sister Sarah died age 0 in Q4 1861!). Enumerated at 25 Lawford Road, St Pancras (1891) with Walter Bedford (Traveller, Manchester goods) and widowed by 1901 at 25 Camden Square with daughters Ideal Rose (Q1 1889, MMN Aris), Sweet Patience (Q4 1890, MMN Harris), and Violet (Q3 1892, MMN Harris). Died 13 March 1950 at 25 Camden Square; Administration (with Will) Winchester 25 August 1950 to Patience Bedford & Violet Pickworth — Effects £3,814 3s. 8d."
+      "BIRTH IDENTITY & 1950 PROBATE SOLVED: Sarah Ann Aris’s 1920 Probate names her explicitly as \"Sarah Alice Bedford, widow\", locking her to GRO birth \"SARAH ARIS\" (Q1 1863, Mile End Old Town 1C/575, MMN Taylor — born after infant sister Sarah died age 0 in Q4 1861!). Enumerated at 25 Lawford Road, St Pancras (1891) with Walter Bedford (Traveller, Manchester goods) and widowed by 1901 at 25 Camden Square with daughters Ideal Rose (Q1 1889, MMN Aris), Sweet Patience (Q4 1890, MMN Harris), and Violet (Q3 1892, MMN Harris). Died 13 March 1950 at 25 Camden Square; Administration (with Will) Winchester 25 August 1950 to Patience Bedford & Violet Pickworth — Effects £3,814 3s. 8d.",
+      "PAID HMCTS WILL & WINCHESTER GRANT (WRITTEN 12 DECEMBER 1945 · PROVED 25 AUGUST 1950): Stella's original will turns out to be a stark three-line homemade document — with no solicitor and no named executor — witnessed by neighbours Florence Kate Thomas (c.1879–1953) and Nellie C. Atkins of 125 Brecknock Road, N19: 'I Stella Bedford of 25 Camden Square N.W.1 St. Pancras declare this to be my last Will & Testament. I revoke all others. I leave all I possess to my two daughters Patience & Violet Bedford to be equally divided between them.' Written just one year after her grandson [[derrick_george_calvert|Derrick]] was killed in Athens, Stella left her entire £3,814 3s. 8d. gross (£3,782 18s. 2d. net — over £150,000 today) estate 50/50 to her two younger daughters, leaving nothing to eldest daughter [[ideal_rose_bedford|Ideal Rose]] and making no mention of any grandchildren. The 25 August 1950 Winchester Grant also unlocks both sisters' exact 1950 addresses: Patience at '\"Dysart\", Woodlands Grove, Weybridge' and widowed Violet Pickworth at '17 Clifton Road, Brighton'."
     ],
     "parents": [
       "thomas_aris"
@@ -1798,7 +1812,9 @@ window.HERITAGE_PEOPLE = [
       "EXACT 1959 PROBATE CALENDAR (001070_calver_1959.pdf, p. 223): Died 11 February 1959 at Stoke Mandeville Hospital, Aylesbury (of \"The Ramblers\", Ludgershall, Bucks); Administration (intestate) granted London 10 April 1959 to surviving daughters Iris Clara and Marjorie Joan Thompson — total estate just £1,889 12s. (explaining why his earlier 1919 philatelic prosperity did not carry down to Mary and Tessa).",
       "OVER FORTY VERIFIED PATENTS ACROSS NINE COUNTRIES (1905–1921): Wave 7 sweeps of Google Patents, Espacenet, The London Gazette, Grace's Guide, and the Science Museum reveal Tessa's grandfather as an extraordinary Edwardian and Great War inventor! After an early electrical & motor-car engineering venture at 12 Woodville Rd, Mildmay Park & 487 Kingsland Rd (1902–03, LG 27518 p.499), he joined electrical pioneer Charles Orme Bastian at The Bastian Meter Co. Ltd., BARTHOLOMEW WORKS, LAWFORD ROAD, KENTISH TOWN (1905–1907) — co-patenting 12 British plus US (US908378A), Swiss, French & Austrian patents on glass-to-conductor seals, mercury-vapour lamps, and electrolytic electricity meters (a surviving Bastian Meter sits in the Science Museum, Object 1953-124). Crucially, Lawford Road was the EXACT street where his future wife [[ideal_rose_bedford|Ideal Rose Bedford]]'s family lived at No. 25 — explaining how George and Ideal Rose met before marrying in October 1906!",
       "\"THE METROPOLITAN LABORATORIES\" (100 EVERING ROAD, STOKE NEWINGTON, 1907–1917) & \"ELMHURST\" (TWICKENHAM PARK, 1917–1921): Styled \"Scientist\" at The Metropolitan Laboratories, 100 Evering Road, George patented 20+ inventions across Britain, the USA, France, Canada, Australia, Spain, Denmark & Austria — including Mechanical Decarbonising Syndicate engine tools (US967724A, US1053007A, TNA BT 31/32083/113312), catalytic oil hydrogenation (US1123092A, US1142668A), high-pressure catalytic ammonia synthesis (GB191410612A), flameless catalytic formaldehyde manufacture (GB191500814A / US1213740A), synthetic phenol-formaldehyde tannins (GB108262A), and catalytic cyanide via iron carbonyl (GB116365A). From Nov 1917 to 1921 at \"Elmhurst\", Arlington Road, Twickenham Park (just two miles from where Geoff's Uncle Fred Kay later lived!), he patented 11 more wartime & postwar inventions including portable hospital & operating-theatre formaldehyde disinfectors (GB126479A), vitamin-preserving vegetable extracts (GB127950A), 1,100°C Cronite rotary cyanogen retorts (GB140484A), magnetic-flux incandescent lamps (GB150484A), and semi-colloidal coal-in-oil fuels (GB163797A). (Note on Philatector: UK patent audit proved GB522018A \"Philatector\" was filed by Muswell Hill inventor Herman Levy in 1938 and marketed by George's stamp-dealer cousins H. & A. Wallace.)",
-      "1924 NEW ZEALAND PRESS ON THE £1,100 CAPTAIN COOK SALE & SCIENCE MUSEUM BASTIAN METER: Contemporary New Zealand reports (New Zealand Herald 21 Apr 1924 p. 9; Auckland Star 13 May 1924 p. 5) detail the 2 May 1924 Hodgson & Co. London auction of \"the collection of books, prints, maps, and sketches... formed originally by the late John Calvert while he lived in Australia, and since augmented by his nephew, George Calvert,\" which realised £1,100 (with Cook's 1768 Endeavour letter bought by a Park Lane collector before eventually entering Auckland Libraries as GMS-184). Meanwhile the Science Museum holds a surviving 1900 electrolytic electricity supply meter manufactured by George's 1905–07 workplace, The Bastian Meter Co. Ltd. (Object 1953-124)."
+      "1924 NEW ZEALAND PRESS ON THE £1,100 CAPTAIN COOK SALE & SCIENCE MUSEUM BASTIAN METER: Contemporary New Zealand reports (New Zealand Herald 21 Apr 1924 p. 9; Auckland Star 13 May 1924 p. 5) detail the 2 May 1924 Hodgson & Co. London auction of \"the collection of books, prints, maps, and sketches... formed originally by the late John Calvert while he lived in Australia, and since augmented by his nephew, George Calvert,\" which realised £1,100 (with Cook's 1768 Endeavour letter bought by a Park Lane collector before eventually entering Auckland Libraries as GMS-184). Meanwhile the Science Museum holds a surviving 1900 electrolytic electricity supply meter manufactured by George's 1905–07 workplace, The Bastian Meter Co. Ltd. (Object 1953-124).",
+      "HOW GEORGE'S GREATEST WWI CHEMICAL PATENTS WORKED: Official UK & US patent specifications reveal genuine engineering originality behind George's wartime laboratories. In GB191410612A (filed 29 April 1914 — Britain's high-pressure rival to Germany's Haber-Bosch ammonia process), he solved blowing high-pressure shaft seals by sealing an entire electric motor INSIDE the pressurised reactor to spin a comb-like electric heater through powdered catalyst so freshly formed ammonia immediately swept clear. In GB191500814A / US1213740A (1915–17), he integrated an entire flameless formaldehyde factory inside a single straight-line pipe regulated by vertical Galloway cooling tubes; and on 13 May 1918 (GB126479A), he scaled it into a portable WWI military-hospital ward disinfector driven by a spirit lamp and glowing copper gauze. Open-access issues of The London Philatelist (Vols. 28–29) also preserve him attending 4 Southampton Row meetings across 1919–20 and seconding candidate Thomas Heath on 16 October 1919.",
+      "HOW GEORGE'S GREATEST WWI CHEMICAL PATENTS WORKED: Official UK & US patent specifications reveal genuine engineering originality behind George's wartime laboratories. In GB191410612A (filed 29 April 1914 — Britain's high-pressure rival to Germany's Haber-Bosch ammonia process), he solved blowing high-pressure shaft seals by sealing an entire electric motor INSIDE the pressurised reactor to spin a comb-like electric heater through powdered catalyst so freshly formed ammonia immediately swept clear. In GB191500814A / US1213740A (1915–17), he integrated an entire flameless formaldehyde factory inside a single straight-line pipe regulated by vertical Galloway cooling tubes; and on 13 May 1918 (GB126479A), he scaled it into a portable WWI military-hospital ward disinfector driven by a spirit lamp and glowing copper gauze. Open-access issues of The London Philatelist (Vols. 28–29) also preserve him attending 4 Southampton Row meetings across 1919–20 and seconding candidate Thomas Heath on 16 October 1919."
     ],
     "parents": [
       "gb_sowerby_3",
@@ -1895,7 +1911,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Born on 6 January 1889 in St Pancras (GRO MMN 'ARIS') to [[walter_bedford|Walter Bedford]] and [[stella_bedford|Alice Aris / Stella Bedford]], Ideal Rose married [[george_calvert|George Calvert]] at St Matthew's, Oakley Square on 14 August 1907 aged 18.",
-      "In Wood Green she raised six children — [[iris_clara_calvert|Iris]], [[derrick_george_calvert|Derrick]], [[jack_malcolm_calvert|Jack]], [[gordon_roland_calvert|Gordon]], [[marjorie_joan_calvert|Marjorie]], and [[aubrey_cecil_calvert|Aubrey]] — only to endure devastating maternal sorrow: Jack died at 23 (1934), Aubrey fell at Gazala (1942), and Derrick fell in Athens (1944). After separating from George, she moved south to Croydon close to daughters Iris and Marjorie, passing away on 23 November 1952."
+      "In Wood Green she raised six children — [[iris_clara_calvert|Iris]], [[derrick_george_calvert|Derrick]], [[jack_malcolm_calvert|Jack]], [[gordon_roland_calvert|Gordon]], [[marjorie_joan_calvert|Marjorie]], and [[aubrey_cecil_calvert|Aubrey]] — only to endure devastating maternal sorrow: Jack died at 23 (1934), Aubrey fell at Gazala (1942), and Derrick fell in Athens (1944). After separating from George, she moved south to Croydon close to daughters Iris and Marjorie, passing away on 23 November 1952.",
+      "BYPASSED IN STELLA BEDFORD'S 1945 WILL: Stella's original 12 December 1945 homemade will — written just a year after Ideal Rose lost both sons [[aubrey_cecil_calvert|Aubrey]] (1942) and [[derrick_george_calvert|Derrick]] (1944) in WWII — left every penny of her £3,814 Camden Square estate equally to unmarried younger daughters [[sweet_patience_bedford|Patience]] and [[violet_bedford|Violet]], leaving nothing to Ideal Rose."
     ],
     "parents": [
       "walter_bedford",
@@ -1966,7 +1983,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "St George's Hill · Montreal",
     "relation": "Great-Great-Aunt (Sister of Ideal Rose)",
     "tagline": "Middle sister of 25 Camden Square — lifelong spinster who lived on Surrey's exclusive St George's Hill and sailed across the Atlantic to Montreal in 1957.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/clippings/hmcts_1950_stella_bedford_grant.jpg",
+        "caption": "PRIMARY PROBATE GRANT · 25 August 1950 Winchester Grant recording 'Patience Bedford of \"Dysart\", Woodlands Grove, Weybridge, Surrey, spinster' inheriting half of Stella Bedford's £3,814 estate."
+      }
+    ],
     "locations": [
       "lon_25_lawford_rd",
       "lon_25_camden_sq",
@@ -1976,7 +1998,8 @@ window.HERITAGE_PEOPLE = [
     "bio": [
       "Registered in late 1890 as Sweet Patience Bedford, she went simply by 'Patience' in adult life. Findmypast locates her in Surrey's leafy Oatlands (1921) and at 'Frankfield' on the prestigious St George's Hill estate, Weybridge/Walton-on-Thames (1939) — ruling her out as George Calvert's Ludgershall housekeeper.",
       "Co-administering mother [[stella_bedford|Stella Bedford]]'s £3,814 estate in 1950, she even sailed from Southampton to Montreal, Canada in 1957 (TNA BT 27) before dying in Surrey North Western in 1973 aged 82.",
-      "The *Stedman Family History* archive reveals Patience Bedford served for 31 years (1919–1950) as household maid to Lillian Stedman at *Bramcote* and *Oatlands*, Weybridge (*'a chauffeur, Wey, and a maid, Patience Bedford'*) before sailing to Montreal in 1957 and returning to Surrey (d. unmarried Q2 1973 aged 82)."
+      "The *Stedman Family History* archive reveals Patience Bedford served for 31 years (1919–1950) as household maid to Lillian Stedman at *Bramcote* and *Oatlands*, Weybridge (*'a chauffeur, Wey, and a maid, Patience Bedford'*) before sailing to Montreal in 1957 and returning to Surrey (d. unmarried Q2 1973 aged 82).",
+      "AUGUST 1950 WEYBRIDGE ADDRESS UNLOCKED: On [[stella_bedford|Stella Bedford]]'s 25 August 1950 Winchester probate grant — dated exactly three months after Patience's longtime Weybridge employer Lillian Mabel Stedman died on 26 May 1950 (leaving £25,647) — Patience is recorded as 'Patience Bedford of \"Dysart\", Woodlands Grove, Weybridge, Surrey, spinster', a substantial detached Oatlands Park house just half a mile from Beechwood Avenue owned successively by retired officers and gentry (including Capt. Colin Gordon Lauder), indicating Patience smoothly moved into a neighbouring Weybridge household while inheriting half of Stella's £3,814 estate."
     ],
     "parents": [
       "walter_bedford",
@@ -2002,7 +2025,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Criterion Waitress → Brighton",
     "relation": "Great-Great-Aunt (Sister of Ideal Rose)",
     "tagline": "Waitress at Piccadilly's famed Criterion in 1921, Brighton housekeeper in 1939, and late-life bride of an 89-year-old widower — and later a £231,000 millionaire-equivalent husband.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/clippings/hmcts_1950_stella_bedford_grant.jpg",
+        "caption": "PRIMARY PROBATE GRANT · 25 August 1950 Winchester Grant naming 'Violet Pickworth, widow (formerly Bedford, spinster) of 17 Clifton Road, Brighton, Sussex' as co-beneficiary of Stella Bedford's £3,814 estate."
+      }
+    ],
     "locations": [
       "lon_25_camden_sq",
       "lon_12_north_villas",
@@ -2015,9 +2043,10 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Youngest of the three Camden Square daughters, Violet led a fascinatingly independent life: in 1921 at 12 North Villas (just around the corner from [[stella_bedford|Stella]]), 'Violet Bedford' (age 27, b. St Pancras, waitress at Piccadilly Circus's glittering Criterion restaurant) was listed 'Widowed' with '1 minor dependant' — pointing directly to 7-year-old granddaughter Marjorie Stella living with Stella at 25 Camden Square (and Q4 1912 Marylebone birth Marjorie C. Bedford, MMN Bedford!).",
-      "By 1939 she served as housekeeper at 88 Montpelier Road, Brighton to retired octogenarian Aaron Freeman (listed Single). At age 55 (1947) she married 89-year-old Brighton widower Robert Broughton Pickworth (d. 1949), co-administered Stella's 1950 estate, and at age 69 (1961) married Charles George Robinson at 67 Edburton Avenue, Brighton — who after Violet's 1970 death died intestate in 1981 leaving £231,002 (over £1 million today).",
+      "By 1939 she served as housekeeper at 88 Montpelier Road, Brighton to retired octogenarian Aaron Freeman (listed Single). At age 55 (1947) she married 89-year-old Brighton widower Robert Broughton Pickworth (d. 1949), co-administered Stella's 1950 estate, and at age 69 (1961) married Charles George Robinson at 67 Edburton Avenue, Brighton — who after Violet's 1970 death died intestate in 1981 leaving £31,002 (a modest Brighton home value, verified at 300 DPI from the 1981 HMCTS scan).",
       "GRO marriage indices confirm Violet Bedford married Robert B. Pickworth in Q3 1947 in Brighton.",
-      "1970 Probate Calendar: Married Robert B. Pickworth (Q3 1947 Brighton) and Charles G. Robinson (Q3 1961 Brighton); lived at 67 Edburton Avenue, Brighton, dying 5 January 1970 (Administration Brighton 23 Mar 1970, £700)."
+      "1970 Probate Calendar: Married Robert B. Pickworth (Q3 1947 Brighton) and Charles G. Robinson (Q3 1961 Brighton); lived at 67 Edburton Avenue, Brighton, dying 5 January 1970 (Administration Brighton 23 Mar 1970, £700).",
+      "1949–1981 BRIGHTON HUSBANDS SOLVED (300-DPI PROBATE AUDIT): Violet's first husband, [[robert_b_pickworth|Robert Broughton Pickworth]] (1858–1949), was a Lambeth-born retired insurance company cashier formerly of 59 Fordwych Road, Cricklewood who retired to Brighton and died at Brighton General Hospital on 1 March 1949 aged 90 leaving a modest £198 18s. 3d. to Violet at 17 Clifton Road, Brighton (her address on [[stella_bedford|Stella]]'s August 1950 probate grant). Her second husband, [[charles_george_robinson|Charles George Robinson]] (10 June 1896 – 23 August 1981), died intestate at 67 Edburton Avenue, Brighton leaving £31,002 — verified via 300-DPI bitmap inspection of the 1981 HMCTS scan (correcting an earlier OCR misreading of an ink speck on the £ sign as '£31,002'), representing a normal 1981 Brighton home rather than a hidden fortune."
     ],
     "parents": [
       "walter_bedford",
@@ -2665,6 +2694,22 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/meurchin_la_bassee_canal.jpg",
         "caption": "Archival war photograph of a destroyed bridge along the La Bassée Canal, northern France — evoking the exposed canal approaches where 2nd Lt. Derrick George Calvert held his 25mm anti-tank gun on 26 May 1940."
+      },
+      {
+        "src": "photos/historical/iwm_f4117_2nd_essex_25mm_meurchin_1940.jpg",
+        "caption": "IMPERIAL WAR MUSEUM (IWM F 4117 · 27 APRIL 1940) · Men of Derrick's own 2nd Battalion, The Essex Regiment manning their dug-in 25mm Hotchkiss SA 34 anti-tank gun at Meurchin, northern France — photographed just 13 days before the German invasion and 29 days before Derrick's anti-tank platoon knocked out a lead German armoured vehicle on the La Bassée Canal."
+      },
+      {
+        "src": "photos/historical/mv_adda_1922_elder_dempster.jpg",
+        "caption": "ELDER DEMPSTER LINE · M.V. Adda (1922, 7,816 GRT) — the exact liner aboard which Derrick George Calvert sailed from Liverpool to Takoradi, Gold Coast on 18 August 1937 (later torpedoed by U-107 in June 1941)."
+      },
+      {
+        "src": "photos/historical/iwm_d26811_ss_banfora_troopship.jpg",
+        "caption": "IMPERIAL WAR MUSEUM (IWM D 26811) · Troopship SS / HMT Banfora (Elder Dempster managed) — the exact vessel that rushed Derrick's 2nd Bn. Bedfordshire & Hertfordshire Regiment from Taranto, Italy to Athens (13–15 December 1944)."
+      },
+      {
+        "src": "photos/historical/iwm_na20515_athens_dec1944_troops.jpg",
+        "caption": "IMPERIAL WAR MUSEUM (IWM NA 20515 · DECEMBER 1944) · British troops taking cover on an Athens street corner beneath KKE/ELAS graffiti during the bitter Dekemvriana urban fighting in which Capt. Derrick Calvert fell on 28 December 1944."
       }
     ],
     "locations": [
@@ -2699,7 +2744,8 @@ window.HERITAGE_PEOPLE = [
       "1940 WOUNDED RECORD (TNA WO 417/2): War Office Casualty List No. 361 (15 November 1940) records 'A/Capt. D. G. Calvert (96685), Essex Regiment — Home. Wounded.' following the 1940 campaign, before his later deployment to Egypt, Italy (Monte Cassino & Gothic Line), and Greece.",
       "Just 59 days after daughter [[tessa_mary_calvert|Tessa]] was born, War Diary WO 170/1358 catches Lt. Calvert on the night of 17/18 May 1944 at Monte Cassino leading a ferocious 5-yard ambush on Route 6 — striding forward into the dark with one soldier and a Thompson submachine gun to bring back one wounded enemy and three German POWs (War Diary timestamps 0036–0200 hrs). Rushed to Greece on SS Banfora in December 1944 during the Dekemvriana, Temporary Captain Derrick Calvert was mortally wounded on 28 December 1944 fighting ELAS 1st Army Corps in Drougouti/Katsipodi, Athens. Buried at Phaleron War Cemetery (18.B.5), his headstone bears Mary's aching words: 'WE LOVED HIM SO — MOURNED BY WIFE MARY, DAUGHTER TESSA MARY AND ALL RELATIVES.'",
       "HISTORICAL INTERSECTIONS — ERWIN ROMMEL (MAY 1940) & WINSTON CHURCHILL (DEC 1944): On 26 May 1940 on the La Bassée Canal at Meurchin, Derrick's anti-tank action took place on the exact canal perimeter being forced on 26–27 May by Major-General Erwin Rommel's 7th Panzer Division ('Ghost Division' — earning Rommel his Knight's Cross on 27 May), two years before Rommel's Afrika Korps killed Derrick's youngest brother [[aubrey_cecil_calvert|Aubrey]] at Gazala! Even more uncannily, on Christmas Day 25 December 1944 Prime Minister Winston Churchill flew secretly into besieged Athens aboard HMS Ajax, narrowly escaped an ELAS ton-of-TNT sewer bomb beneath the Hotel Grande Bretagne, and chaired the emergency Athens peace conference there from 26 to 28 December 1944 — the exact closing day (28 December 1944) that Capt. Derrick George Calvert was killed in action fighting ELAS in those very streets.",
-      "1945 PROBATE GRANT: The 1945 Principal Probate Registry Calendar records Administration (with Will) of Capt. Derrick George Calvert granted at Llandudno on 12 April 1945 to his widow [[mary_macklam|Mary Calvert]], Effects £230 (printing a clerical \"20 December 1944\" war-service date, whereas CWGC and Phaleron War Cemetery confirm his death in action in Athens on 28 December 1944)."
+      "1945 PROBATE GRANT: The 1945 Principal Probate Registry Calendar records Administration (with Will) of Capt. Derrick George Calvert granted at Llandudno on 12 April 1945 to his widow [[mary_macklam|Mary Calvert]], Effects £230 (printing a clerical \"20 December 1944\" war-service date, whereas CWGC and Phaleron War Cemetery confirm his death in action in Athens on 28 December 1944).",
+      "THE THREE ELDER DEMPSTER SHIPS, 35TH BIRTHDAY PROMOTION & MODERN ATHENS STREETS: Remarkably, ALL THREE ships of Derrick's adult voyages were managed by Liverpool's Elder Dempster Lines: his outbound Gold Coast liner M.V. Adda (1922; later torpedoed by U-107 off Freetown, 8 June 1941), his return liner M.V. Apapa (1927; bombed and sunk by a Fw 200 Condor off Ireland, 15 Nov 1940), and even his final December 1944 troopship from Taranto to Athens, HMT Banfora (seized Vichy liner placed under Elder Dempster Lines wartime management!). Colonial 1937–38 Gold Coast records place Derrick and his two-way co-passenger A. N. Bennett ('Alluvial Mining Assistant') squarely in Takoradi's booming alluvial gold & diamond corridor (led by Bremang Gold Dredging / Gold Coast Selection Trust on the Ankobra & Offin rivers, CAST diamonds at Akwatia, and Tano Gold Dredging). A second London Gazette notice (Issue 36695, p. 4207) confirms his War Substantive Lieutenant promotion took effect on 25 August 1944 — his 35th birthday — four months before he fell fighting ELAS on 28 December 1944 in Drougouti (modern Neos Kosmos, between Syngrou and Vouliagmenis Avenues south of the Fix Brewery) and Katsipodi (modern Dafni)."
     ],
     "parents": [
       "george_calvert",
@@ -2776,6 +2822,22 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/derry_toms_roof_gardens.jpg",
         "caption": "The famous Spanish & Tudor Roof Gardens atop Derry & Toms, 99 Kensington High Street — six storeys directly above the Stationery Department where Mary Macklam worked in the 1930s."
+      },
+      {
+        "src": "photos/clippings/hmcts_1961_mary_calvert_baker_will_p2_sig.jpg",
+        "caption": "PRIMARY WILL · Mary Calvert Baker's original Will (23 October 1961, page 2) showing her own handwritten signature 'Mary Calvert Baker' and personally initialled Clause 8 leaving her entire estate to daughter Tessa Mary Ogilvie Calvert."
+      },
+      {
+        "src": "photos/clippings/hmcts_1961_mary_calvert_baker_will_p1.jpg",
+        "caption": "PRIMARY WILL · Mary Calvert Baker's original Will (23 October 1961, page 1), bequeathing all household belongings, keepsakes, and residue to Tessa Mary Ogilvie Calvert absolutely."
+      },
+      {
+        "src": "photos/clippings/hmcts_1963_mary_calvert_baker_grant.jpg",
+        "caption": "PRIMARY PROBATE GRANT · Principal Probate Registry (26 November 1963): Mary Baker otherwise Mary Calvert Baker otherwise Mary Calvert of 30 Bardwell Court, St Albans, single woman, died 6 March 1963 at St Mary's Hospital, Paddington (£484 13s. 3d. gross / £421 12s. 5d. net)."
+      },
+      {
+        "src": "photos/historical/st_albans_1906_street_abbey.jpg",
+        "caption": "HISTORIC ST ALBANS · Vintage street view looking past the Clock Tower toward St Albans Abbey — near Broadway Chambers, St Peter's Street where Mary signed her 1961 will."
       }
     ],
     "locations": [
@@ -2791,7 +2853,8 @@ window.HERITAGE_PEOPLE = [
     "bio": [
       "Born at Hill Top, Esh on 27 February 1911 to [[james_macklam|James Macklam]] and Marie Tobin, spirited young Mary struck out alone for West London around age sixteen, working in the Stationery Department of Kensington High Street's dazzling Art Deco flagship Derry & Toms.",
       "The original 1939 Register scan locates her at 67 Eardley Crescent, Earl's Court as a 'Shop Assistant (Stationery Dept.)' — charmingly shaving three years off her age ('27th Feb. 14') and carrying a wartime National Registration update stamped 'See YAMA 1688111 17-4-42' (just above her housemate's Brompton Hospital A.R.P. entry), living barely 1.5 miles from St Mary's Hospital, Paddington during Sir Alexander Fleming's August 1942 penicillin breakthrough. She married [[derrick_george_calvert|Capt. Derrick George Calvert]] in Kensington (Q2 1943), gave birth to [[tessa_mary_calvert|Tessa]] in Berkhamsted (20 March 1944), and was widowed nine months later when Derrick fell in Athens.",
-      "She remarried Alan Baker in Q1 1947 (later divorcing, styled 'single woman' in probate) and made her home at 30 Bardwell Court, St Albans. Mary passed away on 6 March 1963, aged 52, at St Mary's Hospital, Paddington."
+      "She remarried Alan Baker in Q1 1947 (later divorcing, styled 'single woman' in probate) and made her home at 30 Bardwell Court, St Albans. Mary passed away on 6 March 1963, aged 52, at St Mary's Hospital, Paddington.",
+      "PAID HMCTS WILL & SIGNATURE (SIGNED 23 OCTOBER 1961 · PROVED 26 NOVEMBER 1963): Mary's original will — drafted by St Albans & Strand solicitors Woolley, Tyler & Bury (Charles John Gordon Woolley [1914–1965] & St Albans-born Peter George Harrup [1935–2017]) and bearing her own graceful handwritten signature 'Mary Calvert Baker' — proves that even after remarrying and divorcing Alan Baker, she kept Derrick's surname 'Calvert' woven into her own name. She left 100% of her household keepsakes and entire estate (£484 13s. 3d. gross / £421 12s. 5d. net) outright to her nineteen-year-old daughter [[tessa_mary_calvert|Tessa Mary Ogilvie Calvert]], adding a personally initialled ('MCB') Clause 8 so there could never be misunderstanding: 'I have not made provision for my daughter Rosemary Anne Baker as she is being adequately provided for by her Father my former Husband.'"
     ],
     "parents": [
       "james_macklam"
@@ -7780,6 +7843,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/overnight_thomas_aris_1855_death.jpg",
         "caption": "PRIMARY CLIPPING · Dover Telegraph (25 Aug 1855, p. 8): 'Aug. 13, of apoplexy, Mr. Thomas Aris, Governor of Sandwich Prison, aged 55 years.'"
+      },
+      {
+        "src": "photos/historical/canterbury_st_augustines_gaol.jpg",
+        "caption": "EAST KENT BRIDGE · Entrance to St. Augustine's Prison, Longport, Canterbury — governed by kinsman Samuel Aris from December 1808 to c.1821, just 12 miles from Thomas Aris's Sandwich Borough Gaol."
       }
     ],
     "locations": [
@@ -7792,7 +7859,8 @@ window.HERITAGE_PEOPLE = [
       "Kentish newspapers pin down both his exact death and his wife's official role: the Dover Telegraph (25 August 1855, p. 8) announces 'Aug. 13, of apoplexy, Mr. Thomas Aris, Governor of Sandwich Prison, aged 55 years' (fixing his birth around 1800), while the Kent Herald (18 October 1855, p. 3) confirms that Mrs. Aris served officially alongside him as Matron of Sandwich Gaol. Earlier Quarter Sessions and Assizes reports (1830, 1841, 1843) record Thomas testifying as gaoler. (Note: he is entirely distinct from his namesake Thomas Aris, Governor of Coldbath Fields Prison in London, 1797–1839.)",
       "EXACT DEATH & COLDBATH FIELDS DYNASTY LINK: Dover Telegraph (25 Aug 1855, p. 8) records: 'Aug. 13, of apoplexy, Mr. Thomas Aris, Governor of Sandwich Prison, aged 55 years.' TNA HO 18/137/51 (1844) records his transfer of insane prisoner Edward Curling to Hoxton House Asylum, while HO 18/86/36 (1842) cites 'William Aris, keeper of Sandwich Gaol.' Born c.1800 in Clerkenwell during the tenure of notorious Coldbath Fields Governor [[thomas_aris_coldbath_1742|Thomas Aris]] (1790–1810).",
       "TNA ROYAL NAVY CONFIRMATION (ADM 139/348/34723): His son [[john_aris_rn_1843|John Harris Aris]]'s 1857 Royal Navy engagement paper explicitly records his birthplace as \"In the Sandwich Jail, of which his Father was Governor\", witnessed by Rector Horace Gilder of St Peter's, Sandwich.",
-      "CLERKENWELL ORIGIN & THE SIX-MAN ARIS PRISON-GOVERNOR DYNASTY (1794–1855): The 1851 Census at Sandwich Gaol (Knight Rider St, HO107/1631/168/42) reveals Thomas Aris was born c.1804 in Clerkenwell, Middlesex — the exact London parish of Coldbath Fields Prison, where famous Governor Thomas Aris (c.1742–1839) established what Sir Francis Burdett called in the House of Commons (3 Jul 1812) \"a sort of family compact of the business\"! TNA Home Office records trace SIX Aris men running prisons from Clerkenwell to Kent: Thomas (Coldbath Fields 1794–1810), sons James (1800) & Daniel (HO 42/108/52), Benjamin (Clerkenwell New Prison 1800), Samuel (Keeper of St Augustine’s Gaol, Canterbury 1809–21), and William (1842) alongside our Thomas Aris at Sandwich Gaol (HO 18/137/51, 26 Jul 1844). Married [[emily_hall_aris|Emily Hall]] on 2 July 1832 at St Clement, Sandwich; died suddenly in office of apoplexy on 13 August 1855 aged 55 (Dover Telegraph, 25 Aug 1855)."
+      "CLERKENWELL ORIGIN & THE SIX-MAN ARIS PRISON-GOVERNOR DYNASTY (1794–1855): The 1851 Census at Sandwich Gaol (Knight Rider St, HO107/1631/168/42) reveals Thomas Aris was born c.1804 in Clerkenwell, Middlesex — the exact London parish of Coldbath Fields Prison, where famous Governor Thomas Aris (c.1742–1839) established what Sir Francis Burdett called in the House of Commons (3 Jul 1812) \"a sort of family compact of the business\"! TNA Home Office records trace SIX Aris men running prisons from Clerkenwell to Kent: Thomas (Coldbath Fields 1794–1810), sons James (1800) & Daniel (HO 42/108/52), Benjamin (Clerkenwell New Prison 1800), Samuel (Keeper of St Augustine’s Gaol, Canterbury 1809–21), and William (1842) alongside our Thomas Aris at Sandwich Gaol (HO 18/137/51, 26 Jul 1844). Married [[emily_hall_aris|Emily Hall]] on 2 July 1832 at St Clement, Sandwich; died suddenly in office of apoplexy on 13 August 1855 aged 55 (Dover Telegraph, 25 Aug 1855).",
+      "1839 INSPECTORS OF PRISONS PORTRAIT & CANTERBURY BRIDGE: Kinsman Samuel Aris bridged the family from Clerkenwell to East Kent as First Governor of St. Augustine's County Gaol, Canterbury (1808–1821, £200/yr; Neild 1812, HO 42/99/70, HO 44/10/55), just 12 miles from Sandwich. When Clerkenwell-born Thomas Aris opened the brand-new 16-cell radial Sandwich Borough Gaol in May 1831 (serving until his sudden apoplexy death on 13 August 1855), the 1839 Report of the Inspectors of Prisons shows him consciously reacting against Coldbath Fields' infamous turnkey scandals: he refused to hire any turnkey or prisoner-trustee ('prefers trusting to his own vigilance'), kept honest scales so inmates could check their bread weight, lived in the central hub where 'he can hear in his apartment at night any knock upon the walls or cell doors', and had his wife [[emily_hall_aris|Matron Emily Aris]] personally attend all female prisoners."
     ],
     "parents": [],
     "sources": [],
@@ -9535,7 +9603,8 @@ window.HERITAGE_PEOPLE = [
       "Born 1 January 1827 in Daventry / Preston Capes, Mary Ann Faulkner married Everdon carrier George Murcott (1824–1899) at Preston Capes on 15 January 1849. On 9 March 1856 they sailed aboard the immigrant ship *Emma Colvin* with over forty Northamptonshire neighbours, landing at Nelson, New Zealand on 23 June 1856.",
       "Settling in Waimea East, Aniseed Valley, and Brightwater, Mary Ann died young c.1865–67, leaving four children ([[thomas_lucy_murcott_nz|Thomas, William, Mary Ann Stratford & Lucy Anna]]) who founded a thriving South Island pioneer dynasty.",
       "1856 EMMA COLVIN VOYAGE & MOONLIT CREEK-STONE HOMESTEAD (PAPERS PAST NZ): Sailed from London with husband George Murcott and young son William (b. 4 Aug 1850, Weedon, Daventry) aboard the 558-ton barque Emma Colvin, landing at Nelson, New Zealand on 23 June 1856 (Nelson Examiner, 25 Jun 1856). Settling first at Waimea East and Martin’s mill in Wairoa Gorge, they acquired Crown Land Grants (1861–62) and applied for a 600-acre lease on the River Lee, Aniseed Valley (1873). As son William’s 21 September 1936 Nelson Evening Mail obituary vividly recalled, their first home at Wairoa Gorge was \"a tent surrounded by fern\", then a thatched mud-and-manuka cottage, and finally a stone homestead built from creek stones carried up the hill by moonlight — before Mary Ann died young leaving two young daughters and two sons (George lived until July 1899).",
-      "1856 NELSON EXAMINER DAVENTRY QUOTE & GEORGE MURCOTT'S 1899 FUNERAL: Barely four weeks after barque Emma Colvin (560 tons, Capt. Nicholson) landed 163 steerage immigrants at Nelson on 23 June 1856 (Nelson Examiner 25 Jun 1856 p. 2), a correspondent wrote in the Nelson Examiner (19 July 1856, p. 2): \"A few facts that I have collected from the 'Emma Colvin' immigrants... Publish this, sir, and send it to Daventry and Preston Capes, and you will have half Northampton out.\" George Murcott died at Wairoa Gorge in late July 1899 (Oddfellows funeral notice, General Cameron Lodge, Colonist 1 Aug 1899 p. 2)."
+      "1856 NELSON EXAMINER DAVENTRY QUOTE & GEORGE MURCOTT'S 1899 FUNERAL: Barely four weeks after barque Emma Colvin (560 tons, Capt. Nicholson) landed 163 steerage immigrants at Nelson on 23 June 1856 (Nelson Examiner 25 Jun 1856 p. 2), a correspondent wrote in the Nelson Examiner (19 July 1856, p. 2): \"A few facts that I have collected from the 'Emma Colvin' immigrants... Publish this, sir, and send it to Daventry and Preston Capes, and you will have half Northampton out.\" George Murcott died at Wairoa Gorge in late July 1899 (Oddfellows funeral notice, General Cameron Lodge, Colonist 1 Aug 1899 p. 2).",
+      "FULL LIFE & 1863 BARRIER-REEF SHIPWRECK OF THE 'EMMA COLVIN': Lloyd's Register (1850–1864) reveals the remarkable biography of the ship that carried our Daventry kin to New Zealand. Built in 1847 at Moulmein, Burma out of famed Burmese teak (560 tons, 121 ft long, ON 10768), she was owned in London by Toulmin, Livingston & Co. — partners Calvert Toulmin and Jasper Livingston (a delightful double family-surname echo!). Under Captain Nicholson, she rescued survivors of the 1853 Meridian shipwreck from Mauritius to Sydney, carried 163 steerage emigrants (including 40+ Northamptonshire neighbours!) from London to Nelson in 106 days (9 Mar – 23 Jun 1856), and finally met her end on 12 November 1863 when she struck New Caledonia's outer barrier reef (Umbaï Reef, 50 miles SE of Nouméa) carrying 62 tons of coal and 202 cattle — ship and cargo lost, but every soul saved in the boats."
     ],
     "sources": [
       {
@@ -10705,7 +10774,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Born on **23 August 1947** following [[mary_macklam|Mary Macklam]]'s Q1 1947 Kensington marriage to Alan Baker (Vol 5C, p. 2190), Rosemary Anne Baker was [[tessa_mary_calvert|Tessa Mary Ogilvie Calvert]]'s only sibling — her maternal half-sister.",
-      "Remembered in Tessa's own family notes as having no children, Findmypast's UK Death Index confirms Rosemary Anne Baker passed away in **July 2001** in Hammersmith & Fulham, London, aged 53 (Dist 2601C, Reg HF1C, Entry 136)."
+      "Remembered in Tessa's own family notes as having no children, Findmypast's UK Death Index confirms Rosemary Anne Baker passed away in **July 2001** in Hammersmith & Fulham, London, aged 53 (Dist 2601C, Reg HF1C, Entry 136).",
+      "MARY CALVERT BAKER'S 1961 WILL (CLAUSE 8): In her 23 October 1961 will (personally initialled 'MCB' in the margin), mother [[mary_macklam|Mary Calvert Baker]] explicitly explained why she left her entire modest St Albans estate to [[tessa_mary_calvert|Tessa]]: 'I have not made provision for my daughter Rosemary Anne Baker as she is being adequately provided for by her Father my former Husband.'"
     ],
     "sources": [
       {
@@ -11253,6 +11323,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/overnight_richard_burch_1861_hyde.jpg",
         "caption": "PRIMARY CENSUS · 1861 Census (RG09/2557, Hyde Lane, Hyde): 'Richard Birch, 60, Ironmonger, Gasfitter & Tinplate worker emp 8 men & 1 lad, b. Whalley' with wife Ann, children Sarah, Alfred, George, and 6-year-old granddaughter 'Annie Kay.'"
+      },
+      {
+        "src": "photos/historical/wellcome_power_loom_elevation.jpg",
+        "caption": "VICTORIAN ENGINEERING PLATE · Contemporary mid-19th-century technical elevation of a Lancashire power loom (Wellcome Collection V0024095 — illustrating the exact industrial weaving era of Platt & Burch's 1851 programmable fancy power-loom patent No. 13,677)."
       }
     ],
     "locations": [
@@ -11267,7 +11341,8 @@ window.HERITAGE_PEOPLE = [
       "Even more remarkably, in 1837 'Richard Burch, of Heywood, in the County of Lancaster, Mechanist' secured British Patent No. 7301 for 'Certain improvements in locomotive steam engines to be used either upon rail or other roads; which improvements are also applicable to marine and stationary steam engines' — the ingenious Burch Oscillating-Cylinder Opposed-Piston Steam Locomotive, illustrated in The London Journal of Arts & Sciences (Vol. XI, 1838) and profiled in Douglas Self's Museum of Retro Technology! He signed in person as 'Richard Burch, Gas Engineer' at daughter Jane Elizabeth's 22 December 1864 wedding at St Paul's, Halliwell, Bolton, and probably died in Q1 1870 aged 70 in Stockport RD (the exact district & adjacent page to his tin-plate-worker son Alfred Burch of 46 Hyde Lane, Hyde, d. 4 March 1873).",
       "Findmypast newspaper sweeps (1837–1861) reveal Richard Burch as a three-time Victorian industrial inventor rather than a single-patent mechanist: alongside his February 1837 locomotive steam-engine patent (No. 7301, Morning Advertiser 2 Mar 1837, p. 3), he obtained a second patent in November 1837 for improvements in manufacturing coal gas (Nottingham Journal 8 Dec 1837; Railway Times 19 May 1838), and in August 1851 co-patented power-loom weaving improvements directly alongside famous Oldham machinery titan John Platt (Nottingham Journal 8 Aug 1851, p. 7). Like many pioneering inventors, commercial fortune proved volatile: London Gazette bankruptcy notices in October 1854 and September 1861 record him as a 'bobbin maker and grocer, late of Heywood' and Bury.",
       "OVERNIGHT FULL RECONSTRUCTION: Baptised 8 February 1801 at St Mary & All Saints, Whalley, Lancashire (son of [[john_burch_whalley|John Burch]], Keeper of Broken Brow Turnpike Bar, and [[mary_burch_1775|Mary Burch]], b. c.1775); married [[mrs_burch_hope_1827|Ann Hope]] on 5 July 1827 at Ashton-under-Lyne (wit. James Moss, Daniel Slater). Managed the Heywood Gas Light & Coke Co. (Hooley Bridge), held English (16 Feb 1837 #7301) and Scottish (14 Apr 1837) patents for a 4-cylinder oscillating locomotive without connecting rods (illustrated in London Journal of Arts & Sciences Vol. XI 1838 Plate XV), patented a coal-gas retort damper (2 Nov 1837 #7454), and co-patented an endless tappet-chain fancy power loom with Oldham textile giant John Platt (3 Jul 1851 #13,677). In July 1857 he wrote a signed technical letter to The Engineer (24 Jul 1857, p. 60) recalling George Stephenson's 1829 Rocket era 'as if only yesterday.' Enumerated at Hyde Lane, Hyde in 1861 (ironmonger, gasfitter & tinplate worker employing 8 men and 1 lad, visited by 6-year-old granddaughter Annie Kay), he died Q1 1870 in Stockport aged 70 (8A/16); his widow Ann retired to Witton Street, Northwich (d. Apr 1875 aged 70).",
-      "OFFICIAL PATENT OFFICE GRANTS (1837 & 1851) — CO-PATENTED WITH JOHN PLATT OF OLDHAM: Bennet Woodcroft's official Patent Office Chronological Index preserves verbatim all three pre-1852 grants to Geoff's 2× great-grandfather: (1) Patent 7301 (16 Feb 1837, \"mechanist\" — locomotive, marine & stationary steam engines); (2) Patent 7454 (2 Nov 1837, \"engineer\" — manufacturing gas from coal); and (3) Patent 13,677 (3 July 1851 — \"John Platt, of Oldham, engineer, and Richard Burch, of Heywood, manager — Certain improvements in looms for weaving\"), partnering directly with John Platt (co-founder of Platt Brothers, the world's largest Victorian textile-machinery manufacturer)!"
+      "OFFICIAL PATENT OFFICE GRANTS (1837 & 1851) — CO-PATENTED WITH JOHN PLATT OF OLDHAM: Bennet Woodcroft's official Patent Office Chronological Index preserves verbatim all three pre-1852 grants to Geoff's 2× great-grandfather: (1) Patent 7301 (16 Feb 1837, \"mechanist\" — locomotive, marine & stationary steam engines); (2) Patent 7454 (2 Nov 1837, \"engineer\" — manufacturing gas from coal); and (3) Patent 13,677 (3 July 1851 — \"John Platt, of Oldham, engineer, and Richard Burch, of Heywood, manager — Certain improvements in looms for weaving\"), partnering directly with John Platt (co-founder of Platt Brothers, the world's largest Victorian textile-machinery manufacturer)!",
+      "ALL THREE INDUSTRIAL REVOLUTION PATENTS DECODED VERBATIM: Official UK Patent Office specifications confirm how each of Richard Burch's Heywood inventions worked: (1) UK Patent No. 7301 (16 Feb 1837, London Journal of Arts Vol. XI pp. 352–358) eliminated locomotive connecting rods via four oscillating cylinders driving each wheel directly through a 'ventilator-style' circular multi-port disc valve and a single-lever reversing disc; (2) UK Patent No. 7454 (2 Nov 1837, Gas Abridgments pp. 80–81 — born directly from his work at Heywood Gas Works) inserted an internal iron baffle-plate damper behind the coal-retort mouth, stopping carbon 'baking-up' inside vertical gas pipes while cracking waste coal-tar vapours into extra illuminating gas; and (3) UK Patent No. 13,677 (3 July 1851, Weaving Abridgments pp. 326–327, co-patented with Oldham machinery titan John Platt) created a programmable multi-colour fancy power loom (stripes, checks, ginghams) driven by two synchronized endless tappet-chains automatically switching multi-shuttle drop boxes and warp sheds."
     ],
     "sources": [
       {
@@ -15387,15 +15462,15 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "robert_b_pickworth",
-    "name": "Robert B. Pickworth (m. 1947, Brighton)",
+    "name": "Robert Broughton Pickworth (1858–1949)",
     "shortName": "Robert B. Pickworth",
     "gen": 4,
     "branch": "maternal",
     "direct": false,
-    "dates": "m. Q3 1947, Brighton",
+    "dates": "Q3 1858 – 1 Mar 1949 (aged 90)",
     "roleShort": "Husband of Violet Bedford",
     "relation": "Great-Great-Aunt (Sister of Ideal Rose)",
-    "tagline": "Married [[violet_bedford|Violet Bedford]] in Q3 1947 in Brighton (GRO marriage indices).",
+    "tagline": "Retired insurance company cashier of Cricklewood & 17 Clifton Road, Brighton — first husband of [[violet_bedford|Violet Bedford]] (m. 1947).",
     "photos": [],
     "locations": [
       "lon_25_camden_sq",
@@ -15408,7 +15483,8 @@ window.HERITAGE_PEOPLE = [
       "se_17_clifton_rd_brighton"
     ],
     "bio": [
-      "Married [[violet_bedford|Violet Bedford]] in Q3 1947 in Brighton (GRO marriage indices)."
+      "Born in Lambeth in Q3 1858 to George Pickworth and Sarah Ann Broughton, Robert Broughton Pickworth spent his career in London as an insurance company cashier alongside brother William Herbert Pickworth, living at 59 Fordwych Road, Cricklewood with his first wife Martha Maria Roche (m. 1888; d. 30 Nov 1943 in Brighton).",
+      "In Q3 1947 in Brighton, aged 89, he married 55-year-old [[violet_bedford|Violet Bedford]]. He died at Brighton General Hospital on 1 March 1949 aged 90, leaving a modest estate of £198 18s. 3d. (Administration with Will, Lewes, 15 June 1949) to widow Violet Pickworth at 17 Clifton Road, Brighton."
     ],
     "parents": [],
     "sources": [
@@ -15426,15 +15502,15 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "charles_george_robinson",
-    "name": "Charles George Robinson (£231,002 Estate)",
+    "name": "Charles George Robinson (1896–1981)",
     "shortName": "Charles G. Robinson",
     "gen": 4,
     "branch": "maternal",
     "direct": false,
-    "dates": "20th Century",
+    "dates": "10 Jun 1896 – 23 Aug 1981 (aged 85)",
     "roleShort": "Later Husband of Violet",
     "relation": "Great-Great-Aunt (Sister of Ideal Rose)",
-    "tagline": "Later husband of [[violet_bedford|Violet Bedford]] (who left a £231,002 estate in Sussex/London).",
+    "tagline": "Second husband of [[violet_bedford|Violet Bedford]] (m. 1961, Brighton) — resided at 67 Edburton Avenue, Brighton (£31,002 estate).",
     "photos": [],
     "locations": [
       "lon_25_camden_sq",
@@ -15447,7 +15523,8 @@ window.HERITAGE_PEOPLE = [
       "se_17_clifton_rd_brighton"
     ],
     "bio": [
-      "Later husband of [[violet_bedford|Violet Bedford]] (who left a £231,002 estate in Sussex/London)."
+      "Born 10 June 1896 (probable birth Q2 1896 Saffron Walden, Essex), Charles George Robinson married 69-year-old widow [[violet_bedford|Violet Pickworth (née Bedford)]] in Brighton in Q3 1961, making their home at 67 Edburton Avenue, Brighton.",
+      "After Violet died on 5 January 1970 (estate £700), Charles lived on at 67 Edburton Avenue until his death on 23 August 1981 aged 85. Direct 300-DPI pixel inspection of the 1981 HMCTS Probate Calendar scan confirms his intestate Brighton estate was £31,002 (correcting an earlier OCR misread caused by an ink speck over the £ sign)."
     ],
     "parents": [],
     "sources": [
@@ -17689,7 +17766,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Sailed with wife [[mary_ann_faulkner_murcott|Mary Ann Faulkner]] aboard the Emma Colvin in 1856 to pioneer Brightwater, Nelson, New Zealand.",
-      "PAPERS PAST & NORTHANTS BREAKTHROUGH: Baptised 16 Feb 1824 Preston Capes (illegitimate son of [[george_higham_sarah_murcott|Sarah Murcott & George Higham]]); widowed of 1st wife Susanna Owen (1848), wed Mary Ann Faulkner (Q1 1849 Daventry 15/349), and sailed steerage aboard Emma Colvin (560 tons, Capt. Nicholson), arriving Nelson on 23 June 1856 (Nelson Examiner, 25 Jun 1856, p. 2). First recorded on the Nelson Jury Roll 14 Feb 1857; built roads & farmed Wairoa Gorge and Lee Valley until his funeral at Wairoa Gorge on 2 August 1899 (Colonist, 1 Aug 1899, p. 2, General Cameron Lodge I.O.O.F.)."
+      "PAPERS PAST & NORTHANTS BREAKTHROUGH: Baptised 16 Feb 1824 Preston Capes (illegitimate son of [[george_higham_sarah_murcott|Sarah Murcott & George Higham]]); widowed of 1st wife Susanna Owen (1848), wed Mary Ann Faulkner (Q1 1849 Daventry 15/349), and sailed steerage aboard Emma Colvin (560 tons, Capt. Nicholson), arriving Nelson on 23 June 1856 (Nelson Examiner, 25 Jun 1856, p. 2). First recorded on the Nelson Jury Roll 14 Feb 1857; built roads & farmed Wairoa Gorge and Lee Valley until his funeral at Wairoa Gorge on 2 August 1899 (Colonist, 1 Aug 1899, p. 2, General Cameron Lodge I.O.O.F.).",
+      "FULL LIFE & 1863 BARRIER-REEF SHIPWRECK OF THE 'EMMA COLVIN': Lloyd's Register (1850–1864) reveals the remarkable biography of the ship that carried our Daventry kin to New Zealand. Built in 1847 at Moulmein, Burma out of famed Burmese teak (560 tons, 121 ft long, ON 10768), she was owned in London by Toulmin, Livingston & Co. — partners Calvert Toulmin and Jasper Livingston (a delightful double family-surname echo!). Under Captain Nicholson, she rescued survivors of the 1853 Meridian shipwreck from Mauritius to Sydney, carried 163 steerage emigrants (including 40+ Northamptonshire neighbours!) from London to Nelson in 106 days (9 Mar – 23 Jun 1856), and finally met her end on 12 November 1863 when she struck New Caledonia's outer barrier reef (Umbaï Reef, 50 miles SE of Nouméa) carrying 62 tons of coal and 202 cattle — ship and cargo lost, but every soul saved in the boats."
     ],
     "parents": [],
     "sources": [
@@ -19211,7 +19289,8 @@ window.HERITAGE_PEOPLE = [
     "photos": [],
     "locations": [],
     "bio": [
-      "Last manorial male lord of the Lunel estates (d. 1406, carrying Philip's own given name!), after whom cadet Lunel/Lynnell branches spread across Maidford, Brockhall, Whilton, and Daventry."
+      "Last manorial male lord of the Lunel estates (d. 1406, carrying Philip's own given name!), after whom cadet Lunel/Lynnell branches spread across Maidford, Brockhall, Whilton, and Daventry.",
+      "1379–1391 FARTHINGSTONE MURDER CONSPIRACY CRACKED (TNA SC 8/212/10591, SC 8/215/10727 & CPR RICHARD II): Direct National Archives & Patent Roll extraction uncovered a previously missed FIRST Royal Commission on 12 February 1379 (CPR Ric. II Vol. I p. 359 — pushing Giles de Brunnesleye's murder back to 1378/79 and placing Richard Wedevill of Grafton Regis, great-grandfather of Queen Elizabeth Woodville, on King Richard II's inquiry panel!). Both Anglo-Norman petitions reveal Giles's sister Nichola accusing Katherine Lunel, her new husband Henry de Sydenhale of Tanworth-in-Arden (whose chilling Warwickshire coat of arms bore three severed silver right hands on a blood-red shield!), Farthingstone parson Henry Beek (unmasked as Sir Henry de Botheby alias Beek, who escaped hanging and became Rector of Stowe Nine Churches in 1407!), Thomas Tewe of Welton, and John fitz Raaf of Kislingbury of murdering Giles, framing Nichola into Northampton Castle gaol, stealing her 20s. horse, smashing open her charter chest, and hounding her with debt lawsuits into May 1390 (Close Roll, William Mallory). Why did Katherine and Henry escape Richard II's justice? TNA SC 8/181/9021 reveals kinsman/heir Thomas Sydenhale (who inherited Farthingstone in 1414–1426) was a royal valet serving Queen Anne of Bohemia for seven years and Queen Isabella directly inside King Richard II's court!"
     ],
     "parents": [],
     "sources": [],
@@ -20282,11 +20361,13 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Clerkenwell Prison Governor (Coleridge/Southey)",
     "relation": "Probable kinsman of Sandwich Gaol's Thomas Aris",
     "kinship": "Probable kinsman of Thomas Aris Sr.",
-    "tagline": "Notorious Governor of Coldbath Fields Prison, Clerkenwell (1790–1810) immortalized in Coleridge & Southey's The Devil's Thoughts (1799) and oldest Royal Maundy recipient (1839–40, aged ~98) — probable senior kinsman of Clerkenwell-born Sandwich Gaol Governor [[thomas_aris_sr_sandwich|Thomas Aris Sr.]].",
+    "tagline": "Notorious Governor of Coldbath Fields Prison, Clerkenwell (1794–1810) immortalized in James Gillray's 1799 etching & Coleridge's The Devil's Thoughts, and oldest Royal Maundy recipient (1839–40, aged ~98) — probable senior kinsman of Clerkenwell-born Sandwich Gaol Governor [[thomas_aris_sr_sandwich|Thomas Aris Sr.]].",
     "bio": [
       "Governed the Middlesex House of Correction at Coldbath Fields, Clerkenwell from c.1790 until dismissal in Oct 1810 (investigated by Sir Francis Burdett; employed sons including Goldsmiths apprentice Daniel Aris of Cold Bath Square as turnkeys; adjacent to Benjamin Aris at Clerkenwell New Prison, TNA HO 42/50). Satirized by Coleridge & Southey (1799): 'As he passed through Coldbath Fields he look'd / At a solitary cell; / And he was well-pleased, for it gave him a hint / For improving the prisons of Hell.'",
       "Lived into his late nineties on Webber Row, Southwark, receiving the Royal Maundy Alms in 1839 (aged 97) and 1840 ('nearly in the hundredth year of his age'). While direct baptism proof remains to be located, the rare surname, Clerkenwell birthplace, and hereditary prison-governor calling strongly link Sandwich Gaol's [[thomas_aris_sr_sandwich|Thomas Aris Sr.]] (b. c.1800 Clerkenwell) to this exact Clerkenwell Aris dynasty.",
-      "OLD BAILEY PRIMARY TRANSCRIPTS (1802–1813): Three newly verified Old Bailey trials illuminate the Clerkenwell Aris prison dynasty: (1) t18020428-50 (28 Apr 1802), \"JAMES ARIS sworn: I am son to Mr. Aris, who keeps the Cold Bathfields-prison\"; (2) t18050918-30 (18 Sep 1805), manslaughter trial over the fatal assault on Benjamin Aris near Lincoln's Inn Fields (d. 12 Sep 1805, St Bartholomew's Hospital); and (3) t18130407-23 (7 Apr 1813), sworn examination revealing that after Thomas Aris Senior was displaced as Governor of Coldbath Fields in 1810, a dramatic paternity & maintenance dispute reached the Old Bailey (with Sarah Evans acquitted)."
+      "OLD BAILEY PRIMARY TRANSCRIPTS (1802–1813): Three newly verified Old Bailey trials illuminate the Clerkenwell Aris prison dynasty: (1) t18020428-50 (28 Apr 1802), \"JAMES ARIS sworn: I am son to Mr. Aris, who keeps the Cold Bathfields-prison\"; (2) t18050918-30 (18 Sep 1805), manslaughter trial over the fatal assault on Benjamin Aris near Lincoln's Inn Fields (d. 12 Sep 1805, St Bartholomew's Hospital); and (3) t18130407-23 (7 Apr 1813), sworn examination revealing that after Thomas Aris Senior was displaced as Governor of Coldbath Fields in 1810, a dramatic paternity & maintenance dispute reached the Old Bailey (with Sarah Evans acquitted).",
+      "JAMES GILLRAY'S 1799 CARICATURE, COLERIDGE'S POEM & PARLIAMENTARY SCANDALS (1794–1810): Originally a Clerkenwell baker at 5 Rosamond Street (Sun Fire policies 1790–91) who also insured property near the Old Globe, Mile End in 1802 (uncannily foreshadowing where [[thomas_aris|Thomas Aris Jr.]] & [[stella_bedford|Stella Bedford]] lived sixty years later!), Thomas Aris took over Coldbath Fields House of Correction in April 1794. By 1798 Londoners nicknamed it 'the English Bastille' — immortalized by James Gillray's famous 16 January 1799 etching 'Citizens Visiting the Bastille' (depicting Aris himself as a burly key-toting gaoler confronting MP Sir Francis Burdett at the studded gate) and by Coleridge & Southey's 1799 satire 'The Devil's Thoughts': 'As he went through Cold-Bath Fields he saw / A solitary cell; / And the Devil was pleased, for it gave him a hint / For improving his prisons in Hell.'",
+      "HOME OFFICE, OLD BAILEY & THE 1810 BANK OF ENGLAND ESCAPE: Home Office files show Aris guarding state prisoners Col. Edward Marcus Despard, United Irishmen, Nore mutineers, and Urban Metcalf — who had thrown a knife at King George III at Weymouth theatre and went 'raving mad' in Aris's cells (HO 42/79/45, June 1804) — while the future King William IV (Duke of Clarence) corresponded directly with him (HO 42/50/154). Surviving two Royal Commissions despite admitting he borrowed money from prisoners and beat inmates, Aris finally fell in August–October 1810 when Bank of England forger Robert Roberts escaped through nine unlocked doors after an inmate overheard Aris's son Daniel Aris whispering with Roberts in the night (HO 42/108/52) — prompting the Gentleman's Magazine to report 'All the family of the Arises have been discharged.' Three years later, Old Bailey trial t18130407-23 (7 Apr 1813) further exposed Aris's secret relationship with Sarah Evans, mother of five children by him whose half-guinea weekly allowance he cut off upon dismissal."
     ],
     "locations": [
       "lon_coldbath_fields_clerkenwell"
@@ -20295,7 +20376,20 @@ window.HERITAGE_PEOPLE = [
     "sources": [
       "TNA TS 11/1066/4908, HO 42/50; Morning Post 30 Oct 1810; London Evening Standard 29 Mar 1839"
     ],
-    "photos": []
+    "photos": [
+      {
+        "src": "photos/historical/gillray_1799_coldbath_bastille_aris.jpg",
+        "caption": "MUSEUM PRINT · James Gillray, 'Citizens Visiting the Bastille' (16 January 1799, British Museum 1868,0808.6813): Depicting Governor Thomas Aris himself — key-carrying gaoler at the iron-studded gate of Coldbath Fields — refusing entry to Sir Francis Burdett."
+      },
+      {
+        "src": "photos/historical/coldbath_fields_1798_rijksmuseum.jpg",
+        "caption": "CONTEMPORARY PRINT · 'A View of the House of Correction in Cold Bath Fields' (European Magazine, 1 September 1798, Rijksmuseum RP-P-2018-2112), drawn at the exact height of Thomas Aris's governorship with St Paul's dome on the skyline."
+      },
+      {
+        "src": "photos/historical/coldbath_fields_1808_rowlandson_yard.jpg",
+        "caption": "AQUATINT · Ackermann's Microcosm of London (1808, Rowlandson & Pugin): Inside the yard of Coldbath Fields Prison during Thomas Aris's final years as Governor."
+      }
+    ]
   },
   {
     "id": "emily_elizabeth_aris_1835",

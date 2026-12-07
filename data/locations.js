@@ -1140,7 +1140,7 @@ window.HERITAGE_LOCATIONS = [
       "Tessa Calvert-Linnell (Tessa (mother of Philip & Kristian))",
       "Rosemary Anne Baker (Tessa's half-sister)"
     ],
-    "summary": "Final St Albans home address of Mary Macklam (Mary Baker otherwise Mary Calvert) recorded on her November 1963 probate grant.",
+    "summary": "St Albans home of Mary Macklam / Calvert / Baker (1911–1963), where she lived following her divorce from Alan Baker; named on her 23 October 1961 will (signed 'Mary Calvert Baker', leaving 100% of her £484 estate outright to daughter Tessa Mary Ogilvie Calvert) and 26 November 1963 London probate grant.",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.74819,-0.33942",
     "precision": "building",
     "confidence": "[CONFIRMED]",
@@ -1358,7 +1358,7 @@ window.HERITAGE_LOCATIONS = [
     "people": [
       "Violet Bedford (Tessa's great-aunt)"
     ],
-    "summary": "Brighton residence of Ideal Rose's sister Violet Robinson (d. 5 Jan 1970) and her second husband Charles George Robinson, who later died intestate here in 1981 leaving £231,002.",
+    "summary": "Brighton residence of Ideal Rose's sister Violet Robinson (d. 5 Jan 1970) and her second husband Charles George Robinson, who later died intestate here in 1981 leaving £31,002.",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.84256,-0.13625",
     "precision": "building",
     "confidence": "[CONFIRMED]",
@@ -8053,7 +8053,7 @@ window.HERITAGE_LOCATIONS = [
     "people": [
       "Violet Bedford (Tessa's great-aunt)"
     ],
-    "summary": "Brighton terrace where Violet Bedford's husband resided before his death at Brighton General Hospital on 1 March 1949.",
+    "summary": "Brighton home of retired insurance company cashier Robert Broughton Pickworth (d. 1 Mar 1949 aged 90, £198 18s. 3d.) and his widow Violet Pickworth (née Bedford), recorded at this exact address on Stella Bedford's 25 August 1950 Winchester probate grant.",
     "precision": "rooftop",
     "verified_by": "ArcGIS PointAddress (score 99.19) -> 17 Clifton Road, Montpelier, Brighton and Hove, Brighton, East Sussex, England, BN1 3HN",
     "people_links": [
@@ -10800,7 +10800,7 @@ window.HERITAGE_LOCATIONS = [
     "people": [
       "Capt. Derrick Calvert (Tessa's father)"
     ],
-    "summary": "Southern Athens quarters where 2nd Bn. Beds & Herts fought house-to-house against ELAS 1st Army Corps and where 35-year-old Capt. Derrick George Calvert was mortally wounded on 28 December 1944.",
+    "summary": "Southern Athens districts — Drougouti (modern Neos Kosmos, bounded by Syngrou & Vouliagmenis Avenues south of the Fix Brewery) and Katsipodi (modern Dafni) — assaulted at dawn on 28 December 1944 by 10th Infantry Brigade / 2nd Bn. Bedfordshire & Hertfordshire Regiment during the Dekemvriana, where Capt. Derrick George Calvert was mortally wounded.",
     "precision": "rooftop",
     "verified_by": "Gazetteer/Historic Exact",
     "people_links": [
@@ -14301,7 +14301,7 @@ window.HERITAGE_LOCATIONS = [
         "branch": "maternal"
       }
     ],
-    "summary": "Site of the Middlesex House of Correction governed from 1790 to 1810 by Thomas Aris (c.1742–post-1840) — satirised by Coleridge & Southey in The Devil's Thoughts (1799) — and adjacent to Clerkenwell New Prison (Benjamin Aris, HO 42/50) and the birthplace of Sandwich Gaol Governor Thomas Aris Sr.",
+    "summary": "Notorious Middlesex House of Correction ('The English Bastille') governed by Thomas Aris Sr. (Apr 1794 – Oct 1810), lampooned in James Gillray's 1799 caricature 'Citizens Visiting the Bastille' and Coleridge & Southey's 'The Devil's Thoughts', where Aris and his sons were finally dismissed after Bank of England forger Robert Roberts escaped through nine unlocked doors in August 1810.",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.525722,-0.110023",
     "precision": "rooftop",
     "confidence": "high",
@@ -16509,5 +16509,215 @@ window.HERITAGE_LOCATIONS = [
     "precision": "verified",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.41630,0.74380",
     "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.41630,0.74380"
+  },
+  {
+    "id": "se_dysart_woodlands_grove_weybridge",
+    "name": "\"Dysart\", Woodlands Grove, Weybridge, Surrey KT13",
+    "region": "Southern & Eastern England, Wales & Cornwall",
+    "lat": 51.36962,
+    "lon": -0.43921,
+    "branch": "maternal",
+    "people": [
+      "Sweet Patience Bedford (Tessa's great-aunt)"
+    ],
+    "people_links": [
+      {
+        "id": "sweet_patience_bedford",
+        "name": "Sweet Patience Bedford",
+        "kinship": "Tessa's great-aunt",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Affluent Oatlands Park detached house recorded as the residence of 'Patience Bedford, spinster' on her mother Stella Bedford's 25 August 1950 Winchester probate grant — exactly three months after Patience's longtime Weybridge employer Lillian Mabel Stedman died on 26 May 1950.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.36962,-0.43921",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "HMCTS Winchester Grant (25 Aug 1950) + Esri ArcGIS KT13 9",
+    "audit_note": "Woodlands Grove, Oatlands Park, Weybridge KT13 9"
+  },
+  {
+    "id": "lon_125_brecknock_road_n19",
+    "name": "125 Brecknock Road, Tufnell Park, London N19",
+    "region": "London & Greater London",
+    "lat": 51.55352,
+    "lon": -0.13463,
+    "branch": "maternal",
+    "people": [
+      "Alice Aris / 'Stella Bedford' (Tessa's 2× great-grandmother)"
+    ],
+    "people_links": [
+      {
+        "id": "stella_bedford",
+        "name": "Alice Aris / 'Stella Bedford'",
+        "kinship": "Tessa's 2× great-grandmother",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Home of neighbours Florence Kate Thomas (c.1879–1953) and Nellie C. Atkins — 0.6 miles north of 25 Camden Square — who witnessed Stella Bedford's stark three-line homemade will on 12 December 1945.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.55352,-0.13463",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "HMCTS Stella Bedford Will (12 Dec 1945) + Esri ArcGIS N19 5AE (score 99.5)",
+    "audit_note": "125 Brecknock Road, London N19 5AE (exact rooftop)"
+  },
+  {
+    "id": "lon_clements_inn_strand",
+    "name": "5/6 Clement's Inn, Strand, London WC2 (Woolley, Tyler & Bury)",
+    "region": "London & Greater London",
+    "lat": 51.51355,
+    "lon": -0.11443,
+    "branch": "maternal",
+    "people": [
+      "Mary Macklam / Calvert / Baker (Tessa's mother)",
+      "Tessa Mary Ogilvie Calvert (Mother of Philip & Kristian)"
+    ],
+    "people_links": [
+      {
+        "id": "mary_macklam",
+        "name": "Mary Macklam / Calvert / Baker",
+        "kinship": "Tessa's mother",
+        "branch": "maternal"
+      },
+      {
+        "id": "tessa_mary_calvert",
+        "name": "Tessa Mary Ogilvie Calvert",
+        "kinship": "Mother of Philip & Kristian",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Strand headquarters of solicitors Woolley, Tyler & Bury — Charles John Gordon Woolley (1914–1965) and Peter George Harrup (1935–2017) — appointed executors of Mary Calvert Baker's 23 October 1961 will, proving her estate for daughter Tessa on 26 November 1963.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.51355,-0.11443",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "HMCTS Mary Calvert Baker Will & Grant (1961/1963) + Esri ArcGIS WC2A 2AZ",
+    "audit_note": "5/6 Clement's Inn, Strand, London WC2A 2AZ"
+  },
+  {
+    "id": "se_broadway_chambers_st_albans",
+    "name": "Broadway Chambers, St Peter's Street, St Albans, Hertfordshire AL1",
+    "region": "Southern & Eastern England, Wales & Cornwall",
+    "lat": 51.75383,
+    "lon": -0.33706,
+    "branch": "maternal",
+    "people": [
+      "Mary Macklam / Calvert / Baker (Tessa's mother)",
+      "Tessa Mary Ogilvie Calvert (Mother of Philip & Kristian)"
+    ],
+    "people_links": [
+      {
+        "id": "mary_macklam",
+        "name": "Mary Macklam / Calvert / Baker",
+        "kinship": "Tessa's mother",
+        "branch": "maternal"
+      },
+      {
+        "id": "tessa_mary_calvert",
+        "name": "Tessa Mary Ogilvie Calvert",
+        "kinship": "Mother of Philip & Kristian",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "St Albans branch office of Woolley, Tyler & Bury where Mary Calvert Baker signed her last will on 23 October 1961 (witnessed by clerk Evelyn M. Roberts and her St Albans solicitor), leaving all she possessed to daughter Tessa.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.75383,-0.33706",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "HMCTS Mary Calvert Baker Will (23 Oct 1961) + London Gazette 42429 (4 Aug 1961)",
+    "audit_note": "Broadway Chambers, St Peter's Street, St Albans AL1"
+  },
+  {
+    "id": "se_st_augustines_gaol_canterbury",
+    "name": "St. Augustine's County Gaol, Longport, Canterbury, Kent CT1",
+    "region": "Southern & Eastern England, Wales & Cornwall",
+    "lat": 51.27841,
+    "lon": 1.09139,
+    "branch": "maternal",
+    "people": [
+      "Thomas Aris Sr. (Sandwich Gaol Governor) (Tessa's 4× great-grandfather)",
+      "Thomas Aris (Coldbath Fields Governor) (Tessa's Aris dynasty kinsman)"
+    ],
+    "people_links": [
+      {
+        "id": "thomas_aris_sr_sandwich",
+        "name": "Thomas Aris Sr. (Sandwich Gaol)",
+        "kinship": "Tessa's 4× great-grandfather",
+        "branch": "maternal"
+      },
+      {
+        "id": "thomas_aris_coldbath_1742",
+        "name": "Thomas Aris (Coldbath Fields)",
+        "kinship": "Aris dynasty patriarch",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Radial East Kent County Gaol & House of Correction opened in 1808 with kinsman Samuel Aris as its First Governor (14 Dec 1808 – c.1821, £200/yr; Neild 1812, HO 42/99/70, HO 44/10/55) — forming the exact 12-mile East Kent bridge between Clerkenwell Coldbath Fields and Thomas Aris's Sandwich Borough Gaol.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.27841,1.09139",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "James Neild (1812) pp. 113–115 + TNA HO 42/99/70 & HO 44/10/55",
+    "audit_note": "Historic HMP Canterbury / St Augustine's Gaol gate, Longport CT1 1PJ"
+  },
+  {
+    "id": "mid_tanworth_in_arden_sydenhale",
+    "name": "Sidenhales Manor, Tanworth-in-Arden, Warwickshire B94",
+    "region": "Warwickshire & Midlands",
+    "lat": 52.3264,
+    "lon": -1.839,
+    "branch": "paternal",
+    "people": [
+      "House of Lunel / Luvel (Ancient Linnell Roots)",
+      "Philip Lunel (d. 1406, Last Manorial Lord)"
+    ],
+    "people_links": [
+      {
+        "id": "ancient_linnell",
+        "name": "House of Lunel / Luvel",
+        "kinship": "Ancient Linnell Roots",
+        "branch": "ancient"
+      },
+      {
+        "id": "philip_lunel_1406",
+        "name": "Philip Lunel (d. 1406)",
+        "kinship": "Medieval Lunel lord",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "Moated Warwickshire seat of Henry de Sydenhale (whose blood-red arms bore three severed silver right hands), second husband of Katherine Lunel — both accused in King Richard II's 1379–1391 commissions & SC 8 petitions of murdering Katherine's first husband Giles de Brunnesleye at Farthingstone, while kinsman/heir Thomas Sydenhale served seven years as royal valet to Queen Anne of Bohemia.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.32640,-1.83900",
+    "precision": "village",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "VCH Warwickshire Vol. 5 pp. 170–171 + Baker Vol. 1 p. 371 + TNA SC 8/181/9021",
+    "audit_note": "Tanworth-in-Arden, Warwickshire (Sidenhales manor)"
+  },
+  {
+    "id": "world_moulmein_burma_emma_colvin",
+    "name": "Moulmein (Mawlamyine), Myanmar — Shipyard of the 'Emma Colvin' (1847)",
+    "region": "Asia, Empire & Global Voyages",
+    "lat": 16.4905,
+    "lon": 97.6282,
+    "branch": "paternal",
+    "people": [
+      "George Murcott (1824–1899, NZ Pioneer)",
+      "Mary Ann (Faulkner) Murcott (1827–c.1866, NZ)"
+    ],
+    "people_links": [
+      {
+        "id": "george_murcott_nz",
+        "name": "George Murcott",
+        "kinship": "Daventry–NZ collateral kin",
+        "branch": "paternal"
+      },
+      {
+        "id": "mary_ann_faulkner_murcott",
+        "name": "Mary Ann (Faulkner) Murcott",
+        "kinship": "Daventry–NZ Linnell granddaughter",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "Burmese teak shipyard where the 560-ton full-rigged ship Emma Colvin (ON 10768; owned by London firm Toulmin, Livingston & Co. — partners Calvert Toulmin & Jasper Livingston) was built in 1847 before carrying our Daventry Murcott–Faulkner kin to Nelson, New Zealand in 106 days in 1856 and wrecking on New Caledonia's Umbaï Barrier Reef in November 1863 (all hands saved).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.49050,97.62820",
+    "precision": "city",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Lloyd's Register of Shipping (1850–1864) + Mercantile Navy List ON 10768",
+    "audit_note": "Moulmein (Mawlamyine), Tenasserim, Myanmar (historic teak shipyard)"
   }
 ];

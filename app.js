@@ -1162,14 +1162,15 @@
     if (!e.target.closest('.search-wrap')) searchDropdown.classList.add('hidden');
   });
 
-  // ================= VIEW SWITCHING (TREE / MAP / WHY OGILVIE / HEROES / OVERLAPS / THREADS) =================
+  // ================= VIEW SWITCHING (TREE / BEST STORIES / MAP / WHY OGILVIE / HEROES / OVERLAPS / THREADS) =================
   const btnTree = document.getElementById('btn-view-tree');
+  const btnHighlights = document.getElementById('btn-view-highlights');
   const btnMap = document.getElementById('btn-view-map');
   const btnOgilvy = document.getElementById('btn-view-ogilvy');
   const btnHeroes = document.getElementById('btn-view-heroes');
   const btnOverlaps = document.getElementById('btn-view-overlaps');
   const btnThreads = document.getElementById('btn-view-threads');
-  const allModeBtns = [btnTree, btnMap, btnOgilvy, btnHeroes, btnOverlaps, btnThreads].filter(Boolean);
+  const allModeBtns = [btnTree, btnHighlights, btnMap, btnOgilvy, btnHeroes, btnOverlaps, btnThreads].filter(Boolean);
 
   const treeView = document.getElementById('tree-view');
   const mapView = document.getElementById('world-map-view');
@@ -1224,7 +1225,7 @@
     const st = STORIES[storyKey];
     if (!st || !storyView || !storyArticle) return;
 
-    const btnMapByKey = { why_ogilvy: btnOgilvy, heroes: btnHeroes, overlaps: btnOverlaps, threads: btnThreads };
+    const btnMapByKey = { highlights: btnHighlights, why_ogilvy: btnOgilvy, heroes: btnHeroes, overlaps: btnOverlaps, threads: btnThreads };
     setActiveNav(btnMapByKey[storyKey]);
     treeView.classList.add('hidden');
     mapView.classList.add('hidden');
@@ -1277,11 +1278,14 @@
 
     const patCount = (st.blocks || []).filter(b => b.branch === 'paternal').length;
     const matCount = (st.blocks || []).filter(b => b.branch === 'maternal').length;
+    const bothCount = (st.blocks || []).filter(b => b.branch === 'both').length;
+    const allLabel = storyKey === 'highlights' ? 'All Stories' : 'All Threads';
     const filterHtml = st.filterable ? `
-      <div class="story-filter-bar" role="group" aria-label="Filter threads by family side">
-        <button type="button" class="sf-btn active" data-sf="all">All Threads (${(st.blocks || []).length})</button>
-        <button type="button" class="sf-btn sf-pat" data-sf="paternal">Linnell Side (${patCount})</button>
-        <button type="button" class="sf-btn sf-mat" data-sf="maternal">Calvert Side (${matCount})</button>
+      <div class="story-filter-bar" role="group" aria-label="Filter stories by family side">
+        <button type="button" class="sf-btn active" data-sf="all">${allLabel} (${(st.blocks || []).length})</button>
+        <button type="button" class="sf-btn sf-pat" data-sf="paternal">Geoff's Side — Linnell (${patCount})</button>
+        <button type="button" class="sf-btn sf-mat" data-sf="maternal">Tessa's Side — Calvert (${matCount})</button>
+        ${bothCount ? `<button type="button" class="sf-btn" data-sf="both">Both Sides (${bothCount})</button>` : ''}
       </div>
     ` : '';
 
@@ -1327,6 +1331,7 @@
   }
 
   btnTree.addEventListener('click', switchToTree);
+  if (btnHighlights) btnHighlights.addEventListener('click', () => switchToStory('highlights'));
   btnMap.addEventListener('click', switchToMap);
   if (btnOgilvy) btnOgilvy.addEventListener('click', () => switchToStory('why_ogilvy'));
   if (btnHeroes) btnHeroes.addEventListener('click', () => switchToStory('heroes'));
