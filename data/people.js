@@ -201,7 +201,7 @@ window.HERITAGE_PEOPLE = [
       "nth_temple_sowerby",
       "se_norwich_walloon_church",
       "se_holkham_hall",
-      "ire_tipperary_tobin",
+      "ire_doonane_laois",
       "scot_stirling_castle",
       "nw_acorn_bank_temple_sowerby",
       "eu_tournai_walloon",
@@ -1489,16 +1489,21 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "walter_bedford",
-    "name": "Walter Bedford (b. c.1845–65, London)",
+    "name": "Walter Bedford (b. c.1845, Bow, London)",
     "shortName": "Walter Bedford",
     "gen": 3,
     "branch": "maternal",
     "direct": true,
-    "dates": "fl. 1889 – 1899",
+    "dates": "b. c.1845 (Bow) · fl. 1889 – 1899",
     "roleShort": "Commercial Traveller",
     "relation": "Great-Great-Grandfather (Maternal Bedford Line)",
     "tagline": "The elusive Manchester-goods traveller who leased affluent 25 Camden Square beside Royal Academician neighbours — then vanished cleanly before 1901.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/clippings/census_1891_walter_bedford_lawford_rd_46.jpg",
+        "caption": "PRIMARY 1891 CENSUS DIGIT AUDIT · Full-resolution crop of RG12/139/86/32 (25 Lawford Road, St Pancras): Comparing enumerator digits proves Walter Bedford's age is '46' (matching '44', '40', and '6' directly above), ruling out both the mis-indexed '26' and the 1837 Spitalfields mariner."
+      }
+    ],
     "locations": [
       "lon_25_lawford_rd",
       "lon_25_camden_sq",
@@ -1507,7 +1512,8 @@ window.HERITAGE_PEOPLE = [
     "bio": [
       "Walter Bedford lived with [[stella_bedford|Alice Aris]] at 25 Lawford Road, Kentish Town in 1891 — barely 200 yards from Museum House on Caversham Road — working as a Commercial Traveller in Manchester Goods and naming their three daughters with Victorian poetry: [[ideal_rose_bedford|Ideal Rose]] (1889), [[sweet_patience_bedford|Sweet Patience]] (1890), and [[violet_bedford|Violet]] (1892).",
       "By 1895 he moved the family into handsome stuccoed 25 Camden Square (on the King's College, Cambridge London estate, next door to Samuel Cousins RA's sister and DNB critic Joseph Knight), remaining in Post Office Directories through 1899. Yet zero civil death or probate exists under Walter Bedford in England & Wales — suggesting overseas death, estrangement, or an earlier alias before Alice became 'Stella Bedford, Widow' in 1901.",
-      "An exhaustive Findmypast civil-registration, court, inquest, and emigration sweep (1888–1925) confirms that no civil marriage was ever registered between Walter Bedford and Alice Aris / Stella Bedford: Ideal Rose's Q1 1889 birth index carries a blank mother's maiden surname, while Sweet Patience (Q4 1890) and Violet (Q3 1892) both record mother's maiden surname 'Harris' (an phonetic rendering of Aris). Zero criminal, bankruptcy, emigration, or London death hits attach to Walter Bedford — yet 'Mr Bedford' personally signed Stella's 1921 Census return at 25 Camden Square."
+      "An exhaustive Findmypast civil-registration, court, inquest, and emigration sweep (1888–1925) confirms that no civil marriage was ever registered between Walter Bedford and Alice Aris / Stella Bedford: Ideal Rose's Q1 1889 birth index carries a blank mother's maiden surname, while Sweet Patience (Q4 1890) and Violet (Q3 1892) both record mother's maiden surname 'Harris' (an phonetic rendering of Aris). Zero criminal, bankruptcy, emigration, or London death hits attach to Walter Bedford — yet 'Mr Bedford' personally signed Stella's 1921 Census return at 25 Camden Square.",
+      "1891 FULL-RES DIGIT AUDIT & 1837 SPITALFIELDS CANDIDATE RULED OUT: High-resolution inspection of the original 1891 Census page (RG12/139/86/32, 25 Lawford Road) — comparing the enumerator's unmistakable open-top '4' (cf. neighbours Alfred Marshall 44 and Catherine 40 directly above) and '6' (Ernest 6) — proves Walter Bedford was age 46 (born c.1844–45 in Bow, London), correcting Findmypast's mis-transcription of the tally-slashed '46' as '26'. This also definitively rules out a 2015 family-tree hypothesis attaching Walter Bedford (bap. 17 Dec 1837, Spitalfields, son of PC William Bedford & Theodosia Eliza of Bristol): Findmypast census and parish records prove that 1837 Walter married Matilda Emma Grover at Barking on 25 May 1863, worked as a mariner, and died BEFORE 1881 (when Matilda was already a widow in West Ham, RG11/1715/9/11) — eight years before Ideal Rose was born."
     ],
     "parents": [
       "ancient_sowerby_ogilvie_macklam"
@@ -1526,12 +1532,12 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "stella_bedford",
-    "name": "Alice Aris / 'Stella Bedford' (1863–1950)",
+    "name": "Sarah Alice Aris / 'Stella Bedford' (1863–1950)",
     "shortName": "Stella Bedford (Alice Aris)",
     "gen": 3,
     "branch": "maternal",
     "direct": true,
-    "dates": "Q1 1863 (Mile End) – 13 Mar 1950 (£3,814)",
+    "dates": "13 Feb 1863 (Stepney) – 13 Mar 1950 (£3,814)",
     "roleShort": "Matriarch of 25 Camden Sq",
     "relation": "Great-Great-Grandmother (Maternal Bedford Line)",
     "tagline": "Reinvented herself from Bow-born Alice Aris into 'Stella Bedford, Widow,' presiding over 25 Camden Square for half a century and leaving £3,814.",
@@ -1559,14 +1565,16 @@ window.HERITAGE_PEOPLE = [
       "lon_25_camden_sq",
       "se_winchester_probate",
       "lon_125_brecknock_road_n19",
-      "lon_st_pauls_camden_square"
+      "lon_st_pauls_camden_square",
+      "lon_st_anne_limehouse"
     ],
     "bio": [
       "Family memory once wondered if 'Stella' was a fourth Bedford sister. The 1901, 1921, and 1939 records cracked the riddle completely: Stella was actually the mother — Bow-born Alice Aris, daughter of Customs Gauger [[thomas_aris|Thomas Aris]], who lived with [[walter_bedford|Walter Bedford]] at 25 Lawford Road in 1891 before shedding 'Alice' (and shaving up to 20 years off her recorded age in 1939!) to reign as 'Stella Bedford' at 25 Camden Square for fifty years.",
       "In 1901 she shared No. 25 with sister Julia E. Aris; in 1921 she lived there with 7-year-old granddaughter Marjorie Stella; in 1939 she ran the stately house 'Setting Apartments.' Dying at 25 Camden Square on 13 March 1950, she left £3,814 3s. 8d. administered by daughters [[sweet_patience_bedford|Sweet Patience]] and [[violet_bedford|Violet]] — bypassing [[ideal_rose_bedford|Ideal Rose]].",
       "1921 SIGNATURE & 1891 LAWFORD ROAD ORIGINAL SCAN PROOF: Original 1921 Census scan (RG15/00719, Sched. 340, 25 Camden Square) proves the bottom-right signature reads 'S Bedford' (cursive S mis-indexed 'Mr Bedford'), with granddaughter Marjorie C. Bedford (b. Q4 1912 Marylebone, MMN Bedford). Born Sarah Aris (Q1 1863 Mile End Old Town 1C/575, MMN Taylor), enumerated as 'Alice Bedford' at 25 Lawford Road (1891 RG12/139) with husband Walter Bedford ('Traveller, Manchester Goods'), daughters Ideal R. & Sweet P., and domestic servant Hannah M. Nuthall (57, b. Long Acre).",
       "BIRTH IDENTITY & 1950 PROBATE SOLVED: Sarah Ann Aris’s 1920 Probate names her explicitly as \"Sarah Alice Bedford, widow\", locking her to GRO birth \"SARAH ARIS\" (Q1 1863, Mile End Old Town 1C/575, MMN Taylor — born after infant sister Sarah died age 0 in Q4 1861!). Enumerated at 25 Lawford Road, St Pancras (1891) with Walter Bedford (Traveller, Manchester goods) and widowed by 1901 at 25 Camden Square with daughters Ideal Rose (Q1 1889, MMN Aris), Sweet Patience (Q4 1890, MMN Harris), and Violet (Q3 1892, MMN Harris). Died 13 March 1950 at 25 Camden Square; Administration (with Will) Winchester 25 August 1950 to Patience Bedford & Violet Pickworth — Effects £3,814 3s. 8d.",
-      "PAID HMCTS WILL & WINCHESTER GRANT (WRITTEN 12 DECEMBER 1945 · PROVED 25 AUGUST 1950): Stella's original will turns out to be a stark three-line homemade document — with no solicitor and no named executor — witnessed by neighbours Florence Kate Thomas (c.1879–1953) and Nellie C. Atkins of 125 Brecknock Road, N19: 'I Stella Bedford of 25 Camden Square N.W.1 St. Pancras declare this to be my last Will & Testament. I revoke all others. I leave all I possess to my two daughters Patience & Violet Bedford to be equally divided between them.' Written just one year after her grandson [[derrick_george_calvert|Derrick]] was killed in Athens, Stella left her entire £3,814 3s. 8d. gross (£3,782 18s. 2d. net — over £150,000 today) estate 50/50 to her two younger daughters, leaving nothing to eldest daughter [[ideal_rose_bedford|Ideal Rose]] and making no mention of any grandchildren. The 25 August 1950 Winchester Grant also unlocks both sisters' exact 1950 addresses: Patience at '\"Dysart\", Woodlands Grove, Weybridge' and widowed Violet Pickworth at '17 Clifton Road, Brighton'."
+      "PAID HMCTS WILL & WINCHESTER GRANT (WRITTEN 12 DECEMBER 1945 · PROVED 25 AUGUST 1950): Stella's original will turns out to be a stark three-line homemade document — with no solicitor and no named executor — witnessed by neighbours Florence Kate Thomas (c.1879–1953) and Nellie C. Atkins of 125 Brecknock Road, N19: 'I Stella Bedford of 25 Camden Square N.W.1 St. Pancras declare this to be my last Will & Testament. I revoke all others. I leave all I possess to my two daughters Patience & Violet Bedford to be equally divided between them.' Written just one year after her grandson [[derrick_george_calvert|Derrick]] was killed in Athens, Stella left her entire £3,814 3s. 8d. gross (£3,782 18s. 2d. net — over £150,000 today) estate 50/50 to her two younger daughters, leaving nothing to eldest daughter [[ideal_rose_bedford|Ideal Rose]] and making no mention of any grandchildren. The 25 August 1950 Winchester Grant also unlocks both sisters' exact 1950 addresses: Patience at '\"Dysart\", Woodlands Grove, Weybridge' and widowed Violet Pickworth at '17 Clifton Road, Brighton'.",
+      "EXACT BIRTH & LIMEHOUSE BAPTISM CONFIRMED (FINDMYPAST): London Docklands & East End Baptisms confirm 'Sarah Aris', born 13 February 1863, baptized 14 August 1864 at St Anne's Church, Limehouse (abode: Stepney; father Thomas Aris, Customs Officer; mother Sarah Ann) — proving conclusively that the 1881 Census 'Sarah Aris (18)' at 52 Lyal Road and 'Alice / Stella Bedford' were one and the same person (Sarah Alice Aris)."
     ],
     "parents": [
       "thomas_aris"
@@ -2081,7 +2089,8 @@ window.HERITAGE_PEOPLE = [
       "By 1939 she served as housekeeper at 88 Montpelier Road, Brighton to retired octogenarian Aaron Freeman (listed Single). At age 55 (1947) she married 89-year-old Brighton widower Robert Broughton Pickworth (d. 1949), co-administered Stella's 1950 estate, and at age 69 (1961) married Charles George Robinson at 67 Edburton Avenue, Brighton — who after Violet's 1970 death died intestate in 1981 leaving £31,002 (a modest Brighton home value, verified at 300 DPI from the 1981 HMCTS scan).",
       "GRO marriage indices confirm Violet Bedford married Robert B. Pickworth in Q3 1947 in Brighton.",
       "1970 Probate Calendar: Married Robert B. Pickworth (Q3 1947 Brighton) and Charles G. Robinson (Q3 1961 Brighton); lived at 67 Edburton Avenue, Brighton, dying 5 January 1970 (Administration Brighton 23 Mar 1970, £700).",
-      "1949–1981 BRIGHTON HUSBANDS SOLVED (300-DPI PROBATE AUDIT): Violet's first husband, [[robert_b_pickworth|Robert Broughton Pickworth]] (1858–1949), was a Lambeth-born retired insurance company cashier formerly of 59 Fordwych Road, Cricklewood who retired to Brighton and died at Brighton General Hospital on 1 March 1949 aged 90 leaving a modest £198 18s. 3d. to Violet at 17 Clifton Road, Brighton (her address on [[stella_bedford|Stella]]'s August 1950 probate grant). Her second husband, [[charles_george_robinson|Charles George Robinson]] (10 June 1896 – 23 August 1981), died intestate at 67 Edburton Avenue, Brighton leaving £31,002 — verified via 300-DPI bitmap inspection of the 1981 HMCTS scan (correcting an earlier OCR misreading of an ink speck on the £ sign as '£31,002'), representing a normal 1981 Brighton home rather than a hidden fortune."
+      "1949–1981 BRIGHTON HUSBANDS SOLVED (300-DPI PROBATE AUDIT): Violet's first husband, [[robert_b_pickworth|Robert Broughton Pickworth]] (1858–1949), was a Lambeth-born retired insurance company cashier formerly of 59 Fordwych Road, Cricklewood who retired to Brighton and died at Brighton General Hospital on 1 March 1949 aged 90 leaving a modest £198 18s. 3d. to Violet at 17 Clifton Road, Brighton (her address on [[stella_bedford|Stella]]'s August 1950 probate grant). Her second husband, [[charles_george_robinson|Charles George Robinson]] (10 June 1896 – 23 August 1981), died intestate at 67 Edburton Avenue, Brighton leaving £31,002 — verified via 300-DPI bitmap inspection of the 1981 HMCTS scan (correcting an earlier OCR misreading of an ink speck on the £ sign as '£31,002'), representing a normal 1981 Brighton home rather than a hidden fortune.",
+      "1912–1916 LONDON CRISIS & REMARKABLE RECOVERY (GRO + 2015 FAMILY RESEARCH): GRO Birth Indices confirm a single matching birth in England & Wales for 'Walter B. Bedford' (Q2 1916, Camberwell 1D/1467, MMN Bedford — named for Violet's father Walter Bedford), and a full Findmypast sweep of London Violet Bedfords (b. 1890–94) eliminates the only other St Pancras candidate (Violet Mabel Bedford married Joseph Reickie in Q1 1915). Second cousin Josephine Gallagher's 2015 Ancestry/LMA notes cite Poor Law entries recording Violet Bedford discharged from Northumberland Street Workhouse (St Marylebone Workhouse — right when daughter [[marjorie_stella_bedford|Marjorie Stella Bedford]] was born in Marylebone in Q4 1912!) to Colney Hatch Asylum on 30 October 1912, and later admitted aged 23 (nursemaid, homeless) with baby Walter to St Pancras Workhouse on 19 June 1916 (LMA register scans still awaiting direct visual check). Crucially, Josephine believed Violet vanished thereafter — whereas our primary 1921, 1939, 1950, and 1970 records prove Violet recovered completely: working at Piccadilly's Criterion Restaurant by 1921 (living at 12 North Villas near mother Stella and Marjorie), relocating to Brighton, co-inheriting half of Stella's £3,814 estate in 1950, marrying twice, and living until January 1970."
     ],
     "parents": [
       "walter_bedford",
@@ -2499,6 +2508,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/st_john_of_god_scorton.jpg",
         "caption": "The historic Victorian red-brick building of the Hospital of St John of God at Scorton, North Yorkshire (founded 1880 by the Hospitaller Order), where Uncle Joseph Macklam worked as Chef in 1933–34 before marrying in Newcastle (1934) and settling in Meanwood, Leeds."
+      },
+      {
+        "src": "photos/clippings/cert_1908_james_macklam_marie_tobin_marriage.jpg",
+        "caption": "PRIMARY MARRIAGE CERTIFICATE · GRO MX 415965 (27 June 1908, Esh Laude Chapel, Lanchester): James Macklam (28, Shoemaker, Hill Top, Ushaw College) & Marie Tobin (26, 7 Church Street, Langley Park)."
       }
     ],
     "locations": [
@@ -2507,12 +2520,15 @@ window.HERITAGE_PEOPLE = [
       "nth_langley_park_durham",
       "nth_st_georges_rothwell",
       "nth_lanchester_durham",
-      "ire_tipperary_tobin"
+      "nth_esh_laude",
+      "nth_7_church_st_langley_park",
+      "ire_doonane_laois"
     ],
     "bio": [
       "Eldest son of [[anthony_macklam|Anthony Macklam]] and [[sarah_livingston_ogilvie|Sarah Livingston Ogilvie]], James began his career as a travelling North Eastern Railway Advertising Inspector (1901) before stepping back into the family workshop as shoemaker to the President of Ushaw College (exempted by the Lanchester Military Tribunal in August 1916 as the sole son left to help his 70-year-old father while his brothers served in the war).",
-      "In Q2 1908 he married Mary ('Marie') Tobin (b. 10 May 1882, Lanchester, MMN Agnew), remembered for music teaching and Durham journalism, raising [[joseph_macklam|Joseph]] (1909) and [[mary_macklam|Mary]] (1911) at 21 Hill Top, Esh and later 3 Woodside Terrace, Langley Park. James died in Durham West in late 1951; Marie followed just months later in Q2 1952 near son Joseph in Leeds (St George's Hospital, Rothwell).",
-      "During the First World War, the Blaydon Courier (5 August 1916, p. 4) and Durham Chronicle (4 August 1916, p. 8) reported the Military Tribunal hearing for 'James Macklam, shoemaker, Ushaw College' — described as 'the eldest of four sons, two in the army, one on Government work,' for whom his seventy-year-old father [[anthony_macklam|Anthony Macklam]] sought exemption to keep the Ushaw College workshop running."
+      "On 27 June 1908 at St Michael's Catholic Church (Esh Laude Chapel, GRO MX 415965, Canon Samuel Harris, witnesses Ed. Macklam & M. Ryan) he married [[marie_tobin|Maria ('Marie') Tobin]] (b. 10 May 1882, Sherburn Hill, daughter of Doonane coal miner [[edward_tobin_1844|Edward Tobin]] & [[maria_ryans_tobin_1850|Maria Ryans]], then of 7 Church Street, Langley Park), remembered for music teaching and Durham journalism, raising [[joseph_macklam|Joseph]] (1909) and [[mary_macklam|Mary]] (1911) at 21 Hill Top, Esh and later 3 Woodside Terrace, Langley Park. James died in Durham West in late 1951; Marie followed just months later in Q2 1952 near son Joseph in Leeds (St George's Hospital, Rothwell).",
+      "During the First World War, the Blaydon Courier (5 August 1916, p. 4) and Durham Chronicle (4 August 1916, p. 8) reported the Military Tribunal hearing for 'James Macklam, shoemaker, Ushaw College' — described as 'the eldest of four sons, two in the army, one on Government work,' for whom his seventy-year-old father [[anthony_macklam|Anthony Macklam]] sought exemption to keep the Ushaw College workshop running.",
+      "1939 REGISTER & 1943 WWII WAR-WORK SHIFT: On the September 1939 Register at 3 Woodside Terrace, Langley Park (RG101/2864E/006/42, indexed 'Macklain'), James (b. 1 Apr 1878) worked as a 'Boot & Shoe Factory Worker (Coop)' alongside Marie (b. 10 May 1882). By 28 April 1943, on daughter [[mary_macklam|Mary Macklam]]'s original Kensington marriage certificate (Entry 298), James Macklam is styled 'Aircraft Engineer' — reflecting a dramatic WWII industrial transfer into wartime aircraft production."
     ],
     "parents": [
       "anthony_macklam",
@@ -2751,6 +2767,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/iwm_na20515_athens_dec1944_troops.jpg",
         "caption": "IMPERIAL WAR MUSEUM (IWM NA 20515 · DECEMBER 1944) · British troops taking cover on an Athens street corner beneath KKE/ELAS graffiti during the bitter Dekemvriana urban fighting in which Capt. Derrick Calvert fell on 28 December 1944."
+      },
+      {
+        "src": "photos/clippings/cert_1943_derrick_calvert_mary_macklam_marriage.jpg",
+        "caption": "ORIGINAL WEDDING-DAY CERTIFICATE · 28 April 1943 (Entry 298, St Mary Abbots / Parish Church of Kensington): Capt. Derrick George Calvert (33, Captain Essex Regiment) & Mary Macklam (32, V.A.D. Nurse), both of 47 Onslow Gardens, Kensington, married by Licence by Vicar Arthur Edward Smith."
       }
     ],
     "locations": [
@@ -2779,16 +2799,19 @@ window.HERITAGE_PEOPLE = [
       "lon_warley_barracks_brentwood",
       "nth_liverpool_pier_head",
       "eur_dowler_camp_taranto",
-      "eur_citta_santangelo_abruzzo"
+      "eur_citta_santangelo_abruzzo",
+      "lon_47_onslow_gardens_sw7",
+      "lon_st_mary_abbots_kensington_w8"
     ],
     "bio": [
       "Son of [[george_calvert|George Calvert]] and [[ideal_rose_bedford|Ideal Rose Bedford]], Derrick completed a full 12-month colonial contract tour in the Gold Coast (modern Ghana) before the war — confirmed directly from original Board of Trade passenger manifests at The National Archives! On 18 August 1937 (indexed 16 Aug; TNA BT 27, Sheet P.M. 21), 'Calvert D. G.' (age 28, 'Manager.', 2nd Class, last UK address 62 Hertford Road, East Finchley, N.2) sailed from Liverpool to Takoradi aboard Elder Dempster's M.V. Adda alongside an almost wholly Gold Coast mining and engineering cohort (Cornish and Scottish miners, mining engineers, alluvial mining assistant A. N. Bennett, diamond drillers, shaft sinker, shift foreman, and geologist). Almost exactly one year later, on 21 August 1938 (TNA BT 26/1148/32, Sheet 6, Line 94), he disembarked at Plymouth from Takoradi aboard Elder Dempster's M.V. Apapa (2nd Class, age 29, 'Manager.', returning to 62 Hertford Road, East Finchley — just two lines below the exact same alluvial engineer A. N. Bennett!), strongly indicating a non-technical / camp / stores or West African trading management post operating inland from Takoradi. Five weeks after his 23 August 1939 commission into The Essex Regiment (Personal No. 96685; Chelmsford Chronicle 25 Aug 1939), 62 Hertford Road stood empty in the September 1939 Register (RG101/0773I/010/18).",
-      "In May 1940, commanding 2nd Battalion The Essex Regiment's 25mm Hotchkiss anti-tank platoon (25th Infantry Brigade) along the La Bassée Canal near Meurchin, his gun engaged the lead German armoured fighting vehicle on 26 May — which 'burst into flames after the third shot from the 25mm gun' — before he evacuated from Dunkirk. After marrying [[mary_macklam|Mary Macklam]] in Kensington (Q2 1943, 176 Finborough Road), he deployed overseas with 4th British Infantry Division / 2nd Bn. Bedfordshire & Hertfordshire Regiment: their secret December 1943 – February 1944 refit in Egypt (Operation Hercules, with Cairo/Mena Camp passes) explains your treasured Pyramids photograph!",
+      "In May 1940, commanding 2nd Battalion The Essex Regiment's 25mm Hotchkiss anti-tank platoon (25th Infantry Brigade) along the La Bassée Canal near Meurchin, his gun engaged the lead German armoured fighting vehicle on 26 May — which 'burst into flames after the third shot from the 25mm gun' — before he evacuated from Dunkirk. After marrying [[mary_macklam|Mary Macklam]] on 28 April 1943 at St Mary Abbots (The Parish Church of Kensington) while both lived at 47 Onslow Gardens, SW7 (later 176 Finborough Road), he deployed overseas with 4th British Infantry Division / 2nd Bn. Bedfordshire & Hertfordshire Regiment: their secret December 1943 – February 1944 refit in Egypt (Operation Hercules, with Cairo/Mena Camp passes) explains your treasured Pyramids photograph!",
       "1940 WOUNDED RECORD (TNA WO 417/2): War Office Casualty List No. 361 (15 November 1940) records 'A/Capt. D. G. Calvert (96685), Essex Regiment — Home. Wounded.' following the 1940 campaign, before his later deployment to Egypt, Italy (Monte Cassino & Gothic Line), and Greece.",
       "Just 59 days after daughter [[tessa_mary_calvert|Tessa]] was born, War Diary WO 170/1358 catches Lt. Calvert on the night of 17/18 May 1944 at Monte Cassino leading a ferocious 5-yard ambush on Route 6 — striding forward into the dark with one soldier and a Thompson submachine gun to bring back one wounded enemy and three German POWs (War Diary timestamps 0036–0200 hrs). Rushed to Greece on SS Banfora in December 1944 during the Dekemvriana, Temporary Captain Derrick Calvert was mortally wounded on 28 December 1944 fighting ELAS 1st Army Corps in Drougouti/Katsipodi, Athens. Buried at Phaleron War Cemetery (18.B.5), his headstone bears Mary's aching words: 'WE LOVED HIM SO — MOURNED BY WIFE MARY, DAUGHTER TESSA MARY AND ALL RELATIVES.'",
       "HISTORICAL INTERSECTIONS — ERWIN ROMMEL (MAY 1940) & WINSTON CHURCHILL (DEC 1944): On 26 May 1940 on the La Bassée Canal at Meurchin, Derrick's anti-tank action took place on the exact canal perimeter being forced on 26–27 May by Major-General Erwin Rommel's 7th Panzer Division ('Ghost Division' — earning Rommel his Knight's Cross on 27 May), two years before Rommel's Afrika Korps killed Derrick's youngest brother [[aubrey_cecil_calvert|Aubrey]] at Gazala! Even more uncannily, on Christmas Day 25 December 1944 Prime Minister Winston Churchill flew secretly into besieged Athens aboard HMS Ajax, narrowly escaped an ELAS ton-of-TNT sewer bomb beneath the Hotel Grande Bretagne, and chaired the emergency Athens peace conference there from 26 to 28 December 1944 — the exact closing day (28 December 1944) that Capt. Derrick George Calvert was killed in action fighting ELAS in those very streets.",
       "1945 PROBATE GRANT: The 1945 Principal Probate Registry Calendar records Administration (with Will) of Capt. Derrick George Calvert granted at Llandudno on 12 April 1945 to his widow [[mary_macklam|Mary Calvert]], Effects £230 (printing a clerical \"20 December 1944\" war-service date, whereas CWGC and Phaleron War Cemetery confirm his death in action in Athens on 28 December 1944).",
-      "THE THREE ELDER DEMPSTER SHIPS, 35TH BIRTHDAY PROMOTION & MODERN ATHENS STREETS: Remarkably, ALL THREE ships of Derrick's adult voyages were managed by Liverpool's Elder Dempster Lines: his outbound Gold Coast liner M.V. Adda (1922; later torpedoed by U-107 off Freetown, 8 June 1941), his return liner M.V. Apapa (1927; bombed and sunk by a Fw 200 Condor off Ireland, 15 Nov 1940), and even his final December 1944 troopship from Taranto to Athens, HMT Banfora (seized Vichy liner placed under Elder Dempster Lines wartime management!). Colonial 1937–38 Gold Coast records place Derrick and his two-way co-passenger A. N. Bennett ('Alluvial Mining Assistant') squarely in Takoradi's booming alluvial gold & diamond corridor (led by Bremang Gold Dredging / Gold Coast Selection Trust on the Ankobra & Offin rivers, CAST diamonds at Akwatia, and Tano Gold Dredging). A second London Gazette notice (Issue 36695, p. 4207) confirms his War Substantive Lieutenant promotion took effect on 25 August 1944 — his 35th birthday — four months before he fell fighting ELAS on 28 December 1944 in Drougouti (modern Neos Kosmos, between Syngrou and Vouliagmenis Avenues south of the Fix Brewery) and Katsipodi (modern Dafni)."
+      "THE THREE ELDER DEMPSTER SHIPS, 35TH BIRTHDAY PROMOTION & MODERN ATHENS STREETS: Remarkably, ALL THREE ships of Derrick's adult voyages were managed by Liverpool's Elder Dempster Lines: his outbound Gold Coast liner M.V. Adda (1922; later torpedoed by U-107 off Freetown, 8 June 1941), his return liner M.V. Apapa (1927; bombed and sunk by a Fw 200 Condor off Ireland, 15 Nov 1940), and even his final December 1944 troopship from Taranto to Athens, HMT Banfora (seized Vichy liner placed under Elder Dempster Lines wartime management!). Colonial 1937–38 Gold Coast records place Derrick and his two-way co-passenger A. N. Bennett ('Alluvial Mining Assistant') squarely in Takoradi's booming alluvial gold & diamond corridor (led by Bremang Gold Dredging / Gold Coast Selection Trust on the Ankobra & Offin rivers, CAST diamonds at Akwatia, and Tano Gold Dredging). A second London Gazette notice (Issue 36695, p. 4207) confirms his War Substantive Lieutenant promotion took effect on 25 August 1944 — his 35th birthday — four months before he fell fighting ELAS on 28 December 1944 in Drougouti (modern Neos Kosmos, between Syngrou and Vouliagmenis Avenues south of the Fix Brewery) and Katsipodi (modern Dafni).",
+      "ORIGINAL 28 APRIL 1943 MARRIAGE CERTIFICATE (D/3 193327, Entry No. 298): Issued on the wedding day itself with a 1d King George VI revenue stamp and signed by Rev. Prebendary Arthur Edward Smith (Vicar of Kensington 1937–1948), the certificate records Capt. Derrick George Calvert (33, Bachelor, Captain Essex Regiment, father George Calvert 'Independent') marrying Mary Macklam (32, Spinster, 'V.A.D. Nurse', father James Macklam 'Aircraft Engineer') by Licence at The Parish Church of Kensington (St Mary Abbots, W8), with both residing at 47 Onslow Gardens, South Kensington, witnessed by G. M. Cotton and J. L. Fasson."
     ],
     "parents": [
       "george_calvert",
@@ -2881,6 +2904,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/st_albans_1906_street_abbey.jpg",
         "caption": "HISTORIC ST ALBANS · Vintage street view looking past the Clock Tower toward St Albans Abbey — near Broadway Chambers, St Peter's Street where Mary signed her 1961 will."
+      },
+      {
+        "src": "photos/clippings/cert_1943_derrick_calvert_mary_macklam_marriage.jpg",
+        "caption": "ORIGINAL WEDDING-DAY CERTIFICATE · 28 April 1943 (Entry 298, St Mary Abbots / Parish Church of Kensington): Capt. Derrick George Calvert (33, Captain Essex Regiment) & Mary Macklam (32, V.A.D. Nurse), both of 47 Onslow Gardens, Kensington, married by Licence by Vicar Arthur Edward Smith."
       }
     ],
     "locations": [
@@ -2893,13 +2920,16 @@ window.HERITAGE_PEOPLE = [
       "lon_st_marys_paddington",
       "lon_royal_brompton_hosp",
       "lon_clements_inn_strand",
-      "se_broadway_chambers_st_albans"
+      "se_broadway_chambers_st_albans",
+      "lon_47_onslow_gardens_sw7",
+      "lon_st_mary_abbots_kensington_w8"
     ],
     "bio": [
       "Born at Hill Top, Esh on 27 February 1911 to [[james_macklam|James Macklam]] and Marie Tobin, spirited young Mary struck out alone for West London around age sixteen, working in the Stationery Department of Kensington High Street's dazzling Art Deco flagship Derry & Toms.",
-      "The original 1939 Register scan locates her at 67 Eardley Crescent, Earl's Court as a 'Shop Assistant (Stationery Dept.)' — charmingly shaving three years off her age ('27th Feb. 14') and carrying a wartime National Registration update stamped 'See YAMA 1688111 17-4-42' (just above her housemate's Brompton Hospital A.R.P. entry), living barely 1.5 miles from St Mary's Hospital, Paddington during Sir Alexander Fleming's August 1942 penicillin breakthrough. She married [[derrick_george_calvert|Capt. Derrick George Calvert]] in Kensington (Q2 1943), gave birth to [[tessa_mary_calvert|Tessa]] in Berkhamsted (20 March 1944), and was widowed nine months later when Derrick fell in Athens.",
+      "The original 1939 Register scan locates her at 67 Eardley Crescent, Earl's Court as a 'Shop Assistant (Stationery Dept.)' — charmingly shaving three years off her age ('27th Feb. 14') and carrying a wartime National Registration update stamped 'See YAMA 1688111 17-4-42' (just above her housemate's Brompton Hospital A.R.P. entry), living barely 1.5 miles from St Mary's Hospital, Paddington during Sir Alexander Fleming's August 1942 penicillin breakthrough. She married [[derrick_george_calvert|Capt. Derrick George Calvert]] by licence on 28 April 1943 at St Mary Abbots (The Parish Church of Kensington) while serving as a V.A.D. Nurse and living at 47 Onslow Gardens, SW7, gave birth to [[tessa_mary_calvert|Tessa]] in Berkhamsted (20 March 1944), and was widowed nine months later when Derrick fell in Athens.",
       "She remarried Alan Baker in Q1 1947 (later divorcing, styled 'single woman' in probate) and made her home at 30 Bardwell Court, St Albans. Mary passed away on 6 March 1963, aged 52, at St Mary's Hospital, Paddington.",
-      "PAID HMCTS WILL & SIGNATURE (SIGNED 23 OCTOBER 1961 · PROVED 26 NOVEMBER 1963): Mary's original will — drafted by St Albans & Strand solicitors Woolley, Tyler & Bury (Charles John Gordon Woolley [1914–1965] & St Albans-born Peter George Harrup [1935–2017]) and bearing her own graceful handwritten signature 'Mary Calvert Baker' — proves that even after remarrying and divorcing Alan Baker, she kept Derrick's surname 'Calvert' woven into her own name. She left 100% of her household keepsakes and entire estate (£484 13s. 3d. gross / £421 12s. 5d. net) outright to her nineteen-year-old daughter [[tessa_mary_calvert|Tessa Mary Ogilvie Calvert]], adding a personally initialled ('MCB') Clause 8 so there could never be misunderstanding: 'I have not made provision for my daughter Rosemary Anne Baker as she is being adequately provided for by her Father my former Husband.'"
+      "PAID HMCTS WILL & SIGNATURE (SIGNED 23 OCTOBER 1961 · PROVED 26 NOVEMBER 1963): Mary's original will — drafted by St Albans & Strand solicitors Woolley, Tyler & Bury (Charles John Gordon Woolley [1914–1965] & St Albans-born Peter George Harrup [1935–2017]) and bearing her own graceful handwritten signature 'Mary Calvert Baker' — proves that even after remarrying and divorcing Alan Baker, she kept Derrick's surname 'Calvert' woven into her own name. She left 100% of her household keepsakes and entire estate (£484 13s. 3d. gross / £421 12s. 5d. net) outright to her nineteen-year-old daughter [[tessa_mary_calvert|Tessa Mary Ogilvie Calvert]], adding a personally initialled ('MCB') Clause 8 so there could never be misunderstanding: 'I have not made provision for my daughter Rosemary Anne Baker as she is being adequately provided for by her Father my former Husband.'",
+      "ORIGINAL 28 APRIL 1943 MARRIAGE CERTIFICATE (D/3 193327, Entry No. 298): Issued on the wedding day itself with a 1d King George VI revenue stamp and signed by Rev. Prebendary Arthur Edward Smith (Vicar of Kensington 1937–1948), the certificate records Capt. Derrick George Calvert (33, Bachelor, Captain Essex Regiment, father George Calvert 'Independent') marrying Mary Macklam (32, Spinster, 'V.A.D. Nurse', father James Macklam 'Aircraft Engineer') by Licence at The Parish Church of Kensington (St Mary Abbots, W8), with both residing at 47 Onslow Gardens, South Kensington, witnessed by G. M. Cotton and J. L. Fasson."
     ],
     "parents": [
       "james_macklam"
@@ -7088,37 +7118,52 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "marie_tobin",
-    "name": "Mary ('Marie') Tobin / Macklam (1882–1952)",
+    "name": "Maria ('Marie') Tobin / Macklam (1882–1952)",
     "shortName": "Mary ('Marie') Tobin",
     "gen": 0,
     "branch": "maternal",
     "direct": true,
     "tier": "standard",
-    "dates": "1882 – 1952",
+    "dates": "10 May 1882 (Sherburn Hill) – Q2 1952 (Rothwell, Leeds)",
     "roleShort": "Music Teacher & Durham Journalist",
     "relation": "Tessa's maternal grandmother",
-    "tagline": "County Durham music teacher and local journalist of Irish heritage (mother's maiden name Agnew), wife of Ushaw bootmaker James Macklam and mother of Mary and Joseph.",
+    "tagline": "County Durham music teacher and local journalist born at Sherburn Hill to County Laois coal miner Edward Tobin and Maria Ryans; married Ushaw bootmaker James Macklam at Esh Laude Chapel in 1908.",
     "photos": [
       {
         "src": "photos/historical/st_john_of_god_scorton.jpg",
         "caption": "The historic Victorian red-brick building of the Hospital of St John of God at Scorton, North Yorkshire (founded 1880 by the Hospitaller Order), where Uncle Joseph Macklam worked as Chef in 1933–34 before marrying in Newcastle (1934) and settling in Meanwood, Leeds."
       },
       {
-        "src": "photos/historical/killaghy_castle_tipperary.jpg",
-        "caption": "The medieval Norman tower house of Killaghy Castle beneath Slievenamon, County Tipperary — ancestral stronghold of the Anglo-Norman de Saint Aubyn ('Tobin') Lords of Comsey, the historic Tipperary clan of grandmother Mary ('Marie') Tobin Macklam."
+        "src": "photos/clippings/cert_1882_maria_tobin_birth.jpg",
+        "caption": "PRIMARY BIRTH CERTIFICATE · GRO BXBZ 046254 (10 May 1882, Sherburn Hill R.S.D., Durham): Maria Tobin, daughter of Edward Tobin (Coal Miner) and Maria Tobin formerly Ryans."
+      },
+      {
+        "src": "photos/clippings/cert_1908_james_macklam_marie_tobin_marriage.jpg",
+        "caption": "PRIMARY MARRIAGE CERTIFICATE · GRO MX 415965 (27 June 1908, Esh Laude Chapel): James Macklam (28, Shoemaker, Hill Top, Ushaw College) & Marie Tobin (26, 7 Church Street, Langley Park), officiated by Canon Samuel Harris."
+      },
+      {
+        "src": "photos/portraits/edward_tobin_maria_ryans_c1880s.jpg",
+        "caption": "PARENTS' PORTRAIT · Marie's parents Edward Tobin (1844–1921, Doonane, Co. Laois) and Maria (Ryans) Tobin (c.1850–1926), copied via second cousin Josephine Gallagher."
       }
     ],
     "locations": [
       "nth_hill_top_esh",
       "nth_langley_park_durham",
       "nth_st_georges_rothwell",
-      "ire_tipperary_tobin"
+      "nth_sherburn_hill_durham",
+      "nth_7_church_st_langley_park",
+      "nth_esh_laude",
+      "ire_doonane_laois"
     ],
     "bio": [
-      "Born in County Durham in 1882 (mother's maiden name Agnew, carrying the Anglo-Norman Tipperary surname Tobin / de Saint Aubyn), Marie married Ushaw College bootmaker [[james_macklam|James Macklam]] in Lanchester in 1908.",
-      "Remembered in family lore as both a talented music teacher and a local County Durham journalist, she raised [[joseph_macklam|Joseph]] (1909) and [[mary_macklam|Mary Macklam]] (1911) at Hill Top, Esh and 3 Woodside Terrace, Langley Park before spending her final years near son Joseph in Yorkshire, passing away in 1952 at St George's Hospital, Rothwell, Leeds."
+      "PRIMARY BIRTH CERTIFICATE CORRECTION (GRO BXBZ 046254): Certified copy of Entry No. 476 confirms she was born 'Maria Tobin' on 10 May 1882 at Sherburn Hill R.S.D. (St Nicholas sub-district, Durham RD) — NOT Lanchester — to County Laois coal miner [[edward_tobin_1844|Edward Tobin]] and [[maria_ryans_tobin_1850|Maria Tobin formerly Ryans]], permanently correcting an earlier GRO-index inference ('Agnew').",
+      "27 JUNE 1908 MARRIAGE CERTIFICATE (GRO MX 415965): Living with her parents at 7 Church Street, Langley Park, 26-year-old Marie married 28-year-old Ushaw College shoemaker [[james_macklam|James Macklam]] on 27 June 1908 at St Michael's Catholic Church (Esh Laude Chapel) before longtime parish priest Canon Samuel Harris and Registrar W. W. Thompson, witnessed by Ed. Macklam and M. Ryan.",
+      "Remembered in family lore as both a talented music teacher and a local County Durham journalist, she raised [[joseph_macklam|Joseph]] (1909) and [[mary_macklam|Mary Macklam]] (1911) at Hill Top, Esh and 3 Woodside Terrace, Langley Park (1939 Register: '10 May 1882, Unpaid Domestic Duties'), before spending her final years near son Joseph in Yorkshire and passing away in Q2 1952 at St George's Hospital, Rothwell, Leeds."
     ],
-    "parents": [],
+    "parents": [
+      "edward_tobin_1844",
+      "maria_ryans_tobin_1850"
+    ],
     "sources": [],
     "kinship": "Tessa's grandmother"
   },
@@ -7980,7 +8025,8 @@ window.HERITAGE_PEOPLE = [
       "se_st_augustines_gaol_canterbury",
       "lon_1_compton_st_clerkenwell_aris",
       "lon_clerkenwell_new_prison",
-      "lon_48_parliament_st_red_lion"
+      "lon_48_parliament_st_red_lion",
+      "lon_st_james_clerkenwell_ec1"
     ],
     "bio": [
       "Presided over Sandwich Gaol in Kent from at least 1832 through 1851, baptizing son [[thomas_aris|Thomas Aris Jr.]] (later London Customs Gauger) at Norman St Clement's Church, Sandwich — the furthest verifiable anchor of the Aris / Bedford line.",
@@ -7988,9 +8034,12 @@ window.HERITAGE_PEOPLE = [
       "EXACT DEATH & COLDBATH FIELDS DYNASTY LINK: Dover Telegraph (25 Aug 1855, p. 8) records: 'Aug. 13, of apoplexy, Mr. Thomas Aris, Governor of Sandwich Prison, aged 55 years.' TNA HO 18/137/51 (1844) records his transfer of insane prisoner Edward Curling to Hoxton House Asylum, while HO 18/86/36 (1842) cites 'William Aris, keeper of Sandwich Gaol.' Born c.1800 in Clerkenwell during the tenure of notorious Coldbath Fields Governor [[thomas_aris_coldbath_1742|Thomas Aris]] (1790–1810).",
       "TNA ROYAL NAVY CONFIRMATION (ADM 139/348/34723): His son [[john_aris_rn_1843|John Harris Aris]]'s 1857 Royal Navy engagement paper explicitly records his birthplace as \"In the Sandwich Jail, of which his Father was Governor\", witnessed by Rector Horace Gilder of St Peter's, Sandwich.",
       "CLERKENWELL ORIGIN & THE SIX-MAN ARIS PRISON-GOVERNOR DYNASTY (1794–1855): The 1851 Census at Sandwich Gaol (Knight Rider St, HO107/1631/168/42) reveals Thomas Aris was born c.1804 in Clerkenwell, Middlesex — the exact London parish of Coldbath Fields Prison, where famous Governor Thomas Aris (c.1742–1839) established what Sir Francis Burdett called in the House of Commons (3 Jul 1812) \"a sort of family compact of the business\"! TNA Home Office records trace SIX Aris men running prisons from Clerkenwell to Kent: Thomas (Coldbath Fields 1794–1810), sons James (1800) & Daniel (HO 42/108/52), Benjamin (Clerkenwell New Prison 1800), Samuel (Keeper of St Augustine’s Gaol, Canterbury 1809–21), and William (1842) alongside our Thomas Aris at Sandwich Gaol (HO 18/137/51, 26 Jul 1844). Married [[emily_hall_aris|Emily Hall]] on 2 July 1832 at St Clement, Sandwich; died suddenly in office of apoplexy on 13 August 1855 aged 55 (Dover Telegraph, 25 Aug 1855).",
-      "1839 INSPECTORS OF PRISONS PORTRAIT & CANTERBURY BRIDGE: Kinsman Samuel Aris bridged the family from Clerkenwell to East Kent as First Governor of St. Augustine's County Gaol, Canterbury (1808–1821, £200/yr; Neild 1812, HO 42/99/70, HO 44/10/55), just 12 miles from Sandwich. When Clerkenwell-born Thomas Aris opened the brand-new 16-cell radial Sandwich Borough Gaol in May 1831 (serving until his sudden apoplexy death on 13 August 1855), the 1839 Report of the Inspectors of Prisons shows him consciously reacting against Coldbath Fields' infamous turnkey scandals: he refused to hire any turnkey or prisoner-trustee ('prefers trusting to his own vigilance'), kept honest scales so inmates could check their bread weight, lived in the central hub where 'he can hear in his apartment at night any knock upon the walls or cell doors', and had his wife [[emily_hall_aris|Matron Emily Aris]] personally attend all female prisoners."
+      "1839 INSPECTORS OF PRISONS PORTRAIT & CANTERBURY BRIDGE: Kinsman Samuel Aris bridged the family from Clerkenwell to East Kent as First Governor of St. Augustine's County Gaol, Canterbury (1808–1821, £200/yr; Neild 1812, HO 42/99/70, HO 44/10/55), just 12 miles from Sandwich. When Clerkenwell-born Thomas Aris opened the brand-new 16-cell radial Sandwich Borough Gaol in May 1831 (serving until his sudden apoplexy death on 13 August 1855), the 1839 Report of the Inspectors of Prisons shows him consciously reacting against Coldbath Fields' infamous turnkey scandals: he refused to hire any turnkey or prisoner-trustee ('prefers trusting to his own vigilance'), kept honest scales so inmates could check their bread weight, lived in the central hub where 'he can hear in his apartment at night any knock upon the walls or cell doors', and had his wife [[emily_hall_aris|Matron Emily Aris]] personally attend all female prisoners.",
+      "CLERKENWELL BRIDGE TO SAMUEL ARIS (1770–1850): Second cousin Josephine Gallagher's 2015 Ancestry/LMA research cites Thomas Aris Sr.'s exact baptism as 22 March 1802 at St James's Church, Clerkenwell (400 metres from Coldbath Fields Prison!) and identifies him as son of [[samuel_aris_1770|Samuel Aris (1770–1850)]] (LMA 1802 scan still paywalled on Ancestry, awaiting visual confirmation). Independently, Findmypast's Goldsmiths' Company Register (GC/TR/1/2/10, 3 June 1789) now proves Samuel Aris of Rosoman Street, Clerkenwell WAS the son of 'Thomas Aris, Baker' — i.e. Coldbath Fields Governor [[thomas_aris_coldbath_1742|Thomas Aris]]! That links three consecutive generations of prison governors: Coldbath Fields (Thomas) → Canterbury County Gaol (Samuel) → Sandwich Borough Gaol (Thomas Sr.)."
     ],
-    "parents": [],
+    "parents": [
+      "samuel_aris_1770"
+    ],
     "sources": [],
     "kinship": "Tessa's 3× great-grandfather"
   },
@@ -15523,7 +15572,7 @@ window.HERITAGE_PEOPLE = [
       "lon_52_lyal_rd_bow"
     ],
     "bio": [
-      "Enumerated aged 18 (b. c.1863 Bow) as eldest daughter of [[thomas_aris|Thomas Aris Jr.]] & [[sarah_a_aris|Sarah A. Aris]] at 52 Lyal Road, Mile End Old Town in 1881 (RG11/484/119/35) — matching the exact 1863 Bow birth of sister [[stella_bedford|Alice Aris / 'Stella Bedford']] (either a twin/sibling or Alice recorded under her mother's name Sarah in 1881)."
+      "CONFIRMED IDENTICAL WITH STELLA BEDFORD: Enumerated aged 18 at 52 Lyal Road, Mile End Old Town in 1881 (RG11/484/119/35), 'Sarah Aris' is now proven via the St Anne's, Limehouse baptism register (born 13 February 1863, baptized 14 August 1864 to Customs Officer [[thomas_aris|Thomas Aris Jr.]] & Sarah Ann) and Sarah Ann Aris's 1920 probate ('Sarah Alice Bedford, widow') to be the exact same woman as [[stella_bedford|Sarah Alice Aris / 'Stella Bedford']] — not a separate twin sister."
     ],
     "parents": [
       "thomas_aris",
@@ -20613,7 +20662,8 @@ window.HERITAGE_PEOPLE = [
       "Lived into his late nineties on Webber Row, Southwark, receiving the Royal Maundy Alms in 1839 (aged 97) and 1840 ('nearly in the hundredth year of his age'). While direct baptism proof remains to be located, the rare surname, Clerkenwell birthplace, and hereditary prison-governor calling strongly link Sandwich Gaol's [[thomas_aris_sr_sandwich|Thomas Aris Sr.]] (b. c.1800 Clerkenwell) to this exact Clerkenwell Aris dynasty.",
       "OLD BAILEY PRIMARY TRANSCRIPTS (1802–1813): Three newly verified Old Bailey trials illuminate the Clerkenwell Aris prison dynasty: (1) t18020428-50 (28 Apr 1802), \"JAMES ARIS sworn: I am son to Mr. Aris, who keeps the Cold Bathfields-prison\"; (2) t18050918-30 (18 Sep 1805), manslaughter trial over the fatal assault on Benjamin Aris near Lincoln's Inn Fields (d. 12 Sep 1805, St Bartholomew's Hospital); and (3) t18130407-23 (7 Apr 1813), sworn examination revealing that after Thomas Aris Senior was displaced as Governor of Coldbath Fields in 1810, a dramatic paternity & maintenance dispute reached the Old Bailey (with Sarah Evans acquitted).",
       "JAMES GILLRAY'S 1799 CARICATURE, COLERIDGE'S POEM & PARLIAMENTARY SCANDALS (1794–1810): Originally a Clerkenwell baker at 5 Rosamond Street (Sun Fire policies 1790–91) who also insured property near the Old Globe, Mile End in 1802 (uncannily foreshadowing where [[thomas_aris|Thomas Aris Jr.]] & [[stella_bedford|Stella Bedford]] lived sixty years later!), Thomas Aris took over Coldbath Fields House of Correction in April 1794. By 1798 Londoners nicknamed it 'the English Bastille' — satirised in James Gillray's famous 16 January 1799 etching 'Citizens Visiting the Bastille' (showing an unlabelled Coldbath Fields gaoler with giant keys barring MP Sir Francis Burdett at the studded gate during Aris's governorship) and mocked in Coleridge & Southey's 1799 satire 'The Devil's Thoughts': 'As he went through Cold-Bath Fields he saw / A solitary cell; / And the Devil was pleased, for it gave him a hint / For improving his prisons in Hell.'",
-      "HOME OFFICE, OLD BAILEY & THE 1810 BANK OF ENGLAND ESCAPE: Home Office files show Aris guarding state prisoners Col. Edward Marcus Despard, United Irishmen, Nore mutineers, and Urban Metcalf — who had thrown a knife at King George III at Weymouth theatre and went 'raving mad' in Aris's cells (HO 42/79/45, June 1804) — while the future King William IV (Duke of Clarence) corresponded directly with him (HO 42/50/154). Surviving two Royal Commissions despite admitting he borrowed money from prisoners and beat inmates, Aris finally fell in August–October 1810 when Bank of England forger Robert Roberts escaped through nine unlocked doors after an inmate overheard Aris's son Daniel Aris whispering with Roberts in the night (HO 42/108/52) — prompting the Gentleman's Magazine to report 'All the family of the Arises have been discharged.' Three years later, Old Bailey trial t18130407-23 (7 Apr 1813) further exposed Aris's secret relationship with Sarah Evans, mother of five children by him whose half-guinea weekly allowance he cut off upon dismissal."
+      "HOME OFFICE, OLD BAILEY & THE 1810 BANK OF ENGLAND ESCAPE: Home Office files show Aris guarding state prisoners Col. Edward Marcus Despard, United Irishmen, Nore mutineers, and Urban Metcalf — who had thrown a knife at King George III at Weymouth theatre and went 'raving mad' in Aris's cells (HO 42/79/45, June 1804) — while the future King William IV (Duke of Clarence) corresponded directly with him (HO 42/50/154). Surviving two Royal Commissions despite admitting he borrowed money from prisoners and beat inmates, Aris finally fell in August–October 1810 when Bank of England forger Robert Roberts escaped through nine unlocked doors after an inmate overheard Aris's son Daniel Aris whispering with Roberts in the night (HO 42/108/52) — prompting the Gentleman's Magazine to report 'All the family of the Arises have been discharged.' Three years later, Old Bailey trial t18130407-23 (7 Apr 1813) further exposed Aris's secret relationship with Sarah Evans, mother of five children by him whose half-guinea weekly allowance he cut off upon dismissal.",
+      "1789 GOLDSMITHS APPRENTICESHIP PROOF FOR SON SAMUEL ARIS (GC/TR/1/2/10): On 3 June 1789, [[samuel_aris_1770|Samuel Aris]] (residing at Rosoman Street, Clerkenwell — matching Thomas Aris's 1790–91 Sun Fire bakery policy at 5 Rosoman Street!) was apprenticed to coal merchant Thomas King as the 'son of Thomas Aris, Baker'. Samuel went on to become First Governor of St Augustine's County Gaol, Canterbury (1808–1821), buried at St Nicholas, Plumstead on 14 April 1850 aged 80 — providing the direct father-son link connecting Coldbath Fields to East Kent."
     ],
     "locations": [
       "lon_coldbath_fields_clerkenwell",
@@ -20625,7 +20675,8 @@ window.HERITAGE_PEOPLE = [
       "lon_chapel_royal_whitehall_maundy",
       "lon_old_globe_mile_end",
       "lon_clerkenwell_new_prison",
-      "lon_st_barts_hospital_ec1"
+      "lon_st_barts_hospital_ec1",
+      "lon_st_james_clerkenwell_ec1"
     ],
     "parents": [],
     "sources": [
@@ -21688,5 +21739,131 @@ window.HERITAGE_PEOPLE = [
       "Son Bartholomew Jackson b. 24 Aug, bp. 24 Sep 1723, Esh; Ralph bur. 14 Jul 1741"
     ],
     "locations": []
+  },
+  {
+    "id": "edward_tobin_1844",
+    "name": "Edward Tobin (1844–1921) — Doonane & Durham Coal Miner",
+    "shortName": "Edward Tobin",
+    "gen": 3,
+    "branch": "maternal",
+    "direct": true,
+    "tier": "standard",
+    "dates": "c.1844 (Doonane, Queen's Co.) – Q1 1921 (Lanchester, age 77)",
+    "roleShort": "Coal Miner & Underground Stoneman (Laois → Durham)",
+    "relation": "Tessa's maternal great-grandfather",
+    "kinship": "Tessa's great-grandfather",
+    "tagline": "Irish anthracite miner born in Doonane, Queen's County (County Laois) who migrated to the County Durham coalfield, married Durham-born Maria Ryans in 1866, and raised his family across Ludworth, Sherburn Hill, and 7 Church Street, Langley Park.",
+    "locations": [
+      "ire_doonane_laois",
+      "nth_ludworth_shadforth_durham",
+      "nth_sherburn_hill_durham",
+      "nth_7_church_st_langley_park",
+      "nth_lanchester_durham"
+    ],
+    "parents": [],
+    "spouses": [
+      "maria_ryans_tobin_1850"
+    ],
+    "bio": [
+      "Born around 1844 in Doonane, Queen's County (modern County Laois) — the heart of Ireland's historic Leinster Anthracite Coalfield, where Ireland's first steam engine was installed around 1740 to drain the pits — Edward Tobin migrated across the Irish Sea to the booming County Durham collieries.",
+      "In Q4 1866 (Weardale RD, Vol. 10A, p. 384) he married Durham City-born [[maria_ryans_tobin_1850|Maria Ryans]] (c.1850–1926). Census returns trace their fifty-five-year colliery life house by house: coal miner hewer at Ludworth, Shadforth (1871, RG10/4969/25/16), 12 Pit Row, Sherburn (1881, RG11/4964/76/3), 30 Engine Row, Sherburn Hill (1891, RG12/4105/115/5 — where daughter [[marie_tobin|Maria ('Marie') Tobin]] was born on 10 May 1882, GRO BXBZ 046254), 3 North Street, Langley Park (1901, RG13/4671/121/38), and finally 7 Church Street, Langley Park (1908–1911).",
+      "1911 ORIGINAL SIGNED SCHEDULE (RG14PN29904, Sched. 215, 7 Church Street, Langley Park): In handsome copperplate script signed 'Edward Tobin', the 67-year-old 'Coal Miner Stoneman Underground' recorded his exact Irish birthplace as 'Doonaore [Doonane] Queen's County Ireland' and tallied the stark reality of Victorian pit-village life: 44 years married to Maria, 11 children born alive, 5 still living, and 6 lost in childhood — including surviving children Michael, John, Edward, [[marie_tobin|Marie]], Margaret, James, and Joseph. Edward died in Lanchester district in Q1 1921 aged 77 (10A/499); Maria followed in Q4 1926 aged 76 (10A/347)."
+    ],
+    "photos": [
+      {
+        "src": "photos/portraits/edward_tobin_maria_ryans_c1880s.jpg",
+        "caption": "FAMILY HEIRLOOM PORTRAIT · Edward Tobin (1844–1921) and Maria (Ryans) Tobin (c.1850–1926), copied via second cousin Josephine Gallagher (captioned '1866?' after their Q4 1866 Weardale marriage; dress bodice & hat fashion suggest c.1880s)."
+      },
+      {
+        "src": "photos/clippings/census_1911_edward_maria_tobin_langley_park.jpg",
+        "caption": "PRIMARY 1911 CENSUS SCHEDULE · Signed personally by 'Edward Tobin' at 7 Church Street, Langley Park (RG14PN29904, Sched. 215): 'Coal Miner Stoneman Underground', birthplace 'Doonaore [Doonane] Queen's County Ireland', married 44 years, 11 children born alive (5 living, 6 died)."
+      },
+      {
+        "src": "photos/clippings/cert_1882_maria_tobin_birth.jpg",
+        "caption": "PRIMARY BIRTH CERTIFICATE · GRO BXBZ 046254 (10 May 1882, Sherburn Hill R.S.D., St Nicholas, Durham): Maria Tobin, daughter of Edward Tobin (Coal Miner) and Maria Tobin formerly Ryans."
+      }
+    ],
+    "sources": [
+      "GRO Marriage Index Q4 1866 Weardale 10A/384; GRO Birth Cert BXBZ 046254 (10 May 1882); 1871–1911 Censuses (RG10/4969, RG11/4964, RG12/4105, RG13/4671, RG14PN29904); GRO Deaths Q1 1921 Lanchester 10A/499"
+    ]
+  },
+  {
+    "id": "maria_ryans_tobin_1850",
+    "name": "Maria (Ryans) Tobin (c.1850–1926)",
+    "shortName": "Maria (Ryans) Tobin",
+    "gen": 3,
+    "branch": "maternal",
+    "direct": true,
+    "tier": "standard",
+    "dates": "c.1850 (Durham City) – Q4 1926 (Lanchester, age 76)",
+    "roleShort": "Matriarch of Sherburn Hill & Langley Park",
+    "relation": "Tessa's maternal great-grandmother",
+    "kinship": "Tessa's great-grandmother",
+    "tagline": "Durham City-born wife of Laois coal miner Edward Tobin (m. Q4 1866 Weardale), mother of 11 children across Sherburn Hill and Langley Park — verified via Maria Tobin's 1882 birth certificate (disproving the earlier 'Agnew' inference).",
+    "locations": [
+      "nth_ludworth_shadforth_durham",
+      "nth_sherburn_hill_durham",
+      "nth_7_church_st_langley_park",
+      "nth_lanchester_durham"
+    ],
+    "parents": [],
+    "spouses": [
+      "edward_tobin_1844"
+    ],
+    "bio": [
+      "Born in Durham City around 1850, Maria Ryans married County Laois coal miner [[edward_tobin_1844|Edward Tobin]] in Weardale district in Q4 1866 (10A/384) when only about sixteen years old.",
+      "Her daughter [[marie_tobin|Maria ('Marie') Tobin]]'s certified 1882 birth certificate (GRO BXBZ 046254, 10 May 1882, Sherburn Hill R.S.D., St Nicholas sub-district, Durham) permanently corrects an earlier GRO-index assumption ('Agnew'), naming her explicitly as 'Maria Tobin formerly Ryans' — and showing her literate signature as informant on 12 June 1882. On the 1911 Census at 7 Church Street, Langley Park (RG14PN29904), she and Edward recorded 44 years of marriage and 11 children born alive (5 surviving, 6 lost). Maria survived Edward by five years, dying in Lanchester district in Q4 1926 aged 76 (10A/347)."
+    ],
+    "photos": [
+      {
+        "src": "photos/portraits/edward_tobin_maria_ryans_c1880s.jpg",
+        "caption": "FAMILY HEIRLOOM PORTRAIT · Maria (Ryans) Tobin standing beside seated husband Edward Tobin (via second cousin Josephine Gallagher)."
+      },
+      {
+        "src": "photos/clippings/cert_1882_maria_tobin_birth.jpg",
+        "caption": "PRIMARY BIRTH CERTIFICATE · GRO BXBZ 046254 (10 May 1882, Sherburn Hill R.S.D., Durham): Proving mother's maiden name was Ryans ('Maria Tobin formerly Ryans'), signed by Maria Tobin as informant."
+      }
+    ],
+    "sources": [
+      "GRO Marriage Index Q4 1866 Weardale 10A/384; GRO Birth Cert BXBZ 046254 (10 May 1882); 1871–1911 Censuses; GRO Death Index Q4 1926 Lanchester 10A/347"
+    ]
+  },
+  {
+    "id": "samuel_aris_1770",
+    "name": "Samuel Aris (1770–1850) — First Governor, Canterbury County Gaol",
+    "shortName": "Samuel Aris (1770)",
+    "gen": 5,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "standard",
+    "dates": "c.1770 (Clerkenwell) – bur. 14 Apr 1850 (Plumstead, age 80)",
+    "roleShort": "First Governor, St Augustine's County Gaol, Canterbury (1808–21)",
+    "relation": "Son of Coldbath Fields Governor Thomas Aris · Probable father of Sandwich Gaol Governor Thomas Aris Sr.",
+    "kinship": "Aris Prison Dynasty Bridge (1770–1850)",
+    "tagline": "Apprenticed in 1789 as the son of 'Thomas Aris, Baker' of Rosoman Street, Clerkenwell (future Coldbath Fields Governor), Samuel became First Governor of St Augustine's County Gaol, Canterbury (1808–21) — bridging the Aris prison dynasty into East Kent.",
+    "locations": [
+      "lon_5_rosoman_st_clerkenwell_aris",
+      "lon_st_james_clerkenwell_ec1",
+      "se_st_augustines_gaol_canterbury",
+      "lon_grove_hall_bow_e3",
+      "lon_st_nicholas_plumstead_se18"
+    ],
+    "parents": [
+      "thomas_aris_coldbath_1742"
+    ],
+    "bio": [
+      "PROVEN SON OF COLDBATH FIELDS GOVERNOR THOMAS ARIS (1789 GOLDSMITHS REGISTER): The City of London Goldsmiths' Company Apprenticeship Register (GC/TR/1/2/10, 3 June 1789) locks the generational bridge between Clerkenwell and Kent: 'Samuel Aris, residence Rosoman Street, Clerkenwell, Middx, father Thomas Aris, Baker,' bound for seven years to coal merchant Thomas King. Sun Fire Insurance policies (1790–91) independently confirm that [[thomas_aris_coldbath_1742|Thomas Aris]] was indeed a baker at 5 Rosoman Street, Clerkenwell before becoming Governor of Coldbath Fields Prison in April 1794.",
+      "FIRST GOVERNOR OF CANTERBURY COUNTY GAOL (1808–1821): Following his father into prison administration, Samuel Aris was appointed on 14 December 1808 as the very first Governor of the brand-new St Augustine's County Gaol and Bridewell at Longport, Canterbury (£200/year salary plus coals, candles, and soap; praised by prison reformer James Neild in 1812 for running a strict no-fees, no-garnish regime; TNA HO 42/99/70 & HO 44/10/55) — just 12 miles from Sandwich, where Clerkenwell-born [[thomas_aris_sr_sandwich|Thomas Aris Sr.]] later governed Sandwich Borough Gaol from 1831 to 1855. Second cousin Josephine Gallagher's 2015 Ancestry/LMA research notes cite Thomas Aris Sr.'s baptism on 22 March 1802 at St James's, Clerkenwell as son of Samuel Aris (1770–1850) (LMA original register scan still awaiting visual confirmation).",
+      "FINAL YEARS IN BOW & PLUMSTEAD (1841–1850): On the 1841 Census (HO107/695/5/3/2, Sched. 481), 'Samuel Aris' (age 70, b. Middlesex) resided at Grove Hall Establishment on Fairfield Road, Bow/Poplar — Edward Byas's private pauper institution/asylum barely half a mile from where his Aris descendants would later settle in Bow! He died in Q2 1850 (Lewisham RD, Vol. 5, p. 209) and was buried on 14 April 1850 at St Nicholas Church, Plumstead, Kent, aged 80."
+    ],
+    "photos": [
+      {
+        "src": "photos/historical/canterbury_st_augustines_gaol.jpg",
+        "caption": "EAST KENT PRISON · Entrance to St. Augustine's County Gaol, Longport, Canterbury — where Samuel Aris served as First Governor from December 1808 to c.1821 (£200/yr)."
+      }
+    ],
+    "sources": [
+      "Goldsmiths' Company Apprentices GC/TR/1/2/10 (3 Jun 1789); James Neild, State of the Prisons (1812); TNA HO 42/99/70 & HO 44/10/55; 1841 Census HO107/695/5/3/2; Kent Burials (St Nicholas Plumstead 14 Apr 1850); GRO Deaths Q2 1850 Lewisham 5/209"
+    ]
   }
 ];
