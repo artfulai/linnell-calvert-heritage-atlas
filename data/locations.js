@@ -678,7 +678,7 @@ window.HERITAGE_LOCATIONS = [
       "Capt. Derrick Calvert (Tessa's father)",
       "Mary Macklam (Tessa's mother)"
     ],
-    "summary": "WWII Kensington residence of Capt. Derrick George Calvert and Mary Macklam at the time of their Q2 1943 marriage and Derrick's 1945 probate.",
+    "summary": "Earl's Court home (same street as Princess Beatrice Hospital) where widowed Mary Calvert and baby Tessa lived in 1945 with Derrick's mother Ideal Rose & sister Marjorie Calvert; on 11 October 1946 Mary advertised her own Corona Empire Portable Typewriter Hire Service here (Kensington News, p. 7) and met fellow resident Alan Baker (married Q1 1947).",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.48774,-0.19172",
     "precision": "building",
     "confidence": "[CONFIRMED]",
@@ -710,7 +710,7 @@ window.HERITAGE_LOCATIONS = [
       "Mary Macklam (Tessa's mother)",
       "Rosemary Anne Baker (Tessa's maternal half-sister (Philip & Kristian's aunt))"
     ],
-    "summary": "Iconic Art Deco Kensington department store (famed for its Roof Gardens) where Mary Macklam worked after moving from County Durham to West London around 1927.",
+    "summary": "Iconic Art Deco Kensington department store (famed for its Roof Gardens, surviving a 1940 bomb and the unexploded 1,000-lb Blitz bomb of 16 April 1941 fought by staff fire guards) where Mary Macklam worked in the Stationery Department from c.1927 until entering V.A.D. nursing.",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.50115,-0.19148",
     "precision": "building",
     "confidence": "[CONFIRMED]",
@@ -1342,7 +1342,7 @@ window.HERITAGE_LOCATIONS = [
       "Mary Macklam (Tessa's mother)",
       "Tessa Calvert-Linnell (Tessa (mother of Philip & Kristian))"
     ],
-    "summary": "Hertfordshire market town and wartime registration district where Tessa Mary Ogilvie Calvert was born on 20 March 1944 — one day after Geoffrey Frank Linnell was born in Stockport, and 59 days before her father Derrick's Monte Cassino ambush.",
+    "summary": "Hertfordshire market town and wartime registration district (home to Ashridge Emergency Hospital's London-evacuee maternity unit during the Feb–Mar 1944 Baby Blitz) where Tessa Mary Ogilvie Calvert was born on 20 March 1944 — one day after Geoffrey Frank Linnell was born in Stockport, and 59 days before Derrick's Monte Cassino ambush.",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.76073,-0.56526",
     "precision": "city",
     "confidence": "[CONFIRMED]",
@@ -6841,7 +6841,7 @@ window.HERITAGE_LOCATIONS = [
     "people": [
       "Mary Macklam (Tessa's mother)"
     ],
-    "summary": "September 1939 Register residence of Mary Macklam (Shop Assistant, Stationery Department at Derry & Toms), carrying the wartime marginal annotation '17-4-42 A.R.P. (B.R.C.S.) Detachment No. 11/86'.",
+    "summary": "September 1939 Register residence of Mary Macklam (Shop Assistant, Stationery Dept., Derry & Toms, moving here after landlady Yvonne Cook's Jan 1939 Kensington News bed-sit ads), alongside militant WSPU suffragette Ethel M. Richardson-Rice and Russian Imperial Guard Col. Alexander Leontieff; carries wartime replacement-card code 'See YAMA 1688111 17-4-42' (Kensington Y-Register). Later home of actress Hattie Jacques (1945–1980).",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.48880,-0.19564",
     "precision": "street",
     "confidence": "[CONFIRMED]",
@@ -22720,7 +22720,7 @@ window.HERITAGE_LOCATIONS = [
     "region": "London & Greater London",
     "lat": 51.49193,
     "lon": -0.17808,
-    "summary": "Grand South Kensington terrace recorded as the joint wartime residence of Capt. Derrick George Calvert (Essex Regiment) and V.A.D. Nurse Mary Macklam on their original 28 April 1943 wedding certificate (Entry 298).",
+    "summary": "Grand South Kensington terrace operating as H. G. Cotton's Guest House (former British India couple Hugh Gordon & Gita Mary Cotton) — recorded as the joint wartime residence of Capt. Derrick George Calvert (Essex Regt.) and V.A.D. Nurse Mary Macklam on their 28 April 1943 wedding certificate, with hostess Gita Mary Cotton standing as witness.",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.49193,-0.17808",
     "precision": "building",
     "confidence": "[CONFIRMED]",
@@ -22753,7 +22753,7 @@ window.HERITAGE_LOCATIONS = [
     "region": "London & Greater London",
     "lat": 51.50232,
     "lon": -0.19176,
-    "summary": "Landmark Sir George Gilbert Scott Gothic parish church of Kensington where Capt. Derrick George Calvert (33) and V.A.D. Nurse Mary Macklam (32) married by licence on 28 April 1943 before Vicar Rev. Prebendary Arthur Edward Smith (witnesses G. M. Cotton & J. L. Fasson).",
+    "summary": "Landmark Sir George Gilbert Scott Gothic parish church of Kensington where Capt. Derrick George Calvert (33) and V.A.D. Nurse Mary Macklam (32) married by licence on 28 April 1943 before Vicar Rev. Prebendary Arthur Edward Smith, witnessed by guest-house hostess Gita Mary Cotton & Derrick's RWAFF comrade Lt.-Col. Thomas Leslie Fasson (firebombed in the March 1944 Baby Blitz).",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.50232,-0.19176",
     "precision": "building",
     "confidence": "[CONFIRMED]",
