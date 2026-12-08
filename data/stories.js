@@ -91,6 +91,608 @@ window.HERITAGE_STORIES = {
       }
     ]
   },
+  "writers": {
+    "kicker": "Eight Generations in Ink · 1761 to 2026 · Beginning with Mum’s Side",
+    "title": "A Family of Writers",
+    "subtitle": "From Neo-Palladian architectural folios, 4,474 hand-coloured scientific plates, and Charles Darwin’s fossil appendices to fifty books on Australia and Spain, Shanghai scientific journals, County Durham poetry, Methodist philosophy, and twenty-first-century scholarship.",
+    "leadQuote": {
+      "text": "Across two hundred and sixty-five unbroken years, Tessa’s maternal ancestors and kin filled whole library shelves with folios, field guides, scientific memoirs, poems, short stories, and journals — joined on Geoff’s side by theologians, patent authors, doctoral novelists, and a treasured Victorian letter-archive.",
+      "cite": "Complete Verified Bibliography & Photographic Gallery · Maternal Line First, Followed by Paternal Line"
+    },
+    "chainHeading": "Eight Generations of Published Authors — 1761 to 2026",
+    "chain": [
+      {
+        "step": "1 · 1761–1810 (Georgian London & Norfolk)",
+        "person": "[[de_carle_brettingham|Brettingham]] · [[nicholas_meredith_bond_st|Meredith]] · [[james_sowerby|James Sowerby]]",
+        "role": "Architecture, Scientific Instruments & 4,474 Hand-Coloured Plates",
+        "text": "Tessa’s maternal line opens in Georgian print with the great royal folios of Holkham Hall (1761 & 1773), Royal Instrument Maker Nicholas Meredith’s three treatises (1789–1810), and James Sowerby’s foundational flora, fungi, mineralogy, colour-theory, and fossil-shell encyclopaedias."
+      },
+      {
+        "step": "2 · 1820–1887 (Bloomsbury & Down House)",
+        "person": "[[gb_sowerby_1|G. B. Sowerby I]] · [[gb_sowerby_2|G. B. Sowerby II]] · [[rev_thomas_hitchen|Rev. T. Hitchin]]",
+        "role": "Charles Darwin’s Fossil Appendices & Victorian Conchology",
+        "text": "Three direct generations of Sowerbys illustrated and authored Britain’s supreme shell monographs — while G. B. Sowerby I wrote Darwin’s HMS Beagle fossil appendices (1844, 1846) and G. B. Sowerby II illustrated Darwin’s barnacles, orchids, and domestic pigeons."
+      },
+      {
+        "step": "3 · 1827–1924 (Cornwall, Spain & Australasia)",
+        "person": "[[edward_calvert_artist|Edward]], [[john_calvert|John]], [[albert_frederick_calvert|Albert]] & [[george_calvert|George Calvert]]",
+        "role": "Blakean Prints, Gold Geology, 50+ Books & Capt. Cook Bibliographies",
+        "text": "The Calvert kin matched science with artistry and adventure: Edward Calvert’s eleven poetic prints (immortalized in son Samuel’s 1893 Memoir), John Calvert’s 1853 Gold Rocks, Albert F. Calvert’s fifty-plus volumes on Australia, Spain, Africa, and Cheshire salt, and Tessa’s grandfather George Calvert’s 1920 and 1924 Australasiana catalogues."
+      },
+      {
+        "step": "4 · 1873–1967 (Kew, China, Korea & Imperial College)",
+        "person": "[[gb_sowerby_3|G. B. Sowerby III]] · [[arthur_de_carle_sowerby|Arthur Sowerby]] · [[dr_margaret_sowerby_lacey|Dr. M. Lacey]] · [[henry_burgess_drake|Drake Bros.]]",
+        "role": "720 New Species, The China Journal, Gothic Novels & Fungal Antibiotics",
+        "text": "G. B. Sowerby III published ~150 malacological memoirs; his granddaughter Dr. Margaret Sowerby Lacey published the 1946 Nature isolation of the antibiotic javanicin; and Sowerby-Drake cousins edited The China Journal (35 vols.), founded HKU’s Journal of Oriental Studies, and wrote gothic novels praised by H. P. Lovecraft."
+      },
+      {
+        "step": "5 · 1905–1952 (County Durham, Scotland & Leeds)",
+        "person": "[[marie_tobin|Marie (Tobin) Macklam]] · [[joseph_macklam|Joseph]] · [[charles_macklam_preston_1855|Charles]] · [[dr_j_h_ogilvie_birtley|Dr. Ogilvie]]",
+        "role": "Poems, Short Fiction, Social Journalism & Memoirs",
+        "text": "On Tessa’s mother’s Durham-Scottish branch, grandmother Marie (Tobin) Macklam published nine poems, four short stories, social-conscience journalism, and prize essays (1933–50) alongside son Joseph’s 1934 detective fiction, cousin Charles Macklam’s 1920 prison memoir, and cousin Dr. J. H. Ogilvie’s 1905 BMJ paper."
+      },
+      {
+        "step": "6 · 1910–2026 (Both Sides Converging Today)",
+        "person": "[[adrian_bossey|Prof. Adrian Bossey]] · [[rev_eric_waterhouse|Prof. E. Waterhouse]] · [[arthur_robin_gallagher|Dr. A. Gallagher]] · [[philip_and_kristian|Philip Linnell]]",
+        "role": "Festival Science, Philosophy of Religion, Doctoral Fiction & This Atlas",
+        "text": "The literary thread runs unbroken into 2026: maternal cousin Prof. Adrian Bossey’s Routledge chapters and Leisure Studies papers join paternal kin Prof. Eric Waterhouse’s ten theological books, Dr. Arthur Robin Gallagher’s 2026 heritage novel, paternal patent & letter writers, and this two-volume family history."
+      }
+    ],
+    "filterable": true,
+    "filterLabels": {
+      "all": "All Writers",
+      "maternal": "Mum’s Side (Calvert · Sowerby · Macklam)",
+      "paternal": "Dad’s Side (Linnell · Kay · Donnaven)",
+      "maternalFirst": true
+    },
+    "blocks": [
+      {
+        "heading": "1. Maria (‘Marie’) Tobin Macklam (1882–1952) & Son Joseph Macklam (1909–1954)",
+        "badge": "Mum’s Side · Tessa’s Own Maternal Grandmother & Uncle · 1933–1950",
+        "branch": "maternal",
+        "paragraphs": [
+          "We begin at the hearth closest to Tessa’s heart: her own maternal grandmother, <strong>[[marie_tobin|Maria (‘Marie’) Tobin Macklam]]</strong> (1882–1952) — wife of Ushaw bootmaker [[james_macklam|James Macklam]] and mother of [[mary_macklam|Mary Macklam]]. Family memory long recalled that Marie was a music teacher and writer, yet her actual published words seemed vanished beneath ninety years of County Durham newsprint. Exhaustive newspaper sweeps recovered <strong>over thirty signed appearances (1933–1950)</strong> across the <em>Northern Weekly Gazette</em>, Newcastle’s <em>Sunday Sun</em>, and D. C. Thomson’s <em>Dundee Weekly News</em>: <strong>nine original poems, four short stories and sketches, dry Durham humour, a fearless 1936 Jarrow social-justice letter, and six reader prizes</strong>.",
+          "Marie even passed the writer’s spark across the kitchen table to her son — Tessa’s uncle <strong>[[joseph_macklam|Joseph Macklam]]</strong> (1909–1954), chef at St John of God Hospital, Scorton — who appeared in print right beside his mother in the <em>Northern Weekly Gazette</em> during spring and summer 1934 under the bylines <em>‘J. Macklam, Langley Park’</em> and <em>‘J. Macklam, chef, Langley Park’</em>!"
+        ],
+        "worksHeading": "Complete Recovered Bibliography of Marie (Tobin) Macklam & Joseph Macklam (1933–1950)",
+        "works": [
+          "<strong>Nine Signed Poems by Marie Macklam (<em>Northern Weekly Gazette</em>, 1934–1936):</strong> <em>The Eve</em> (6 Jan 1934, p. 15) · <em>The Lone Bus</em> (10 Feb 1934, p. 15) · <em>Bright Sunset / Hope</em> (19 May 1934, p. 5) · <em>Change</em> (2 Jun 1934, pp. 3 &amp; 5) · <em>A Warning to My Love</em> (25 Aug 1934, p. 12 — five complete stanzas) · <em>When You Are Gone</em> (21 Dec 1935, p. 28) · <em>Please Go Away</em> (23 May 1936, p. 9) · <em>Robin</em> (23 May 1936, p. 9) · <em>The Love-Letter</em> (7 Nov 1936, p. 27).",
+          "<strong>Four Published Short Stories &amp; Sketches (<em>Northern Weekly Gazette</em>, 1933–1935):</strong> <em>Queenie Dolabella</em> (30 Sep 1933, p. 17, <em>Stories by Northern Authors</em>, byline ‘By MARIE MACKLAM’) · <em>Passing Memories</em> (25 Nov 1933, p. 10, closing on ‘deathless’ love) · <em>Passing Memories: On the Ice</em> (2 Jun 1934, p. 8, a girl braving cracking river ice to rescue two children) · <em>The Death Sentence</em> (26 Oct 1935, p. 6, theatrical comedy of actor Virgil Vavasier overturning a script onstage).",
+          "<strong>Journalism, Durham Wit &amp; Household Columns (1934–1950):</strong> Geordie pitman gag <em>Miles</em> (<em>Northern Weekly Gazette</em>, 14 Apr 1934, p. 28) · Social-conscience letter from <em>3 Woodside Terrace, Langley Park</em> during the Jarrow Crusade demanding food justice for the North East (Newcastle <em>Sunday Sun</em>, 23 Aug 1936, p. 17) · Six <em>Dundee Weekly News</em> competition prizes: <em>Coax the Convalescent</em> (19 Nov 1938), <em>Santa Claus Parcels</em> (3 Dec 1938), <em>All-Wool Blankets</em> (11 Mar 1939), wartime <em>Stale Bread Scones</em> (9 Nov 1940), and two consecutive 10s. 6d. wins from 57 Farm Hill, Meanwood, Leeds 7 (15 &amp; 22 Apr 1950).",
+          "<strong>Three Signed Pieces by Uncle [[joseph_macklam|Joseph Macklam]] (<em>Northern Weekly Gazette</em>, 1934):</strong> <em>Belgian Pastry</em> (7 Apr 1934, p. 17) · Detective mystery story <em>THE EYE-WITNESS</em> featuring Inspector Vallance and Professor Fry (5 May 1934, p. 11 — published in the very same issue as his mother’s column!) · <em>Home Hints / Cooking Tips</em> on rice and wholemeal bread (28 Jul 1934, p. 25)."
+        ],
+        "excerpts": [
+          {
+            "source": "Northern Weekly Gazette · 21 December 1935, p. 28",
+            "title": "When You Are Gone",
+            "text": "Sweet, when you are gone, there is so much / I did not say,<br/> The words I planned for you to hear / But yesterday.<br/> Left to myself, I ponder them anew; / Could you but know,<br/> My every thought goes winging out to you&mdash; / I love you so.<br/> I wish the birds my love for you could sing / A song apart,<br/> Then you could guess, and in their carolling / Could know my heart.",
+            "byline": "— Mrs. M. Macklam, Langley Park."
+          },
+          {
+            "source": "Northern Weekly Gazette · 23 May 1936, p. 9",
+            "title": "Please Go Away",
+            "text": "Don&rsquo;t try to make excuses&mdash; / There&rsquo;s nothing you can say;<br/> Just leave me to my heart-ache&mdash; / And please just go away.<br/> Don&rsquo;t try to break it gently / That you and I must part:<br/> But, please, my dear, go swiftly, / As you walk across my heart.",
+            "byline": "— Mrs. Marie Macklam, Langley Park."
+          },
+          {
+            "source": "Northern Weekly Gazette · 23 May 1936, p. 9",
+            "title": "Robin",
+            "text": "You bright, quick flame / Flaring the naked twig!<br/> You ghostly red leaf / Over cold ground Christ trod!<br/> Who snatch his prize, / The white, miraculous bread.<br/> No saint has nested / Warmer in Christ-blood;<br/> Snug in the loving breast / Who pecked His nails from the Cross<br/> Perplexed by love.<br/> Who&rsquo;d not be rich with Robin&rsquo;s eye / Proud in his grailed vest?<br/> Who strews Pity&rsquo;s leaves on death, / Remembering thorns,<br/> Encouraging all homeless friends, / And friendling faith home?<br/> Then&mdash; Break bread for Robin, / And give praise!",
+            "byline": "— Mrs. Marie Macklam, Langley Park."
+          },
+          {
+            "source": "Northern Weekly Gazette · 19 May 1934, p. 5",
+            "title": "Bright Sunset (Hope)",
+            "text": "Oh! bright and glorious evening clouds, / That in the heavens above<br/> Seem like a blessed home afar, / Of radiant light and love.<br/> So calm and undisturbed you lie / Such gorgeous hues are given<br/> That to the mortal eye you seem / A distant glimpse of Heaven.<br/> Some blessed hope bestirs the soul / Again to love above,<br/> And see beyond the nearer clouds / A sky all peace and love.",
+            "byline": "— M. Macklam, Langley Park."
+          },
+          {
+            "source": "Northern Weekly Gazette · 25 August 1934, p. 12",
+            "title": "A Warning to My Love",
+            "text": "Oh, sigh not love that thou art fair,<br/> I love thy sweet brown eyes,<br/> And pray no bleary storm or care<br/> May o&rsquo;er their beauty rise,<br/> And may&rsquo;st thou brightly wield thy power,<br/> The fairest of thy beauty&rsquo;s dower.<br/> <br/><br/> Oh, sigh not at the merry laugh<br/> That echoes from thy tongue,<br/> Nor at the lovely words so oft<br/> Thy gentle lips have sung.<br/> Thy voice rests sweetly on mine ear,<br/> And always has a power to cheer.<br/> <br/><br/> I ache for thee that careless words<br/> Breathed in the name of love,<br/> May wake to life the secret chords<br/> Within thy spirit wove&mdash;<br/> For many will breathe of love to thee<br/> Who dream not of sincerity.<br/> <br/><br/> I would not have thy dearest thought<br/> Spurned at the trifler&rsquo;s touch.<br/> I would not that thy heart be taught<br/> It may have loved too much,<br/> And, slighted as a worthless thing,<br/> Find naught but bitterness within.<br/> <br/><br/> And, therefore, do I sadly think<br/> How spirits pure as thine<br/> Have oft been broken link by link,<br/> But left no outward sign&mdash;<br/> As forest trees are sometimes seen<br/> Dust at the core, though clothed in green.",
+            "byline": "— (Mrs) Marie Macklam, Langley Park."
+          },
+          {
+            "source": "Northern Weekly Gazette · 10 February 1934, p. 15",
+            "title": "The Lone Bus",
+            "text": "They had been travelling, / Sweet she and sly he,<br/> For ever so many trips / On the nine-thirty&mdash;see!<br/> But he was so fly, / She was so discreet,<br/> That for all of those trips / They just stared at their feet.<br/> Then with a very sly glance / After a very long while;<br/> Oh, &rsquo;twas a great many days / Before she dared even smile!<br/> They bumped, and said &ldquo;Pardon!&rdquo; / And then &ldquo;Lovely Day!&rdquo;<br/> But, oh, what she went through / Before he dared say:<br/> &ldquo;Will you, darling, be my wife! / My worship I confess.&rdquo;<br/> It only took two moments / For her answer, which was &ldquo;Yes!&rdquo;",
+            "byline": "— M. Macklam, Langley Park."
+          },
+          {
+            "source": "Short Fiction & Social Conscience · 1933–1936",
+            "title": "Highlights from Marie’s Stories, Jarrow Letter & Uncle Joseph’s Mystery",
+            "text": "<strong><em>Queenie Dolabella</em> (30 Sep 1933):</strong> A tender family story celebrating affectionate pet-names, ending with a father’s surprise gift inscribed to ‘his darling Dolly.’<br/><br/><strong><em>The Death Sentence</em> (26 Oct 1935):</strong> Stage-actor Virgil Vavasier, demoted from Judge to Jury Foreman, sabotages Act II by answering ‘Not guilty!’ instead of ‘Guilty.’<br/><br/><strong><em>Sunday Sun</em> Jarrow Letter (23 Aug 1936):</strong> Writing from 3 Woodside Terrace, Langley Park, Marie called for a Britain where no food is destroyed for profit while northern families go hungry.<br/><br/><strong>Uncle Joseph’s <em>The Eye-Witness</em> (5 May 1934):</strong> A brisk detective twist in which Inspector Vallance’s key witness, Professor Fry, reveals himself to be the murder victim before collapsing.",
+            "byline": "— Recovered from British Newspaper Archive (1933–1950)"
+          }
+        ],
+        "media": [
+          {
+            "src": "photos/clippings/cert_1882_maria_tobin_birth.jpg",
+            "caption": "10 May 1882 Birth Certificate of Maria (‘Marie’) Tobin at Sherburn Hill, County Durham — Tessa’s maternal grandmother."
+          },
+          {
+            "src": "photos/clippings/cert_1908_james_macklam_marie_tobin_marriage.jpg",
+            "caption": "27 June 1908 Marriage Certificate of James Macklam and Marie Tobin at St Michael’s Catholic Church, Esh Laude."
+          }
+        ]
+      },
+      {
+        "heading": "2. George Calvert, F.R.P.S.L. (1878–1959) — Bibliographer, Collector & Inventor",
+        "badge": "Mum’s Side · Tessa’s Paternal Grandfather · 1905–1924",
+        "branch": "maternal",
+        "paragraphs": [
+          "Tessa’s grandfather <strong>[[george_calvert|George Calvert, F.R.P.S.L.]]</strong> (1878–1959) bridged two distinct worlds of print: <strong>rare-book bibliography</strong> and <strong>international scientific patent literature</strong>. Elected Fellow of the Royal Philatelic Society London in May 1919 in the cohort headed by the Prince of Wales, George compiled and privately published two landmark bibliographic catalogues of Australasiana and South Seas voyages in <strong>1920</strong> and <strong>1924</strong> — culminating in Hodgson’s famous 2 May 1924 Chancery Lane auction of his 1,055-item collection, led by Captain James Cook’s original 1768 Rio de Janeiro HMS <em>Endeavour</em> letter (now Auckland Libraries treasure GMS-184).",
+          "Best of all, our digital scan of his <strong>June 1920 printed Preface</strong> (<em>A Catalogue of 1017 Books, Maps, Pamphlets, &amp;c.</em>, signed <em>‘London, June 1920 — G. CALVERT’</em>) unlocked a major autobiographical revelation never before recorded in the family tree: aged barely twelve in <strong>1890</strong>, George accompanied his ‘uncle,’ mining engineer <strong>[[john_calvert|John Calvert]]</strong>, on a <strong>world tour to Australia</strong>, followed by his own youthful travels across <strong>America, Mexico, and Canada</strong> before settling in London! Alongside his books, George authored <strong>over forty published patent specifications across nine nations (1905–1921)</strong> covering electrolytic meters, catalytic ammonia synthesis, flameless formaldehyde plants, and portable hospital disinfectors."
+        ],
+        "worksHeading": "Complete Published Catalogues & Key Patent Publications (1905–1924)",
+        "works": [
+          "<strong><em>A Catalogue of 1017 Books, Maps, Pamphlets, &amp;c. Relating to Australia, New Zealand and the South Seas, Including Many Rare Volumes with Beautiful Coloured Plates and Fine Bindings, Collected by Mr. George Calvert</em></strong> (London, June 1920) — includes George’s signed autobiographical Preface detailing his 1890 Australian tour with John Calvert and subsequent journeys through America, Mexico, and Canada. His personal annotated copy with bespoke Māori drawings by Maj.-Gen. Horatio Gordon Robley sold by family descent at Bonhams in 2018 (£2,250).",
+          "<strong><em>Catalogue of the Valuable Library of Books Relating to Australia, New Zealand, and the South Seas (The Calvert Collection of 1,055 Items)</em></strong> (Hodgson &amp; Co., 115 Chancery Lane, London, 2 May 1924) — documenting his rare voyages and Captain Cook’s 30 Nov 1768 HMS <em>Endeavour</em> manuscript dossier.",
+          "<strong>Over 40 Published International Patent Specifications (1905–1921):</strong> Including Bastian–Calvert hermetic glass-to-conductor seals (<code>US908378A</code>, 1906), catalytic ammonia synthesis (<code>GB191410612A</code>), catalytic formaldehyde plants (<code>GB191500814A</code> / <code>US1213740A</code>, 1915), synthetic tannins (<code>GB108262A</code>), hospital formaldehyde disinfectors (<code>GB126479A</code>, 1918), and coal-in-oil fuels (<code>GB163797A</code>)."
+        ],
+        "media": [
+          {
+            "src": "photos/clippings/book_1920_george_calvert_1017_catalogue.jpg",
+            "caption": "Title page of George Calvert’s privately printed 1920 bibliographic catalogue of 1,017 books, maps, and pamphlets on Australia, New Zealand, and the South Seas."
+          },
+          {
+            "src": "photos/clippings/book_1920_george_calvert_preface.jpg",
+            "caption": "George Calvert’s signed June 1920 Preface — revealing his 1890 world tour to Australia with Uncle John Calvert and his own travels through America, Mexico, and Canada."
+          },
+          {
+            "src": "photos/clippings/patent_1915_george_calvert_formaldehyde_us1213740.jpg",
+            "caption": "Signed USPTO patent blueprint US1213740 (filed 24 Dec 1915) by ‘G. Calvert, Inventor’ of The Metropolitan Laboratories, Stoke Newington."
+          },
+          {
+            "src": "photos/clippings/cook_1768_endeavour_letter_gms184.jpg",
+            "caption": "Captain James Cook’s 30 Nov 1768 HMS Endeavour letter from Rio de Janeiro (Auckland Libraries GMS-184) — crown jewel of George Calvert’s 1924 catalogue."
+          }
+        ]
+      },
+      {
+        "heading": "3. George Brettingham Sowerby III, F.L.S. (1843–1921) — 720 New Species & 150 Memoirs",
+        "badge": "Mum’s Side · Tessa’s Biological Great-Grandfather · 1873–1921",
+        "branch": "maternal",
+        "paragraphs": [
+          "Tessa’s biological great-grandfather <strong>[[gb_sowerby_3|George Brettingham Sowerby III, F.L.S.]]</strong> (1843–1921) — the third straight bearer of the name elected Fellow of the Linnean Society — authored scientific literature for nearly half a century, from his debut paper in May 1873 right to his final memoir passing through the press on the day he died (31 January 1921, published posthumously in June 1921). Despite being colour-blind, he drew his own lithographic plates on stone while daughter Edith hand-coloured them, co-founding the celebrated Kew firm <em>Sowerby &amp; Fulton</em> in 1897.",
+          "Across <strong>roughly 150 scientific papers and monographs</strong> (95 major memoirs plus notes, including 48 in <em>Proceedings of the Malacological Society of London</em> alone), he formally named and described approximately <strong>720 species of recent mollusca new to science</strong> — while completing his father’s monumental <em>Thesaurus Conchyliorum</em> and publishing the foundational standard catalogues of South African marine shells."
+        ],
+        "worksHeading": "Complete Published Works of George Brettingham Sowerby III (1873–1921)",
+        "works": [
+          "<strong><em>Thesaurus Conchyliorum</em>, Vol. V (Parts 43–44, 1887):</strong> London: Sowerby, 121 Fulham Road. Completed his father’s <em>Turbo</em> monograph and authored Part 44 (<em>Appendix / Second Supplement to Monograph of the Genus Conus</em>, plus completion of <em>Voluta</em> and <em>Melo</em>).",
+          "<strong><em>Illustrated Index of British Shells</em> (2nd Revised &amp; Enlarged Edition, 1887):</strong> London: Simpkin, Marshall &amp; Co. Expanded to 26 hand-coloured plates.",
+          "<strong><em>Marine Shells of South Africa</em> (1892) &amp; <em>Appendix to Marine Shells of South Africa</em> (1897):</strong> London: Sowerby, 121 Fulham Road, S.W. Quarto, iv + 89 pp. (5 plates) &amp; iv + 42 pp. (Plates VI–VIII) — foundational reference for southern African malacology.",
+          "<strong>~150 Scientific Papers (1873–1921):</strong> Landmark memoirs including <em>List of the Shells of Lake Tanganyika</em> (<em>Proc. Zool. Soc.</em>, 1890), <em>A Monograph of Carinaria</em> (<em>Proc. Malac. Soc.</em>, 1893), <em>Notes on the Family Ampullariidae</em> (Vols. 8, 9, 12), and <em>Notes on Magilus</em> (Vol. 13), plus dozens of contributions to <em>Annals and Magazine of Natural History</em>, <em>Journal of Malacology</em>, and <em>Journal of Conchology</em>."
+        ],
+        "media": [
+          {
+            "src": "photos/clippings/book_1892_gbsowerby3_marine_shells_sa.jpg",
+            "caption": "Title page of G. B. Sowerby III’s Marine Shells of South Africa (1892), published from his 121 Fulham Road imprint."
+          },
+          {
+            "src": "photos/clippings/book_1897_gbsowerby3_sa_plate6.jpg",
+            "caption": "Lithographic Plate VI from his 1897 Appendix to Marine Shells of South Africa — drawn directly on stone by Sowerby III."
+          },
+          {
+            "src": "photos/clippings/overnight_gb_sowerby_1913_kew_interview.jpg",
+            "caption": "Chiswick Times (24 Dec 1913): ‘Three Generations of Shell Study’ — profiling Sowerby & Fulton by Kew Bridge."
+          },
+          {
+            "src": "photos/clippings/book_1922_gbsowerby3_malac_obit.jpg",
+            "caption": "Proceedings of the Malacological Society (1922): obituary celebrating his 720 new species and all-year-round Thames swimming medals."
+          }
+        ]
+      },
+      {
+        "heading": "4. George Brettingham Sowerby II, F.L.S. (1812–1884) — Thesaurus Conchyliorum & Darwin’s Illustrator",
+        "badge": "Mum’s Side · Tessa’s 2× Great-Grandfather · 1839–1887",
+        "branch": "maternal",
+        "paragraphs": [
+          "Few Victorian author-illustrators left a wider imprint on popular science and evolutionary biology than Tessa’s 2× great-grandfather <strong>[[gb_sowerby_2|George Brettingham Sowerby II, F.L.S.]]</strong> (1812–1884). Beginning with his bestselling <em>Conchological Manual</em> (1839, four editions), he spearheaded the five-volume, 532-plate <strong><em>Thesaurus Conchyliorum</em> (1842–1887)</strong>, completed Lovell Reeve’s colossal twenty-volume <em>Conchologia Iconica</em> (Vols. XV–XX, 1865–1878), and fuelled Victorian Britain’s marine-aquarium craze with his luminous 1857 <em>Popular History of the Aquarium</em> and 1858 illustrated <em>Companion to Mr. Kingsley’s ‘Glaucus’</em>.",
+          "Above all, <strong>Charles Darwin</strong> relied directly on G. B. Sowerby II as his trusted scientific illustrator across two decades: hosting him at Down House to draw microscopic barnacles for the Ray Society <em>Cirripedia</em> monographs (1851–54), working alongside him until ‘half-dead’ on the botanical figures for <em>Fertilisation of Orchids</em> (1862), commissioning his pigeon-breed and skull woodcuts for <em>The Variation of Animals and Plants under Domestication</em> (1868), and even collaborating with Charles and Emma Darwin on their 1863 humanitarian pamphlet against steel animal traps."
+        ],
+        "worksHeading": "Complete Published Works & Darwin Scientific Plates of G. B. Sowerby II (1839–1887)",
+        "works": [
+          "<strong><em>A Conchological Manual</em></strong> (1839; 2nd ed. 1842; 3rd ed. 1846; 4th ed. 1852, 24–29 hand-coloured plates, 500–660 figures) — the standard Victorian dictionary of shell taxonomy.",
+          "<strong><em>Thesaurus Conchyliorum; or, Monographs of Genera of Shells</em></strong> (1842–1887, 5 royal-octavo vols., 44 parts, <strong>532 hand-coloured plates</strong>) — begun and chiefly executed by Sowerby II, completed posthumously by son Sowerby III.",
+          "<strong>Popular Victorian Natural History Classics:</strong> <em>Popular British Conchology</em> (Lovell Reeve, 1854, 20 coloured plates) · <em>Popular History of the Aquarium of Marine and Fresh-Water Animals and Plants</em> (Lovell Reeve, 1857, 20 chromolithographs) · Illustrated Rev. J. G. Wood’s bestseller <em>The Common Objects of the Sea Shore</em> (1857) · <em>Companion to Mr. Kingsley’s ‘Glaucus’</em> (Macmillan, 1858, 12 coloured plates) · <em>Illustrated Index of British Shells</em> (1859, 24 plates, 700+ species).",
+          "<strong><em>Conchologia Iconica</em>, Vols. XV–XX (1865–1878):</strong> Completed Lovell Reeve’s iconic twenty-volume quarto iconography after Reeve’s death.",
+          "<strong>Charles Darwin Collaborations (1851–1868):</strong> Plates &amp; Latin diagnoses for <em>A Monograph on the Sub-class Cirripedia</em> (Vols. II–IV, 1851–54) · Botanical plates for <em>Fertilisation of Orchids</em> (1862) · Anatomical woodcuts for <em>Variation of Animals and Plants under Domestication</em> (1868) · Anti-steel-trap circular with Charles &amp; Emma Darwin (1863)."
+        ],
+        "media": [
+          {
+            "src": "photos/clippings/book_1839_gbsowerby2_conchological_manual.jpg",
+            "caption": "Title page of A Conchological Manual (1839), published from 50 Great Russell Street, Bloomsbury."
+          },
+          {
+            "src": "photos/clippings/book_1839_gbsowerby2_manual_pl1.jpg",
+            "caption": "Hand-coloured Plate 1 from A Conchological Manual (1839)."
+          },
+          {
+            "src": "photos/clippings/book_1847_gbsowerby2_thesaurus_title.jpg",
+            "caption": "Original British Museum printed catalogue slip bound into Thesaurus Conchyliorum — crediting G. B. Sowerby 1st, 2nd, and 3rd of the name together!"
+          },
+          {
+            "src": "photos/clippings/book_1857_gbsowerby2_aquarium_plate.jpg",
+            "caption": "Luminous chromolithograph from G. B. Sowerby II’s Popular History of the Aquarium (1857)."
+          },
+          {
+            "src": "photos/clippings/book_1854_gbsowerby2_darwin_barnacles.jpg",
+            "caption": "Scientific barnacle plate (Proteolepas & Balanus) drawn by G. B. Sowerby II for Charles Darwin’s Cirripedia (1854)."
+          },
+          {
+            "src": "photos/clippings/darwin_letter_gbsowerby2_5250.jpg",
+            "caption": "Surviving Charles Darwin letter to G. B. Sowerby II (Darwin Correspondence Project, Letter 5250) arranging illustrations for Variation under Domestication."
+          }
+        ]
+      },
+      {
+        "heading": "5. George Brettingham Sowerby I, F.L.S. (1788–1854) & Rev. Thomas Hitchin (c.1772–1858)",
+        "badge": "Mum’s Side · Tessa’s 3× Great-Grandfathers · 1820–1846",
+        "branch": "maternal",
+        "paragraphs": [
+          "Before Charles Darwin ever turned to G. B. Sowerby II for drawings, he entrusted the precious South American and oceanic fossil shells brought home aboard <strong>HMS <em>Beagle</em></strong> to Tessa’s 3× great-grandfather <strong>[[gb_sowerby_1|George Brettingham Sowerby I, F.L.S.]]</strong> (1788–1854). Second son of James Sowerby, he became Britain’s pre-eminent taxonomic conchologist from his Regent Street and Great Russell Street galleries, co-editing <em>The Zoological Journal</em> (1824–35) and authoring the landmark fossil-shell appendices printed directly inside Darwin’s <em>Geological Observations on the Volcanic Islands</em> (1844) and <em>Geological Observations on South America</em> (1846).",
+          "Meanwhile, on his daughter-in-law [[margaret_hitchen_sowerby|Margaret Hitchin]]’s side, Tessa’s 3× great-grandfather <strong>[[rev_thomas_hitchen|Rev. Thomas Hitchin]]</strong> (c.1772–1858) — fifty-five-year Independent minister — contributed devotional literature to the family shelf with <em>The Christian Friend and Companion of Youth</em> and <em>Pastoral Piety Improved</em> (1835)."
+        ],
+        "worksHeading": "Complete Published Works of G. B. Sowerby I & Rev. Thomas Hitchin (1820–1846)",
+        "works": [
+          "<strong><em>The Genera of Recent and Fossil Shells</em></strong> (1820–1834, 2 vols., 42 parts, 267 hand-coloured plates) — begun with father James Sowerby, authored by G. B. Sowerby I with plates by brother James de Carle Sowerby.",
+          "<strong><em>A Catalogue of the Shells Contained in the Collection of the Late Earl of Tankerville</em></strong> (London, 1825, 9 hand-coloured lithographic plates) — naming dozens of new species from the legendary Tankerville collection.",
+          "<strong><em>Species Conchyliorum</em></strong> (Vol. I, Pt. 1, 1830, with W. J. Broderip, 14 hand-coloured plates) &amp; <strong><em>The Conchological Illustrations</em></strong> (1832–1841, 200 parts, 200 hand-coloured plates — text by G. B. Sowerby I, plates chiefly by son G. B. Sowerby II).",
+          "<strong><em>Molluscous Animals and Their Shells</em></strong> in <em>The Zoology of Captain Beechey’s Voyage</em> (Henry G. Bohn, 1839, pp. 143–155, Plates XXXIII–XLIV).",
+          "<strong>Charles Darwin’s HMS <em>Beagle</em> Fossil Appendices (1844 &amp; 1846):</strong> <em>Description of Fossil Shells</em> in Darwin’s <em>Geological Observations on the Volcanic Islands</em> (Smith, Elder &amp; Co., 1844, pp. 153–160) &amp; <em>Descriptions of Tertiary Fossil Shells from South America</em> in Darwin’s <em>Geological Observations on South America</em> (1846, pp. 249–264, Plates II–V).",
+          "<strong>[[rev_thomas_hitchen|Rev. Thomas Hitchin]] (c.1772–1858):</strong> <em>The Christian Friend and Companion of Youth</em> &amp; <em>Pastoral Piety Improved</em> (1835)."
+        ],
+        "media": [
+          {
+            "src": "photos/clippings/book_1820_gbsowerby1_genera_shells.jpg",
+            "caption": "Title page of James Sowerby & G. B. Sowerby I’s The Genera of Recent and Fossil Shells (1820, Smithsonian Institution copy)."
+          },
+          {
+            "src": "photos/historical/sowerby_thesaurus_conchyliorum_plate_x.jpg",
+            "caption": "Hand-coloured shell engraving from the Sowerby bloomsbury workshop tradition passed from G. B. Sowerby I to II and III."
+          }
+        ]
+      },
+      {
+        "heading": "6. James Sowerby, F.L.S. (1757–1822) — 4,474 Hand-Coloured Plates & Newton’s Colour Theory",
+        "badge": "Mum’s Side · Tessa’s 4× Great-Grandfather · 1790–1846",
+        "branch": "maternal",
+        "paragraphs": [
+          "At <strong>No. 2 Mead Place, Lambeth</strong>, Tessa’s 4× great-grandfather <strong>[[james_sowerby|James Sowerby, F.L.S.]]</strong> (1757–1822) created one of the supreme publishing empires of the British Enlightenment. Trained at the Royal Academy Schools alongside sculptor brother-in-law [[robert_de_carle_jr|Robert Brettingham de Carle]], Sowerby set out to draw, engrave, describe, and publish the entire natural history of Britain — plants, fungi, minerals, animals, meteorites, and fossils — producing <strong>4,474 hand-coloured copperplates</strong> across seven monumental multi-volume works.",
+          "Even more remarkable is his 1809 treatise <strong><em>A New Elucidation of Colours</em></strong>, dedicated to Sir Isaac Newton — an avant-garde colour-standardization theory mapping prismatic light onto three material primaries (yellow, red, and blue) so naturalists everywhere could reproduce exact botanical and mineral hues. His <em>British Miscellany</em> (1804) even gave science its first description and illustration of <strong>Sowerby’s Beaked Whale</strong> (<em>Mesoplodon bidens</em>), while his Wold Cottage meteorite studies led him to forge an iron sword from South African meteoric iron for Tsar Alexander I!"
+        ],
+        "worksHeading": "Complete Published Works of James Sowerby, F.L.S. (1790–1846)",
+        "works": [
+          "<strong><em>English Botany; or, Coloured Figures of British Plants</em></strong> (1790–1814, <strong>36 volumes</strong>, 267 monthly parts, <strong>2,592 hand-coloured copperplates</strong>, text by Linnean Society founder Sir James Edward Smith) — the definitive visual canon of British flora.",
+          "<strong><em>Coloured Figures of English Fungi or Mushrooms</em></strong> (1797–1803; Supplement 1809–1815, 3 folio vols. + Supplement, <strong>440 hand-coloured plates</strong>) — foundation of British mycology.",
+          "<strong><em>British Mineralogy</em></strong> (1802–1817, 5 vols., <strong>550 hand-coloured plates</strong>) &amp; <strong><em>Exotic Mineralogy</em></strong> (1811–1820, 2 vols., <strong>168 hand-coloured plates</strong>) — first comprehensive illustrated British mineralogy, including the Wold Cottage meteorite.",
+          "<strong><em>The British Miscellany</em></strong> (1804–1806, 2 vols., <strong>76 hand-coloured plates</strong>) — first scientific description &amp; plate of Sowerby’s Beaked Whale (<em>Mesoplodon bidens</em>).",
+          "<strong><em>A New Elucidation of Colours, Original, Prismatic, and Material</em></strong> (London: Richard Taylor &amp; Co., 1809, quarto, 51 pp., 7 hand-coloured plates) — dedicated to Sir Isaac Newton.",
+          "<strong><em>The Mineral Conchology of Great Britain</em></strong> (1812–1846, <strong>7 volumes</strong>, 113 parts, <strong>648 hand-coloured plates</strong>; completed by sons James de Carle &amp; Charles Edward Sowerby) — cornerstone of British stratigraphy and palaeontology.",
+          "<strong>Early Collaborative Classics:</strong> Illustrated William Curtis’s <em>Flora Londinensis</em> (1777–98), Sir J. E. Smith’s <em>A Specimen of the Botany of New Holland</em> (1793–95, first monograph on Australian flora), and <em>Icones Pictae Plantarum Rariorum</em> (1790–93)."
+        ],
+        "media": [
+          {
+            "src": "photos/clippings/book_1798_james_sowerby_english_botany.jpg",
+            "caption": "Title page of English Botany, Vol. VII (1798), printed for James Sowerby at No. 2, Mead Place, Lambeth."
+          },
+          {
+            "src": "photos/clippings/book_1809_james_sowerby_colours_tab2.jpg",
+            "caption": "Tab. 2 prismatic chromatic plate from James Sowerby’s A New Elucidation of Colours (1809) — dedicated to Sir Isaac Newton."
+          },
+          {
+            "src": "photos/clippings/book_1804_james_sowerby_mineralogy_v1.jpg",
+            "caption": "Title page of British Mineralogy, Vol. I (1804) — first comprehensive illustrated mineralogy of Britain."
+          },
+          {
+            "src": "photos/clippings/book_1797_james_sowerby_fungi_t53.jpg",
+            "caption": "Hand-coloured copperplate (Tab. 53) from Coloured Figures of English Fungi or Mushrooms (1797–1803)."
+          },
+          {
+            "src": "photos/historical/sowerby_1804_beaked_whale_plate.jpg",
+            "caption": "First scientific illustration of Sowerby’s Beaked Whale (Mesoplodon bidens), from The British Miscellany (1804)."
+          },
+          {
+            "src": "photos/historical/sowerby_mineral_conchology_pl632.jpg",
+            "caption": "Hand-coloured fossil plate from The Mineral Conchology of Great Britain (1812–1846)."
+          }
+        ]
+      },
+      {
+        "heading": "7. Nicholas Meredith (1754–1830) — Royal Instrument Maker & Author of Three Scientific Books",
+        "badge": "Mum’s Side · Tessa’s 4× Great-Grandfather · 1789–1810",
+        "branch": "maternal",
+        "paragraphs": [
+          "Not only did James Sowerby’s son [[gb_sowerby_1|G. B. Sowerby I]] descend from artists and architects — in 1811 he married [[elizabeth_meredith_sowerby|Elizabeth Meredith]], daughter of Tessa’s 4× great-grandfather <strong>[[nicholas_meredith_bond_st|Nicholas Meredith]]</strong> (1754–1830), <em>Optical and Mathematical Instrument Maker to His Royal Highness the Duke of York</em> at <strong>91 New Bond Street</strong> (and later Mount Street, Lambeth, minutes from James Sowerby at Mead Place).",
+          "A skilled Georgian educator as well as master craftsman, Nicholas authored and published <strong>three scientific manuals</strong> spanning electrical lightning conductors (1789), mathematical drawing cases and sundials (1791), and chemistry (1810). In the crisp 1791 Preface scanned below, he playfully chides existing treatises for wasting eighty pages on gunner’s calipers while leaving ‘Ladies and Gentlemen, Artists, and Youth at School’ clueless about how to use the sector and protractor sitting inside their own drawing cases!"
+        ],
+        "worksHeading": "Complete Published Works of Nicholas Meredith (1789–1810)",
+        "works": [
+          "<strong><em>Considerations on the Utility of Conductors for Lightning</em></strong> (London, 1789) — defending Franklinian lightning-rod physics for Georgian buildings.",
+          "<strong><em>The Description and Use of Pocket Cases of Mathematical, or Drawing Instruments: Containing, Particularly, a Familiar Explanation of the Use of the Protractor, Plain Scale, Sector, Gunter’s Scales... Together with Plain Instructions for Making the Several Kinds of Sun Dials</em></strong> (London: Printed for, and sold by, the Author, No. 91 New Bond Street, 1791, Price One Shilling, illustrated by copper-plates).",
+          "<strong><em>Rudiments of Chemical Philosophy</em></strong> (London: Mount Street, Lambeth, 1810) — accessible Georgian primer on modern chemistry."
+        ],
+        "media": [
+          {
+            "src": "photos/clippings/book_1791_nicholas_meredith_title.jpg",
+            "caption": "Authentic 1791 Title Page of Nicholas Meredith’s Pocket Cases of Mathematical, or Drawing Instruments (No. 91 New Bond Street, Price One Shilling)."
+          },
+          {
+            "src": "photos/clippings/book_1791_nicholas_meredith_instruments.jpg",
+            "caption": "Opening page of Nicholas Meredith’s 1791 Preface explaining why he wrote a clear, practical manual for students and artists."
+          }
+        ]
+      },
+      {
+        "heading": "8. Matthew Brettingham the Elder (1699–1769), Matthew the Younger (1725–1803) & Robert Furze Brettingham (1750–1820)",
+        "badge": "Mum’s Side · Earliest Published Folio · 1761 & 1773",
+        "branch": "maternal",
+        "paragraphs": [
+          "The oldest printed book on either side of the family tree is a towering monument of Georgian Neo-Palladianism: <strong><em>The Plans, Elevations and Sections, of Holkham in Norfolk, the Seat of the Late Earl of Leicester</em></strong>, first issued as a 28-plate royal folio in <strong>1761</strong> by Norwich executive architect <strong>[[de_carle_brettingham|Matthew Brettingham the Elder]]</strong> (1699–1769) — great-uncle of James Sowerby’s wife [[anne_brettingham_de_carle|Anne Brettingham de Carle]], who bequeathed the middle name <em>‘Brettingham’</em> across five generations of Sowerbys!",
+          "Twelve years later, in <strong>1773</strong>, nephew <strong>[[robert_furze_brettingham|Robert Furze Brettingham]]</strong> (1750–1820) edited the sumptuous enlarged imperial folio (69–76 plates plus his descriptive catalogue of Holkham’s paintings, drawings, and classical marbles — many of which had been hunted down across Italy by Matthew’s son <strong>[[matthew_brettingham_sandwich_1772|Matthew Brettingham the Younger]]</strong>, whose 1747–1754 Grand Tour statue-purchasing notebooks still survive at Holkham Hall and RIBA)."
+        ],
+        "worksHeading": "The Holkham Royal Folios & Grand Tour Notebooks (1747–1773)",
+        "works": [
+          "<strong>First Edition (1761):</strong> Matthew Brettingham [the Elder], <em>The Plans, Elevations and Sections, of Holkham in Norfolk, the Seat of the Late Earl of Leicester</em> (London: J. Haberkorn, 1761; royal folio, 28 engraved plates; ESTC T85981).",
+          "<strong>Second Enlarged Imperial Folio (1773):</strong> Edited posthumously with a new gallery catalogue by nephew [[robert_furze_brettingham|Robert Furze Brettingham]] (London: T. Spilsbury for B. White &amp; S. Leacroft, 1773; x + 24 pp. + 69–76 engraved plates with English &amp; Italian captions; ESTC T85980).",
+          "<strong>Archival Grand Tour Manuscripts (1747–1754):</strong> [[matthew_brettingham_sandwich_1772|Matthew Brettingham the Younger]]’s Italian sculpture-buying notebooks and accounts for Holkham Hall (preserved at Holkham &amp; RIBA), alongside his 1802 PCC Will (TNA PROB 11/1390/252) inventorying his Herculaneum Prints and private library."
+        ],
+        "media": [
+          {
+            "src": "photos/clippings/book_1773_brettingham_holkham_folio.jpg",
+            "caption": "Title page of the enlarged 1773 imperial folio of Holkham Hall (Getty Research Institute copy)."
+          },
+          {
+            "src": "photos/clippings/book_1761_brettingham_holkham_plan.png",
+            "caption": "Engraved principal-floor architectural plan of Holkham Hall from Matthew Brettingham’s landmark folio."
+          }
+        ]
+      },
+      {
+        "heading": "9. Extended Sowerby Naturalists (1787–1906) & Dr. Margaret Sowerby Lacey, DSc (1893–1992)",
+        "badge": "Mum’s Side · Four More Generations of Botany, Mineralogy & Nature Papers",
+        "branch": "maternal",
+        "paragraphs": [
+          "James Sowerby’s literary fire didn’t pass down just one line — nearly every child, grandchild, and great-grandchild became a published scientific author or illustrator! Eldest son <strong>[[james_de_carle_sowerby|James de Carle Sowerby]]</strong> (1787–1871) completed <em>Mineral Conchology</em> and <em>English Botany</em> and illustrated Darwin’s 1851 <em>Fossil Cirripedia</em> and Murchison’s <em>Silurian System</em>; younger brother <strong>[[charles_edward_sowerby|Charles Edward Sowerby]]</strong> (1795–1842) and nephew <strong>John Edward Sowerby</strong> (1825–1870) produced the beloved Victorian guides to British ferns, wild flowers, grasses, and the twelve-volume third edition of <em>English Botany</em>. G. B. Sowerby II’s brother <strong>[[henry_charlotte_sowerby|Henry Sowerby]]</strong> (1825–1891) authored <em>Popular Mineralogy</em> (1850) before emigrating to Melbourne, while Royal Botanic Society director <strong>[[william_sowerby_jellyfish|William Sowerby]]</strong> (1827–1906) published his famous 17 June 1880 <em>Nature</em> discovery of the world’s first freshwater jellyfish (<em>Craspedacusta sowerbii</em>) found pulsing inside Regent’s Park’s Amazon water-lily tank!",
+          "In the fifth generation, G. B. Sowerby III’s own granddaughter — Imperial College mycologist and bacteriologist <strong>[[dr_margaret_sowerby_lacey|Dr. Margaret Sowerby Lacey, DSc]]</strong> (1893–1992, Tessa’s maternal half-first-cousin once removed) — carried Sowerby science straight into the post-penicillin golden age of antibiotics, publishing her landmark <strong>16 March 1946 <em>Nature</em> paper</strong> isolating the blood-red antibacterial fungal pigment <strong>javanicin</strong> from <em>Fusarium javanicum</em> alongside a forty-year series of plant-bacteriology papers in <em>Annals of Applied Biology</em> (1922–1961)."
+        ],
+        "worksHeading": "Extended Sowerby & Dr. Margaret Sowerby Lacey Published Milestones (1850–1961)",
+        "works": [
+          "<strong>[[henry_charlotte_sowerby|Henry Sowerby]] (1825–1891):</strong> <em>Popular Mineralogy; Comprising a Familiar Account of Minerals and Their Uses</em> (London: Reeve &amp; Benham, 1850 — pioneering chromolithographic mineral plates).",
+          "<strong>John Edward Sowerby (1825–1870) &amp; [[charles_edward_sowerby|Charles Edward Sowerby]]:</strong> <em>The Ferns of Great Britain</em> (1855) · <em>British Wild Flowers</em> (1860) · <em>The Grasses of Great Britain</em> (1861) · <em>English Botany</em>, 3rd Edition (12 vols., 1863–1886).",
+          "<strong>[[william_sowerby_jellyfish|William Sowerby]] (1827–1906):</strong> <em>Fresh-Water Medusae</em>, <strong><em>Nature</em></strong>, Vol. 22 (17 June 1880, pp. 147–148) — announcing <em>Craspedacusta sowerbii</em>.",
+          "<strong>[[dr_margaret_sowerby_lacey|Dr. Margaret Sowerby Lacey, DSc]] (1893–1992):</strong> Arnstein, Cook &amp; Lacey, <em>An Antibacterial Pigment from Fusarium javanicum</em>, <strong><em>Nature</em></strong>, 157(3985), 16 Mar 1946, pp. 333–334 (DOI: 10.1038/157333b0 · PMID: 21066111) · Antibiotic studies in <em>British Journal of Experimental Pathology</em> (1945, 1946) and <em>Journal of General Microbiology</em> (1948 on Musarin; 1950 on 52 <em>Fusarium</em> strains) · Over a dozen foundational <em>Annals of Applied Biology</em> papers (1922–1961) establishing <em>Rhodococcus fascians</em> as the cause of leafy-gall disease."
+        ],
+        "media": [
+          {
+            "src": "photos/clippings/overnight_henry_sowerby_1850_mineralogy_plate1.jpg",
+            "caption": "Chromolithograph Plate 1 from Henry Sowerby’s Popular Mineralogy (London, 1850)."
+          },
+          {
+            "src": "photos/clippings/book_1860_je_sowerby_wild_flowers.jpg",
+            "caption": "Hand-coloured frontispiece of John Edward Sowerby’s British Wild Flowers (1860)."
+          },
+          {
+            "src": "photos/clippings/nature_1880_william_sowerby_jellyfish.jpg",
+            "caption": "Nature (17 June 1880): William Sowerby’s announcement of Craspedacusta sowerbii, the first freshwater jellyfish known to science."
+          }
+        ]
+      },
+      {
+        "heading": "10. Edward Calvert (1799–1883), Samuel Calvert (1828–1913) & John Frederick Calvert (c.1811–1897)",
+        "badge": "Mum’s Side · Blakean Poetic Prints, the 1893 Memoir & Gold Geology",
+        "branch": "maternal",
+        "paragraphs": [
+          "On the Cornish St Winnow Calvert side, literature and printmaking intertwined with visionary fire. Introduced to William Blake by painter John Linnell in 1826, <strong>[[edward_calvert_artist|Edward Calvert]]</strong> (1799–1883) carved eleven miniature wood engravings, copperplates, and lithographs between 1827 and 1831 — luminous visual poems inscribed with mystical verses (<em>The Ploughman</em>, <em>The Bride</em>, <em>The Chamber Idyll</em>) now treasured by the British Museum, V&amp;A, Metropolitan Museum of Art, and National Gallery of Art. In 1893 his third son, Melbourne stamp engraver <strong>[[samuel_calvert_melbourne|Samuel Calvert]]</strong> (1828–1913), immortalized Blake’s Shoreham ‘Ancients’ in his magnificent 350-copy limited folio <strong><em>A Memoir of Edward Calvert, Artist</em></strong>.",
+          "Meanwhile, Kentish Town patriarch <strong>[[john_calvert|John Frederick Calvert]]</strong> (c.1811/14–1897) of Museum House, 72 Caversham Road — who took young George Calvert on that 1890 world tour to Australia — dedicated his bold 1853 treatise <strong><em>The Gold Rocks of Great Britain and Ireland</em></strong> directly to Prince Albert, championing auriferous reefs across Wales (helping spark the 1853 Clogau Gold Rush), Cornwall, Scotland, and Wicklow."
+        ],
+        "worksHeading": "Complete Published Works of Edward, Samuel & John Frederick Calvert (1827–1897)",
+        "works": [
+          "<strong>[[edward_calvert_artist|Edward Calvert]] (1799–1883) — Complete Poetic Print Oeuvre (1827–1831):</strong> <em>The Ploughman</em> (1827) · <em>The Cyder Feast</em> (1828) · <em>The Bride</em> (1828) · <em>The Sheep of His Pasture</em> (1828) · <em>The Brook</em>, <em>The Lady and the Rooks</em>, <em>The Flood</em> &amp; <em>Ideal Pastoral Life</em> (1829) · <em>The Return Home</em> (1830) · <em>The Chamber Idyll</em> (1831).",
+          "<strong>[[samuel_calvert_melbourne|Samuel Calvert]] (1828–1913):</strong> <em>A Memoir of Edward Calvert, Artist, by His Third Son</em> (London: Sampson Low, Marston &amp; Co., 1893; imperial quarto, limited to 350 signed copies, 30–35 plates including impressions from Edward’s original blocks).",
+          "<strong>[[john_calvert|John Frederick Calvert]] (c.1811/14–1897):</strong> <em>The Gold Rocks of Great Britain and Ireland, and a General Outline of the Gold Regions of the World</em> (London: Chapman &amp; Hall, 1853, xx + 324 pp., dedicated to Prince Albert) · British Association (Hull) geological pamphlets (1854) · <em>A Resumé of a Few of the Specialities Contained in the Museum and Libraries... 72 Caversham Road</em> (1897). <em>(Note: Some institutional catalogues also associate the 1873 Himalayan mining work Vazeeri Rupi by ‘J. Calvert, F.G.S.’ with John Calvert.)</em>"
+        ],
+        "media": [
+          {
+            "src": "photos/clippings/john_calvert_1853_gold_rocks_title.jpg",
+            "caption": "Title page of John Calvert’s The Gold Rocks of Great Britain and Ireland (Chapman & Hall, 1853), dedicated to Prince Albert."
+          },
+          {
+            "src": "photos/historical/edward_calvert_1827_the_ploughman_met.jpg",
+            "caption": "Edward Calvert, The Ploughman (1827, Metropolitan Museum of Art) — visionary wood engraving from Blake’s Shoreham circle."
+          },
+          {
+            "src": "photos/historical/edward_calvert_1828_the_bride_va.jpg",
+            "caption": "Edward Calvert, The Bride (1828, V&A) — bearing his engraved mystical poem beneath the plate."
+          },
+          {
+            "src": "photos/clippings/book_1893_samuel_calvert_memoir_plate.jpg",
+            "caption": "Ideal Pastoral Life — plate reproduced directly for Samuel Calvert’s 350-copy 1893 Memoir of Edward Calvert (Met Museum)."
+          }
+        ]
+      },
+      {
+        "heading": "11. Albert Frederick Calvert (1872–1946) — Author of Over Fifty Books",
+        "badge": "Mum’s Side · George Calvert’s First Cousin · 1892–1930s",
+        "branch": "maternal",
+        "paragraphs": [
+          "The single most prolific published author in the entire family tree is George Calvert’s first cousin <strong>[[albert_frederick_calvert|Albert Frederick Calvert]]</strong> (1872–1946) — featured in both the <em>Oxford Dictionary of National Biography</em> and the <em>Australian Dictionary of Biography</em>, caricatured by ‘Spy’ in <em>Vanity Fair</em> (1895), and decorated by King Alfonso XIII as a Knight Commander of the Order of Alfonso XII for his monumental scholarship on Spanish art and Moorish architecture.",
+          "Beginning aged barely twenty with his Western Australian goldfield narratives, Albert authored or edited <strong>more than fifty books (over one hundred titles, pamphlets, and editions)</strong> spanning six wholly different worlds: Australian exploration, John Lane’s gilt-stamped twenty-volume <em>Spanish Series</em>, West African tin mining and German colonial Africa, an encyclopaedic 1,206-page industrial history of Cheshire salt, sixteen histories of English Freemasonry, Shakespearean controversy, an opera libretto, and commercial daffodil cultivation!"
+        ],
+        "worksHeading": "Complete Thematic Catalogue of Albert Frederick Calvert’s 50+ Books (1892–1929)",
+        "works": [
+          "<strong>Australian Exploration &amp; Gold (~14 books, 1892–1902):</strong> <em>The Discovery of Australia</em> (1893; 2nd ed. 1902) · <em>Mineral Resources of Western Australia</em> (1893) · <em>The Coolgardie Goldfield</em> (1894) · <em>The Aborigines of Western Australia</em> (1894) · <em>The Exploration of Australia</em> (2 vols., 1895–96) · <em>My Fourth Tour in Western Australia</em> (William Heinemann, 1897, xxvii + 359 pp.).",
+          "<strong><em>The Spanish Series</em> &amp; Moorish Architecture (20+ vols., John Lane / Bodley Head, 1903–1921):</strong> <em>Impressions of Spain</em> (1903) · <em>The Alhambra</em> (1904; enlarged 1906/07 quarto with 80 colour plates) · <em>Life of Cervantes</em> (1905) · <em>Moorish Remains in Spain</em> (1906) · Uniform <em>Spanish Series</em> volumes on <em>Granada</em>, <em>Cordova</em>, <em>Seville</em>, <em>Toledo</em>, <em>The Escorial</em>, <em>Murillo</em>, <em>The Prado</em>, <em>Spanish Arms &amp; Armour</em>, <em>Goya</em>, <em>Velázquez</em>, <em>El Greco</em>, <em>Leon/Burgos/Salamanca</em>, <em>Madrid</em>, <em>Royal Palaces</em>, <em>Catalonia</em>, <em>Sculpture in Spain</em> (1912), and <em>Spanish Royal Tapestries</em> (1921).",
+          "<strong>Africa &amp; Colonial Mining (~8 books, 1910–1918):</strong> <em>Nigeria and Its Tin Fields</em> (1910, 259 plates; 2nd ed. 1912) · <em>Nigerian Mining Manual</em> (1913) · <em>South-West Africa</em> (1915) · <em>The German African Empire</em> (1916) · <em>German East Africa</em> (1917) · <em>The Cameroons</em> (1917) · <em>Togoland</em> (1918).",
+          "<strong>British Salt Industry (3 vols., 1913–1919):</strong> <em>A History of the Salt Union</em> (1913) · <em>Salt in Cheshire</em> (E. &amp; F. N. Spon, 1915 — massive <strong>1,206-page</strong> industrial encyclopaedia!) · <em>Salt and the Salt Industry</em> (Pitman, 1919).",
+          "<strong>Freemasonry, Drama, Literature &amp; Horticulture (~19 works, 1895–1929):</strong> <em>The Grand Lodge of England, 1717–1917</em> (1917, 280 plates) · <em>Old Engraved Lists of Masonic Lodges</em> (1920) · <em>Lusette</em> (opera libretto, 1895) · <em>Bacon and Shakespeare</em> (1902) · <em>Daffodil Growing for Pleasure and Profit</em> (1929)."
+        ],
+        "media": [
+          {
+            "src": "photos/clippings/book_1897_albert_calvert_western_australia.jpg",
+            "caption": "Title page of Albert F. Calvert’s My Fourth Tour in Western Australia (William Heinemann, 1897)."
+          },
+          {
+            "src": "photos/clippings/book_1907_albert_calvert_alhambra.jpg",
+            "caption": "Crimson Moorish-interlace title page of The Alhambra (John Lane, 1907)."
+          },
+          {
+            "src": "photos/clippings/book_1907_albert_calvert_alhambra_frontis.jpg",
+            "caption": "Autographed frontispiece portrait of Albert F. Calvert in Moorish dress inside the Alhambra."
+          },
+          {
+            "src": "photos/clippings/book_1895_albert_calvert_vanity_fair.jpg",
+            "caption": "Vanity Fair caricature (‘Westralia’, 7 Nov 1895) by ‘Spy’ — capturing Albert at the height of his fame."
+          }
+        ]
+      },
+      {
+        "heading": "12. East Asian Explorers, Sinologists & Gothic Novelists — The China Sowerbys & Drake Brothers",
+        "badge": "Mum’s Side · China, Manchuria, Korea & Hong Kong · 1912–1967",
+        "branch": "maternal",
+        "paragraphs": [
+          "When Baptist missionary <strong>[[rev_arthur_sowerby_china|Rev. Arthur Sowerby]]</strong> (1857–1934, tutor to Yuan Shikai’s sons and chronicler of the 1900 Taiyuan crisis) and his sister <strong>[[florence_sowerby_drake|Florence (Sowerby) Drake]]</strong> (1857–1939) moved to northern China, they launched an extraordinary East Asian literary dynasty. Rev. Arthur’s son <strong>[[arthur_de_carle_sowerby|Arthur de Carle Sowerby, F.Z.S., F.R.G.S.]]</strong> (1885–1954) — Smithsonian naturalist-collector (42 archival boxes, Record Unit 7263) and Director of the Shanghai Museum — wrote eight books on Chinese wildlife, art, and Manchurian exploration while founding and editing <strong>35 volumes of <em>The China Journal</em> (1923–1941)</strong>, the premier English-language scientific magazine of Republican China, plus his three-volume unpublished family chronicle <em>The Sowerby Saga</em> (1952).",
+          "Across the same generation, Florence’s two brilliant sons forged twin literary careers in East Asia: elder brother <strong>[[frederick_seguier_drake|Prof. Frederick Seguier Drake]]</strong> (1892–1974), Dean of Arts at the University of Hong Kong and excavator of the Lei Cheng Uk Han Tomb, founded HKU’s <em>Journal of Oriental Studies</em> (1953) — publishing cousin Arthur’s final 1954 monograph — while younger brother <strong>[[henry_burgess_drake|Henry Burgess Drake]]</strong> (1894–1963), professor in Seoul, authored supernatural and adventure novels including <em>The Shadowy Thing</em> (praised by <strong>H. P. Lovecraft</strong> in <em>Supernatural Horror in Literature</em>!), the classic travelogue <em>Korea of the Japanese</em> (1930), and <em>The Book of Lyonne</em> (1952), illustrated by his close friend <strong>Mervyn Peake</strong>!"
+        ],
+        "worksHeading": "Complete East Asian Bibliography of the Sowerby & Drake Cousins (1912–1967)",
+        "works": [
+          "<strong>[[arthur_de_carle_sowerby|Arthur de Carle Sowerby]] (1885–1954):</strong> <em>Through Shên-Kan</em> (with R. S. Clark, T. Fisher Unwin, 1912) · <em>Fur and Feather in North China</em> (Tientsin, 1914) · <em>A Sportsman’s Miscellany</em> (1917) · <em>Sport and Science on the Sino-Mongolian Frontier</em> (Andrew Melrose, 1918) · <em>The Naturalist in Manchuria</em> (5 vols., Tientsin, 1922–1930) · Founder &amp; Editor, <strong><em>The China Journal</em></strong> (35 vols., Shanghai, 1923–1941) · <em>A Naturalist’s Note-Book in China</em> (1925) · <em>Nature in Chinese Art</em> (New York: John Day, 1940) · <em>Clay Funerary Figurines of the Pre-Han Period</em> (<em>J. Oriental Studies</em>, 1954) · <em>The Sowerby Saga</em> (3-vol. MS, 1952, Smithsonian).",
+          "<strong>[[rev_arthur_sowerby_china|Rev. Arthur Sowerby]] (1857–1934):</strong> Published missionary dispatches and Shanxi historical memorials in the <em>Missionary Herald</em> (BMS) and <em>The Chinese Recorder</em>.",
+          "<strong>[[frederick_seguier_drake|Prof. Frederick Seguier Drake]] (1892–1974):</strong> Founder &amp; Editor, <em>Journal of Oriental Studies</em> (HKU, 1953) · Editor, <em>Symposium on Historical, Archaeological and Linguistic Studies on Southern China</em> (HKU Press, 1967) · Shang &amp; Han archaeology papers in <em>The China Journal</em> (1939), <em>Monumenta Serica</em> (1936–48), and <em>JRAS North-China Branch</em> (1940).",
+          "<strong>[[henry_burgess_drake|Henry Burgess Drake]] (1894–1963):</strong> <em>The Remedy</em> / <em>The Shadowy Thing</em> (1925/1928 — praised by H. P. Lovecraft) · <em>Cursed Be the Treasure</em> (1926) · <em>Korea of the Japanese</em> (1930) · <em>The Captain of the ‘Jehovah’</em> (1936) · <em>Chinese White</em> (1950) · <em>The Book of Lyonne</em> (1952, illustrated by Mervyn Peake) · <em>Children of the Wind</em> (1954) · <em>The Woman and the Priest</em> (1955)."
+        ],
+        "media": [
+          {
+            "src": "photos/clippings/book_1912_arthur_sowerby_shenkan_title.jpg",
+            "caption": "Title page of Through Shên-Kan: The Account of the Clark Expedition in North China, 1908–9 (T. Fisher Unwin, 1912)."
+          },
+          {
+            "src": "photos/clippings/book_1918_arthur_sowerby_sino_mongolian.jpg",
+            "caption": "Title page of Arthur de Carle Sowerby’s Sport and Science on the Sino-Mongolian Frontier (1918, Smithsonian copy)."
+          },
+          {
+            "src": "photos/historical/arthur_de_carle_sowerby_1918_portrait.jpg",
+            "caption": "Expedition frontispiece portrait of Arthur de Carle Sowerby, F.Z.S., F.R.G.S. (1918)."
+          },
+          {
+            "src": "photos/historical/arthur_de_carle_sowerby_china.jpg",
+            "caption": "Arthur de Carle Sowerby in northern China — collecting for the Smithsonian Institution and editing The China Journal."
+          }
+        ]
+      },
+      {
+        "heading": "13. Durham, Scottish & 21st-Century Maternal Authors — Dr. Ogilvie, Chief Warder Macklam & Prof. Adrian Bossey",
+        "badge": "Mum’s Side · Medicine, Prison Memoirs & Modern Academic Publishing · 1905–2026",
+        "branch": "maternal",
+        "paragraphs": [
+          "Even on the gritty northern branches of Tessa’s mother’s tree, the urge to put lived experience into print refused to stay quiet. On 7 January 1905, Arbroath-born Ogilvie cousin <strong>[[dr_j_h_ogilvie_birtley|Dr. John Hovelle Ogilvie]]</strong> (1855–1936, physician of Birtley, County Durham) published <strong><em>‘Sanatorium for Consumptives Afloat’</em></strong> in the <em>British Medical Journal</em> (PMC2318674), reporting his remarkable sea voyage as chief medical officer aboard a sailing ship carrying fifty tuberculosis patients across the South Atlantic. Fifteen years later, in January 1920, Ushaw bootmaker [[anthony_macklam|Anthony Macklam]]’s own first cousin <strong>[[charles_macklam_preston_1855|Chief Warder Charles Macklam]]</strong> (1855–1935, Acting Governor of H.M. Prison Preston) published his gripping serialized memoir <strong><em>‘Forty-Three Years a Warder: My Experiences in Condemned Cell With Noted Prisoners’</em></strong> in the <em>Dundee Weekly News</em>!",
+          "And carrying Mum’s literary torch directly into <strong>2026</strong> is Tessa’s living maternal second cousin <strong>[[adrian_bossey|Prof. Adrian Bossey]]</strong> (b. 1965, grandson of George &amp; Ideal Rose Calvert’s eldest daughter [[iris_clara_calvert|Iris Clara Calvert]]). After managing indie legends Carter USM and Chumbawamba in the 1990s, Adrian became Head of Subject at Cornwall Business School, Falmouth University (ORCID <code>0000-0002-9874-6323</code>), authoring Routledge handbook chapters and peer-reviewed 2020–2026 journal articles pioneering <strong>accessible haptic dancefloors and sustainable live music festivals</strong> for deaf and disabled audiences!"
+        ],
+        "worksHeading": "Verified Publications of Dr. J. H. Ogilvie, Charles Macklam & Prof. Adrian Bossey (1905–2026)",
+        "works": [
+          "<strong>[[dr_j_h_ogilvie_birtley|Dr. John Hovelle Ogilvie]] (1855–1936):</strong> <em>Sanatorium for Consumptives Afloat</em>, <strong><em>British Medical Journal</em></strong>, Vol. 1, No. 2297 (7 Jan 1905, p. 52; PMC2318674).",
+          "<strong>[[charles_macklam_preston_1855|Chief Warder Charles Macklam]] (1855–1935):</strong> <em>Forty-Three Years a Warder: My Experiences in Condemned Cell With Noted Prisoners</em> (serialized in <em>Dundee Weekly News</em> from 24 January 1920).",
+          "<strong>[[adrian_bossey|Prof. Adrian Bossey]] (b. 1965, ORCID 0000-0002-9874-6323) — Routledge Chapters (2018–2024):</strong> Chapters in <em>The Routledge Handbook of Festivals</em> (2018, pp. 406–416, DOI: 10.4324/9781315186320-41), <em>The Routledge Handbook of Events and Sustainability</em> (2024, pp. 341–353, DOI: 10.4324/9781003269311-36), <em>Routledge International Case Studies in Event Management</em> (2024), and <em>Virtual Events Management</em>.",
+          "<strong>Prof. Adrian Bossey — Peer-Reviewed Journal Articles (2020–2026):</strong> <em>Accessibility All Areas?</em> (<em>Int. J. Event &amp; Festival Management</em>, 2020, DOI: 10.1108/IJEFM-03-2019-0022) · <em>Gatekeeper Perceptions on Sustainable Live Performances</em> (<em>IJEFM</em>, 2022) · <em>Piloting &amp; Developing Test Scales for ‘Liveness’</em> (<em>Event Management</em>, 2024 &amp; 2025) · <em>Inclusive Haptic Futures for Music Festivals</em> (<em>IJEFM</em>, 2026, DOI: 10.1108/IJEFM-03-2026-0047) · <em>Like Being Able to Hear Again — Experiencing an Accessible Haptic Dancefloor</em> (<strong><em>Leisure Studies</em></strong>, 2026, DOI: 10.1080/02614367.2026.2718176)."
+        ],
+        "media": [
+          {
+            "src": "photos/clippings/overnight_dr_ogilvie_1905_bmj_ship.jpg",
+            "caption": "British Medical Journal (7 Jan 1905): Dr. John Hovelle Ogilvie’s published report on his South Atlantic floating tuberculosis sanatorium."
+          },
+          {
+            "src": "photos/clippings/overnight_charles_macklam_1920_memoir.jpg",
+            "caption": "Dundee Weekly News (1920): uniformed portrait and serialized prison memoir of Chief Warder Charles Macklam of H.M. Prison Preston."
+          }
+        ]
+      },
+      {
+        "heading": "14. Rev. Prof. Eric Strickland Waterhouse, M.A., D.D. (1879–1964) — Theologian & BBC Radio Pioneer",
+        "badge": "Dad’s Side · Kay / Nuttall / Curnock Line · 1910–1940",
+        "branch": "paternal",
+        "paragraphs": [
+          "Turning from Mum’s side to <strong>Dad’s (Geoff’s) paternal tree</strong>, we discover an equally compelling intellectual and epistolary heritage. Step-grandson of [[hilton_kay|Hilton Kay]]’s first cousin Eliza Ann (Nuttall) Curnock — whose own warm Christmas letters survived right inside Winifred Linnell’s handbag! — <strong>[[rev_eric_waterhouse|Rev. Prof. Eric Strickland Waterhouse, M.A., D.D.]]</strong> (1879–1964) rose to become Professor of the Philosophy of Religion at the University of London, Principal of Richmond College, Surrey (1940–1951), President of the Methodist Conference (1939), and one of early BBC radio’s best-loved speakers on religion and human psychology.",
+          "Across three decades he authored <strong>ten widely read books</strong> uniting philosophy, psychology, and everyday Christian ethics — including his accessible 1926 classic <em>Everyman and Christianity: A Working Creed</em>, written from Richmond College (just a short stroll from where maternal great-grandfather G. B. Sowerby III had died in Richmond five years earlier!)."
+        ],
+        "worksHeading": "Published Books of Rev. Prof. Eric Strickland Waterhouse (1910–1940)",
+        "works": [
+          "<em>Modern Theories of Religion</em> (1910) · <em>The Psychology of the Christian Life</em> (1913) · <em>The Philosophy of Religious Experience</em> (1923) · <strong><em>Everyman and Christianity: A Working Creed</em></strong> (Epworth Press, London, 1926) · <em>An ABC of Psychology</em> (1927) · <em>Psychology and Religion</em> (1930) · <em>The Philosophical Approach to Religion</em> (Fernley-Hartley Lecture, 1933) · <em>The Dawn of Religion</em> (1936) · <em>What is Salvation?</em> (1939) · <em>Psychology and Pastoral Work</em> (1940)."
+        ],
+        "media": [
+          {
+            "src": "photos/clippings/book_1926_waterhouse_title.jpg",
+            "caption": "First-edition 1926 title page of Everyman and Christianity: A Working Creed by Eric S. Waterhouse, D.D., M.A. (Epworth Press, London)."
+          },
+          {
+            "src": "photos/clippings/book_1926_waterhouse_everyman_christianity.jpg",
+            "caption": "Signed Preface (‘The College, Richmond, June, 1926 — E. S. WATERHOUSE’) — written from Richmond, Surrey just five years after G. B. Sowerby III’s passing in the same town."
+          }
+        ]
+      },
+      {
+        "heading": "15. Dr. Arthur Robin Gallagher (PhD 2026) — The Donnaven–Gallagher Doctoral Novel",
+        "badge": "Dad’s Side · Living Paternal Cousin · York St John University, 2026",
+        "branch": "paternal",
+        "paragraphs": [
+          "On Geoff’s maternal Donnaven branch — descending from Dublin-born Manchester roller-skate inventor [[james_nicholas_donnaven|James Nicholas Donnaven]] through his daughter [[ada_maud_donnaven_gallagher|Ada Maud (Donnaven) Gallagher]] — a living cousin has just completed a striking modern twin to this very Heritage Atlas! In <strong>2026</strong>, <strong>[[arthur_robin_gallagher|Dr. Arthur Robin Gallagher]]</strong> earned his creative-writing doctorate at <strong>York St John University</strong> with a novel and critical memoir exploring family silence, inheritance, and recovered memory across generations."
+        ],
+        "worksHeading": "Verified 2026 Doctoral Publication",
+        "works": [
+          "<strong>Gallagher, Arthur Robin (2026):</strong> <em>A Secret Shy and Cold: A Novel and a Reflection on Family Injustice and Inheritance</em> (PhD Thesis, York St John University Research Repository, Eprint <strong>15486</strong>)."
+        ]
+      },
+      {
+        "heading": "16. Paternal Patent Authors, Parliamentary Chroniclers & the 1889–1940 Handbag Letter-Writers",
+        "badge": "Dad’s Side · Inventors, Hansard & Intimate Victorian Letters · 1837–1959",
+        "branch": "paternal",
+        "paragraphs": [
+          "Dad’s branch was built by hands-on inventors and sharp-eyed chroniclers whose published specifications, technical letters, and private correspondence form a rich documentary library of their own. Four generations of paternal inventors published technical blueprints and journal letters: Heywood engineer <strong>[[richard_burch_1837|Richard Burch]]</strong> (three railway-locomotive &amp; gas patents 1837–40, plus his spirited 1857 letter in <em>The Engineer</em>), Dublin inventor <strong>[[james_nicholas_donnaven|James Nicholas Donnaven]]</strong> (1876 roller-skate patent 1701 &amp; 1886 Simplex Tap), Manchester rubber pioneer <strong>[[robert_dawson_kay|Robert Dawson Kay]]</strong> (six UK, US &amp; German life-preserver patents documented in <em>Dingler’s Polytechnisches Journal</em>, Vol. 273, 1889), and Twickenham heating engineer <strong>Fred Kay</strong> (1959 Kayenco boiler patent <code>GB899892</code>) — while [[hilton_kay|Hilton Kay]]’s 1850 parliamentary petition was read into <em>Hansard</em> by John Bright!",
+          "Equally unforgettable is the intimate epistolary archive preserved inside <strong>[[winifred_kay|Winifred (Kay) Linnell]]</strong>’s handbag — dozens of cross-written 1887–1920 letters by <strong>[[eliza_ann_donnaven|Eliza Ann (Donnaven) Kay]]</strong>, her mother Elizabeth, sister Maud, cousin Eliza Ann Curnock, and WWI soldier Frank Kay, capturing grief, devotion, music, and grit in real time."
+        ],
+        "worksHeading": "Key Paternal Printed Specifications, Journal Letters & Epistolary Archives (1837–1959)",
+        "works": [
+          "<strong>[[richard_burch_1837|Richard Burch]] (c.1800–1870):</strong> Three locomotive &amp; gas patents (1837–40) and published technical correspondence in <em>The Engineer</em> (1857).",
+          "<strong>[[james_nicholas_donnaven|James Nicholas Donnaven]] (1851–1907):</strong> UK Roller-Skate Patent No. 1701 (<em>London Gazette</em>, 1876) &amp; Simplex Tap engineering notices (1886).",
+          "<strong>[[robert_dawson_kay|Robert Dawson Kay]] (1858–1924) &amp; Fred Kay:</strong> Six UK, German (<code>DE42859</code>, 1887; <em>Dingler’s Polytechnisches Journal</em> 1889) &amp; US (<code>US1023693</code>, 1910) rubber-goods patents, plus Fred Kay’s 1959 Kayenco boiler patent (<code>GB899892</code>).",
+          "<strong>The Kay–Donnaven–Linnell Handbag Archive (1879–1920):</strong> Over forty original manuscript letters preserved by [[eliza_ann_donnaven|Eliza Ann Kay]] and [[winifred_kay|Winifred Linnell]] — transcribed and catalogued in full in <em>The Linnells</em>."
+        ],
+        "media": [
+          {
+            "src": "photos/clippings/overnight_richard_burch_1857_engineer_letter.jpg",
+            "caption": "The Engineer (1857): Richard Burch’s published technical letter defending his engineering designs."
+          },
+          {
+            "src": "photos/clippings/patent_1887_robert_dawson_kay_de42859.jpg",
+            "caption": "Imperial German Patent DE42859 (1887) issued to Robert Dawson Kay of Manchester."
+          },
+          {
+            "src": "photos/clippings/hansard_1850_hilton_kay_bright.jpg",
+            "caption": "Hansard (1850): John Bright presenting Hilton Kay’s Heywood petition on the floor of the House of Commons."
+          },
+          {
+            "src": "photos/clippings/hb2_1889_maud_donnaven_dec19_p1.jpg",
+            "caption": "19 December 1889 letter from Maud Donnaven to sister Eliza Ann Kay — preserved for 137 years inside Winifred’s handbag."
+          }
+        ]
+      },
+      {
+        "heading": "17. Two Closing Bridges — John Linnell (1792–1882) & This Living Heritage Atlas (2026)",
+        "badge": "Both Sides Converging · Historical Precision Note & Living Authorship",
+        "branch": "both",
+        "paragraphs": [
+          "In the spirit of rigorous family scholarship, one famous literary-artistic bridge deserves an explicit footnote: <strong>[[john_linnell_painter_1792|John Linnell]] (1792–1882)</strong> — portraitist, pamphleteer (<em>The Royal Academy a National Institution</em>, 1869), generous patron of William Blake, and the lifelong brother-in-art who introduced Mum’s kin <strong>[[edward_calvert_artist|Edward Calvert]]</strong> to Blake in 1826 — belonged to a <strong>distinct Buckinghamshire/Bloomsbury branch</strong> of Geoff’s surname rather than Geoff’s direct Northamptonshire line. Yet how astonishing that a century and a half before Geoff Linnell married Tessa Calvert, a Linnell and a Calvert already sat side by side in William Blake’s studio!",
+          "And today, both halves of this 265-year tradition — the Sowerbys’ hand-coloured folios, the Calverts’ rare-book catalogues, Marie Macklam’s Durham poems, Waterhouse’s philosophy, and Winifred’s preserved letters — converge once again in the hands of <strong>[[philip_and_kristian|Philip Lucas Calvert Linnell]]</strong>, author and compiler of this interactive Heritage Atlas and its two printed heirloom volumes, <em>The Calverts</em> and <em>The Linnells</em>."
+        ],
+        "media": [
+          {
+            "src": "photos/clippings/book_john_linnell_selfportrait.jpg",
+            "caption": "Self-portrait of John Linnell (1792–1882) — distinct Bloomsbury surname-bridge who introduced maternal kin Edward Calvert to William Blake in 1826."
+          }
+        ]
+      }
+    ]
+  },
   "heroes": {
     "kicker": "Gallantry in War & Outside War · Both Sides of the Family",
     "title": "Heroes of History",

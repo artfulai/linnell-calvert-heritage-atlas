@@ -23898,5 +23898,144 @@ window.HERITAGE_LOCATIONS = [
         "branch": "paternal"
       }
     ]
+  },
+  {
+    "id": "nth_13_hill_top_ushaw_tobin",
+    "name": "13 Hill Top, Ushaw / Esh, County Durham DH7",
+    "region": "Northern England (Durham & Northumbria)",
+    "lat": 54.7949,
+    "lon": -1.6789,
+    "branch": "maternal",
+    "people": [
+      "Edward Tobin (1844–1921)",
+      "Maria (Ryans) Tobin (c.1850–1926)",
+      "Anthony Macklam (1845–1921)"
+    ],
+    "summary": "Final retirement home of Doonane-born coal miner Edward Tobin (1844–1921) — literally in the exact same Hill Top hamlet outside Ushaw College as his daughter Marie's father-in-law, Ushaw bootmaker Anthony Macklam! Astoundingly, both of Tessa's County Durham maternal great-grandfathers died at Hill Top within days of each other in early April 1921 (Edward aged 77, buried at Esh Laude; Anthony aged 75 on 7 April 1921).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=54.7949,-1.6789",
+    "precision": "village",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Wearside Catholic News 9 Apr 1921 p. 12 ('13, Hill Top, Ushaw') + Consett Guardian 15 Apr 1921 p. 8",
+    "audit_note": "Hill Top hamlet adjoining Ushaw College & Esh Laude, Co. Durham",
+    "people_links": [
+      {
+        "id": "edward_tobin_1844",
+        "name": "Edward Tobin",
+        "kinship": "Tessa's great-grandfather",
+        "branch": "maternal"
+      },
+      {
+        "id": "maria_ryans_tobin_1850",
+        "name": "Maria (Ryans) Tobin",
+        "kinship": "Tessa's great-grandmother",
+        "branch": "maternal"
+      },
+      {
+        "id": "anthony_macklam",
+        "name": "Anthony Macklam",
+        "kinship": "Tessa's great-grandfather",
+        "branch": "maternal"
+      }
+    ]
+  },
+  {
+    "id": "wal_cardiff_st_davids_cathedral",
+    "name": "St David's Metropolitan Cathedral, Charles Street, Cardiff CF10 2SF",
+    "region": "Wales & the Borders",
+    "lat": 51.4819,
+    "lon": -3.1731,
+    "branch": "maternal",
+    "people": [
+      "Rev. Fr. Joseph P. Tobin (c.1890–1929)"
+    ],
+    "summary": "Catholic cathedral of Wales where Tessa's maternal great-uncle Rev. Fr. Joseph Tobin — younger brother of poet and music teacher Marie (Tobin) Macklam — served for roughly ten years as Curate and Cathedral Choirmaster (c.1916–1926), and where his solemn Requiem Mass was celebrated after his premature death aged 39 in July 1929.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.4819,-3.1731",
+    "precision": "exact_building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "South Wales Daily News 3 Jun 1918 p. 3; Wearside Catholic News 9 Apr 1921 p. 12 & 3 Aug 1929 p. 3",
+    "audit_note": "St David's RC Cathedral, Charles Street, Cardiff",
+    "people_links": [
+      {
+        "id": "fr_joseph_tobin_1890",
+        "name": "Rev. Fr. Joseph Tobin",
+        "kinship": "Tessa's great-uncle",
+        "branch": "maternal"
+      }
+    ]
+  },
+  {
+    "id": "wal_swansea_townhill_lourdes",
+    "name": "Our Lady of Lourdes, Townhill, Swansea SA1 6PQ",
+    "region": "Wales & the Borders",
+    "lat": 51.6227,
+    "lon": -3.9631,
+    "branch": "maternal",
+    "people": [
+      "Rev. Fr. Joseph P. Tobin (c.1890–1929)"
+    ],
+    "summary": "Swansea hilltop Catholic parish where Tessa's great-uncle Rev. Fr. Joseph Tobin became founding first Rector in July 1926, overseeing the foundation stone of the new church-hall after a decade as Choirmaster of Cardiff Cathedral.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.6227,-3.9631",
+    "precision": "exact_building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "South Wales Daily Post 7 Jul 1926 p. 10; Wearside Catholic News 17 Jul 1926 pp. 8–9",
+    "audit_note": "Our Lady of Lourdes RC Church, Townhill, Swansea",
+    "people_links": [
+      {
+        "id": "fr_joseph_tobin_1890",
+        "name": "Rev. Fr. Joseph Tobin",
+        "kinship": "Tessa's great-uncle",
+        "branch": "maternal"
+      }
+    ]
+  },
+  {
+    "id": "se_bosham_sussex_tobin",
+    "name": "Bosham (Railway Cottages), West Sussex PO18",
+    "region": "Southern England & Home Counties",
+    "lat": 50.8364,
+    "lon": -0.8588,
+    "branch": "maternal",
+    "people": [
+      "Rev. Fr. Joseph P. Tobin (c.1890–1929)"
+    ],
+    "summary": "Sussex coastal village where Rev. Fr. Joseph Tobin — founding Rector of Townhill, Swansea and younger brother of Marie (Tobin) Macklam — travelled to recuperate following a severe health breakdown, dying suddenly in his sleep aged 39 on Saturday 27 July 1929.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.8364,-0.8588",
+    "precision": "village",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Western Mail 29 Jul 1929 p. 8; Hampshire Telegraph 2 Aug 1929 p. 10",
+    "audit_note": "Bosham Station / Railway Cottages, West Sussex",
+    "people_links": [
+      {
+        "id": "fr_joseph_tobin_1890",
+        "name": "Rev. Fr. Joseph Tobin",
+        "kinship": "Tessa's great-uncle",
+        "branch": "maternal"
+      }
+    ]
+  },
+  {
+    "id": "lon_richmond_cemetery_sowerby",
+    "name": "Richmond Cemetery & Kew Road Wesleyan Chapel, Richmond, London TW10",
+    "region": "Greater London & Middlesex",
+    "lat": 51.4566,
+    "lon": -0.2896,
+    "branch": "maternal",
+    "people": [
+      "George Brettingham Sowerby III, F.L.S. (1843–1921)"
+    ],
+    "summary": "Funeral church (Kew Road Wesleyan Chapel) and final resting place (Richmond Cemetery) of Tessa's biological great-grandfather George Brettingham Sowerby III (buried early Feb 1921 aged 77) and his wife Rosetta Elizabeth Sowerby (Dec 1924 aged 79).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.4566,-0.2896",
+    "precision": "exact_building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Richmond Herald 5 Feb 1921 p. 10 & 13 Dec 1924 p. 11",
+    "audit_note": "Richmond Cemetery, Grove Road, Richmond TW10",
+    "people_links": [
+      {
+        "id": "gb_sowerby_3",
+        "name": "G. B. Sowerby III, F.L.S.",
+        "kinship": "Tessa's great-grandfather",
+        "branch": "maternal"
+      }
+    ]
   }
 ];

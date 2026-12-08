@@ -1424,10 +1424,11 @@
   const btnTree = document.getElementById('btn-view-tree');
   const btnMap = document.getElementById('btn-view-map');
   const btnOgilvy = document.getElementById('btn-view-ogilvy');
+  const btnWriters = document.getElementById('btn-view-writers');
   const btnHeroes = document.getElementById('btn-view-heroes');
   const btnOverlaps = document.getElementById('btn-view-overlaps');
   const btnThreads = document.getElementById('btn-view-threads');
-  const allModeBtns = [btnTree, btnMap, btnOgilvy, btnHeroes, btnOverlaps, btnThreads].filter(Boolean);
+  const allModeBtns = [btnTree, btnMap, btnOgilvy, btnWriters, btnHeroes, btnOverlaps, btnThreads].filter(Boolean);
 
   const treeView = document.getElementById('tree-view');
   const mapView = document.getElementById('world-map-view');
@@ -1482,7 +1483,7 @@
     const st = STORIES[storyKey];
     if (!st || !storyView || !storyArticle) return;
 
-    const btnMapByKey = { why_ogilvy: btnOgilvy, heroes: btnHeroes, overlaps: btnOverlaps, threads: btnThreads };
+    const btnMapByKey = { why_ogilvy: btnOgilvy, writers: btnWriters, heroes: btnHeroes, overlaps: btnOverlaps, threads: btnThreads };
     setActiveNav(btnMapByKey[storyKey]);
     treeView.classList.add('hidden');
     mapView.classList.add('hidden');
@@ -1494,7 +1495,7 @@
     if (st.chain && st.chain.length) {
       chainHtml = `
         <div class="story-chain-section">
-          <div class="story-sec-kicker">The Unbroken Name Chain — Generation by Generation</div>
+          <div class="story-sec-kicker">${escapeHtml(st.chainHeading || 'The Unbroken Name Chain — Generation by Generation')}</div>
           <div class="story-chain-grid">
             ${st.chain.map(c => `
               <div class="chain-card">
@@ -1511,6 +1512,26 @@
 
     const blocksHtml = (st.blocks || []).map(b => {
       const brCls = b.branch === 'paternal' ? 'sb-pat' : (b.branch === 'maternal' ? 'sb-mat' : 'sb-both');
+      const worksHtml = (b.works && b.works.length) ? `
+        <div class="story-works-box">
+          <div class="story-works-kicker">${escapeHtml(b.worksHeading || 'Complete Published Works & Archival Writings')}</div>
+          <ul class="story-works-list">
+            ${b.works.map(w => `<li>${formatStoryRich(w)}</li>`).join('')}
+          </ul>
+        </div>
+      ` : '';
+      const excerptsHtml = (b.excerpts && b.excerpts.length) ? `
+        <div class="story-excerpts-grid ${b.excerpts.length === 1 ? 'se-one' : ''}">
+          ${b.excerpts.map(ex => `
+            <div class="story-excerpt-card">
+              ${ex.source ? `<div class="se-source">${escapeHtml(ex.source)}</div>` : ''}
+              ${ex.title ? `<div class="se-title">${escapeHtml(ex.title)}</div>` : ''}
+              <div class="se-body">${formatStoryRich(ex.text)}</div>
+              ${ex.byline ? `<div class="se-byline">${escapeHtml(ex.byline)}</div>` : ''}
+            </div>
+          `).join('')}
+        </div>
+      ` : '';
       const mediaHtml = (b.media && b.media.length) ? `
         <div class="story-media-grid ${b.media.length === 1 ? 'sm-one' : ''}">
           ${b.media.map(m => `
@@ -1528,6 +1549,8 @@
           <div class="story-prose">
             ${(b.paragraphs || []).map(p => `<p>${formatStoryRich(p)}</p>`).join('')}
           </div>
+          ${worksHtml}
+          ${excerptsHtml}
           ${mediaHtml}
         </article>
       `;
@@ -1535,11 +1558,17 @@
 
     const patCount = (st.blocks || []).filter(b => b.branch === 'paternal').length;
     const matCount = (st.blocks || []).filter(b => b.branch === 'maternal').length;
+    const fl = st.filterLabels || { all: 'All Threads', maternal: 'Calvert Side', paternal: 'Linnell Side', maternalFirst: false };
     const filterHtml = st.filterable ? `
-      <div class="story-filter-bar" role="group" aria-label="Filter threads by family side">
-        <button type="button" class="sf-btn active" data-sf="all">All Threads (${(st.blocks || []).length})</button>
-        <button type="button" class="sf-btn sf-pat" data-sf="paternal">Linnell Side (${patCount})</button>
-        <button type="button" class="sf-btn sf-mat" data-sf="maternal">Calvert Side (${matCount})</button>
+      <div class="story-filter-bar" role="group" aria-label="Filter sections by family side">
+        <button type="button" class="sf-btn active" data-sf="all">${escapeHtml(fl.all)} (${(st.blocks || []).length})</button>
+        ${fl.maternalFirst ? `
+          <button type="button" class="sf-btn sf-mat" data-sf="maternal">${escapeHtml(fl.maternal)} (${matCount})</button>
+          <button type="button" class="sf-btn sf-pat" data-sf="paternal">${escapeHtml(fl.paternal)} (${patCount})</button>
+        ` : `
+          <button type="button" class="sf-btn sf-pat" data-sf="paternal">${escapeHtml(fl.paternal)} (${patCount})</button>
+          <button type="button" class="sf-btn sf-mat" data-sf="maternal">${escapeHtml(fl.maternal)} (${matCount})</button>
+        `}
       </div>
     ` : '';
 
@@ -1587,6 +1616,7 @@
   btnTree.addEventListener('click', switchToTree);
   btnMap.addEventListener('click', switchToMap);
   if (btnOgilvy) btnOgilvy.addEventListener('click', () => switchToStory('why_ogilvy'));
+  if (btnWriters) btnWriters.addEventListener('click', () => switchToStory('writers'));
   if (btnHeroes) btnHeroes.addEventListener('click', () => switchToStory('heroes'));
   if (btnOverlaps) btnOverlaps.addEventListener('click', () => switchToStory('overlaps'));
   if (btnThreads) btnThreads.addEventListener('click', () => switchToStory('threads'));

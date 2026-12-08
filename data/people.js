@@ -1171,6 +1171,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/overnight_gb_sowerby_1913_kew_interview.jpg",
         "caption": "PRIMARY CLIPPING · Chiswick Times (24 Dec 1913, p. 7): Interview with G. B. Sowerby III, F.L.S. at Kew Bridge recalling Thesaurus Conchyliorum and Charles Darwin consulting the Sowerbys on natural selection."
+      },
+      {
+        "src": "photos/clippings/book_1892_gbsowerby3_marine_shells_sa.jpg",
+        "caption": "Title page of G. B. Sowerby III's Marine Shells of South Africa (1892, 121 Fulham Road)."
+      },
+      {
+        "src": "photos/clippings/book_1922_gbsowerby3_malac_obit.jpg",
+        "caption": "Proceedings of the Malacological Society of London (1922): obituary praising his 720 new species and Thames long-distance swimming medals."
       }
     ],
     "locations": [
@@ -1182,13 +1190,15 @@ window.HERITAGE_PEOPLE = [
       "lon_kew_gardens",
       "lon_15_station_parade_kew",
       "lon_st_giles_fields",
-      "lon_32_great_russell_st"
+      "lon_32_great_russell_st",
+      "lon_richmond_cemetery_sowerby"
     ],
     "bio": [
       "Your biological great-great-grandfather was the third straight George Brettingham Sowerby elected Fellow of the Linnean Society (1888). Remarkably colour-blind, he bent over lithographic stones wearing a black velvet jacket, skullcap, and jeweller's eyeglass strapped to his forehead while his daughter Edith hand-coloured his plates. Co-founding Sowerby & Fulton (1897, 121 Fulham Road → Kew), he described ~720 new shell species and authored Marine Shells of South Africa and Shells of Lake Tanganyika (1890).",
       "While continuously married to Rosetta Elizabeth Wilkie (1845–1924) at 'Fontenay Lodge', Tottenham and later 'Fontenay', 26 Ennerdale Road, Richmond — raising [[jessie_sowerby_lacey|Jessie]], Edith, and Sydney dentist [[gb_sowerby_4|G. B. Sowerby IV]] (b. 1874) — he formed a secret Kentish Town liaison with bird-naturalist [[eliza_clara_easley|Eliza Clara Easley]], fathering [[george_calvert|George Bretenham Sowerby / George Calvert]] in June 1878! He died on 31 January 1921 leaving £3,572 19s. 6d. — and exactly three months later, his unacknowledged son George Calvert sold off his world-class British stamp collection.",
       "British and colonial newspapers show the global reach of 'Messrs. Sowerby & Fulton, Kew, London' — supplying rare named shells and glass-top display cases to Belfast's Patterson Museum (Northern Whig, 10 Dec 1904, p. 16) and advising the Colonial Government of Trinidad alongside the British Museum (Natural History) on a £160 shell acquisition (Trinidad Royal Gazette, 18 Oct 1917, p. 63). Following his death in early 1921, the Richmond Herald (12 Feb 1921, p. 10) paid tribute to 'Bro. G. B. Sowerby.'",
-      "CHRISTMAS EVE 1913 KEW BRIDGE INTERVIEW (Chiswick Times, 24 Dec 1913, p. 7): Feature interview ('Three Generations of Shell Study') at Sowerby & Fulton's riverside house by Kew Bridge beneath the Royal Arms, showing the exact mid-page of Thesaurus Conchyliorum where 'the mantle of Elijah fell upon him' and recording that 'it was to the Sowerbys that the great Charles Darwin had recourse when he was elaborating his theory of selection as applied to the science of shells.'"
+      "CHRISTMAS EVE 1913 KEW BRIDGE INTERVIEW (Chiswick Times, 24 Dec 1913, p. 7): Feature interview ('Three Generations of Shell Study') at Sowerby & Fulton's riverside house by Kew Bridge beneath the Royal Arms, showing the exact mid-page of Thesaurus Conchyliorum where 'the mantle of Elijah fell upon him' and recording that 'it was to the Sowerbys that the great Charles Darwin had recourse when he was elaborating his theory of selection as applied to the science of shells.'",
+      "GREAT-GRANDPARENT DEEP DIVE — ALL-YEAR-ROUND SWIMMER, KEW CHAPEL & 1921–22 OBITUARIES: Primary malacological obituaries by partner H. C. Fulton (The Nautilus, Apr 1921; Journal of Conchology, Sep 1921) and B. B. Woodward (Proceedings of the Malacological Society, Vol. 15, 1922, pp. 65–66) reveal an athletic side completely absent from shell catalogues: until late in life Sowerby III was an all-year-round cold-water bather in Hyde Park's Serpentine and the Thames at Kew, twice finishing in the top six of the Thames Long-Distance Swimming Championship and winning medals! Local press also records him superintending Wellesley Road Chapel Sunday School (Acton Gazette, 7 Dec 1895), speaking at Richmond's Duke Street Brotherhood (Richmond Herald, 13 Mar 1909), keeping a pet snail fed on roast mutton (Hampshire Chronicle, 18 Oct 1913), and retiring from Sowerby & Fulton (River Side, Kew) in January 1916 after 56 unbroken years in the shell trade. He passed away aged 77 at 26 Ennerdale Road, Richmond on 31 January 1921 while his final scientific paper was in press; following a funeral service at Kew Road Wesleyan Chapel, he was buried at Richmond Cemetery (Richmond Herald, 5 Feb 1921 p. 10), where widow Rosetta joined him in December 1924 (Richmond Herald, 13 Dec 1924 p. 11). (Note: East Suffolk Gazette, 19 Jun 1894 p. 5 also records a Bungay affiliation summons naming 'George B. Sowerby, jun.' of Fontenay, Wellesley-road, Gunnersbury & 121 Fulham-road — matching the shared name and address of Sowerby III and his son G. B. Sowerby IV shortly before the latter sailed for Australia.)"
     ],
     "parents": [
       "gb_sowerby_2"
@@ -1253,7 +1263,8 @@ window.HERITAGE_PEOPLE = [
     "bio": [
       "Born in Chelsea to bankrupt coach maker [[joseph_easley|Joseph Easley]] and Maria Robson, Eliza Clara entered London's bohemian natural-history circle alongside sisters [[annie_easley_wallace|Annie]] and [[grace_henrietta_easley|Grace]], all three working as 'Naturalists' around [[john_calvert|John Calvert]]'s Museum House on Caversham Road.",
       "On 28 June 1878 at 33 Caversham Road, she gave birth to [[george_calvert|George Bretenham Sowerby]] — her son with married conchologist [[gb_sowerby_3|G. B. Sowerby III]]. In 1891 she was recorded at 72 Caversham Road as 'Naturalist (Bird), Blind' (likely treatable cataracts or temporary sight loss, as absent in 1901–1921). Adopting the respectable surname 'Calvert, Widow,' she shared homes with sister Annie and stamp-king nephew [[john_alfred_wallace|John Wallace]] (1901 Harringay Gardens; 1911 Wood Green; visiting Anerley Road 1921) and lived with son George and his six children at 8 White Hart Lane until her death aged 82 in late 1932.",
-      "EXACT GRO ONLINE BIRTH, DEATH & 9-SIBLING ROSTER: Registered Q3 1850 St Luke Chelsea (Vol. 03 p. 69, MMN ROBSON), Eliza Clara died aged 82 in Q4 1932 in Edmonton (03A/607). GRO Online verifies all nine children of Joseph Easley & Maria Robson across Holborn, Southwark, Chelsea & Lewisham (1839–1865): Maria Louisa (1839), twins Anne & Emma (1842), Henry Joseph (1844), Alfred Robert (1846–1869), [[gerald_robson_easley_1848|Gerald Robson]] (1848), Eliza Clara (1850–1932), [[grace_henrietta_easley|Grace Henrietta]] (1852–1892), Frederic Charles (1863), and Marion Emily (1865)."
+      "EXACT GRO ONLINE BIRTH, DEATH & 9-SIBLING ROSTER: Registered Q3 1850 St Luke Chelsea (Vol. 03 p. 69, MMN ROBSON), Eliza Clara died aged 82 in Q4 1932 in Edmonton (03A/607). GRO Online verifies all nine children of Joseph Easley & Maria Robson across Holborn, Southwark, Chelsea & Lewisham (1839–1865): Maria Louisa (1839), twins Anne & Emma (1842), Henry Joseph (1844), Alfred Robert (1846–1869), [[gerald_robson_easley_1848|Gerald Robson]] (1848), Eliza Clara (1850–1932), [[grace_henrietta_easley|Grace Henrietta]] (1852–1892), Frederic Charles (1863), and Marion Emily (1865).",
+      "GREAT-GRANDPARENT DEEP DIVE — 1921 CENSUS INSIDE DERRICK CALVERT'S CHILDHOOD HOME: Newly verified 1921 Census records (RG15/06745/0243, Wood Green, Edmonton) place 71-year-old Eliza Clara Calvert (born Brompton/Chelsea) living right inside her son [[george_calvert|George Calvert]]'s nine-person household at 8 Devonshire Hill Farm / White Hart Lane alongside [[ideal_rose_bedford|Ideal Rose]] and all six grandchildren (Iris, Derrick, Jack, Gordon, Marjorie, and Aubrey) — confirming she remained an active, cherished grandmother in the heart of the family home. Exhaustive HMCTS probate searches (1932–34) and London Gazette sweeps confirm she left no probated estate when she died aged 82 in Q4 1932 in Edmonton (GRO Death Index BMD/D/1932/4/AZ/000138/077)."
     ],
     "parents": [
       "joseph_easley"
@@ -1490,7 +1501,7 @@ window.HERITAGE_PEOPLE = [
     "gen": 3,
     "branch": "maternal",
     "direct": true,
-    "dates": "b. c.1845 (Bow) · fl. 1889 – 1899",
+    "dates": "b. c.1845 (Bow) · fl. 1889 – 1901",
     "roleShort": "Commercial Traveller",
     "relation": "Great-Great-Grandfather (Maternal Bedford Line)",
     "tagline": "The elusive Manchester-goods traveller who leased affluent 25 Camden Square beside Royal Academician neighbours — then vanished cleanly before 1901.",
@@ -1509,7 +1520,8 @@ window.HERITAGE_PEOPLE = [
       "Walter Bedford lived with [[stella_bedford|Alice Aris]] at 25 Lawford Road, Kentish Town in 1891 — barely 200 yards from Museum House on Caversham Road — working as a Commercial Traveller in Manchester Goods and naming their three daughters with Victorian poetry: [[ideal_rose_bedford|Ideal Rose]] (1889), [[sweet_patience_bedford|Sweet Patience]] (1890), and [[violet_bedford|Violet]] (1892).",
       "By 1895 he moved the family into handsome stuccoed 25 Camden Square (on the King's College, Cambridge London estate, next door to Samuel Cousins RA's sister and DNB critic Joseph Knight), remaining in Post Office Directories through 1899. Yet zero civil death or probate exists under Walter Bedford in England & Wales — suggesting overseas death, estrangement, or an earlier alias before Alice became 'Stella Bedford, Widow' in 1901.",
       "An exhaustive Findmypast civil-registration, court, inquest, and emigration sweep (1888–1925) confirms that no civil marriage was ever registered between Walter Bedford and Alice Aris / Stella Bedford: Ideal Rose's Q1 1889 birth index carries a blank mother's maiden surname, while Sweet Patience (Q4 1890) and Violet (Q3 1892) both record mother's maiden surname 'Harris' (an phonetic rendering of Aris). Zero criminal, bankruptcy, emigration, or London death hits attach to Walter Bedford — yet 'Mr Bedford' personally signed Stella's 1921 Census return at 25 Camden Square.",
-      "1891 CENSUS PROOF (RG12/139/86/32, 25 LAWFORD ROAD): High-resolution inspection of the original 1891 Census return confirms Walter Bedford was aged 46 (born c.1844–45 in Bow, London), working as a Commercial Traveller in Manchester Goods alongside wife Alice (28, b. Bow) and young daughters Ideal Rose (2) and Sweet Patience (5 months)."
+      "1891 CENSUS PROOF (RG12/139/86/32, 25 LAWFORD ROAD): High-resolution inspection of the original 1891 Census return confirms Walter Bedford was aged 46 (born c.1844–45 in Bow, London), working as a Commercial Traveller in Manchester Goods alongside wife Alice (28, b. Bow) and young daughters Ideal Rose (2) and Sweet Patience (5 months).",
+      "GREAT-GRANDPARENT DEEP DIVE — SEVEN-YEAR CAMDEN SQUARE ELECTORAL TRAIL & SOLVED LAMBETH FALSE LEAD: London Electoral Registers (Ancestry dbid=1795) extend Walter Bedford's residence at 25 Camden Square two full years beyond Post Office Directories — recording him continuously across seven consecutive years from 1895 through 1901 before he vanishes from both census and electoral rolls by March 1901. Crucially, FreeBMD and LMA marriage checks proved that the Q1 1889 Lambeth marriage of a 'Walter Bedford' (Vol 1d p. 371) was actually a younger namesake (Walter J. Bedford, b. c.1867) marrying Elizabeth Parvin — confirming definitively that our c.1845 Bow Walter Bedford and [[stella_bedford|Sarah Alice Aris]] never legally married. Furthermore, exhaustive nationwide sweeps across 1842–48 GRO births, 1851–1911 censuses, 1898–1938 London/Surrey deaths, HMCTS probates, and 1890–1960 UK/US/Australian passenger lists yielded zero London-born matches for 'Walter Bedford (b. c.1845)' — strong forensic evidence that this commercial traveller in Manchester goods either used an assumed or middle-name identity in Kentish Town and Camden Square (explaining both the absence of a marriage and the lack of a death record under that name) or left Britain unindexed."
     ],
     "parents": [
       "ancient_sowerby_ogilvie_macklam"
@@ -1570,7 +1582,8 @@ window.HERITAGE_PEOPLE = [
       "1921 SIGNATURE & 1891 LAWFORD ROAD ORIGINAL SCAN PROOF: Original 1921 Census scan (RG15/00719, Sched. 340, 25 Camden Square) proves the bottom-right signature reads 'S Bedford' (cursive S mis-indexed 'Mr Bedford'), with granddaughter Marjorie C. Bedford (b. Q4 1912 Marylebone, MMN Bedford). Born Sarah Aris (Q1 1863 Mile End Old Town 1C/575, MMN Taylor), enumerated as 'Alice Bedford' at 25 Lawford Road (1891 RG12/139) with husband Walter Bedford ('Traveller, Manchester Goods'), daughters Ideal R. & Sweet P., and domestic servant Hannah M. Nuthall (57, b. Long Acre).",
       "BIRTH IDENTITY & 1950 PROBATE SOLVED: Sarah Ann Aris’s 1920 Probate names her explicitly as \"Sarah Alice Bedford, widow\", locking her to GRO birth \"SARAH ARIS\" (Q1 1863, Mile End Old Town 1C/575, MMN Taylor — born after infant sister Sarah died age 0 in Q4 1861!). Enumerated at 25 Lawford Road, St Pancras (1891) with Walter Bedford (Traveller, Manchester goods) and widowed by 1901 at 25 Camden Square with daughters Ideal Rose (Q1 1889, MMN Aris), Sweet Patience (Q4 1890, MMN Harris), and Violet (Q3 1892, MMN Harris). Died 13 March 1950 at 25 Camden Square; Administration (with Will) Winchester 25 August 1950 to Patience Bedford & Violet Pickworth — Effects £3,814 3s. 8d.",
       "PAID HMCTS WILL & WINCHESTER GRANT (WRITTEN 12 DECEMBER 1945 · PROVED 25 AUGUST 1950): Stella's original will turns out to be a stark three-line homemade document — with no solicitor and no named executor — witnessed by neighbours Florence Kate Thomas (c.1879–1953) and Nellie C. Atkins of 125 Brecknock Road, N19: 'I Stella Bedford of 25 Camden Square N.W.1 St. Pancras declare this to be my last Will & Testament. I revoke all others. I leave all I possess to my two daughters Patience & Violet Bedford to be equally divided between them.' Written just one year after her grandson [[derrick_george_calvert|Derrick]] was killed in Athens, Stella left her entire £3,814 3s. 8d. gross (£3,782 18s. 2d. net — over £150,000 today) estate 50/50 to her two younger daughters, leaving nothing to eldest daughter [[ideal_rose_bedford|Ideal Rose]] and making no mention of any grandchildren. The 25 August 1950 Winchester Grant also unlocks both sisters' exact 1950 addresses: Patience at '\"Dysart\", Woodlands Grove, Weybridge' and widowed Violet Pickworth at '17 Clifton Road, Brighton'.",
-      "LIMEHOUSE BAPTISM RECORD: London Docklands & East End Baptisms record 'Sarah Aris', born 13 February 1863 and baptized 14 August 1864 at St Anne's Church, Limehouse (abode Stepney; father Thomas Aris, Customs Officer; mother Sarah Ann)."
+      "LIMEHOUSE BAPTISM RECORD: London Docklands & East End Baptisms record 'Sarah Aris', born 13 February 1863 and baptized 14 August 1864 at St Anne's Church, Limehouse (abode Stepney; father Thomas Aris, Customs Officer; mother Sarah Ann).",
+      "GREAT-GRANDPARENT DEEP DIVE — 55-YEAR UNBROKEN TENURE AT 25 CAMDEN SQUARE & 20-YEAR AGE REINVENTION: London Electoral Registers (Ancestry dbid=1795) reveal an astonishing fifty-five-year unbroken family hold on 25 Camden Square: after [[walter_bedford|Walter Bedford]]'s 1895–1901 tenure, she appears on the electoral rolls as 'Alice Bedford' from 1903 through 1915, and then continuously as 'Stella Bedford' from 1918 straight through to her death in March 1950 (leaving £3,814)! Equally unforgettable is her bold Victorian reinvention across five consecutive national enumerations: actually born 13 February 1863 in Stepney (as recorded faithfully in 1891), she gave her birth year as c.1871 in 1901, c.1874 in 1911, 1875 in 1921, and 1883 in the 1939 Register — gradually shaving a full twenty years off her age, so that her 1950 Pancras death registration listed her as 75 when she was really 87!"
     ],
     "parents": [
       "thomas_aris"
@@ -1594,7 +1607,7 @@ window.HERITAGE_PEOPLE = [
     "gen": 3,
     "branch": "maternal",
     "direct": true,
-    "dates": "1846 – 7 Apr 1921",
+    "dates": "bp. 31 Dec 1845 (St Giles, Durham) – 7 Apr 1921 (Hill Top, Ushaw)",
     "roleShort": "Ushaw College Bootmaker",
     "relation": "Great-Great-Grandfather (Maternal Macklam Line)",
     "tagline": "Master bootmaker to Northern England's great Catholic seminary at Ushaw College — and prize-winning Hill Top celery grower.",
@@ -1631,7 +1644,8 @@ window.HERITAGE_PEOPLE = [
       "Born at Hill Top, Esh to [[mary_macklam_sr|Mary Macklam]], Anthony trained as a skilled shoemaker and anchored his family for decades as bootmaker to Pugin-built Ushaw College (St Cuthbert's Seminary) while tending prize-winning celery at Hill Top village shows (1905).",
       "In late 1875 he married Scottish Catholic [[sarah_livingston_ogilvie|Sarah Livingston Ogilvie]], raising seven children at 28 Hill Top: [[james_macklam|James]], [[anthony_john_macklam|Anthony John]], Georgina, Edith Annie, [[edwin_ogilvie_macklam|Edwin Ogilvie]], Mary Eliza, and [[alfred_joseph_macklam|Alfred Joseph]]. Three of his four sons served in WWI — forcing 70-year-old Anthony to appeal to the Lanchester Tribunal in August 1916 to keep eldest son James exempt so Ushaw College's boots could still be made. He died on 7 April 1921 and rests beside Sarah at Esh Laude.",
       "County Durham newspapers add two vivid family milestones: the Durham Chronicle (20 March 1903, p. 12) records his wife Sarah's death at Hill Top, Ushaw on 17 March 1903 aged 54; twelve years later, the Blaydon Courier (1 May 1915, p. 4) lists 'Mr. Anthony Macklam, brother-in-law' leading his children James, Edward, Edie, and Georgina at [[george_john_ogilvie_winlaton|George John Ogilvie]]'s funeral; and in August 1916 (Blaydon Courier, 5 Aug 1916, p. 4; Durham Chronicle, 4 Aug 1916, p. 8), Anthony — described as 'over 70 years of age' — personally appealed before the Military Tribunal for an exemption for his eldest son [[james_macklam|James Macklam]], shoemaker at Ushaw College, noting that two sons were already serving in the army and another was on Government work.",
-      "ST GILES BAPTISM & HILL TOP CELERY PRIZE: Baptised 31 Dec 1845 at St Giles, Durham (Q1 1846 Durham 24/81, MMN Shaw), son of Gilesgate joiner [[james_macklam_1801|James Macklam]] (d. May 1846) & [[mary_macklam_sr|Mary Shaw]]; exact first cousin of Preston Gaol Acting Governor [[charles_macklam_preston_1855|Charles Macklam]]! Won prizes in both the leek and celery shows at the inaugural Hill Top (Ushaw College) Leek Club show (Durham County Advertiser, 13 Oct 1905, p. 7)."
+      "ST GILES BAPTISM & HILL TOP CELERY PRIZE: Baptised 31 Dec 1845 at St Giles, Durham (Q1 1846 Durham 24/81, MMN Shaw), son of Gilesgate joiner [[james_macklam_1801|James Macklam]] (d. May 1846) & [[mary_macklam_sr|Mary Shaw]]; exact first cousin of Preston Gaol Acting Governor [[charles_macklam_preston_1855|Charles Macklam]]! Won prizes in both the leek and celery shows at the inaugural Hill Top (Ushaw College) Leek Club show (Durham County Advertiser, 13 Oct 1905, p. 7).",
+      "GREAT-GRANDPARENT DEEP DIVE — TEN-YEAR COUNTY DURHAM CHAMPION ATHLETE, QUADRILLE LEADER & 1916 TRIBUNAL: Deep British Newspaper Archive sweeps transformed Anthony Macklam from a quiet village shoemaker into one of County Durham's liveliest Victorian figures! Between 1865 and 1875 (ages 19 to 29), 'Anthony Macklam of Hill Top' was a celebrated competitive high-jumper and hurdler across Durham, Consett, Newcastle, and Chester-le-Street — placing in the 150-yard hurdles (Durham County Advertiser, 4 Aug 1865 p. 5), clearing 5ft 0in to 5ft 4in to take first prizes in the running high leap and handicap hurdles (Durham Chronicle, 14 Aug 1868; Newcastle Journal, 7 Jun 1870, 30 May 1871, 24 Jul 1871; Consett Guardian, 24 Jun 1871; Durham County Advertiser, 21 May 1875 p. 6)! In middle age he superintended the Hill Top Quadrille Party's annual musical picnic to Finchale Abbey (Consett Guardian, 24 Oct 1890 p. 5) and won repeated prizes at the Hill Top & Esh celery shows (1901, 1905, 1906). In August 1916, aged over seventy, he personally appealed before the WWI local military tribunal to win reserved-occupation exemption for his eldest son [[james_macklam|James Macklam]] at Ushaw College, pointing out that two of his four sons were already in the Army and a third on Government war work (Consett Guardian, 4 Aug 1916 p. 8; Blaydon Courier, 5 Aug 1916 p. 4). He died at Hill Top, Ushaw aged 75 on 7 April 1921 (Consett Guardian, 15 Apr 1921 p. 8; Blaydon Courier, 16 Apr 1921 p. 8, printed as 'Macklan') — literally days after his Hill Top neighbour and fellow great-grandfather [[edward_tobin_1844|Edward Tobin]]!"
     ],
     "parents": [
       "mary_macklam_sr"
@@ -1701,7 +1715,8 @@ window.HERITAGE_PEOPLE = [
       "Sarah was born 11 December 1848 and baptized 25 June 1850 to Dundee-born Master Painter [[david_aitken_ogilvie|David Aitken Ogilvie]] and his County Durham wife Mary Caselaw — who had herself been baptized as 'Maria Caselaw' at Esh Laude Roman Catholic Chapel on 4 February 1820.",
       "Sarah's middle name and orphaned childhood hold a tender family link: she was named directly after her father's younger sister Aunt Sarah Livingston Ogilvie (baptized 31 August 1817 in Dundee to [[george_ogilvie_1808|George Ogilvie & Christian Donaldson]]). And on the 1861 Census (279/4/19, Schedule 135), 12-year-old Sarah and 11-year-old Jessie appear as 'Nieces' living on Barlatch Street, Coupar Angus under the roof of their widowed aunt Janet Hovell née Ogilvie (45, Proprietor, b. Dundee) — the very street where their grandmother Christina Donaldson had died two years earlier!",
       "That full-circle Anglo-Scottish story explains how Blairgowrie-born Sarah came to marry Ushaw bootmaker [[anthony_macklam|Anthony Macklam]] at St Michael's, Esh Laude in 1875: she came home to her own mother Mary Caselaw's native County Durham Catholic parish. Her name lives on in Tessa Mary Ogilvie Calvert-Linnell, and her passing on 17 March 1903 was mourned in the Durham Chronicle.",
-      "The Durham Chronicle (20 March 1903, p. 12) pins down her exact death notice: 'March 17, at Hill Top, Ushaw, aged 54, Sarah, wife of Anthony Macklam.'"
+      "The Durham Chronicle (20 March 1903, p. 12) pins down her exact death notice: 'March 17, at Hill Top, Ushaw, aged 54, Sarah, wife of Anthony Macklam.'",
+      "GREAT-GRANDPARENT DEEP DIVE — 1903 DURHAM CHRONICLE DEATH NOTICE & USHAW COMMUNITY: Contemporary press confirms Sarah's passing at Hill Top, Ushaw on 17 March 1903 aged 54, entered in the Deaths column of the Durham Chronicle (20 March 1903, p. 12) as wife of Anthony Macklam of Hill Top, Ushaw. Twelve years later, the Blaydon Courier (1 May 1915, p. 4) documented the enduring closeness of her Scottish-Durham Ogilvie and Macklam kin when widower Anthony Macklam and children James, Edward, Edie, and Georgina gathered beside their Tyneside Ogilvie cousins for a family funeral."
     ],
     "parents": [
       "david_aitken_ogilvie"
@@ -1809,6 +1824,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/overnight_nz_calvert_cook_sale_1924.jpg",
         "caption": "PRIMARY CLIPPING · Auckland Star (13 May 1924, p. 5): London cable reporting the £1,100 sale of John & George Calvert's Cook Voyages collection and £36 hammer price for Cook's Endeavour letter."
+      },
+      {
+        "src": "photos/clippings/book_1920_george_calvert_1017_catalogue.jpg",
+        "caption": "Title page of George Calvert's privately printed 1920 catalogue of 1,017 books, maps, and pamphlets on Australia, New Zealand, and the South Seas."
+      },
+      {
+        "src": "photos/clippings/book_1920_george_calvert_preface.jpg",
+        "caption": "George Calvert's signed June 1920 Preface revealing his 1890 world tour to Australia with John Calvert and his own travels through America, Mexico, and Canada."
       }
     ],
     "locations": [
@@ -1846,7 +1869,8 @@ window.HERITAGE_PEOPLE = [
       "OVER FORTY VERIFIED PATENTS ACROSS NINE COUNTRIES (1905–1921): Wave 7 sweeps of Google Patents, Espacenet, The London Gazette, Grace's Guide, and the Science Museum reveal Tessa's grandfather as an extraordinary Edwardian and Great War inventor! After an early electrical & motor-car engineering venture at 12 Woodville Rd, Mildmay Park & 487 Kingsland Rd, Dalston (1902–03, LG 27518 p.499 & LG 27520 p.655, Matter 1322 of 1902), he joined electrical pioneer Charles Orme Bastian at The Bastian Meter Co. Ltd., BARTHOLOMEW WORKS, LAWFORD ROAD, KENTISH TOWN (1905–1907) — co-patenting 12 British plus US (US908378A), Swiss, French & Austrian patents on glass-to-conductor seals, mercury-vapour lamps, and electrolytic electricity meters (a surviving Bastian Meter sits in the Science Museum, Object 1953-124). Crucially, Lawford Road was the EXACT street where his future wife [[ideal_rose_bedford|Ideal Rose Bedford]]'s family lived at No. 25 — explaining how George and Ideal Rose met before marrying on 14 August 1907!",
       "\"THE METROPOLITAN LABORATORIES\" (100 EVERING ROAD, STOKE NEWINGTON, 1907–1917) & \"ELMHURST\" (TWICKENHAM PARK, 1917–1921): Styled \"Scientist\" at The Metropolitan Laboratories, 100 Evering Road, George patented 20+ inventions across Britain, the USA, France, Canada, Australia, Spain, Denmark & Austria — including Mechanical Decarbonising Syndicate engine tools (US967724A, US1053007A, TNA BT 31/32083/113312), catalytic oil hydrogenation (US1123092A, US1142668A), high-pressure catalytic ammonia synthesis (GB191410612A), flameless catalytic formaldehyde manufacture (GB191500814A / US1213740A), synthetic phenol-formaldehyde tannins (GB108262A), and catalytic cyanide via iron carbonyl (GB116365A). From Nov 1917 to 1921 at \"Elmhurst\", Arlington Road, Twickenham Park (just two miles from where Geoff's Uncle Fred Kay later lived!), he patented 11 more wartime & postwar inventions including portable hospital & operating-theatre formaldehyde disinfectors (GB126479A), vitamin-preserving vegetable extracts (GB127950A), 1,100°C Cronite rotary cyanogen retorts (GB140484A), magnetic-flux incandescent lamps (GB150484A), and semi-colloidal coal-in-oil fuels (GB163797A). (UK patent records show GB522018A \"Philatector\" was filed by Muswell Hill inventor Herman Levy in 1938 and marketed by George's stamp-dealer cousins H. & A. Wallace.)",
       "1924 BRITISH & NEW ZEALAND PRESS ON THE £1,100 CAPTAIN COOK SALE, £240 STAMP & SCIENCE MUSEUM BASTIAN METER: Contemporary British and New Zealand reports (Melton Mowbray Times 25 Jan 1924 p. 2 — recalling the £240 hammer price of the 10d 'Emblems' rarity from George's 1921 GB stamp auction; New Zealand Herald 21 Apr 1924 p. 9; Auckland Star 13 May 1924 p. 5) detail the 2 May 1924 Hodgson & Co. London auction of \"the collection of books, prints, maps, and sketches... formed originally by the late John Calvert while he lived in Australia, and since augmented by his nephew, George Calvert,\" which realised £1,100 (with Cook's 1768 Endeavour letter bought by a Park Lane collector before entering Auckland Libraries as GMS-184). In November 1924 (Sheffield Independent, 4–10 Nov 1924), George himself placed personal classified ads from '8, White Hart lane, Wood Green, London, N. 22' offering large-size printed copies of his 1,055-book Australasia catalogue with photographs of Captain Cook's 30 Nov 1768 Rio letter at 2s. 9d. post free. Meanwhile the Science Museum holds a surviving 1900 electrolytic electricity supply meter manufactured by George's 1905–07 workplace, The Bastian Meter Co. Ltd. (Object 1953-124).",
-      "HOW GEORGE'S GREATEST WWI CHEMICAL PATENTS WORKED: Official UK & US patent specifications reveal genuine engineering originality behind George's wartime laboratories. In GB191410612A (filed 29 April 1914 — Britain's high-pressure rival to Germany's Haber-Bosch ammonia process), he solved blowing high-pressure shaft seals by sealing an entire electric motor INSIDE the pressurised reactor to spin a comb-like electric heater through powdered catalyst so freshly formed ammonia immediately swept clear. In GB191500814A / US1213740A (1915–17), he integrated an entire flameless formaldehyde factory inside a single straight-line pipe regulated by vertical Galloway cooling tubes; and on 13 May 1918 (GB126479A), he scaled it into a portable WWI military-hospital ward disinfector driven by a spirit lamp and glowing copper gauze. Open-access issues of The London Philatelist (Vols. 28–29) also preserve him attending 4 Southampton Row meetings across 1919–20 and seconding candidate Thomas Heath on 16 October 1919."
+      "HOW GEORGE'S GREATEST WWI CHEMICAL PATENTS WORKED: Official UK & US patent specifications reveal genuine engineering originality behind George's wartime laboratories. In GB191410612A (filed 29 April 1914 — Britain's high-pressure rival to Germany's Haber-Bosch ammonia process), he solved blowing high-pressure shaft seals by sealing an entire electric motor INSIDE the pressurised reactor to spin a comb-like electric heater through powdered catalyst so freshly formed ammonia immediately swept clear. In GB191500814A / US1213740A (1915–17), he integrated an entire flameless formaldehyde factory inside a single straight-line pipe regulated by vertical Galloway cooling tubes; and on 13 May 1918 (GB126479A), he scaled it into a portable WWI military-hospital ward disinfector driven by a spirit lamp and glowing copper gauze. Open-access issues of The London Philatelist (Vols. 28–29) also preserve him attending 4 Southampton Row meetings across 1919–20 and seconding candidate Thomas Heath on 16 October 1919.",
+      "AUTOBIOGRAPHICAL REVELATION — 1890 WORLD TOUR WITH JOHN CALVERT: A digital scan of George Calvert's own signed June 1920 Preface to his privately printed 'Catalogue of 1017 Books, Maps, Pamphlets, &c.' reveals a previously unknown chapter of his youth: aged barely twelve in 1890, George accompanied his 'uncle,' mining engineer [[john_calvert|John Calvert]], on a world tour to Australia, followed by his own travels across America, Mexico, and Canada before settling permanently in England — directly igniting his lifelong passion for Australasiana, Captain Cook manuscripts, and South Seas rare books!"
     ],
     "parents": [
       "gb_sowerby_3",
@@ -22551,7 +22575,7 @@ window.HERITAGE_PEOPLE = [
     "branch": "maternal",
     "direct": true,
     "tier": "standard",
-    "dates": "c.1844 (Doonane, Queen's Co.) – Q1 1921 (Lanchester, age 77)",
+    "dates": "c.1844 (Doonane, Co. Laois) – c.Apr 1921 (13 Hill Top, Ushaw, age 77)",
     "roleShort": "Coal Miner & Underground Stoneman (Laois → Durham)",
     "relation": "Tessa's maternal great-grandfather",
     "kinship": "Tessa's great-grandfather",
@@ -22561,7 +22585,8 @@ window.HERITAGE_PEOPLE = [
       "nth_ludworth_shadforth_durham",
       "nth_sherburn_hill_durham",
       "nth_7_church_st_langley_park",
-      "nth_lanchester_durham"
+      "nth_lanchester_durham",
+      "nth_13_hill_top_ushaw_tobin"
     ],
     "parents": [],
     "spouses": [
@@ -22570,7 +22595,8 @@ window.HERITAGE_PEOPLE = [
     "bio": [
       "Born around 1844 in Doonane, Queen's County (modern County Laois) — the heart of Ireland's historic Leinster Anthracite Coalfield, where Ireland's first steam engine was installed around 1740 to drain the pits — Edward Tobin migrated across the Irish Sea to the booming County Durham collieries.",
       "In Q4 1866 (Weardale RD, Vol. 10A, p. 384) he married Durham City-born [[maria_ryans_tobin_1850|Maria Ryans]] (c.1850–1926). Census returns trace their fifty-five-year colliery life house by house: coal miner hewer at Ludworth, Shadforth (1871, RG10/4969/25/16), 12 Pit Row, Sherburn (1881, RG11/4964/76/3), 30 Engine Row, Sherburn Hill (1891, RG12/4105/115/5 — where daughter [[marie_tobin|Maria ('Marie') Tobin]] was born on 10 May 1882, GRO BXBZ 046254), 3 North Street, Langley Park (1901, RG13/4671/121/38), and finally 7 Church Street, Langley Park (1908–1911).",
-      "1911 ORIGINAL SIGNED SCHEDULE (RG14PN29904, Sched. 215, 7 Church Street, Langley Park): In handsome copperplate script signed 'Edward Tobin', the 67-year-old 'Coal Miner Stoneman Underground' recorded his exact Irish birthplace as 'Doonaore [Doonane] Queen's County Ireland' and tallied the stark reality of Victorian pit-village life: 44 years married to Maria, 11 children born alive, 5 still living, and 6 lost in childhood — including surviving children Michael, John, Edward, [[marie_tobin|Marie]], Margaret, James, and Joseph. Edward died in Lanchester district in Q1 1921 aged 77 (10A/499); Maria followed in Q4 1926 aged 76 (10A/347)."
+      "1911 ORIGINAL SIGNED SCHEDULE (RG14PN29904, Sched. 215, 7 Church Street, Langley Park): In handsome copperplate script signed 'Edward Tobin', the 67-year-old 'Coal Miner Stoneman Underground' recorded his exact Irish birthplace as 'Doonaore [Doonane] Queen's County Ireland' and tallied the stark reality of Victorian pit-village life: 44 years married to Maria, 11 children born alive, 5 still living, and 6 lost in childhood — including surviving children Michael, John, Edward, [[marie_tobin|Marie]], Margaret, James, and Joseph. Edward died in Lanchester district in Q1 1921 aged 77 (10A/499); Maria followed in Q4 1926 aged 76 (10A/347).",
+      "GREAT-GRANDPARENT DEEP DIVE — THE JARROW SEAM CORRIDOR, 13 HILL TOP USHAW & SON FR. JOSEPH TOBIN: Historical mining research illuminates Edward's journey from Doonane (spelled 'Doonaore' in his own neat 1911 hand) atop the Castlecomer Plateau in Queen's County (Co. Laois) — home to one of Ireland's earliest Newcomen steam engines (c.1740) and its richest anthracite vein, famously named the 'Jarrow Seam' after County Durham colliers imported there by the Wandesforde estate in the 1820s–30s! Reversing that exact corridor after post-Famine clearances, Edward worked across Ludworth (1871), Sherburn Hill (1881–91), and Langley Park (1901–11) — raising children Michael (1868), John (1871), Edward (1873), [[marie_tobin|Marie]] (1882), Margaret (1885), James (1888), and Catholic priest [[fr_joseph_tobin_1890|Rev. Fr. Joseph Tobin]] (1890–1929)! Astoundingly, his newly discovered obituary in the Wearside Catholic News (9 April 1921, p. 12) reveals that in retirement Edward moved up the hill to 13 Hill Top, Ushaw — becoming a literal neighbour of his daughter Marie's father-in-law [[anthony_macklam|Anthony Macklam]]! Both of Tessa's Durham maternal great-grandfathers died in the same tiny hamlet within days of each other in early April 1921; Edward was laid to rest at St Michael's, Esh Laude by Canon Harris, Fr. Michael Shelley, and Fr. Edward Beech."
     ],
     "photos": [
       {
@@ -22598,7 +22624,7 @@ window.HERITAGE_PEOPLE = [
     "branch": "maternal",
     "direct": true,
     "tier": "standard",
-    "dates": "c.1850 (Durham City) – Q4 1926 (Lanchester, age 76)",
+    "dates": "c.1850/51 (Durham City) – 12 Nov 1926 (Esh Laude, age 76)",
     "roleShort": "Matriarch of Sherburn Hill & Langley Park",
     "relation": "Tessa's maternal great-grandmother",
     "kinship": "Tessa's great-grandmother",
@@ -22607,15 +22633,20 @@ window.HERITAGE_PEOPLE = [
       "nth_ludworth_shadforth_durham",
       "nth_sherburn_hill_durham",
       "nth_7_church_st_langley_park",
-      "nth_lanchester_durham"
+      "nth_lanchester_durham",
+      "nth_13_hill_top_ushaw_tobin"
     ],
-    "parents": [],
+    "parents": [
+      "edward_ryans_1817",
+      "julia_ryans_1824"
+    ],
     "spouses": [
       "edward_tobin_1844"
     ],
     "bio": [
       "Born in Durham City around 1850, Maria Ryans married County Laois coal miner [[edward_tobin_1844|Edward Tobin]] in Weardale district in Q4 1866 (10A/384) when only about sixteen years old.",
-      "Her daughter [[marie_tobin|Maria ('Marie') Tobin]]'s certified 1882 birth certificate (GRO BXBZ 046254, 10 May 1882, Sherburn Hill R.S.D., St Nicholas sub-district, Durham) names her as 'Maria Tobin formerly Ryans' and bears her clear signature as informant on 12 June 1882. On the 1911 Census at 7 Church Street, Langley Park (RG14PN29904), she and Edward recorded 44 years of marriage and 11 children born alive (5 living, 6 died). Maria died in Lanchester district in Q4 1926 aged 76 (10A/347)."
+      "Her daughter [[marie_tobin|Maria ('Marie') Tobin]]'s certified 1882 birth certificate (GRO BXBZ 046254, 10 May 1882, Sherburn Hill R.S.D., St Nicholas sub-district, Durham) names her as 'Maria Tobin formerly Ryans' and bears her clear signature as informant on 12 June 1882. On the 1911 Census at 7 Church Street, Langley Park (RG14PN29904), she and Edward recorded 44 years of marriage and 11 children born alive (5 living, 6 died). Maria died in Lanchester district in Q4 1926 aged 76 (10A/347).",
+      "GREAT-GRANDPARENT DEEP DIVE — IRISH-IMMIGRANT PARENTS IDENTIFIED & TRAGIC 1926 ESH LAUDE INQUEST: The 1861 Census of Sherburn, County Durham pushes Maria's ancestry back another full generation into Ireland — placing young Maria Ryans (b. c.1851, Durham) inside the nine-person household of Irish-born parents [[edward_ryans_1817|Edward Ryans]] (b. c.1817, Ireland) and [[julia_ryans_1824|Julia Ryans]] (b. c.1824, Ireland), whose four elder sons (Michael 1841, John 1843, James 1846, Daniel 1848) were born in Ireland right through the Famine years before the family crossed to County Durham around 1849–50! Equally poignant is the newly uncovered coroner's inquest explaining Maria's death (Newcastle Evening Chronicle & Newcastle Daily Chronicle, 16 Nov 1926, p. 5): on the misty evening of Friday 12 November 1926 around 8:30 p.m., while walking near her home at Esh Laude, elderly Maria — who a son testified was hard of hearing though fairly clear-sighted — failed to hear an oncoming motorcycle ridden at 12 m.p.h. by James Percival Herkes of Poplar House, Quebec, and suffered fatal head and shoulder injuries examined by Dr. Erskine of Langley Park. Deputy Coroner A. E. E. Boulton returned a verdict of accidental death."
     ],
     "photos": [
       {
@@ -23086,6 +23117,97 @@ window.HERITAGE_PEOPLE = [
         "label": "Winifred Kay Handbag #2: Ada Maud Donnaven letter (7 March 1890) & Ivy Donovan Monsall Fever Hospital letter (27 March 1912)",
         "url": ""
       }
+    ]
+  },
+  {
+    "id": "edward_ryans_1817",
+    "name": "Edward Ryans (b. c.1817, Ireland)",
+    "shortName": "Edward Ryans",
+    "gen": 2,
+    "branch": "maternal",
+    "direct": true,
+    "tier": "compact",
+    "dates": "b. c.1817 (Ireland) · fl. 1861 (Sherburn, Durham)",
+    "roleShort": "Irish Immigrant Patriarch (Sherburn, Durham)",
+    "relation": "Tessa's maternal 2× great-grandfather",
+    "kinship": "Tessa's 2× great-grandfather",
+    "tagline": "Irish-born patriarch who crossed the Irish Sea with wife Julia and four Famine-era sons around 1849–50, settling in Sherburn, County Durham where daughter Maria (Ryans) Tobin was born.",
+    "locations": [
+      "nth_sherburn_hill_durham"
+    ],
+    "parents": [],
+    "spouses": [
+      "julia_ryans_1824"
+    ],
+    "bio": [
+      "IDENTIFIED VIA 1861 SHERBURN CENSUS: Born around 1817 in Ireland, Edward Ryans and his Irish-born wife [[julia_ryans_1824|Julia]] raised four elder sons in Ireland through the Great Famine — Michael (b. 1841), John (1843), James (1846), and Daniel (1848) — before crossing to County Durham around 1849–50.",
+      "In the 1861 Census of Sherburn, County Durham, Edward heads a nine-person household including Durham-born daughter [[maria_ryans_tobin_1850|Maria Ryans]] (b. c.1850/51, who married fellow Irish-mining family member [[edward_tobin_1844|Edward Tobin]] in Q4 1866) alongside younger Durham-born children Julia (1855) and Joseph E. Ryans (1860)."
+    ],
+    "photos": [],
+    "sources": [
+      "1861 England Census (Sherburn, County Durham — Ancestry dbid=8767 & Findmypast)"
+    ]
+  },
+  {
+    "id": "julia_ryans_1824",
+    "name": "Julia Ryans (b. c.1824, Ireland)",
+    "shortName": "Julia Ryans",
+    "gen": 2,
+    "branch": "maternal",
+    "direct": true,
+    "tier": "compact",
+    "dates": "b. c.1824 (Ireland) · fl. 1861 (Sherburn, Durham)",
+    "roleShort": "Irish Immigrant Matriarch (Sherburn, Durham)",
+    "relation": "Tessa's maternal 2× great-grandmother",
+    "kinship": "Tessa's 2× great-grandmother",
+    "tagline": "Irish-born mother of seven children spanning the 1840s Famine migration from Ireland into County Durham, including Tessa's great-grandmother Maria (Ryans) Tobin.",
+    "locations": [
+      "nth_sherburn_hill_durham"
+    ],
+    "parents": [],
+    "spouses": [
+      "edward_ryans_1817"
+    ],
+    "bio": [
+      "Born around 1824 in Ireland, Julia married [[edward_ryans_1817|Edward Ryans]] and bore four sons in Ireland during the 1840s before migrating across the Irish Sea to County Durham around 1849–50, where daughter [[maria_ryans_tobin_1850|Maria Ryans]] (Tessa's maternal great-grandmother) was born alongside younger children Julia (1855) and Joseph E. (1860)."
+    ],
+    "photos": [],
+    "sources": [
+      "1861 England Census (Sherburn, County Durham — Ancestry dbid=8767 & Findmypast)"
+    ]
+  },
+  {
+    "id": "fr_joseph_tobin_1890",
+    "name": "Rev. Fr. Joseph P. Tobin (c.1890–1929)",
+    "shortName": "Fr. Joseph Tobin",
+    "gen": 4,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "standard",
+    "dates": "c.1890 (Sherburn, Durham) – 27 Jul 1929 (Bosham, Sussex, age 39)",
+    "roleShort": "Cardiff Cathedral Choirmaster & First Rector, Townhill Swansea",
+    "relation": "Tessa's maternal great-uncle (Marie Tobin's younger brother)",
+    "kinship": "Tessa's great-uncle",
+    "tagline": "Miner's son who rose from Sherburn Hill and Langley Park to serve ten years as Curate & Choirmaster of St David's Cathedral, Cardiff, and founding first Rector of Our Lady of Lourdes, Townhill, Swansea.",
+    "locations": [
+      "nth_sherburn_hill_durham",
+      "nth_7_church_st_langley_park",
+      "wal_cardiff_st_davids_cathedral",
+      "wal_swansea_townhill_lourdes",
+      "se_bosham_sussex_tobin"
+    ],
+    "parents": [
+      "edward_tobin_1844",
+      "maria_ryans_tobin_1850"
+    ],
+    "spouses": [],
+    "bio": [
+      "FROM DURHAM PIT ROW TO CARDIFF CATHEDRAL CHOIRMASTER: Born around 1890 in Sherburn, County Durham to County Laois coal miner [[edward_tobin_1844|Edward Tobin]] and [[maria_ryans_tobin_1850|Maria Ryans]], Joseph was the younger brother of music teacher and poet [[marie_tobin|Marie (Tobin) Macklam]] — sharing the family's remarkable musical gift! Growing up in the shadow of Ushaw College and St Michael's, Esh Laude, he entered the Catholic priesthood and served for roughly ten years as Curate and Choirmaster at St David's Cathedral, Cardiff (South Wales Daily News, 3 Jun 1918 p. 3; named at his father's 1921 funeral in Wearside Catholic News, 9 Apr 1921 p. 12).",
+      "FOUNDING RECTOR OF TOWNHILL, SWANSEA & PREMATURE DEATH (1926–1929): In July 1926 he was appointed founding first Rector of the new parish of Our Lady of Lourdes, Townhill, Swansea, laying the foundation stone for its new church-hall (South Wales Daily Post, 7 Jul 1926 p. 10; Wearside Catholic News, 17 Jul 1926 pp. 8–9). Tragically, after suffering a serious breakdown in health, Father Joseph travelled to Bosham, West Sussex to recuperate at Railway Cottages, where he died suddenly in his sleep aged just 39 on Saturday 27 July 1929 (Western Mail, 29 Jul 1929 p. 8; Hampshire Telegraph, 2 Aug 1929 p. 10; Wearside Catholic News, 3 Aug 1929 p. 3). A solemn Requiem Mass was celebrated for him at St David's Cathedral, Cardiff."
+    ],
+    "photos": [],
+    "sources": [
+      "1891 & 1901 Censuses (Sherburn & Esh, Durham); South Wales Daily News 3 Jun 1918 p. 3; Wearside Catholic News 9 Apr 1921 p. 12, 17 Jul 1926 pp. 8–9 & 3 Aug 1929 p. 3; South Wales Daily Post 7 Jul 1926 p. 10; Western Mail 29 Jul 1929 p. 8; Hampshire Telegraph 2 Aug 1929 p. 10"
     ]
   }
 ];
