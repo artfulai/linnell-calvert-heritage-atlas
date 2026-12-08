@@ -38,20 +38,16 @@ window.HERITAGE_PEOPLE = [
       "mid_weedon_bec",
       "mid_brockhall",
       "mid_blakesley_sewell",
-      "lon_temple_church",
       "se_kings_college_cambridge",
       "amr_barnstable_ma",
       "lon_33_ludgate_st",
-      "se_christ_church_oxford",
       "mid_stowe_nine_churches",
       "mid_everdon",
-      "eu_lunel_france",
-      "eu_cahagnes_normandy",
       "eu_bayeux_semilly_normandy",
-      "eu_ivry_la_bataille_normandy",
-      "mid_dodford_northants",
-      "mid_titchmarsh_northants",
-      "mid_upper_shuckburgh"
+      "mid_upper_shuckburgh",
+      "mid_napton_st_lawrence",
+      "mid_tanworth_in_arden_sydenhale",
+      "mid_northampton_castle"
     ],
     "bio": [
       "Geoffrey Frank Linnell's surname rises from a tight six-mile ring of West Northamptonshire villages — Farthingstone, Kislingbury, Whilton, Maidford, Bugbrooke, Litchborough, and Daventry — where Pipe Roll 28 Henry II (1181–82, p. 134) records bare 'Walterus Lunel' suing over three-quarters of a knight's fee under Ralph de Keynes (de Cahaignes) of Dodford. What about Lunel in southern France (Hérault, Languedoc)? That celebrated medieval Occitan barony (home to the 12th-century Tibbonid Jewish Academy and Pescalunes moon-fishers legend) bore strikingly parallel blue-and-crescent arms, and later sent post-1685 Huguenot Lunell bankers to Dublin and Bristol (ancestors of novelist Joyce Cary) — yet primary Norman rolls reveal a sharper origin for Geoff's 1181 knights.",
@@ -121,9 +117,8 @@ window.HERITAGE_PEOPLE = [
       "se_st_winnow",
       "se_lostwithiel",
       "se_fowey_cornwall",
-      "amr_annapolis_md",
-      "ne_kiplin_danby_wiske",
-      "se_appledore_devon"
+      "se_appledore_devon",
+      "se_st_bartholomew_lostwithiel"
     ],
     "bio": [
       "Tessa Mary Ogilvie Calvert's maiden surname has carried a glamorous family rumour for generations — that her Calverts descended from the Lords Baltimore of Maryland or from Flemish Crusaders called 'Van Cal Vert.' In reality, the truth is far older and deeply English: Calvert is an Old English occupational name, calf-hierde ('calf-herdsman'), taxed in Yorkshire as Warin le Calfhirde in 1269 and William Calvehird in 1297, more than sixty years before Flemish weavers ever came to England.",
@@ -190,9 +185,7 @@ window.HERITAGE_PEOPLE = [
       }
     ],
     "locations": [
-      "scot_dunnottar_castle",
       "scot_kinneff_church",
-      "scot_airlie_castle",
       "nth_glamis_ogilvy",
       "nth_blairgowrie",
       "scot_coupar_angus",
@@ -209,18 +202,11 @@ window.HERITAGE_PEOPLE = [
       "ire_tipperary_tobin",
       "scot_stirling_castle",
       "nw_acorn_bank_temple_sowerby",
-      "ne_sowerby_thirsk_1086",
-      "sco_glamis_ogilvy",
-      "sco_cortachy_castle",
-      "sco_battle_of_harlaw",
-      "sco_mauchline_castle",
       "eu_tournai_walloon",
       "eu_valenciennes_ghent",
       "se_bury_st_edmunds_de_carle",
       "lon_norfolk_house_st_james",
-      "ne_falstone_tarset_bellingham",
-      "eu_saint_aubin_normandy",
-      "irl_killaghy_castle_tipperary"
+      "scot_sorn_ayrshire_macklam"
     ],
     "bio": [
       "Tessa's middle name Ogilvie comes straight from her mother [[mary_macklam|Mary Macklam]] (1911–1963), who chose it in March 1944 to honour Mary Macklam's own paternal grandmother, [[sarah_livingston_ogilvie|Sarah Livingston Ogilvie]] (born 11 December 1848 in Blairgowrie, Perthshire; died 17 March 1903 at Hill Top, Esh). Mary grew up at Hill Top beside her grandfather [[anthony_macklam|Anthony Macklam]], her father [[james_macklam|James Macklam]], and her uncle [[edwin_ogilvie_macklam|Edwin Ogilvie Macklam]] — who already bore his mother's Scottish maiden name as his own middle name. Behind Sarah Livingston Ogilvie stand six unbroken Scottish generations through [[david_aitken_ogilvie|David Aitken Ogilvie]] (Master Painter of Dundee & Blairgowrie, who named Sarah after his sister [[aunt_sarah_livingston_1817|Aunt Sarah Livingston Ogilvie]]), Stirlingshire Militia soldier [[george_ogilvie_1808|George Ogilvie & Christian Donaldson]], and Coupar Angus grocer [[william_donaldson_1777|William Donaldson & Janet Bell]] back to Coupar Angus carpenter [[john_bell_margaret_craig_1750|John Bell & Margaret Craig]] (born c.1720). The ancient Clan Ogilvy descends from Gilbert, son of Gillebride, Mormaer of Angus around 1172 at Glamis — ten miles from Blairgowrie — and in 1651–52 Sir George Ogilvy famously held Dunnottar Castle against Cromwell so Scotland's Crown Jewels could be smuggled safely beneath the flagstones of Kinneff Kirk.",
@@ -280,14 +266,7 @@ window.HERITAGE_PEOPLE = [
       "old_leake_lincs",
       "mid_crick_st_margarets",
       "mid_17_main_rd_crick",
-      "mid_hellidon",
-      "irl_castle_donovan_cork",
-      "irl_croom_sulcoit",
-      "ne_woodsome_hall_kay",
-      "mid_epworth_mowbray_axholme",
-      "mid_belvoir_castle",
-      "mid_lutton_luctone_1086",
-      "eu_montbray_normandy"
+      "mid_hellidon"
     ],
     "bio": [
       "Geoffrey Frank Linnell's mother [[winifred_kay|Winifred Kay]] carried two proud northern and Irish lines into Stockport. Her father's surname Kay had deep roots around Bury and Heap in Lancashire by 1346 (Cobhouse) and stayed anchored there through [[james_kay_heap|James Kay]] (1783) and Heywood mill-owner [[john_hilton_kay|John Hilton Kay]]. Her mother [[eliza_ann_donnaven|Eliza Ann Donnaven]] — daughter of Dublin roller-skate inventor [[james_nicholas_donnaven|James Nicholas Donnaven]] — carried the Gaelic Irish surname Ó Donnabháin, descending from Donnubán mac Cathail, King of Uí Fidgente in County Limerick (d. 980 in the Annals of Inisfallen).",
@@ -366,7 +345,13 @@ window.HERITAGE_PEOPLE = [
       "lon_coade_manufactory_lambeth",
       "se_sandwich_kent",
       "se_st_augustines_church_norwich",
-      "lon_va_norfolk_house_brettingham"
+      "lon_va_norfolk_house_brettingham",
+      "se_bury_st_edmunds_de_carle",
+      "lon_norfolk_house_st_james",
+      "loc_burnham_westgate_hall_norfolk",
+      "loc_5_st_jamess_square_brettingham",
+      "se_6a_honey_hill_bury",
+      "se_plumstead_by_holt_norfolk"
     ],
     "bio": [
       "Every time a Sowerby or Calvert carried the regal middle name 'Brettingham' — down to [[george_calvert|George Calvert]] (born George Bretenham Sowerby in 1878) — they echoed Norwich master mason Lancelot Brettingham (c.1664–1727) and his wife Elizabeth Hillwell (d. 1729), rooted in rural Norfolk back to Hempstead-near-Holt in 1565.",
@@ -418,7 +403,8 @@ window.HERITAGE_PEOPLE = [
       "lon_chancery_lane",
       "lon_st_benet_pauls_wharf",
       "nth_castle_sowerby",
-      "loc_st_benet_pauls_wharf_sowerby"
+      "lon_beaufort_buildings_strand",
+      "lon_st_andrew_holborn"
     ],
     "bio": [
       "Born on 17 November 1718 in St Andrew, Holborn (probable son of Richard Sowerby and Elizabeth Foster of 'an old Yorkshire Border family'), John Sowerby worked in the heart of Georgian London as a lapidary — cutting ornamental gemstones and carving fine inscriptions from Bolt-in-Tun Passage off Fleet Street.",
@@ -467,7 +453,10 @@ window.HERITAGE_PEOPLE = [
     "locations": [
       "se_st_winnow",
       "se_lostwithiel",
-      "se_fowey_cornwall"
+      "se_fowey_cornwall",
+      "se_appledore_devon",
+      "se_bodmin_grammar_school",
+      "se_st_bartholomew_lostwithiel"
     ],
     "bio": [
       "Captain Rowland Edward Calvert (buried at Lostwithiel on 17 March 1813, aged 50, residence St Winnow) commanded the Bideford Yeomanry and Devon Guides, hosted watercolour genius Thomas Girtin at Appledore in 1797, and married Catherine Rider (1774–1837, from a City of London sugar-refining dynasty — misread as 'Peiler' on the handwritten Bossey scroll).",
@@ -590,7 +579,10 @@ window.HERITAGE_PEOPLE = [
       "lon_british_museum",
       "lon_natural_history_museum",
       "lon_kew_gardens",
-      "lon_23_manor_place_walworth"
+      "lon_23_manor_place_walworth",
+      "nw_acorn_bank_temple_sowerby",
+      "lon_va_norfolk_house_brettingham",
+      "lon_st_mary_lambeth_sowerby"
     ],
     "bio": [
       "Son of Fleet Street lapidary [[john_sowerby_1718|John Sowerby]], James Sowerby trained at the Royal Academy and turned Lambeth's Mead Place into an Enlightenment powerhouse of science and art. Backed by Sir Joseph Banks, he engraved and hand-coloured 2,592 plates for the 36-volume English Botany (1790–1814), pioneered British palaeontology in Mineral Conchology, built a 3D colour-theory pyramid, and in 1804 scientifically described Sowerby's Beaked Whale (Mesoplodon bidens) from a Moray Firth stranding.",
@@ -664,7 +656,10 @@ window.HERITAGE_PEOPLE = [
       "se_holkham_hall",
       "lon_2_mead_place",
       "se_norwich_walloon_church",
-      "lon_coade_manufactory_lambeth"
+      "lon_coade_manufactory_lambeth",
+      "se_bury_st_edmunds_de_carle",
+      "lon_norfolk_house_st_james",
+      "se_6a_honey_hill_bury"
     ],
     "bio": [
       "Born in Norwich to stonemason Robert de Carle I and Ann Carr — grandniece of [[de_carle_brettingham|Matthew Brettingham the Elder]] — Anne Brettingham de Carle was introduced to [[james_sowerby|James Sowerby]] by her sculptor brother Robert Brettingham de Carle and married him in 1786.",
@@ -790,7 +785,11 @@ window.HERITAGE_PEOPLE = [
     "locations": [
       "se_st_winnow",
       "se_lostwithiel",
-      "anz_562_collins_melb"
+      "anz_562_collins_melb",
+      "se_appledore_devon",
+      "loc_11_darnley_road_hackney",
+      "loc_17_russell_st_brixton_press",
+      "se_bodmin_grammar_school"
     ],
     "bio": [
       "Born in Appledore, Devon and raised in St Winnow by [[rowland_edward_calvert|Capt. Rowland Edward Calvert]] and Catherine Rider, Edward Calvert served as a Royal Navy midshipman (1814–20), married Mary Bennell at St Winnow in 1824, and joined William Blake, Samuel Palmer, and George Richmond in London's visionary circle 'The Ancients'.",
@@ -1013,7 +1012,9 @@ window.HERITAGE_PEOPLE = [
       "se_stansted_mountfitchet",
       "lon_camera_square",
       "lon_st_john_horsleydown",
-      "lon_bridge_st_southwark_easley"
+      "lon_bridge_st_southwark_easley",
+      "lon_brompton_cemetery",
+      "lon_charing_cross_hosp_strand"
     ],
     "bio": [
       "Born c.1805 in Staines (likely son of [[thomas_easley_staines|Thomas Easley & Sarah Rutter]]), Joseph Easley married Maria Robson (c.1815–March 1872, born Stansted Mountfitchet, Essex) on 13 May 1833 at St John Horsleydown, Southwark.",
@@ -1109,7 +1110,10 @@ window.HERITAGE_PEOPLE = [
       "lon_2_mead_place",
       "lon_50_great_russell_st",
       "lon_british_museum",
-      "lon_natural_history_museum"
+      "lon_natural_history_museum",
+      "loc_middleton_rd_wood_green_gbs2",
+      "lon_32_great_russell_st",
+      "se_hockliffe_hitchin_school"
     ],
     "bio": [
       "Eldest son of [[gb_sowerby_1|G. B. Sowerby I]], George Brettingham Sowerby II married Margaret Hitchen (daughter of Rev. Thomas Hitchen) on Christmas Day 1835. He achieved scientific immortality as Charles Darwin's trusted illustrator — staying at Down House while engraving the intricate plates for Darwin's barnacle monographs (1851–54) and collaborating directly on woodcuts for The Variation of Animals and Plants under Domestication (1868).",
@@ -1175,7 +1179,8 @@ window.HERITAGE_PEOPLE = [
       "lon_natural_history_museum",
       "lon_kew_gardens",
       "lon_15_station_parade_kew",
-      "lon_st_giles_fields"
+      "lon_st_giles_fields",
+      "lon_32_great_russell_st"
     ],
     "bio": [
       "Your biological great-great-grandfather was the third straight George Brettingham Sowerby elected Fellow of the Linnean Society (1888). Remarkably colour-blind, he bent over lithographic stones wearing a black velvet jacket, skullcap, and jeweller's eyeglass strapped to his forehead while his daughter Edith hand-coloured his plates. Co-founding Sowerby & Fulton (1897, 121 Fulham Road → Kew), he described ~720 new shell species and authored Marine Shells of South Africa and Shells of Lake Tanganyika (1890).",
@@ -1305,7 +1310,6 @@ window.HERITAGE_PEOPLE = [
       "lon_33_caversham",
       "lon_72_caversham",
       "lon_34_upper_tollington",
-      "lon_26_caversham_rd",
       "lon_396_camden_rd"
     ],
     "bio": [
@@ -1449,7 +1453,9 @@ window.HERITAGE_PEOPLE = [
       "lon_52_lyal_rd_bow",
       "se_sandwich_gaol_guildhall",
       "se_st_clements_sandwich",
-      "se_prittlewell_southend_aris"
+      "se_prittlewell_southend_aris",
+      "lon_3_burnside_st_bow",
+      "lon_st_anne_limehouse"
     ],
     "bio": [
       "For years the maiden identity of [[stella_bedford|Stella Bedford]] of 25 Camden Square baffled researchers. The 1901 Census broke it wide open by finding Stella living with her sister Julia E. Aris and niece Celia D. Baker — tracing straight back to 52 Lyal Road, Mile End Old Town (Bow) in 1871–1881.",
@@ -1484,7 +1490,8 @@ window.HERITAGE_PEOPLE = [
     "photos": [],
     "locations": [
       "lon_25_lawford_rd",
-      "lon_25_camden_sq"
+      "lon_25_camden_sq",
+      "lon_bow"
     ],
     "bio": [
       "Walter Bedford lived with [[stella_bedford|Alice Aris]] at 25 Lawford Road, Kentish Town in 1891 — barely 200 yards from Museum House on Caversham Road — working as a Commercial Traveller in Manchester Goods and naming their three daughters with Victorian poetry: [[ideal_rose_bedford|Ideal Rose]] (1889), [[sweet_patience_bedford|Sweet Patience]] (1890), and [[violet_bedford|Violet]] (1892).",
@@ -1539,7 +1546,8 @@ window.HERITAGE_PEOPLE = [
       "lon_52_lyal_rd_bow",
       "lon_25_lawford_rd",
       "lon_25_camden_sq",
-      "se_winchester_probate"
+      "se_winchester_probate",
+      "lon_125_brecknock_road_n19"
     ],
     "bio": [
       "Family memory once wondered if 'Stella' was a fourth Bedford sister. The 1901, 1921, and 1939 records cracked the riddle completely: Stella was actually the mother — Bow-born Alice Aris, daughter of Customs Gauger [[thomas_aris|Thomas Aris]], who lived with [[walter_bedford|Walter Bedford]] at 25 Lawford Road in 1891 before shedding 'Alice' (and shaving up to 20 years off her recorded age in 1939!) to reign as 'Stella Bedford' at 25 Camden Square for fifty years.",
@@ -1600,7 +1608,8 @@ window.HERITAGE_PEOPLE = [
       "nth_hill_top_esh",
       "nth_ushaw_college",
       "nth_esh_laude",
-      "ne_blaydon_cemetery_ogilvie"
+      "ne_blaydon_cemetery_ogilvie",
+      "ne_st_giles_gilesgate_durham"
     ],
     "bio": [
       "Born at Hill Top, Esh to [[mary_macklam_sr|Mary Macklam]], Anthony trained as a skilled shoemaker and anchored his family for decades as bootmaker to Pugin-built Ushaw College (St Cuthbert's Seminary) while tending prize-winning celery at Hill Top village shows (1905).",
@@ -1802,7 +1811,13 @@ window.HERITAGE_PEOPLE = [
       "lon_rpsl_abchurch_ln",
       "lon_69_fleet_st",
       "lon_2_warwick_villas_wood_green",
-      "se_aylesbury"
+      "se_aylesbury",
+      "loc_bartholomew_works_lawford_rd",
+      "loc_100_evering_road_met_labs",
+      "loc_elmhurst_arlington_rd_twickenham",
+      "lon_12_woodville_rd_mildmay",
+      "lon_487_kingsland_rd_dalston",
+      "se_stoke_mandeville_hosp"
     ],
     "bio": [
       "Registered at birth as George Bretenham Sowerby — biological son of [[gb_sowerby_3|G. B. Sowerby III]] and [[eliza_clara_easley|Eliza Clara Easley]] — George adopted the Calvert surname and learned philately living alongside his stamp-dealer cousin [[john_alfred_wallace|John Alfred Grace Wallace]] at 15 Harringay Gardens in 1901. Married [[ideal_rose_bedford|Ideal Rose Bedford]] in 1907 and settled at 8 White Hart Lane, Wood Green, raising six children: [[iris_clara_calvert|Iris]], [[derrick_george_calvert|Derrick]], [[jack_malcolm_calvert|Jack]], [[gordon_roland_calvert|Gordon]], [[marjorie_joan_calvert|Marjorie]], and [[aubrey_cecil_calvert|Aubrey]].",
@@ -1907,7 +1922,8 @@ window.HERITAGE_PEOPLE = [
       "lon_8_white_hart_ln",
       "lon_croydon",
       "lon_42_packington_st",
-      "lon_2_warwick_villas_wood_green"
+      "lon_2_warwick_villas_wood_green",
+      "loc_bartholomew_works_lawford_rd"
     ],
     "bio": [
       "Born on 6 January 1889 in St Pancras (GRO MMN 'ARIS') to [[walter_bedford|Walter Bedford]] and [[stella_bedford|Alice Aris / Stella Bedford]], Ideal Rose married [[george_calvert|George Calvert]] at St Matthew's, Oakley Square on 14 August 1907 aged 18.",
@@ -1993,7 +2009,8 @@ window.HERITAGE_PEOPLE = [
       "lon_25_lawford_rd",
       "lon_25_camden_sq",
       "se_st_georges_hill_weybridge",
-      "am_montreal_canada"
+      "am_montreal_canada",
+      "se_dysart_woodlands_grove_weybridge"
     ],
     "bio": [
       "Registered in late 1890 as Sweet Patience Bedford, she went simply by 'Patience' in adult life. Findmypast locates her in Surrey's leafy Oatlands (1921) and at 'Frankfield' on the prestigious St George's Hill estate, Weybridge/Walton-on-Thames (1939) — ruling her out as George Calvert's Ludgershall housekeeper.",
@@ -2039,7 +2056,8 @@ window.HERITAGE_PEOPLE = [
       "lon_criterion_piccadilly",
       "lon_39_fordwych_rd",
       "lon_63_south_croxted_rd",
-      "se_17_clifton_rd_brighton"
+      "se_17_clifton_rd_brighton",
+      "se_brighton_general_hosp"
     ],
     "bio": [
       "Youngest of the three Camden Square daughters, Violet led a fascinatingly independent life: in 1921 at 12 North Villas (just around the corner from [[stella_bedford|Stella]]), 'Violet Bedford' (age 27, b. St Pancras, waitress at Piccadilly Circus's glittering Criterion restaurant) was listed 'Widowed' with '1 minor dependant' — pointing directly to 7-year-old granddaughter Marjorie Stella living with Stella at 25 Camden Square (and Q4 1912 Marylebone birth Marjorie C. Bedford, MMN Bedford!).",
@@ -2120,11 +2138,10 @@ window.HERITAGE_PEOPLE = [
     ],
     "locations": [
       "lon_33_caversham",
-      "lon_eton_ave_royston",
+      "lon_56_eton_ave",
       "anz_great_sandy_desert",
       "anz_roebourne_wa",
       "lon_47_broadhurst_gdns",
-      "lon_56_eton_ave",
       "lon_royal_courts_justice",
       "lon_180_fleet_st",
       "lon_harrow_school",
@@ -2199,7 +2216,9 @@ window.HERITAGE_PEOPLE = [
       "lon_33_caversham",
       "lon_80_grand_parade_harringay",
       "lon_23_cintra_park",
-      "lon_west_kens_mansions"
+      "lon_west_kens_mansions",
+      "lon_128a_high_st_beckenham",
+      "lon_beckenham_hospital"
     ],
     "bio": [
       "Once an enigma on the 1881 Census ('Dolphine Calvet, age 5'), Eudolphine John ('Dolphe') Calvert lived an extraordinarily versatile life: The 1901 Census caught him at 80 Grand Parade, Green Lanes, Harringay working as a confectioner with Australian-born wife Bernardine Bridget (Haugh) — proving that Grace Bernardine Easley Calvert (d. 1932 at 3 West Kensington Mansions, £1,205) was his Australia-born DAUGHTER (aged 3 in 1901), not his sister! A second daughter, Evelyn M. Calvert (b. 1 Aug 1899), was listed in 1939 as 'Actress Retired.'",
@@ -2309,7 +2328,7 @@ window.HERITAGE_PEOPLE = [
       "lon_83_anerley_rd_penge",
       "se_10_mckinley_rd",
       "lon_58_london_wall_wallace",
-      "loc_58_london_wall_wallace"
+      "lon_128a_high_st_beckenham"
     ],
     "bio": [
       "Born at sea on the Southern Ocean to [[annie_easley_wallace|Annie Easley]], John sailed back to Australia at age 18 with his Calvert mining uncle and opened Melbourne's very first dedicated retail stamp shop at 562 Collins Street (an 1890s storefront photograph still survives!).",
@@ -2725,7 +2744,6 @@ window.HERITAGE_PEOPLE = [
       "eur_phaleron_cwgc",
       "lon_42_packington_st",
       "lon_2_warwick_villas_wood_green",
-      "eur_meurchin_canal",
       "eur_carvin_france",
       "eur_naples_port",
       "eur_gari_rapido_river",
@@ -2735,7 +2753,6 @@ window.HERITAGE_PEOPLE = [
       "eur_rimini_gothic_line",
       "eur_piraeus_port",
       "eur_syntagma_sq_athens",
-      "eur_drougouti_katsipodi_athens",
       "afr_mena_house_cairo"
     ],
     "bio": [
@@ -2848,7 +2865,9 @@ window.HERITAGE_PEOPLE = [
       "se_berkhamsted",
       "se_30_bardwell_ct",
       "lon_st_marys_paddington",
-      "lon_royal_brompton_hosp"
+      "lon_royal_brompton_hosp",
+      "lon_clements_inn_strand",
+      "se_broadway_chambers_st_albans"
     ],
     "bio": [
       "Born at Hill Top, Esh on 27 February 1911 to [[james_macklam|James Macklam]] and Marie Tobin, spirited young Mary struck out alone for West London around age sixteen, working in the Stationery Department of Kensington High Street's dazzling Art Deco flagship Derry & Toms.",
@@ -3052,7 +3071,9 @@ window.HERITAGE_PEOPLE = [
     ],
     "locations": [
       "lon_8_white_hart_ln",
-      "anz_waterloo_tech"
+      "anz_waterloo_tech",
+      "se_margate_weston_rd",
+      "se_margate_gordon_calvert"
     ],
     "bio": [
       "Born November 1912 in Edmonton RD to [[george_calvert|George]] and [[ideal_rose_bedford|Ideal Rose]], After growing up at 8 White Hart Lane, Wood Green, Gordon Roland Calvert emigrated to Australia as a young man (passing Grade A Tanning at Sydney Technical College in 1934) before eventually returning to England in his later decades.",
@@ -3187,11 +3208,10 @@ window.HERITAGE_PEOPLE = [
       }
     ],
     "locations": [
-      "lon_eton_ave_royston",
+      "lon_56_eton_ave",
       "eur_la_boisselle_somme",
       "eur_albert_communal_ext",
       "lon_47_broadhurst_gdns",
-      "lon_56_eton_ave",
       "lon_180_fleet_st",
       "lon_harrow_school",
       "se_camborne_mines"
@@ -3260,11 +3280,12 @@ window.HERITAGE_PEOPLE = [
       }
     ],
     "locations": [
-      "lon_eton_ave_royston",
-      "lon_47_broadhurst_gdns",
       "lon_56_eton_ave",
+      "lon_47_broadhurst_gdns",
       "nw_bredbury_stockport_albert_calvert",
-      "eur_piave_asiago_italy_calvert"
+      "eur_piave_asiago_italy_calvert",
+      "lon_westminster_school",
+      "se_tonbridge_school_kent"
     ],
     "bio": [
       "While eldest brother [[cecil_f_h_calvert|Cecil]] attended Harrow, all four younger sons of [[albert_frederick_calvert|Albert Frederick Calvert]] and Florence Holcombe attended Westminster School (Grant's House): Captain Albert Cyril Holcombe Calvert (1896–1965), Adjutant of 8th Bn. York & Lancaster Regt., fought in Egypt, Flanders, Italy, and Fiume, winning the Military Cross (Jan 1919) and Italian Croce di Guerra.",
@@ -3326,8 +3347,7 @@ window.HERITAGE_PEOPLE = [
       "anz_rabaul_png",
       "anz_madang_png",
       "anz_adelaide_river_nt",
-      "aus_madang_png_roy_sowerby",
-      "aus_collaroy_sowerby"
+      "anz_85_pittwater_collaroy"
     ],
     "bio": [
       "Son of Sydney dentist [[gb_sowerby_4|G. B. Sowerby IV]], Roy Austin Sowerby built a tropical life in Papua New Guinea — winning the 1935 Salamaua distance swim and 1953 Rabaul Easter Open Golf Tournament while teaching carpentry at Madang Technical School.",
@@ -3401,7 +3421,9 @@ window.HERITAGE_PEOPLE = [
     "locations": [
       "se_berkhamsted",
       "se_30_bardwell_ct",
-      "se_aylesbury"
+      "se_aylesbury",
+      "lon_clements_inn_strand",
+      "se_broadway_chambers_st_albans"
     ],
     "bio": [
       "Born in Berkhamsted, Hertfordshire on 20 March 1944 — just 59 days before her father [[derrick_george_calvert|Capt. Derrick George Calvert]] led his Monte Cassino Route 6 night ambush, and nine months before he fell in Athens — Tessa carries her great-grandmother [[sarah_livingston_ogilvie|Sarah Livingston Ogilvie]]'s Scottish surname alongside her mother [[mary_macklam|Mary Macklam]]'s name.",
@@ -3891,7 +3913,6 @@ window.HERITAGE_PEOPLE = [
       "mid_10_market_place",
       "mid_abbey_end_daventry",
       "mid_holy_cross_daventry",
-      "se_christ_church_oxford",
       "mid_daventry_priory",
       "mid_northampton_county_gaol"
     ],
@@ -4047,7 +4068,8 @@ window.HERITAGE_PEOPLE = [
     "locations": [
       "nth_heywood_wrigley_brook",
       "nth_heywood_hall",
-      "nth_wrigley_brook_mill"
+      "nth_wrigley_brook_mill",
+      "nth_bridge_st_mills_heywood"
     ],
     "bio": [
       "Baptized at Middleton on 3 November 1784 to [[james_kay_heap|James Kay & Mary Hilton]], John Hilton Kay rose into Heywood's early cotton aristocracy, operating Wrigley Brook Mill and Bridge Street Mills and residing as gentleman occupant of historic Heywood Hall (rebuilt 1611).",
@@ -4331,7 +4353,8 @@ window.HERITAGE_PEOPLE = [
       "mid_all_saints_coton",
       "mid_st_marys_nuneaton",
       "mid_51_aston_rd",
-      "mid_alne_hills"
+      "mid_alne_hills",
+      "mid_oversley_mill_alcester"
     ],
     "bio": [
       "Born in Gedney Dyke / Holbeach RD (Q1 1845, MMN Chapman) to [[james_loughton_sr|James & Martha Loughton]], James Adlard Loughton's true trajectory — strictly separated from an unrelated Hucknall Torkard railway navvy! — is a Victorian rollercoaster unlocked by Findmypast and GRO.",
@@ -4420,7 +4443,8 @@ window.HERITAGE_PEOPLE = [
       "nth_35_corporation_st_mcr",
       "nth_castle_rubber_warrington",
       "nth_5_armitage_st_broughton",
-      "nth_palatine_buildings_blackpool"
+      "nth_palatine_buildings_blackpool",
+      "nth_dawson_fold_heywood_land"
     ],
     "bio": [
       "Son of [[john_hilton_kay|John Hilton Kay]] and Ann Dawson, Hilton Kay began as a prominent Heywood cotton spinner and Poor Law Guardian — sitting beside Jacob Bright Jr. at the Heywood Mechanics' Institution (Jan 1848) and leading Heywood's factory-reform petition in the exact 14 June 1850 House of Commons Hansard debate in which Rochdale-born Manchester MP John Bright spoke! That Rochdale–Heywood millowner orbit finally explains why granddaughter [[winifred_kay|Winifred Kay]] treasured original John Bright letters.",
@@ -4499,16 +4523,17 @@ window.HERITAGE_PEOPLE = [
       }
     ],
     "locations": [
-      "ire_northumberland_sq",
+      "ire_12c_lower_abbey_dublin",
       "nth_52_lever_st",
       "nth_15_george_leigh_st",
       "nth_16_wilkinson_st",
       "nth_432_oldham_st_mcr",
-      "ire_12c_lower_abbey_dublin",
       "ire_bruree_limerick_donovan",
       "nth_40_henry_st_ancoats",
       "mid_blucher_st_birmingham",
-      "nth_everton_liverpool_donnaven"
+      "nth_everton_liverpool_donnaven",
+      "nth_15_wilkinson_st_manchester",
+      "nth_ardwick_cemetery_mcr"
     ],
     "bio": [
       "Geoffrey Linnell's hunch that his maternal grandmother was a Donovan proved 100% right — hidden behind the Victorian spelling DONNAVEN! Married to Elizabeth Smith at Manchester Cathedral (Q4 1867), inventive machinist James Nicholas Donnaven was living at Northumberland Square, Dublin at the fever pitch of 1876's 'Rinkomania' craze when the Crown granted him UK Patent No. 1701 for 'improvements in the construction of roller skates' (London Gazette, 5 May 1876).",
@@ -4577,7 +4602,8 @@ window.HERITAGE_PEOPLE = [
       "mid_all_saints_coton",
       "mid_33_warwick_st_daventry",
       "mid_32_stewart_st",
-      "mid_85_cheverel_st"
+      "mid_85_cheverel_st",
+      "mid_nuneaton_cottage_hospital_linnell"
     ],
     "bio": [
       "Born in Drayton, Daventry to [[elisha_linnell_jr|Elisha Jr. & Eliza Wells]], bricklayer Henry married Hellidon carpenter's daughter Annie Perkins Watkins (sister of 1864 hero [[levi_watkins|Levi Watkins]]) in early 1881. Seeing Nuneaton nearly triple in population around Stanley Brothers' famous terracotta brickworks, they moved to 34 Stewart Street, Chilvers Coton — founding 'H. Linnell & Son, Builders and Contractors' (advertised 1908–1912) and hosting Ruabon terracotta modeller Lewellyn Davies in 1901.",
@@ -4660,7 +4686,8 @@ window.HERITAGE_PEOPLE = [
       "mid_deacon_st_nuneaton",
       "mid_st_marys_nuneaton",
       "mid_75_greenmoor_rd",
-      "eur_beaumont_hamel_1rwar_1915"
+      "eur_beaumont_hamel_1rwar_1915",
+      "mid_nuneaton_cottage_hospital_linnell"
     ],
     "bio": [
       "Son of [[henry_linnell|Henry & Annie Linnell]], Harry Charles married [[sarah_ann_loughton|Sarah Ann Loughton]] on 15 September 1904 at St Mary's Abbey Church, Nuneaton. The 1911–1921 censuses and verified WWI rolls revealed an active, wide-ranging life: as a boy/young bricklayer he laid the final brick of Nuneaton Cottage Hospital (after his father Henry laid the first brick in April 1893, Midland Counties Tribune 23 Feb 1934); in 1911 he took the family to 12 Havelock Street, Llanelli, Wales as a builder and contractor erecting tinplate works; and by early war years the family lived at 22 Bracebridge Street, Nuneaton.",
@@ -4968,7 +4995,6 @@ window.HERITAGE_PEOPLE = [
       "nth_5_armitage_st_broughton",
       "nth_225_stockport_rd_ardwick",
       "sw_larkhill_29_camp",
-      "nth_manningham_mills_bradford",
       "mid_63_abbey_st_dudley",
       "mid_53_victoria_st_nuneaton",
       "sw_rollestone_camp_aif",
@@ -4983,8 +5009,10 @@ window.HERITAGE_PEOPLE = [
       "wal_ivy_house_middletown_welshpool",
       "nth_dawson_fold_heywood_land",
       "mid_38_oaston_rd_nuneaton",
-      "usa_astoria_london_rubber_co",
-      "usa_manhattan_1889_kay_wedding"
+      "george_eliot_buildings_nuneaton",
+      "lon_54_chesterton_road_kensington",
+      "nth_74_long_st_middleton",
+      "mid_107_attleborough_rd_summers_cure"
     ],
     "bio": [
       "Born in Cheetham, Manchester to [[hilton_kay|Hilton Kay]] and Mary Ann Burch, Alfred began as a 17-year-old solicitor's clerk in Salford (1881) before managing works on Victoria Street, East Retford (likely the Northern Rubber Co., Victoria Works — continuing his father's rubber trade!).",
@@ -5157,12 +5185,11 @@ window.HERITAGE_PEOPLE = [
       "amr_nyc_city_hall_astoria",
       "amr_astoria_queens_ny",
       "mid_singer_abbey_st_nuneaton",
-      "mid_76_dugdale_st_morris",
       "nth_56_hatfield_st_harpurhey",
       "mid_tuttle_hill_nuneaton_1904",
       "mid_116_carolgate_retford",
       "mid_38_oaston_rd_nuneaton",
-      "usa_manhattan_1889_kay_wedding"
+      "mid_longbridge_austin_guard_1918"
     ],
     "bio": [
       "Born in Ancoats, Manchester (Q3 1868) to Dublin roller-skate inventor [[james_nicholas_donnaven|James Nicholas Donnaven]] and Elizabeth Smith, Eliza Ann grew up amidst sawmills, inventions, and 'The George' beerhouse before uniting with [[alfred_hilton_kay|Alfred Hilton Kay]] and raising seven bright, enterprising children (plus adopted son [[frederick_kay_uncle_fred|Fred]]) at 20 and 8 Attleborough Road, Nuneaton.",
@@ -5411,7 +5438,10 @@ window.HERITAGE_PEOPLE = [
       "mid_242_greenmoor_rd",
       "mid_63_abbey_st_dudley",
       "mid_53_victoria_st_nuneaton",
-      "mid_38_oaston_rd_nuneaton"
+      "mid_38_oaston_rd_nuneaton",
+      "sw_larkhill_29_camp",
+      "lon_17_new_bridge_st_edbook",
+      "mid_singer_abbey_st_nuneaton"
     ],
     "bio": [
       "Youngest of [[alfred_hilton_kay|Alfred Hilton Kay]] and [[eliza_ann_donnaven|Eliza Ann Donnaven]]'s seven children, Winifred's extraordinary photo album brings interwar Nuneaton vividly alive: parasols in 1921, lawn tennis on the grounds of Gothic Revival Weddington Castle in 1923 (razed five years later), charabanc excursions, Higham Grange outings, and amateur pantomimes!",
@@ -5457,7 +5487,8 @@ window.HERITAGE_PEOPLE = [
     "locations": [
       "se_12_havelock_llanelli",
       "mid_34_stewart_st",
-      "mid_99_long_shoot_nuneaton"
+      "mid_99_long_shoot_nuneaton",
+      "mid_46_princes_st_nuneaton"
     ],
     "bio": [
       "Born in Nuneaton in late 1906 to [[harry_charles_linnell|Harry Charles]] and [[sarah_ann_loughton|Sarah Ann]], Elsie accompanied her family to Llanelli in 1911 and stayed with her aunt Annie Eliza (Linnell) Harris at 32 Stewart Street in 1921 while her parents worked in Ibstock.",
@@ -5638,14 +5669,15 @@ window.HERITAGE_PEOPLE = [
       "nth_15_bridge_st_stockport",
       "nth_davenport_station",
       "mid_63_abbey_st_dudley",
-      "mid_76_dugdale_st_morris",
       "eur_no33_ccs_ligny_st_flochel",
       "nth_rawtenstall_calico_printers",
       "mid_longbridge_austin_guard_1918",
       "mid_tuttle_hill_nuneaton_1904",
       "nw_14_wilmslow_rd_withington",
-      "nw_farnworth_1950_election",
-      "nw_poulton_farnholme_kay"
+      "nw_poulton_farnholme_kay",
+      "nw_poulton_le_fylde",
+      "george_eliot_buildings_nuneaton",
+      "mid_107_attleborough_rd_summers_cure"
     ],
     "bio": [
       "Born in Ashton-under-Lyne (Q2 1895, GRO MMN 'DONNAREN' for Donnaven!) and educated at Vicarage Street Schools, Nuneaton, Frank worked beside his father [[alfred_hilton_kay|Alfred]] at Lister's Attleborough Mills before building an astonishing North-West empire from ~1929 onward: Chairman & Managing Director of Frank Kay Ltd. (Wilmslow Rd, Withington), Townfield Hall Hotel (Altrincham), Brearley's Ltd. (iconic Levenshulme Milk Bar just 1.2 miles from 4 Alford Rd!), Jervis's Ltd. (Blackpool Hotels), Walton's Property Repairing, and Frederick Kay (Engineering) Ltd. (Nashleigh Works, Chesham).",
@@ -5744,7 +5776,9 @@ window.HERITAGE_PEOPLE = [
       "nth_townfield_altrincham",
       "nth_groombridge_altrincham",
       "mid_53_victoria_st_nuneaton",
-      "nth_56_hatfield_st_harpurhey"
+      "nth_56_hatfield_st_harpurhey",
+      "mid_singer_abbey_st_nuneaton",
+      "mid_38_oaston_rd_nuneaton"
     ],
     "bio": [
       "Born in Blackley, Manchester in late 1890, Marion worked at Lister & Co.'s Attleborough Mills alongside sisters Nell and Queen, administered her mother [[eliza_ann_donnaven|Eliza Ann]]'s 1929 estate, and married James William ('Fred') Perry in 1932.",
@@ -5817,7 +5851,8 @@ window.HERITAGE_PEOPLE = [
       "nth_townfield_altrincham",
       "nth_36_willow_tree_altrincham",
       "eur_zurich_grossmunster",
-      "eur_interlaken_grindelwald"
+      "eur_interlaken_grindelwald",
+      "lon_54_chesterton_road_kensington"
     ],
     "bio": [
       "Born in East Retford on 9 September 1901 and employed at Lister's Mills in 1921, Mary Irene ('Aunt Queen / Queenie') married Edward ('Paddy') Wilkinson (1891–1974) in Nuneaton in 1928, living at 47 Beacon Road, Coventry in 1939 before relocating into brother [[frank_kay_uncle_frank|Frank]]'s Altrincham circle at 'The Cottage, Rear of Townfield Hall.'",
@@ -5870,7 +5905,8 @@ window.HERITAGE_PEOPLE = [
       "mid_87_brookdale_nuneaton",
       "eur_zurich_grossmunster",
       "mid_242_greenmoor_rd",
-      "mid_63_abbey_st_dudley"
+      "mid_63_abbey_st_dudley",
+      "eur_grindelwald"
     ],
     "bio": [
       "Born in East Retford on 5 February 1899 (GRO MMN Donnaven), Maud Eleanor ('Aunt Nell') worked at Lister & Co. Attleborough Mills in 1921 before becoming a dedicated Nuneaton Sickness Visitor — living right with [[harry_wilfred_linnell|Harry Wilfred]] and [[winifred_kay|Winifred]] at 242 Greenmoor Road in September 1939!",
@@ -5971,7 +6007,8 @@ window.HERITAGE_PEOPLE = [
       "mid_8_attleborough_rd",
       "mid_81_greenmoor_rd",
       "mid_54_riversley_rd",
-      "mid_63_abbey_st_dudley"
+      "mid_63_abbey_st_dudley",
+      "mid_107_attleborough_rd_summers_cure"
     ],
     "bio": [
       "Born in Newton Heath, Manchester on 24 February 1897, Beatrice married Charles Cure in Nuneaton in 1919 and made their long-term family home at 81 Greenmoor Road — literally doors from [[harry_charles_linnell|Harry Charles]] (No. 75) and down the road from [[harry_wilfred_linnell|Harry Wilfred & Winifred]] (No. 242) in 1939!",
@@ -6035,8 +6072,9 @@ window.HERITAGE_PEOPLE = [
       "mid_birmingham",
       "mid_8_attleborough_rd",
       "mid_20_attleborough_rd",
-      "mid_76_dugdale_st_morris",
-      "se_chesham_nashleigh_kayenco"
+      "se_nashleigh_chesham_bucks",
+      "loc_the_haven_bourne_end_bucks",
+      "lon_60_rosecroft_gdns_twickenham"
     ],
     "bio": [
       "Family memory whispered that 'Uncle Fred' — witness at [[harry_wilfred_linnell|Harry]] and [[winifred_kay|Winifred]]'s 1935 wedding — was actually eldest sister [[marion_kay_perry|Marion]]'s son quietly raised as a younger brother. The 1921 Census at 20 Attleborough Road delivered the smoking gun: living right inside [[alfred_hilton_kay|Alfred]] and [[eliza_ann_donnaven|Eliza Ann]]'s household was 'Frederick, age 11, born Birmingham, adopted son'!",
@@ -6172,7 +6210,9 @@ window.HERITAGE_PEOPLE = [
     ],
     "locations": [
       "nth_5_milwain_dr_stockport",
-      "nth_48_heaton_moor_stockport"
+      "nth_48_heaton_moor_stockport",
+      "nw_poulton_le_fylde",
+      "se_bracknell_berks"
     ],
     "bio": [
       "Two teasing album clues — 'Don & Garth' and 'Clifton' — fell neatly into place via FreeBMD and Findmypast: both were sons of [[frank_kay_uncle_frank|Uncle Frank Kay]] and first wife Elsie Gregory in Stockport!",
@@ -6329,7 +6369,8 @@ window.HERITAGE_PEOPLE = [
     "locations": [
       "mid_10_market_place",
       "mid_abbey_end_daventry",
-      "mid_braunston"
+      "mid_braunston",
+      "mid_braunston_cross_guns"
     ],
     "bio": [
       "Among the fourteen children of [[charles_linnell|Charles Linnell]] and [[ann_whitmell|Ann Whitmell]], Edward (b. 1831) made a striking white-collar leap as a young 'copying clerk' in 1851 — before GRO deaths reveal he died aged just 24 in Q4 1854 (Daventry 3b/75).",
@@ -6370,7 +6411,8 @@ window.HERITAGE_PEOPLE = [
       "mid_rugby",
       "mid_drayton_daventry",
       "mid_10_church_walk",
-      "mid_16_warwick_st_daventry"
+      "mid_16_warwick_st_daventry",
+      "mid_20_warwick_st_daventry"
     ],
     "bio": [
       "Eldest brother of [[henry_linnell|Henry Linnell]], Edward George Linnell (b. Q2 1854, Rugby) became a painter/paperhanger at 9 Orchard Street, Drayton, marrying in Daventry in 1881; his likely son Edward G. Linnell later moved to Nuneaton (d. 1968 age 76).",
@@ -6484,7 +6526,13 @@ window.HERITAGE_PEOPLE = [
       "lon_20_wyleu_street_lewisham",
       "lon_248_goldhawk_road_hammersmith",
       "lon_54_chesterton_road_kensington",
-      "nth_dawson_fold_heywood_land"
+      "nth_dawson_fold_heywood_land",
+      "wal_arnesby_colwyn_bay",
+      "wal_ivy_house_middletown_welshpool",
+      "loc_41_corporation_st_manchester",
+      "lon_para_rubber_west_drayton",
+      "mid_88_hill_st_birmingham",
+      "mid_victoria_law_courts_bham"
     ],
     "bio": [
       "Son of [[hilton_kay|Hilton Kay]] and Mary Ann Burch — carrying his paternal grandmother Ann Dawson's surname — Robert Dawson Kay partnered with his brother [[alfred_hilton_kay|Alfred Hilton Kay]] as co-executor of their father's 1888 Chester will.",
@@ -6599,7 +6647,7 @@ window.HERITAGE_PEOPLE = [
       "lon_chancery_lane",
       "lon_83_anerley_rd_penge",
       "se_10_mckinley_rd",
-      "loc_58_london_wall_wallace"
+      "lon_58_london_wall_wallace"
     ],
     "bio": [
       "Sons of 'King of the Stamp Wholesalers' [[john_alfred_wallace|John Alfred Grace Wallace]] and Clara Middleton, brothers Herbert John (b. Q1 1901) and Albert Alfred Wallace founded H. & A. Wallace (Philatelists) Ltd. at 94 Old Broad Street, London EC2 (while brother William ran Wallace Bros. in Bournemouth and sister Bernadine Clara Mepham honoured cousin [[eudolphine_john_calvert|Dolphe]]'s wife Bernardine).",
@@ -6649,7 +6697,8 @@ window.HERITAGE_PEOPLE = [
       "afr_el_alamein_mem",
       "anz_85_pittwater_collaroy",
       "anz_163_robey_st_maroubra",
-      "afr_tobruk_john_keith_sowerby"
+      "afr_tobruk_john_keith_sowerby",
+      "aus_9_grose_st_parramatta"
     ],
     "bio": [
       "Born in Tamworth, NSW to [[gb_sowerby_4|G. B. Sowerby IV]], Driver John Keith Sowerby (NX10120, 2/156 General Transport Co., 9th Division AIF) served in the Middle East with Australia's famed 'Rats of Tobruk' / El Alamein division — fighting on the exact coastal sector where his English cousin [[aubrey_cecil_calvert|Rfn. Aubrey Cecil Calvert]] is commemorated!",
@@ -7043,7 +7092,8 @@ window.HERITAGE_PEOPLE = [
     "tagline": "Eldest son of Joseph Macklam and Norah Hearne in Meanwood, Leeds.",
     "photos": [],
     "locations": [
-      "nth_57_farm_hill_leeds"
+      "nth_57_farm_hill_leeds",
+      "se_christchurch_new_forest"
     ],
     "bio": [
       "Eldest child of [[joseph_macklam|Joseph Macklam]] and [[norah_hearne_macklam|Norah Hearne]], raised at 57 Farm Hill, Meanwood, Leeds.",
@@ -7629,7 +7679,9 @@ window.HERITAGE_PEOPLE = [
     "locations": [
       "se_stansted_mountfitchet",
       "lon_st_john_horsleydown",
-      "lon_camera_square"
+      "lon_camera_square",
+      "lon_brompton_cemetery",
+      "lon_charing_cross_hosp_strand"
     ],
     "bio": [
       "Born around 1815 in Stansted Mountfitchet, Essex (carrying the old Border Reiver surname Robson), Maria married [[joseph_easley|Joseph Easley]] at St John's, Horsleydown, Southwark on 13 May 1833 in the presence of John, Sarah Ann, and Maria Robson. Her daughters Grace and Eliza later occasionally used her maiden name 'Robson' in Victorian London censuses."
@@ -7757,7 +7809,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "locations": [
       "lon_47_broadhurst_gdns",
-      "lon_56_eton_ave"
+      "lon_56_eton_ave",
+      "se_coverack_carnsulan"
     ],
     "bio": [
       "Completing the five-son Hampstead household of [[albert_frederick_calvert|Albert Frederick Calvert]] at 47 Broadhurst Gardens and 'Royston' (56 Eton Avenue), alongside eldest brothers [[cecil_f_h_calvert|2nd Lt. Cecil Calvert]] and [[albert_cyril_calvert|Capt. Cyril Calvert MC]].",
@@ -7852,7 +7905,11 @@ window.HERITAGE_PEOPLE = [
     "locations": [
       "se_sandwich_gaol_guildhall",
       "se_st_clements_sandwich",
-      "se_sandwich_kent"
+      "se_sandwich_kent",
+      "lon_coldbath_fields_clerkenwell",
+      "se_st_augustines_gaol_canterbury",
+      "lon_1_compton_st_clerkenwell_aris",
+      "lon_clerkenwell_new_prison"
     ],
     "bio": [
       "Presided over Sandwich Gaol in Kent from at least 1832 through 1851, baptizing son [[thomas_aris|Thomas Aris Jr.]] (later London Customs Gauger) at Norman St Clement's Church, Sandwich — the furthest verifiable anchor of the Aris / Bedford line.",
@@ -7881,8 +7938,7 @@ window.HERITAGE_PEOPLE = [
     "photos": [],
     "locations": [
       "lon_st_benet_pauls_wharf",
-      "loc_st_katharine_cree_goodred",
-      "loc_st_benet_pauls_wharf_sowerby"
+      "loc_st_katharine_cree_goodred"
     ],
     "bio": [
       "Married [[john_sowerby_1718|John Sowerby]] at Wren's church of St Benet Paul's Wharf on 13 November 1741, becoming the mother of [[james_sowerby|James Sowerby, F.L.S.]] and matriarch of five generations of British naturalists.",
@@ -7918,7 +7974,9 @@ window.HERITAGE_PEOPLE = [
     "locations": [
       "se_norwich_walloon_church",
       "se_norwich",
-      "se_9_st_augustines_norwich"
+      "se_9_st_augustines_norwich",
+      "eu_tournai_walloon",
+      "eu_valenciennes_ghent"
     ],
     "bio": [
       "Arriving in Elizabethan Norwich from 1565 to revive the city's textile and stone-carving crafts, the Walloon 'Strangers' worshipped at St Mary the Less on Queen Street and established the [[de_carle_brettingham|de Carle]] family of masons and architects that married into the Brettinghams of Holkham Hall."
@@ -7978,7 +8036,8 @@ window.HERITAGE_PEOPLE = [
       "scot_kilmarnock_macklam",
       "scot_baldernock_stirlingshire",
       "scot_drymen_stirlingshire",
-      "scot_catrine_bridge_st"
+      "scot_catrine_bridge_st",
+      "scot_sorn_ayrshire_macklam"
     ],
     "bio": [
       "Tracing Tessa's maternal surname back four centuries across Scotland: Dumfries (Jonet McKlamroche, 1607), Kilmarnock (Sammwall Macklecom, 1667), Stirling (1677), Old Kilpatrick (1689), Baldernock in Stirlingshire (John Macklam & Agnes Winning 1747; Peter Macklam & Margaret Bowie 1748–53), and nearby Drymen ('Drummond'), birthplace of Ayrshire stone mason Duncan Macklam (c.1777–1867) and brother William (b. c.1771)."
@@ -8006,9 +8065,7 @@ window.HERITAGE_PEOPLE = [
       }
     ],
     "locations": [
-      "scot_dunnottar_castle",
       "scot_kinneff_church",
-      "scot_airlie_castle",
       "nth_glamis_ogilvy"
     ],
     "bio": [
@@ -8039,7 +8096,8 @@ window.HERITAGE_PEOPLE = [
     "locations": [
       "mid_hellidon",
       "mid_10_church_walk",
-      "mid_34_stewart_st"
+      "mid_34_stewart_st",
+      "mid_133_hinckley_rd"
     ],
     "bio": [
       "Born in Hellidon, Northamptonshire in 1855 to carpenter [[charles_watkins|Charles Watkins]] and [[ann_perkins_watkins|Ann Perkins]], Annie was nine years old when her seventeen-year-old brother [[levi_watkins|Levi Watkins]] gave his life in the Claydon well. She married Daventry bricklayer [[henry_linnell|Henry Linnell]] at Hellidon Church on 20 January 1881 and moved with him to Chilvers Coton, Nuneaton, passing away in 1930."
@@ -8154,7 +8212,7 @@ window.HERITAGE_PEOPLE = [
     "photos": [],
     "locations": [
       "mid_holy_cross_daventry",
-      "mid_drayton_daventry_wells"
+      "mid_drayton_daventry"
     ],
     "bio": [
       "Recorded in Holy Cross, Daventry parish registers on 1 January 1827 baptizing daughter [[eliza_wells_linnell|Eliza Wells]]; Edward Wells is named as a labourer on Eliza's 1850 marriage certificate.",
@@ -8464,7 +8522,11 @@ window.HERITAGE_PEOPLE = [
     ],
     "locations": [
       "mid_hellidon",
-      "mid_33_warwick_st_daventry"
+      "mid_33_warwick_st_daventry",
+      "mid_8_brook_st_daventry",
+      "mid_70_riversley_rd_nuneaton",
+      "mid_162_edward_st_nuneaton",
+      "mid_manor_park_nuneaton_fc"
     ],
     "bio": [
       "Surviving brothers of [[levi_watkins|Levi Watkins]] and [[annie_perkins_watkins|Annie Perkins Watkins]]: Charles Jr. (b. 1851) and Andrew (b. 1853), who followed his father into carpentry at 33 Warwick Street, Daventry and signed as witness when Annie married [[henry_linnell|Henry Linnell]] at Hellidon in 1881.",
@@ -8593,7 +8655,9 @@ window.HERITAGE_PEOPLE = [
       "nth_110_clarence_salford",
       "nth_heywood_gas_works_burch",
       "nth_225_stockport_rd_ardwick",
-      "nth_vale_st_heywood_burch"
+      "nth_vale_st_heywood_burch",
+      "nth_retford_victoria",
+      "nth_vale_mill_heywood"
     ],
     "bio": [
       "Married Lancashire industrialist [[hilton_kay|Hilton Kay]] at Manchester Cathedral in September 1852, raising six children including [[robert_dawson_kay|Robert Dawson Kay]] and [[alfred_hilton_kay|Alfred Hilton Kay]] across Manchester and Lower Broughton before passing away in Salford in late 1867 aged 37.",
@@ -8660,7 +8724,9 @@ window.HERITAGE_PEOPLE = [
     ],
     "locations": [
       "ire_12c_lower_abbey_dublin",
-      "nth_15_george_leigh_st"
+      "nth_15_george_leigh_st",
+      "nth_40_henry_st_ancoats",
+      "mid_blucher_st_birmingham"
     ],
     "bio": [
       "Married [[james_nicholas_donnaven|James Nicholas Donnaven]] at Manchester Cathedral in Q4 1867, raising their five children across Ancoats and Manchester (The George on George Leigh Street and Lever Street Sawmills) and raising [[eliza_ann_donnaven|Eliza Ann]] and [[albert_nicholas_donovan|Albert Nicholas Donovan]]."
@@ -8914,7 +8980,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "locations": [
       "mid_hellidon",
-      "mid_nuneaton_trent_valley"
+      "mid_nuneaton_trent_valley",
+      "mid_manor_park_nuneaton_fc"
     ],
     "bio": [
       "Born in Hellidon c.1886–87 (distinct from older brother Charley Harry b. 1875, per the 1891 & 1901 censuses where 14-year-old 'Harrie' worked as a 'Builders clarke'!) and brought to Nuneaton aged eight by his builder father [[andrew_charles_watkins|Andrew Watkins]], Harry Watkins served during WWI as a civil engineer in France (*Midland Counties Tribune*, 13 March 1953).",
@@ -8952,7 +9019,8 @@ window.HERITAGE_PEOPLE = [
       }
     ],
     "locations": [
-      "mid_nuneaton_trent_valley"
+      "mid_nuneaton_trent_valley",
+      "mid_190_higham_ln_nuneaton"
     ],
     "bio": [
       "Registered in Nuneaton in late 1898 (GRO MMN Goode) as the daughter of [[andrew_charles_watkins|Andrew Watkins]] and Esther Goode — and younger sister of Nuneaton Borough F.C. chairman [[charles_harry_watkins|Harry Watkins]] and railwayman [[levi_charles_watkins|Levi Charles Watkins]] — Lily Nina Vivienne Watkins stepped onto the British stage under the glittering name 'Nina Vivienne'.",
@@ -8980,7 +9048,8 @@ window.HERITAGE_PEOPLE = [
     "tagline": "Younger siblings of Levi Charles, Harry Watkins & 'Nina Vivienne' bridging Hellidon, Daventry (William, b. 1890) and Nuneaton (May, b. 1895; Mrs. Amy Moore of 190 Higham Lane).",
     "photos": [],
     "locations": [
-      "mid_hellidon"
+      "mid_hellidon",
+      "mid_190_higham_ln_nuneaton"
     ],
     "bio": [
       "Rounding out [[andrew_charles_watkins|Andrew Watkins]] and Esther Goode's lively Warwickshire–Northamptonshire household were William Watkins (b. Q4 1890 Daventry, MMN Goode), May Watkins (b. Q1 1895 Nuneaton, MMN Goode), Annie Adeline Watkins, and sister Amy (Watkins) Moore of 190 Higham Lane, Nuneaton — who hosted stage-star sister [[lily_nina_vivienne_watkins|'Nina Vivienne']] on her 1952 homecoming from Canada."
@@ -9012,7 +9081,8 @@ window.HERITAGE_PEOPLE = [
       }
     ],
     "locations": [
-      "mid_81_greenmoor_rd"
+      "mid_81_greenmoor_rd",
+      "mid_107_attleborough_rd_summers_cure"
     ],
     "bio": [
       "Married [[beatrice_kay_cure|Beatrice Kay]] and anchored the Cure family at 81 Greenmoor Road, Stockingford, Nuneaton — just three doors away from [[harry_charles_linnell|Harry Charles & Sarah Ann Linnell]] at No. 75!",
@@ -9043,7 +9113,8 @@ window.HERITAGE_PEOPLE = [
     "photos": [],
     "locations": [
       "mid_81_greenmoor_rd",
-      "eur_stalag_xxa_thorn"
+      "eur_stalag_xxa_thorn",
+      "mid_107_attleborough_rd_summers_cure"
     ],
     "bio": [
       "Born in Nuneaton in late 1919 (GRO 6d/1298, MMN Kay) to [[beatrice_kay_cure|Beatrice Kay]] and [[charles_cure_sr|Charles Cure]], twenty-year-old Private Charles Frank Hilton Cure of 81 Greenmoor Road was captured during the dramatic 1940 campaign and held as a Prisoner of War inside a German Stalag (*Nuneaton Chronicle*, 19 July 1940; *Midland Counties Tribune*, 26 July 1940).",
@@ -9148,7 +9219,7 @@ window.HERITAGE_PEOPLE = [
       }
     ],
     "locations": [
-      "nw_305_buxton_rd_stockport"
+      "nth_305_buxton_rd"
     ],
     "bio": [
       "Originally from Exhall near Nuneaton, Elsie Gregory married [[frank_kay_uncle_frank|Uncle Frank Kay]] in 1925 and moved north to Stockport, raising sons [[frank_clifton_kay|Frank Clifton ('Clifton') Kay]] (1934) and [[garth_kay|Garth Kay]] (1939) before her untimely death at Stockport on 5 December 1945 aged forty-three."
@@ -9181,7 +9252,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "locations": [
       "nw_poulton_le_fylde",
-      "nw_laxey_iom"
+      "nw_laxey_iom",
+      "nw_poulton_farnholme_kay"
     ],
     "bio": [
       "Captured beside his father in Geoff's formal-dinner key ('cousin Clifton, 4th from left'), Frank Clifton Kay was unlocked by Lancashire parish registers at St Chad, Poulton-le-Fylde: on 6 June 1959, aged twenty-four and working as a Chartered Auctioneer & Estate Agent of 'Fairholme', 110 Moorland Road, Poulton-le-Fylde (barely three miles from Blackpool — explaining the 'RFR' Blackpool Dormobile plate in [[garth_kay|Garth]] & Don's photo!), he married Annette Pavey with father [[frank_kay_uncle_frank|'Frank Kay, Company Director']] signing as witness.",
@@ -9285,7 +9357,8 @@ window.HERITAGE_PEOPLE = [
     "tagline": "Of 46 Prince's Street and 99 The Long Shoot, Nuneaton; married 1931 Nuneaton Carnival Maid of Honour Elsie Ruth Linnell at Coton Parish Church in August 1932.",
     "photos": [],
     "locations": [
-      "mid_99_long_shoot_nuneaton"
+      "mid_99_long_shoot_nuneaton",
+      "mid_46_princes_st_nuneaton"
     ],
     "bio": [
       "Of 46 Prince's Street, Nuneaton, Ernest A. Clifford married [[elsie_ruth_linnell|Elsie Ruth Linnell]] at Chilvers Coton Parish Church in August 1932 (Nuneaton Chronicle, 19 Aug 1932). By 1939 they resided at 99 The Long Shoot, Nuneaton with daughter [[angela_ruth_clifford_dyason|Angela Ruth Clifford]] (b. 20 Feb 1933). Ernest attended father-in-law [[harry_charles_linnell|Harry Charles Linnell]]'s Chilvers Coton funeral following his 22 September 1951 death (Midland Counties Tribune, 5 October 1951, p. 2)."
@@ -9339,7 +9412,7 @@ window.HERITAGE_PEOPLE = [
       }
     ],
     "locations": [
-      "nw_ancoats_george_leigh"
+      "nth_15_george_leigh_st"
     ],
     "bio": [
       "Born in Ancoats, Manchester in 1873 to Dublin roller-skate inventor [[james_nicholas_donnaven|James Nicholas Donnaven]] and [[elizabeth_smith_donnaven|Elizabeth Smith]], Ada Maud married James Richard Gallagher in December 1893. Recorded at 432 Oldham Street, Ancoats in 1901 (Calico Printer Salesman, later restaurateur), they raised daughter Winifred ('Wyn', 1896–1982) and son [[james_albert_bert_gallagher|James Albert ('Bert') Gallagher]], who carried the family to West Africa."
@@ -9375,7 +9448,7 @@ window.HERITAGE_PEOPLE = [
       }
     ],
     "locations": [
-      "afr_freetown_kambia_sierra_leone"
+      "afr_freetown"
     ],
     "bio": [
       "Son of [[ada_maud_donnaven_gallagher|Ada Maud Donnaven & James Richard Gallagher]] (and brother of Winifred 'Wyn' Gallagher, 1896–1982), James Albert ('Bert') Gallagher sailed to West Africa and married Liverpool-born Winifred Mary ('Pat') Dill (1905–1994) on 11 April 1928 at Kambia, Freetown, Sierra Leone.",
@@ -9408,7 +9481,7 @@ window.HERITAGE_PEOPLE = [
       }
     ],
     "locations": [
-      "afr_freetown_kambia_sierra_leone"
+      "afr_freetown"
     ],
     "bio": [
       "Elder brothers of novelist [[arthur_robin_gallagher|Dr. Arthur Robin Gallagher]]: Anthony Gallagher (26 July 1929 – 25 November 2001, Lancashire), Brian Gallagher, and Peter Christopher John Gallagher — raised between Freetown, Sierra Leone and northern England."
@@ -9435,7 +9508,8 @@ window.HERITAGE_PEOPLE = [
       }
     ],
     "locations": [
-      "afr_freetown_kambia_sierra_leone"
+      "afr_freetown",
+      "ne_york_st_john_univ"
     ],
     "bio": [
       "Youngest son of [[james_albert_bert_gallagher|James Albert ('Bert') Gallagher & Pat Dill]] — and great-grandson of Dublin roller-skate inventor [[james_nicholas_donnaven|James Nicholas Donnaven]] — Arthur Robin ('Robin') Gallagher embarked on doctoral research at York St John University in 2020.",
@@ -9504,7 +9578,8 @@ window.HERITAGE_PEOPLE = [
       }
     ],
     "locations": [
-      "mid_dugdale_arms"
+      "mid_80_dugdale_st",
+      "mid_11_ashby_rd_hinckley"
     ],
     "bio": [
       "Joseph Laughton (b. c.1872 Cheshire), born to [[james_adlard_loughton|James Adlard Loughton]] and first wife Mary Conder (d. Oct 1878 at Swan's Mill, Leicester), was raised by his grandparents at Nuneaton's Dugdale Arms. Half-brother Thomas Loughton jun. worked at his father's bakery at 11 Ashby Road, Hinckley and was exonerated by a Warwickshire coroner's jury after an unavoidable 1900 Attleborough horse-trap accident (*Midland Counties Tribune*, 21 Sept 1900)."
@@ -9531,7 +9606,7 @@ window.HERITAGE_PEOPLE = [
     "tagline": "WWII POW #32527 AT STALAG VIIIB LAMSDORF (POLAND): Pte. 5260711 (Sherwood Foresters), born 1 Nov 1920 Polesworth; captured in Italy on 12 September 1943 and held at Łambinowice, Poland (TNA WO 416/228/70).",
     "photos": [],
     "locations": [
-      "mid_dugdale_arms",
+      "mid_80_dugdale_st",
       "eur_stalag_viiib_lamsdorf"
     ],
     "bio": [
@@ -9661,7 +9736,9 @@ window.HERITAGE_PEOPLE = [
     ],
     "locations": [
       "anz_brightwater_wakefield_nz",
-      "anz_wairoa_gorge_murcott_nz"
+      "anz_wairoa_gorge_murcott_nz",
+      "nz_nelson_hospital",
+      "nz_mount_heslington"
     ],
     "bio": [
       "Grandson of 1856 *Emma Colvin* pioneers [[mary_ann_faulkner_murcott|Mary Ann Faulkner & George Murcott]], Henry Murcott suffered a catastrophic muzzle-loading shotgun accident on his way to school in September 1901. Hearing his screams across the river, a neighbour amputated the shattered arm on the spot with a pocket knife, tied a shoelace tourniquet, and raced him by horse and cart to Nelson Hospital.",
@@ -9722,7 +9799,7 @@ window.HERITAGE_PEOPLE = [
       }
     ],
     "locations": [
-      "mid_crick_st_margaret"
+      "mid_crick_st_margarets"
     ],
     "bio": [
       "Born 1 April 1793 in Crick, Northamptonshire to Thomas Whitmell and Mary Smith — the exact small Crick yeoman clan that produced Geoff's 3× great-grandmother [[ann_whitmell|Ann Whitmell]] (making Mary almost certainly Ann's elder sister or first cousin) — Mary Whitmell married Thomas Redgrave at St Margaret's, Crick on 22 June 1809, becoming the direct ancestor of [[redgrave_acting_dynasty|Sir Michael, Vanessa, Corin & Lynn Redgrave]]."
@@ -9754,7 +9831,7 @@ window.HERITAGE_PEOPLE = [
       }
     ],
     "locations": [
-      "mid_crick_st_margaret"
+      "mid_crick_st_margarets"
     ],
     "bio": [
       "Tracing cleanly in seven verified generations from [[mary_whitmell_redgrave|Mary Whitmell (1793–1870)]] of Crick, Northamptonshire: son Cornelius Redgrave (b. 1824 Crick, theatre ticket agent) → George Augustus Redgrave (1851–81) → silent-film pioneer Roy Redgrave (1873–1922) → Sir Michael Redgrave (1908–1985) → Academy Award-winner Vanessa Redgrave (b. 1937), Corin Redgrave (1939–2010), Lynn Redgrave (1943–2010), and actresses Natasha Richardson, Joely Richardson, and Jemma Redgrave."
@@ -9808,7 +9885,8 @@ window.HERITAGE_PEOPLE = [
     "tagline": "Director of C. J. Bossey & Sons Ltd. at New Covent Garden Market, Freeman of the City of London (1973), and father of Falmouth University academic Prof. Adrian Bossey.",
     "photos": [],
     "locations": [
-      "lon_8_white_hart_ln"
+      "lon_8_white_hart_ln",
+      "se_ewell_castle_school"
     ],
     "bio": [
       "Born in Surrey in Q2 1940 (2a/57) to [[iris_clara_calvert|Iris Clara Calvert]] and [[charles_george_bossey|Charles George Bossey]] — carrying his mother's Calvert surname forward — Colin was educated at Ewell Castle School, directed C. J. Bossey & Sons Ltd. after its move to Arch 66, New Covent Garden Market, received the Freedom of the City of London in 1973, and is father of [[adrian_bossey|Prof. Adrian Bossey]]."
@@ -9870,7 +9948,8 @@ window.HERITAGE_PEOPLE = [
     "tagline": "Named after Albert's 14-year-old brother Leonard (d. Roebourne 1896); educated at Westminster School, Bank of England clerk, married Phyllis Mary Newnham in 1930.",
     "photos": [],
     "locations": [
-      "lon_47_broadhurst_gdns"
+      "lon_47_broadhurst_gdns",
+      "lon_westminster_school"
     ],
     "bio": [
       "Born 27 October 1899 to [[albert_frederick_calvert|Albert Frederick Calvert]] and Florence Holcombe — honouring Albert's young brother [[leonard_cecil_calvert|Leonard Cecil Calvert]] who died at Roebourne in 1896 — Leonard attended Grant's House, Westminster School (1913–17), served as a clerk at the Bank of England, and married Phyllis Mary Newnham on 26 July 1930.",
@@ -9920,7 +9999,7 @@ window.HERITAGE_PEOPLE = [
     "tagline": "William continued the philatelic house as Wallace Bros. in Bournemouth; sister Bernadine Clara Mepham co-executed their father's £21,165 estate in September 1954.",
     "photos": [],
     "locations": [
-      "se_10_mckinley_bournemouth"
+      "se_10_mckinley_rd"
     ],
     "bio": [
       "Alongside London Philatector inventors [[herbert_albert_wallace|Herbert & Albert Alfred Wallace]], 'Stamp King' [[john_alfred_wallace|John Alfred Grace Wallace]]'s children included William Wallace (carrying on Wallace Bros. in Bournemouth per the 1954 *Bournemouth Daily Echo*) and Bernadine Clara Mepham (wife of Robert Clifford Mepham), who co-executed her father's £21,165 8s. 7d. estate at Winchester on 9 September 1954."
@@ -9952,7 +10031,7 @@ window.HERITAGE_PEOPLE = [
       }
     ],
     "locations": [
-      "ne_esh_laude_hill_top"
+      "nth_hill_top_esh"
     ],
     "bio": [
       "Only daughter of [[edwin_ogilvie_macklam|Edwin Ogilvie Macklam]] (49 Inverness Street, Fulwell, Sunderland, St John Ambulance stalwart), Catherine Ogilvie Macklam proved that carrying grandmother [[sarah_livingston_ogilvie|Sarah Livingston Ogilvie]]'s Scottish surname as a treasured middle name was a family-wide tradition long before [[mary_macklam|Mary Macklam]] chose it for Tessa in 1944.",
@@ -9985,7 +10064,7 @@ window.HERITAGE_PEOPLE = [
       }
     ],
     "locations": [
-      "anz_sydney_collaroy_tamworth"
+      "anz_85_pittwater_collaroy"
     ],
     "bio": [
       "Eldest son of Sydney dentist [[gb_sowerby_4|George Brettingham Sowerby IV]], Brett Sowerby Sr. (fifth in line to carry the famous conchological name) was born at 'Fontenay', Tamworth on 13 June 1904 and gazetted as a NSW Licensed Surveyor in September 1932.",
@@ -10047,7 +10126,7 @@ window.HERITAGE_PEOPLE = [
     "tagline": "Named alongside Brett, John Keith and Roy in the April 1951 Sydney Morning Herald notice — completing all seven Australian children of G. B. Sowerby IV.",
     "photos": [],
     "locations": [
-      "anz_sydney_collaroy_tamworth"
+      "anz_85_pittwater_collaroy"
     ],
     "bio": [
       "All four younger siblings of [[brett_sowerby_sr_gbs5|Brett Sr.]], [[john_keith_sowerby_aif|John Keith]] and [[roy_austin_sowerby|Roy Austin Sowerby]] are verified by name in the 18 April 1951 *Sydney Morning Herald* (p. 30) notice for the children of 'the late G. B. Sowerby and of Mrs. G. B. Sowerby, of 85 Pittwater Road, Collaroy'."
@@ -10074,7 +10153,7 @@ window.HERITAGE_PEOPLE = [
     "tagline": "Children of 9th Division AIF 'Rat of Tobruk' Driver John Keith Sowerby (d. 1951) and Pearl of 163 Robey Street, Maroubra, Sydney.",
     "photos": [],
     "locations": [
-      "anz_sydney_collaroy_tamworth"
+      "anz_85_pittwater_collaroy"
     ],
     "bio": [
       "Named in their father [[john_keith_sowerby_aif|John Keith Sowerby]]'s 18 April 1951 *Sydney Morning Herald* obituary as the young children of John Keith and Pearl ('Pete') Sowerby of 163 Robey Street, Maroubra, Sydney."
@@ -10101,7 +10180,7 @@ window.HERITAGE_PEOPLE = [
     "tagline": "Modern Australian daughters of industrial chemist and Buckle Coupe racer Brett Sowerby Jr. (d. 28 October 2024), carrying the Sowerby dynasty into the 21st century.",
     "photos": [],
     "locations": [
-      "anz_sydney_collaroy_tamworth"
+      "anz_85_pittwater_collaroy"
     ],
     "bio": [
       "Named alongside partner Jackie in The Armidale School's *Binghi* tribute following the peaceful passing of [[brett_sowerby_jr|Brett Sowerby Jr.]] on 28 October 2024 — modern living Australian cousins on Tessa's Sowerby side."
@@ -10198,7 +10277,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "locations": [
       "lon_2_mead_place",
-      "lon_highgate_sowerby"
+      "lon_west_highgate_cem"
     ],
     "bio": [
       "Eldest son of [[james_sowerby|James Sowerby]] and [[anne_brettingham_de_carle|Anne Brettingham de Carle]], James de Carle Sowerby completed his father's monumental *Mineral Conchology of Great Britain*, illustrated fossil shells for Adam Sedgwick and Sir Roderick Murchison, and in 1839 co-founded the Royal Botanic Society at Regent's Park.",
@@ -10264,8 +10343,9 @@ window.HERITAGE_PEOPLE = [
       }
     ],
     "locations": [
-      "lon_highgate_sowerby",
-      "anz_melbourne_562_collins"
+      "lon_west_highgate_cem",
+      "anz_562_collins_melb",
+      "aus_melbourne_university"
     ],
     "bio": [
       "Children of [[gb_sowerby_1|G. B. Sowerby I]] and younger siblings of Tessa's 2× great-grandfather [[gb_sowerby_2|G. B. Sowerby II]]: Henry Sowerby (1825–1891) curated the Linnean Society library, published *Popular Mineralogy* (1850), and emigrated to Melbourne in 1854 — becoming draughtsman at the University of Melbourne and spending his last twenty years gold mining in Victoria!",
@@ -10306,7 +10386,8 @@ window.HERITAGE_PEOPLE = [
       }
     ],
     "locations": [
-      "lon_2_mead_place"
+      "lon_2_mead_place",
+      "loc_gardenhurst_bakers_end_ware"
     ],
     "bio": [
       "Succeeding his father [[james_de_carle_sowerby|James de Carle Sowerby]] as Director of the Royal Botanic Society in Regent's Park (1869), William Sowerby spotted tiny pulsating medusae inside the heated *Victoria amazonica* water-lily tank in June 1880 — the first freshwater jellyfish ever known to science, named ***Craspedacusta sowerbii*** in his honour by E. Ray Lankester. His sister Sarah ('Sally', b. 1819) married Geological Survey paleontologist John William Salter.",
@@ -10437,7 +10518,9 @@ window.HERITAGE_PEOPLE = [
     "locations": [
       "asia_taiyuan_shanxi_china",
       "asia_shanghai_museum_china",
-      "amr_smithsonian_dc"
+      "amr_smithsonian_nmnh",
+      "asia_haiphong_rd_camp_shanghai",
+      "asia_lincoln_ave_camp_shanghai"
     ],
     "bio": [
       "Born in Taiyuan, Shanxi to [[rev_arthur_sowerby_china|Rev. Arthur Sowerby]], Arthur de Carle Sowerby led the famed Clark–Sowerby Expeditions across North China, Inner Mongolia, and Manchuria, shipping thousands of biological specimens to the Smithsonian Institution (where Record Unit 7263 preserves 42 boxes of his diaries, paintings, and Roy Chapman Andrews photos!).",
@@ -10504,7 +10587,9 @@ window.HERITAGE_PEOPLE = [
       }
     ],
     "locations": [
-      "asia_lei_cheng_uk_hong_kong"
+      "asia_lei_cheng_uk_hong_kong",
+      "asia_cheeloo_univ_jinan",
+      "asia_daxinzhuang_jinan"
     ],
     "bio": [
       "Born in Zouping, Shandong to [[florence_sowerby_drake|Florence Sowerby & Rev. Samuel Bingham Drake]], Frederick Seguier Drake became one of the twentieth century's great Sinologists and archaeologists — discovering the ancient Shang-dynasty site of Daxinzhuang while at Cheeloo University.",
@@ -10532,7 +10617,7 @@ window.HERITAGE_PEOPLE = [
     "tagline": "Henry taught in Seoul (Keijo) and wrote the occult classic The Shadowy Thing, praised by H. P. Lovecraft (and later illustrated by Mervyn Peake); brother Eric taught at The King's School, Parramatta.",
     "photos": [],
     "locations": [
-      "anz_sydney_collaroy_tamworth"
+      "anz_85_pittwater_collaroy"
     ],
     "bio": [
       "Younger brothers of [[frederick_seguier_drake|Prof. Frederick Seguier Drake]]: Henry Burgess Drake (1894–1963) served in WWI, taught English in Seoul (Korea), and authored the acclaimed occult novel *The Shadowy Thing* (1925) — praised by H. P. Lovecraft in *Supernatural Horror in Literature* for summoning 'strange and terrible vistas' — while Mervyn Peake illustrated his 1952 fantasy *The Book of Lyonne*. Brother Eric Sowerby Drake (1898–1988) emigrated to Sydney, becoming a celebrated English master at The King's School, Parramatta."
@@ -10684,7 +10769,10 @@ window.HERITAGE_PEOPLE = [
     "tagline": "1911 Census reveals Andrew Watkins & Esther Goode had 15 children born alive (11 surviving) — shoe rivetters, tailors, and bricklayers alongside Levi Charles, Harry Watkins & 'Nina Vivienne'.",
     "photos": [],
     "locations": [
-      "mid_hellidon"
+      "mid_hellidon",
+      "mid_8_brook_st_daventry",
+      "mid_70_riversley_rd_nuneaton",
+      "mid_162_edward_st_nuneaton"
     ],
     "bio": [
       "Findmypast's complete 1881–1911 census sequence (33 Warwick St & 8 Brook St, Daventry → Edward St & 70 Riversley Rd, Nuneaton) revealed that [[andrew_charles_watkins|Andrew Watkins]] and Flecknoe-born Esther Goode (1853–1918) had **fifteen children born alive (11 living in 1911)**! Alongside [[levi_charles_watkins|Levi Charles (1873)]], [[charles_harry_watkins|Harry Watkins (b. c.1886/87, builders' clerk → Nuneaton Borough F.C. Chairman)]], and [[lily_nina_vivienne_watkins|'Nina Vivienne' (1898)]], the household included Charley Harry (b. 1875, shoe rivetter), Dan Richard (1878), Frederick (1880), Esther Elizabeth (1881), Thomas G. (1885, tailor), and Frank Watkins (1889, bricklayer)."
@@ -10742,7 +10830,7 @@ window.HERITAGE_PEOPLE = [
     "tagline": "Three children of Tessa's first cousin Isobel M. Macklam and Robert Mitchell (m. Q4 1969 Gateshead), linking Tyneside, Northumberland, and Kent.",
     "photos": [],
     "locations": [
-      "ne_esh_laude_hill_top"
+      "nth_hill_top_esh"
     ],
     "bio": [
       "Verified via England & Wales civil indexes: Tessa's first cousin [[isobel_m_macklam_1949|Isobel M. Macklam]] (b. Q1 1949 Leeds) returned north to marry Robert Mitchell in Gateshead, Durham in Q4 1969 (1A/1570), raising Christopher Marc Mitchell (Q2 1971, Newcastle upon Tyne), Peter Daniel Mitchell (Q2 1973, Sittingbourne, Kent), and Stephanie Laura M. Mitchell (Q4 1976, Northumberland Central) — Philip & Kristian's maternal second cousins."
@@ -10769,8 +10857,8 @@ window.HERITAGE_PEOPLE = [
     "tagline": "Tessa's half-sister from Mary Macklam's 1947 remarriage to Alan Baker in Kensington; born 23 August 1947, died in Hammersmith & Fulham in July 2001 aged 53 (no children).",
     "photos": [],
     "locations": [
-      "lon_kensington_derry_toms",
-      "se_st_albans_bardwell"
+      "lon_derry_toms",
+      "se_30_bardwell_ct"
     ],
     "bio": [
       "Born on **23 August 1947** following [[mary_macklam|Mary Macklam]]'s Q1 1947 Kensington marriage to Alan Baker (Vol 5C, p. 2190), Rosemary Anne Baker was [[tessa_mary_calvert|Tessa Mary Ogilvie Calvert]]'s only sibling — her maternal half-sister.",
@@ -10799,7 +10887,7 @@ window.HERITAGE_PEOPLE = [
     "tagline": "Children of WWI Military Cross recipient Capt. Cyril Calvert (who remarkably died in Geoff's hometown of Stockport in 1965!) and Vera Stokes.",
     "photos": [],
     "locations": [
-      "nw_stockport_alford"
+      "nth_4_alford_rd"
     ],
     "bio": [
       "Verified via England & Wales civil birth indexes (MMN Stokes): Pamela V. Calvert (Q1 1940, Nottingham 7b/802) and Neil H. Calvert (Q2 1947, North-East Cheshire 10a/742) — children of [[albert_cyril_calvert|Capt. Albert Cyril Holcombe Calvert, M.C.]] (1896–1965) and Vera Stokes (m. Q4 1938 Basford). In a remarkable geographic overlap, Cyril spent his final years in Cheshire and died in **Stockport** on 9 October 1965 — Geoffrey Frank Linnell's exact birthplace!"
@@ -10826,7 +10914,7 @@ window.HERITAGE_PEOPLE = [
     "tagline": "Children of Bank of England clerk Leonard E. L. Calvert (1899–1983, son of Albert Frederick Calvert) and Phyllis Mary Newnham (m. 1930 Uxbridge).",
     "photos": [],
     "locations": [
-      "lon_broadhurst_gardens"
+      "lon_47_broadhurst_gdns"
     ],
     "bio": [
       "Verified via FreeBMD (MMN Newnham): Christopher M. Calvert (1933, Hendon) and Ann V. Calvert (1938, Uxbridge) — children of [[leonard_edward_lawrence_calvert|Leonard Edward Lawrence Calvert]] (1899–1983, Bank of England) and Phyllis Mary Newnham (m. 26 Jul 1930 Uxbridge)."
@@ -10853,7 +10941,7 @@ window.HERITAGE_PEOPLE = [
     "tagline": "Born in Eton/Slough while father Paul John Calvert served with the WWII Admiralty Scientific Research Dept. at Ditton Park, Slough — right beside Geoff's great-uncle Albert Donovan!",
     "photos": [],
     "locations": [
-      "se_slough_trading_estate"
+      "se_slough_trading"
     ],
     "bio": [
       "Born in Q1 1941 in Eton RD (3a/2535, MMN Somerville) to Faraday House electrical engineer [[albert_calvert_younger_sons|Paul John Calvert]] (1907–1963, twin brother of Cornish daffodil hybridizer Roderick 'Rodrigo' Calvert) and Winifred Jessie Somerville (m. 7 Aug 1937 Marylebone), right while Paul worked for the WWII Admiralty Scientific Research Department at Ditton Park, Slough."
@@ -10880,7 +10968,8 @@ window.HERITAGE_PEOPLE = [
     "tagline": "Three of Stamp King John Alfred Grace Wallace's seven children with wife Clara Middleton (m. 1898 Pancras), raised at 83 Anerley Road, Penge.",
     "photos": [],
     "locations": [
-      "lon_penge_cintra_park"
+      "lon_23_cintra_park",
+      "lon_83_anerley_rd_penge"
     ],
     "bio": [
       "Findmypast's GRO birth indexes (MMN Middleton) and the 1921 Census at 83 Anerley Road, Penge complete the seven-child household of [[john_alfred_wallace|John Alfred Grace Wallace]] and Clara Middleton: Mabel Gertrude (1897 Pancras), Lilian Edith (1899 Islington), [[herbert_albert_wallace|Herbert John (1901) & Albert Alfred (1902)]], [[william_bernadine_wallace|Bernadine Clara (1906) & William Hamilton (1910)]], and Myron Annie Wallace (1908 Islington – 1978)."
@@ -10907,7 +10996,8 @@ window.HERITAGE_PEOPLE = [
     "tagline": "Next generation of London's H. & A. Wallace (94 Old Broad Street) philatelic house — Clive T. Wallace (Epsom, 1932) and Jean P. Wallace (Twickenham/Brentford, 1931).",
     "photos": [],
     "locations": [
-      "lon_old_broad_st_wallace"
+      "lon_94_old_broad_st",
+      "lon_30_cambridge_park_twickenham"
     ],
     "bio": [
       "Unlocked via Findmypast's 1939 Register and GRO indexes: [[herbert_albert_wallace|Herbert John Wallace]] (1901–1976) married Doris M. Brown (1927 Camberwell) and raised Clive T. Wallace (1932 Epsom) in Sutton & Cheam; brother Albert Alfred Wallace (1902–1963) married Harriet I. Turner (1927 Willesden) and raised Jean P. Wallace (1931 Brentford) at 30 Cambridge Park Court, Twickenham while serving in the WWII ARP Ambulance Service."
@@ -10934,7 +11024,7 @@ window.HERITAGE_PEOPLE = [
     "tagline": "Grandchildren of Stamp King John Alfred Grace Wallace through daughter & co-executor Bernadine Clara Mepham (m. 1926 Croydon).",
     "photos": [],
     "locations": [
-      "lon_penge_cintra_park"
+      "lon_23_cintra_park"
     ],
     "bio": [
       "Verified via FreeBMD (MMN Wallace): Ann C. Mepham (Q2 1932, Croydon 2a/465) and John R. Mepham (Q2 1936, Surrey Mid-Eastern 2a/342) — children of [[william_bernadine_wallace|Bernadine Clara Wallace]] (b. 1906, named for cousin Dolphe's wife Bernardine and great-aunt Eliza Clara) and Robert C. Mepham (m. Q3 1926 Croydon)."
@@ -10961,7 +11051,7 @@ window.HERITAGE_PEOPLE = [
     "tagline": "Another Durham Macklam cousin given the middle name Ogilvie — born Q1 1924 to Anthony John Macklam (1879–1960) and Florence Kendall (m. 1919).",
     "photos": [],
     "locations": [
-      "ne_esh_laude_hill_top"
+      "nth_hill_top_esh"
     ],
     "bio": [
       "Born Q1 1924 in Houghton-le-Spring, County Durham (10A/1012, MMN Kendall) to two-war veteran [[anthony_john_macklam|Anthony John Macklam]] and Florence Kendall (m. Q4 1919). Carrying his grandmother Sarah Livingston Ogilvie's middle initial 'O.', Ronald joins cousins Catherine, Edwin, Gordon, and Tessa in preserving the proud Scottish Ogilvie name across the Macklam clan."
@@ -10988,7 +11078,7 @@ window.HERITAGE_PEOPLE = [
     "tagline": "Both sons of LNER first-aider Edwin Ogilvie Macklam carried the Ogilvie middle name — proving the entire Durham branch honoured grandmother Sarah Livingston Ogilvie!",
     "photos": [],
     "locations": [
-      "ne_sunderland_fulwell"
+      "nth_49_inverness_sunderland"
     ],
     "bio": [
       "Verified via Findmypast GRO births (Houghton-le-Spring, MMN Blanckley): Edwin O. Macklam (Q4 1917, 10A/827; married Margaret Mackey Q3 1948 Durham Eastern) and Gordon O. Macklam (Q4 1930, 10A/807) — younger brothers of [[catherine_ogilvie_macklam_dack|Catherine Ogilvie (Macklam) Dack]] (1913–1958). All three children of [[edwin_ogilvie_macklam|Edwin Ogilvie Macklam]] and Gertrude Blanckley (m. Q2 1913 Gateshead) carried the Ogilvie middle name!"
@@ -11024,7 +11114,8 @@ window.HERITAGE_PEOPLE = [
       }
     ],
     "locations": [
-      "mid_daventry_10_market"
+      "mid_10_market_place",
+      "mid_braunston_cross_guns"
     ],
     "bio": [
       "Findmypast's 1871 & 1881 Censuses (`RG10/1492/91/8` & `RG11/1559/90/12`) plus the *Northampton Mercury* (27 Sep 1862) lock the complete Braunston pub household of [[joseph_john_edward_linnell|Joseph John Linnell]] and wife **Phillippa Johnson** (only daughter of Thomas Johnson of the *Swan Inn*, Daventry): Anne (b. c.1864), Rosa (1864), Hannah (c.1868), Lucy (1867/69), and posthumous son Joseph (b. c.1875/76 after his father died aged 39 in Q1 1875)."
@@ -11078,7 +11169,8 @@ window.HERITAGE_PEOPLE = [
     "tagline": "Daventry sons of Henry Linnell's younger wheelwright brother Charles (20 Warwick Street, 1921 Census): roadman Fred, gun-fitter Cecil, and timber worker Harry.",
     "photos": [],
     "locations": [
-      "mid_daventry_10_market"
+      "mid_10_market_place",
+      "mid_20_warwick_st_daventry"
     ],
     "bio": [
       "Captured in Findmypast's 1921 Census (`RG15/07683/0591/01`, 20 Warwick Street, Daventry) with father [[edward_george_charles_linnell|Charles Linnell]] (57, Wheelwright for Goodwin & Sons Coach Builders) and mother Alice: sons Fred (29, Roadman), Cecil (27, Gun Fitter Lab), and Harry (24, Wood Labourer) — keeping the Linnell name rooted in Daventry long after Henry moved to Nuneaton."
@@ -11132,7 +11224,7 @@ window.HERITAGE_PEOPLE = [
     "tagline": "Three granddaughters of Nuneaton miner Uncle Bob Kay: Marilyn Coton (1955 Nuneaton) plus Julie M. (1960 Birmingham) & Deborah J. Kay (1961 Sutton Coldfield).",
     "photos": [],
     "locations": [
-      "mid_attleborough_rd"
+      "mid_107_attleborough_rd_summers_cure"
     ],
     "bio": [
       "Verified via Findmypast GRO marriages & births: [[winifred_gladys_coton_kay|Winifred Gladys Kay]] married Norman Coton (Q1 1940 Nuneaton) and bore **Marilyn Coton** (Q1 1955 Nuneaton, m. 1975); brother [[edward_hilton_kay|Edward Hilton Kay]] married Doreen O. Hood (Q3 1955 Birmingham) and fathered **Julie M. Kay** (Q1 1960 Birmingham) and **Deborah J. Kay** (Q4 1961 Sutton Coldfield)."
@@ -11222,7 +11314,7 @@ window.HERITAGE_PEOPLE = [
     "tagline": "Confirmed via LancashireBMD as daughter of Alfred Hilton Kay's inventive rubber-manufacturer brother Robert Dawson Kay (5 patents!) and wife Emily Coulter (m. 1878).",
     "photos": [],
     "locations": [
-      "nw_hyde_alpha_rubber"
+      "nth_gee_cross_hyde"
     ],
     "bio": [
       "Born in 1879 in Chorlton-on-Medlock (`LancsBMD CHO/120/66`, MMN Coulter) to [[robert_dawson_kay|Robert Dawson Kay]] (1858–1924, rubber inventor of Alpha Rubber Works, Hyde) and Emily Coulter (m. Q2 1878 Chorlton)."
@@ -11333,7 +11425,8 @@ window.HERITAGE_PEOPLE = [
       "nth_heywood_gas_works_burch",
       "nth_225_stockport_rd_ardwick",
       "nth_whalley_broken_brow_burch",
-      "nth_hyde_lane_burch"
+      "nth_hyde_lane_burch",
+      "nth_vale_mill_heywood"
     ],
     "bio": [
       "Unlocked entirely through the 26 February 1901 Manchester solicitor's letter ('re Burch decd') preserved inside granddaughter [[winifred_kay|Winifred Kay]]'s handbag, Richard Burch (c. 1799/1800 – prob. Q1 1870, Stockport RD aged 70) stands out as one of the most remarkable mechanical minds in the entire paternal tree — launching a four-generation chain of British patent-holding inventors on the Burch–Kay–Donnaven line!",
@@ -11402,7 +11495,9 @@ window.HERITAGE_PEOPLE = [
     ],
     "locations": [
       "nth_225_stockport_rd_ardwick",
-      "nth_heywood_gas_works_burch"
+      "nth_heywood_gas_works_burch",
+      "nth_palatine_buildings_blackpool",
+      "nth_7_victoria_row_halliwell"
     ],
     "bio": [
       "The siblings of [[mary_ann_burch_kay|Mary Ann (Burch) Kay]] emerged straight from [[winifred_kay|Winifred Kay]]'s handbag via Manchester solicitor W. Henry Todd's 26 February 1901 letter ('re Burch decd'). The deceased was Mary Ann's unmarried sister Sarah Burch (b. c.1830–31), who lived at 225 Stockport Road, Ardwick, Manchester and died intestate on 14 January 1900 aged 69 (Chorlton 8c/599), leaving £1,193 2s. 2d. — including shares in the 70,000-spindle Rochdale Cotton Spinning Co. Ltd. (Vavasour Street, built 1884). Under the Statute of Distribution, nephew [[alfred_hilton_kay|Alfred Hilton Kay]] received an exact 1/8th net share (£132 0s. 9d.: £80 cash, £15 Rochdale Spinning Co. shares transferred via Booth Street brokers Pilling & Co., 6s. 6d. stamps, and £36 14s. 3d. balance).",
@@ -11538,7 +11633,10 @@ window.HERITAGE_PEOPLE = [
       "wal_ivy_house_middletown_welshpool",
       "nth_dawson_fold_heywood_land",
       "nth_heywood_cemetery",
-      "se_st_albans_wesleyan_curnock"
+      "se_st_albans_wesleyan_curnock",
+      "nth_palatine_buildings_blackpool",
+      "kendalcroft_epping_essex",
+      "lon_242_cable_st_curnock"
     ],
     "bio": [
       "Unmasked from [[hilton_kay|Hilton Kay]]'s 30 November 1887 Latchford deathbed letter ('Mrs Curnock came & stopt all day with us. She told me that she has made a fresh Will, since Curnock's Death... Mrs Curnock has got him [Alfred Grundy] to reduce his Interest from 5 £% to £4% that will save me £4 a Year'), Eliza Ann Nuttall (b. c.1833–34, Birtle-cum-Bamford / Heap) was Hilton Kay's prosperous maternal first cousin!",
@@ -12585,7 +12683,9 @@ window.HERITAGE_PEOPLE = [
     "relation": "Sons of Charles Linnell (b. 1863/64) & Alice",
     "tagline": "Son of Daventry wheelwright [[charles_linnell_1863|Charles Linnell]] & Alice Butlin.",
     "photos": [],
-    "locations": [],
+    "locations": [
+      "mid_20_warwick_st_daventry"
+    ],
     "bio": [
       "Son of Daventry wheelwright [[charles_linnell_1863|Charles Linnell]] & Alice Butlin."
     ],
@@ -12611,7 +12711,9 @@ window.HERITAGE_PEOPLE = [
     "relation": "Sons of Charles Linnell (b. 1863/64) & Alice",
     "tagline": "Youngest son of Daventry wheelwright [[charles_linnell_1863|Charles Linnell]] & Alice Butlin.",
     "photos": [],
-    "locations": [],
+    "locations": [
+      "mid_20_warwick_st_daventry"
+    ],
     "bio": [
       "Youngest son of Daventry wheelwright [[charles_linnell_1863|Charles Linnell]] & Alice Butlin."
     ],
@@ -13086,7 +13188,7 @@ window.HERITAGE_PEOPLE = [
     "photos": [],
     "locations": [
       "mid_holy_cross_daventry",
-      "mid_drayton_daventry_wells"
+      "mid_drayton_daventry"
     ],
     "bio": [
       "Mother of [[eliza_wells_linnell|Eliza Wells]] (1827–1881) in Daventry.",
@@ -13635,7 +13737,8 @@ window.HERITAGE_PEOPLE = [
     "photos": [],
     "locations": [
       "nth_225_stockport_rd_ardwick",
-      "nth_heywood_gas_works_burch"
+      "nth_heywood_gas_works_burch",
+      "nth_witton_st_northwich_burch"
     ],
     "bio": [
       "Sister of [[mary_ann_burch_kay|Mary Ann Burch]]; wed at St Paul's, Halliwell on 22 Dec 1864 (signed by father [[richard_burch_1837|Richard Burch]]!), administered sister Sarah's 1900 estate, and left £2,453 at St Annes-on-Sea."
@@ -13670,7 +13773,8 @@ window.HERITAGE_PEOPLE = [
     "photos": [],
     "locations": [
       "nth_225_stockport_rd_ardwick",
-      "nth_heywood_gas_works_burch"
+      "nth_heywood_gas_works_burch",
+      "nth_hyde_lane_burch"
     ],
     "bio": [
       "Brother of [[mary_ann_burch_kay|Mary Ann Burch]], tin-plate worker in Hyde; father of Walter Burch Esq. and Miss H. Burch."
@@ -13932,7 +14036,7 @@ window.HERITAGE_PEOPLE = [
     "tagline": "Second son of [[james_albert_bert_gallagher|Bert Gallagher]] & Pat Dill (Freetown, Sierra Leone).",
     "photos": [],
     "locations": [
-      "afr_freetown_kambia_sierra_leone"
+      "afr_freetown"
     ],
     "bio": [
       "Second son of [[james_albert_bert_gallagher|Bert Gallagher]] & Pat Dill (Freetown, Sierra Leone)."
@@ -13955,7 +14059,7 @@ window.HERITAGE_PEOPLE = [
     "tagline": "Third son of [[james_albert_bert_gallagher|Bert Gallagher]] & Pat Dill; brother of 2026 York Minster PhD graduate Dr. Arthur Robin Gallagher.",
     "photos": [],
     "locations": [
-      "afr_freetown_kambia_sierra_leone"
+      "afr_freetown"
     ],
     "bio": [
       "Third son of [[james_albert_bert_gallagher|Bert Gallagher]] & Pat Dill; brother of 2026 York Minster PhD graduate Dr. Arthur Robin Gallagher."
@@ -14634,7 +14738,7 @@ window.HERITAGE_PEOPLE = [
       "lon_chancery_lane",
       "lon_83_anerley_rd_penge",
       "se_10_mckinley_rd",
-      "loc_58_london_wall_wallace"
+      "lon_58_london_wall_wallace"
     ],
     "bio": [
       "Co-founder with elder brother [[herbert_albert_wallace|Herbert John Wallace]] of H. & A. Wallace Ltd. (58 London Wall & 94 Old Broad Street), global marketers of The Philatector electric watermark detector.",
@@ -14747,7 +14851,9 @@ window.HERITAGE_PEOPLE = [
     "relation": "Son of Herbert & Doris Wallace; daughter of Albert & Harriet Wallace",
     "tagline": "Wallace philatelic cousin born 1931 (H. & A. Wallace generation).",
     "photos": [],
-    "locations": [],
+    "locations": [
+      "lon_30_cambridge_park_twickenham"
+    ],
     "bio": [
       "Wallace philatelic cousin born 1931 (H. & A. Wallace generation)."
     ],
@@ -15171,7 +15277,8 @@ window.HERITAGE_PEOPLE = [
       "se_queenborough_kent",
       "se_new_street_sandwich",
       "se_st_peters_sandwich",
-      "se_queenborough_sheppey_hall"
+      "loc_bethel_chapel_queenborough",
+      "se_minster_sheppey_abbey"
     ],
     "bio": [
       "Married [[thomas_aris_sr_sandwich|Thomas Aris Sr.]] at St Clement, Sandwich on 2 July 1832. The Kent Herald (18 October 1855, p. 3) confirms that 'Mrs. Aris' served officially alongside her husband as Matron of Sandwich Gaol, Kent.",
@@ -15199,7 +15306,10 @@ window.HERITAGE_PEOPLE = [
     "photos": [],
     "locations": [
       "lon_52_lyal_rd_bow",
-      "se_prittlewell_southend_aris"
+      "se_prittlewell_southend_aris",
+      "lon_89_limehouse_causeway",
+      "lon_3_burnside_st_bow",
+      "lon_st_anne_limehouse"
     ],
     "bio": [
       "Born c.1836 in Limehouse, East London; married Sandwich-born Customs Gauger [[thomas_aris|Thomas Aris Jr.]] and raised daughters [[stella_bedford|Alice ('Stella Bedford')]], Sarah, Celia, and Julia Emily at 52 Lyal Road, Mile End Old Town / Bow (1881 Census RG11/484/119/35).",
@@ -15228,7 +15338,8 @@ window.HERITAGE_PEOPLE = [
     "tagline": "Sister of [[stella_bedford|Alice Aris / 'Stella Bedford']]; enumerated aged 16 at 52 Lyal Road, Bow in 1881 (RG11/484/119/35), married [[thomas_baker_aris|Thomas Baker]] in Q3 1891 (Poplar), and raised five children across West Ham and Mile End Old Town — sending daughter Celia D. Baker to live with Aunt Stella at 25 Camden Square in 1901.",
     "photos": [],
     "locations": [
-      "lon_52_lyal_rd_bow"
+      "lon_52_lyal_rd_bow",
+      "mid_7_birmingham_rd_redditch"
     ],
     "bio": [
       "Sister of [[stella_bedford|Alice Aris / 'Stella Bedford']]; enumerated aged 16 at 52 Lyal Road, Bow in 1881 (RG11/484/119/35), married [[thomas_baker_aris|Thomas Baker]] in Q3 1891 (Poplar), and raised five children across West Ham and Mile End Old Town — sending daughter Celia D. Baker to live with Aunt Stella at 25 Camden Square in 1901."
@@ -15281,7 +15392,9 @@ window.HERITAGE_PEOPLE = [
       "lon_25_camden_sq",
       "se_prittlewell_southend_aris",
       "lon_36_kensal_rd_w10",
-      "se_glamis_ave_bournemouth"
+      "se_glamis_ave_bournemouth",
+      "lon_3_burnside_st_bow",
+      "lon_st_anne_limehouse"
     ],
     "bio": [
       "Youngest daughter of [[thomas_aris|Thomas Aris Jr.]] & [[sarah_a_aris|Sarah A. Aris]], baptized at St Anne Limehouse in 1873 from 3 Burnside Street, Grove Road, Bow. The decisive genealogical keystone: on the 1901 Census (RG13/149/82/4), 28-year-old 'Julia E. Aris (Sister)' lived directly with widow 'Stella Bedford' at 25 Camden Square, proving Stella's birth surname was Aris!",
@@ -15480,7 +15593,8 @@ window.HERITAGE_PEOPLE = [
       "lon_criterion_piccadilly",
       "lon_39_fordwych_rd",
       "lon_63_south_croxted_rd",
-      "se_17_clifton_rd_brighton"
+      "se_17_clifton_rd_brighton",
+      "se_brighton_general_hosp"
     ],
     "bio": [
       "Born in Lambeth in Q3 1858 to George Pickworth and Sarah Ann Broughton, Robert Broughton Pickworth spent his career in London as an insurance company cashier alongside brother William Herbert Pickworth, living at 59 Fordwych Road, Cricklewood with his first wife Martha Maria Roche (m. 1888; d. 30 Nov 1943 in Brighton).",
@@ -15906,11 +16020,10 @@ window.HERITAGE_PEOPLE = [
     "photos": [],
     "locations": [
       "lon_33_caversham",
-      "lon_eton_ave_royston",
+      "lon_56_eton_ave",
       "anz_great_sandy_desert",
       "anz_roebourne_wa",
       "lon_47_broadhurst_gdns",
-      "lon_56_eton_ave",
       "lon_royal_courts_justice",
       "lon_180_fleet_st",
       "lon_harrow_school",
@@ -16858,7 +16971,9 @@ window.HERITAGE_PEOPLE = [
     "relation": "",
     "tagline": "Step-daughter / kinswoman of [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]]; wrote from Kendalcroft, Epping on 12 August 1920 enclosing Alfred Hilton Kay's £25 7s. 2d. legacy cheque (Winifred's Handbag archive).",
     "photos": [],
-    "locations": [],
+    "locations": [
+      "kendalcroft_epping_essex"
+    ],
     "bio": [
       "Step-daughter / kinswoman of [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]]; wrote from Kendalcroft, Epping on 12 August 1920 enclosing Alfred Hilton Kay's £25 7s. 2d. legacy cheque (Winifred's Handbag archive)."
     ],
@@ -16882,7 +16997,8 @@ window.HERITAGE_PEOPLE = [
     "tagline": "CELEBRATED UNIVERSITY OF LONDON PROFESSOR, PRINCIPAL OF RICHMOND COLLEGE & BBC LECTURER: Proven GRO Q4 1879 Lutterworth (7A/2, MMN Curnock) step-grandson of [[eliza_ann_nuttall_curnock|Eliza Ann (Nuttall) Curnock]] who officiated her 1917 Heywood burial!",
     "photos": [],
     "locations": [
-      "nth_heywood_cemetery"
+      "nth_heywood_cemetery",
+      "lon_richmond_college_waterhouse"
     ],
     "bio": [
       "Step-grandson of [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]] who co-conducted her 18 October 1917 burial service at Heywood Cemetery (Buxton Herald, 17 Oct 1917, p. 4).",
@@ -17171,7 +17287,7 @@ window.HERITAGE_PEOPLE = [
     "tagline": "Married [[james_albert_bert_gallagher|Bert Gallagher]] at Kambia, Sierra Leone in April 1928; spent 17 years in Freetown and raised four sons including Dr. Arthur Robin Gallagher.",
     "photos": [],
     "locations": [
-      "afr_freetown_kambia_sierra_leone"
+      "afr_freetown"
     ],
     "bio": [
       "Married [[james_albert_bert_gallagher|Bert Gallagher]] at Kambia, Sierra Leone in April 1928; spent 17 years in Freetown and raised four sons including Dr. Arthur Robin Gallagher."
@@ -17817,7 +17933,9 @@ window.HERITAGE_PEOPLE = [
     "relation": "",
     "tagline": "Father of [[ann_whitmell|Ann Whitmell]] (bap. 16 October 1797 at St Margaret's, Crick, Northamptonshire).",
     "photos": [],
-    "locations": [],
+    "locations": [
+      "loc_st_james_sulgrave_whitmill"
+    ],
     "bio": [
       "Father of [[ann_whitmell|Ann Whitmell]] (bap. 16 October 1797 at St Margaret's, Crick, Northamptonshire).",
       "SULGRAVE BAPTISM CANDIDATE (1.5 MILES FROM CULWORTH): FreeREG Northamptonshire identifies Thomas Whitmill, son of Thomas & Susanna Whitmill, baptised 14 November 1762 at St James the Less, Sulgrave — immediately adjacent to Culworth where Thomas Whitmell married [[mary_whitmell_crick|Mary Smyth]] on 27 December 1786."
@@ -18477,7 +18595,9 @@ window.HERITAGE_PEOPLE = [
     "relation": "Tessa's 3× great-grandmother",
     "tagline": "Daughter of Bond Street scientific instrument maker [[nicholas_meredith_bond_st|Nicholas Meredith]]; married [[gb_sowerby_1|George Brettingham Sowerby I]] in 1811, mothering G. B. Sowerby II, Henry, and Charlotte Sowerby.",
     "photos": [],
-    "locations": [],
+    "locations": [
+      "lon_91_new_bond_st"
+    ],
     "bio": [
       "Daughter of Bond Street scientific instrument maker [[nicholas_meredith_bond_st|Nicholas Meredith]]; married [[gb_sowerby_1|George Brettingham Sowerby I]] in 1811, mothering G. B. Sowerby II, Henry, and Charlotte Sowerby.",
       "Born c.1789 in St George Hanover Square (right at father [[nicholas_meredith_bond_st|Nicholas Meredith]]’s 91 New Bond Street workshop!), Elizabeth married [[gb_sowerby_1|George Brettingham Sowerby I]] on 16 April 1811 in Lambeth (Faculty Office Licence 13 April 1811). In the 1851 Census at Torriano Terrace, St Pancras (HO107/1498/375/9), she lived with G. B. Sowerby I and three unmarried artist daughters (Caroline 32, Charlotte 31, Anne 28)."
@@ -18517,9 +18637,10 @@ window.HERITAGE_PEOPLE = [
       }
     ],
     "locations": [
-      "lon_91_new_bond_st_meredith",
+      "lon_91_new_bond_st",
       "lon_23_mount_st_lambeth_meredith",
-      "lon_rmg_greenwich_meredith_sextant"
+      "lon_rmg_greenwich_meredith_sextant",
+      "lon_lock_hospital_belgravia"
     ],
     "bio": [
       "Born 17 March and baptized 31 March 1754 at St Martin-in-the-Fields, Westminster (son of [[samuel_mary_meredith_1754|Samuel & Mary Meredith]], verified via TNA NDO 2/49 Irish Tontines), Nicholas Meredith married 1st [[mary_pons_meredith|Mary Pons]] (15 Sep 1776, St Pancras) and 2nd Jane Wootton (3 Nov 1798). Trained as a watchmaker/instrument-maker in the Precinct of Bridewell (1779), by 1786–1793 he ran a prestigious shop at 91 New Bond Street as \"Optical and Mathematical Instrument Maker to His Royal Highness the Duke of York\" — uniting with Tessa’s 5× great-grandfather [[de_carle_brettingham|Matthew Brettingham]], who designed the Duke of York’s Palace in Pall Mall!",
@@ -18557,7 +18678,11 @@ window.HERITAGE_PEOPLE = [
     "relation": "Tessa's 2× great-grandmother",
     "tagline": "Born c.1811 in Tattenhall, Cheshire to Rev. Thomas & Susannah Maria Hitchin; ran the Misses Hitchin’s Young Ladies’ School at Hockliffe (1826) before marrying G. B. Sowerby II on Christmas Day 1835 at Totteridge.",
     "photos": [],
-    "locations": [],
+    "locations": [
+      "loc_middleton_rd_wood_green_gbs2",
+      "lon_32_great_russell_st",
+      "se_hockliffe_hitchin_school"
+    ],
     "bio": [
       "Daughter of [[rev_thomas_hitchen|Rev. Thomas Hitchen]]; married Darwin's illustrator [[gb_sowerby_2|George Brettingham Sowerby II]] on Christmas Day 1835, mothering colour-blind conchologist G. B. Sowerby III.",
       "FULL LIFE SOLVED (1835–1899): Born c.1811 in Tattenhall, Cheshire (1851–1891 Censuses) during her father [[rev_thomas_hitchen|Rev. Thomas Hitchin]]’s Cheshire ministry, Margaret helped run the Misses Hitchin’s Young Ladies’ Boarding School at Hockliffe, Bedfordshire (1826) before marrying [[gb_sowerby_2|G. B. Sowerby II]] on 25 December 1835 at Totteridge, Hertfordshire (witnesses William Hitchin & Sarah Judith Sowerby). Sole executrix of her husband’s £266 estate at Brettingham Cottage, Wood Green (1884); enumerated in 1891 at 121 Fulham Road, Chelsea aged 80 with daughter Ellen and granddaughter Nelly Margaret Bird, dying in Q1 1899 (Brentford 3A/107, aged 87)."
@@ -18615,7 +18740,10 @@ window.HERITAGE_PEOPLE = [
     ],
     "locations": [
       "lon_beaufort_buildings_strand",
-      "loc_keswick_cumberland_sowerby"
+      "loc_keswick_cumberland_sowerby",
+      "lon_st_andrew_holborn",
+      "lon_strand_sowerby_1746",
+      "lon_st_george_bloomsbury"
     ],
     "bio": [
       "City of London Haberdashers' Company records prove Richard Sowerby was the son of [[charles_sowerby_keswick|Charles Sowerby]] of Keswick, Cumberland, Clothworker (deceased): bound apprentice to Master John Glover in 1684 (CLC/L/HA/C/011/MS15860/007, fol. 164), admitted Freeman in 1691 (MS15857/002, fol. 239), and active as Master Haberdasher and glassmaker at Holborn (1701), Fetter Lane (1708), and St Andrew Holborn (1725, 1732 — binding his own son [[john_sowerby_1718|John Sowerby]] in 1732). He married [[elizabeth_hodgkin_sowerby|Elizabeth Hodgkin]] in 1703 at Gray's Inn Chapel, Holborn (and later Mary Polland in 1740 Bloomsbury).",
@@ -18655,7 +18783,8 @@ window.HERITAGE_PEOPLE = [
       "Note: Earlier secondary 'Elizabeth Foster' claim checked across 1695–1745 parish registers (0 matches)"
     ],
     "locations": [
-      "loc_strand_sowerby_1746"
+      "lon_strand_sowerby_1746",
+      "lon_st_andrew_holborn"
     ],
     "branch": "maternal",
     "kinship": "Tessa's 5× great-grandmother",
@@ -19287,7 +19416,10 @@ window.HERITAGE_PEOPLE = [
     "relation": "Medieval Lunel namesake",
     "tagline": "Last manorial male lord of the Lunel estates (d. 1406, carrying Philip's own given name!), after whom cadet Lunel/Lynnell branches spread across Maidford, Brockhall, Whilton, and Daventry.",
     "photos": [],
-    "locations": [],
+    "locations": [
+      "mid_tanworth_in_arden_sydenhale",
+      "mid_northampton_castle"
+    ],
     "bio": [
       "Last manorial male lord of the Lunel estates (d. 1406, carrying Philip's own given name!), after whom cadet Lunel/Lynnell branches spread across Maidford, Brockhall, Whilton, and Daventry.",
       "1379–1391 FARTHINGSTONE MURDER CONSPIRACY CRACKED (TNA SC 8/212/10591, SC 8/215/10727 & CPR RICHARD II): Direct National Archives & Patent Roll extraction uncovered a previously missed FIRST Royal Commission on 12 February 1379 (CPR Ric. II Vol. I p. 359 — pushing Giles de Brunnesleye's murder back to 1378/79 and placing Richard Wedevill of Grafton Regis, great-grandfather of Queen Elizabeth Woodville, on King Richard II's inquiry panel!). Both Anglo-Norman petitions reveal Giles's sister Nichola accusing Katherine Lunel, her new husband Henry de Sydenhale of Tanworth-in-Arden (whose chilling Warwickshire coat of arms bore three severed silver right hands on a blood-red shield!), Farthingstone parson Henry Beek (unmasked as Sir Henry de Botheby alias Beek, who escaped hanging and became Rector of Stowe Nine Churches in 1407!), Thomas Tewe of Welton, and John fitz Raaf of Kislingbury of murdering Giles, framing Nichola into Northampton Castle gaol, stealing her 20s. horse, smashing open her charter chest, and hounding her with debt lawsuits into May 1390 (Close Roll, William Mallory). Why did Katherine and Henry escape Richard II's justice? TNA SC 8/181/9021 reveals kinsman/heir Thomas Sydenhale (who inherited Farthingstone in 1414–1426) was a royal valet serving Queen Anne of Bohemia for seven years and Queen Isabella directly inside King Richard II's court!"
@@ -19421,7 +19553,8 @@ window.HERITAGE_PEOPLE = [
       "Baptised 10 Nov 1844 at St Luke, Heywood; enumerated aged 16 ('Shop man') on Hyde Lane in 1861 beside niece Annie Kay, and aged 56 ('Retired copper smith') at 19 Retiro Street, Oldham in 1901 with wife Sabitha and children Ann Swift, Richard H., and Joseph C. Burch."
     ],
     "locations": [
-      "nth_hyde_lane_burch"
+      "nth_hyde_lane_burch",
+      "nth_19_retiro_st_oldham"
     ],
     "parents": [
       "richard_burch_1837",
@@ -19529,7 +19662,8 @@ window.HERITAGE_PEOPLE = [
       "EXTENDED TO 1702/3 & 1670 (FREEREG OWSTON & BELTON IN AXHOLME): Twin son of [[james_laughton_sarah_bate_1698|James Laughton & Sarah Bate]] (bp. 16 Jan 1702/3 St Martin Owston, Abode: \"Ferry\"), James married Anna Hart on 26 May 1733 at All Saints, Belton in Axholme (2.5 miles NW of Owston — the sole James Laughton + Ann marriage in Lincolnshire 1700–1745). Their children baptised/buried at Owston include twins William & John (bur. 4 Apr 1734), Robert (bp. 20 Apr 1735), James (bp. 27 Apr 1737), and [[william_laughton_1739|William Laughton]] (bp. 16 May 1739)."
     ],
     "locations": [
-      "mid_owston_ferry_laughton"
+      "mid_owston_ferry_laughton",
+      "loc_all_saints_belton_axholme"
     ],
     "parents": [],
     "sources": [
@@ -19581,9 +19715,7 @@ window.HERITAGE_PEOPLE = [
     "bio": [
       "Baptised 21 Oct 1781 at Sutton St Nicholas (Lutton); signed as witness to brother William's 24 Dec 1804 marriage and wed James Howard at Gedney in 1808."
     ],
-    "locations": [
-      "mid_lutton_luctone_1086"
-    ],
+    "locations": [],
     "parents": [
       "william_laughton_1739",
       "martha_grundy_loughton"
@@ -19789,7 +19921,7 @@ window.HERITAGE_PEOPLE = [
       "Irish Civil Deaths 1876 Dublin North (Vol 2, p. 491) and Ardwick Cemetery, Manchester burial register (23 Mar 1876, age 8m, TNA RG37/94 p. 198)."
     ],
     "locations": [
-      "ire_northumberland_sq"
+      "ire_12c_lower_abbey_dublin"
     ],
     "parents": [
       "james_nicholas_donnaven",
@@ -19945,7 +20077,8 @@ window.HERITAGE_PEOPLE = [
     "locations": [
       "ne_st_giles_gilesgate_durham",
       "ne_old_elvet_water_lane_durham",
-      "sco_glasgow_macklam"
+      "sco_glasgow_macklam",
+      "ne_st_oswald_durham"
     ],
     "parents": [],
     "sources": [
@@ -20125,7 +20258,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "locations": [
       "ne_st_giles_gilesgate_durham",
-      "ne_old_elvet_water_lane_durham"
+      "ne_old_elvet_water_lane_durham",
+      "ne_belmont_st_mary_magdalene"
     ],
     "parents": [
       "james_macklam_1801",
@@ -20153,7 +20287,8 @@ window.HERITAGE_PEOPLE = [
       "Born 24 Dec 1818, baptised 31 Jan 1819 Old Elvet Wesleyan Chapel (TNA RG4/1235) and 24 Feb 1819 St Oswald Durham; whitesmith & bellhanger at 2 Hallgarth St, Elvet, Durham."
     ],
     "locations": [
-      "ne_old_elvet_water_lane_durham"
+      "ne_old_elvet_water_lane_durham",
+      "ne_st_oswald_durham"
     ],
     "parents": [
       "john_macklam_1769_scotland",
@@ -20215,7 +20350,8 @@ window.HERITAGE_PEOPLE = [
       "Born 4 Mar 1829, bp. 25 Dec 1829 St Giles Durham; married Caroline Sarah Megarey (Q2 1857 Stepney 1C/840); retired publican at 59 Park Rd West, Brighton (1881); d. Q1 1903 Brighton aged 73."
     ],
     "locations": [
-      "ne_st_giles_gilesgate_durham"
+      "ne_st_giles_gilesgate_durham",
+      "se_59_park_rd_west_brighton"
     ],
     "parents": [
       "james_macklam_1801"
@@ -20296,7 +20432,9 @@ window.HERITAGE_PEOPLE = [
     "bio": [
       "1939 Register at 46 Corporation Rd, Sunderland (Dock Boy, Dunnoccan Castle discharge 31 Aug 1939); served in WWII 9th Bn. Durham Home Guard (WO 409/27/29/239)."
     ],
-    "locations": [],
+    "locations": [
+      "ne_46_corporation_rd_sunderland"
+    ],
     "parents": [],
     "sources": [
       "TNA WO 409/27/29/239; 1939 Register RG101/2712E"
@@ -20370,7 +20508,15 @@ window.HERITAGE_PEOPLE = [
       "HOME OFFICE, OLD BAILEY & THE 1810 BANK OF ENGLAND ESCAPE: Home Office files show Aris guarding state prisoners Col. Edward Marcus Despard, United Irishmen, Nore mutineers, and Urban Metcalf — who had thrown a knife at King George III at Weymouth theatre and went 'raving mad' in Aris's cells (HO 42/79/45, June 1804) — while the future King William IV (Duke of Clarence) corresponded directly with him (HO 42/50/154). Surviving two Royal Commissions despite admitting he borrowed money from prisoners and beat inmates, Aris finally fell in August–October 1810 when Bank of England forger Robert Roberts escaped through nine unlocked doors after an inmate overheard Aris's son Daniel Aris whispering with Roberts in the night (HO 42/108/52) — prompting the Gentleman's Magazine to report 'All the family of the Arises have been discharged.' Three years later, Old Bailey trial t18130407-23 (7 Apr 1813) further exposed Aris's secret relationship with Sarah Evans, mother of five children by him whose half-guinea weekly allowance he cut off upon dismissal."
     ],
     "locations": [
-      "lon_coldbath_fields_clerkenwell"
+      "lon_coldbath_fields_clerkenwell",
+      "lon_old_bailey",
+      "se_st_augustines_gaol_canterbury",
+      "lon_webber_row_southwark_aris",
+      "lon_5_rosoman_st_clerkenwell_aris",
+      "lon_1_compton_st_clerkenwell_aris",
+      "lon_chapel_royal_whitehall_maundy",
+      "lon_old_globe_mile_end",
+      "lon_clerkenwell_new_prison"
     ],
     "parents": [],
     "sources": [
@@ -20564,7 +20710,9 @@ window.HERITAGE_PEOPLE = [
     ],
     "locations": [
       "lon_st_andrew_holborn",
-      "lon_beaufort_buildings_strand"
+      "lon_beaufort_buildings_strand",
+      "lon_strand_sowerby_1746",
+      "lon_st_george_bloomsbury"
     ],
     "parents": [],
     "sources": [
@@ -20591,7 +20739,9 @@ window.HERITAGE_PEOPLE = [
     "bio": [
       "Surrey Marriages (Lambeth St Mary, 8 Dec 1819, by licence); TNA PROB 11/1664/145 (1822); 1841 Census HO107/1057 Mead Place, Lambeth; GRO Death Q1 1855 Lambeth (1D/30)."
     ],
-    "locations": [],
+    "locations": [
+      "lon_st_mary_lambeth_sowerby"
+    ],
     "parents": [],
     "sources": [
       "Lambeth St Mary Marriages 1819; TNA PROB 11/1664/145; 1841 Census"
@@ -20614,7 +20764,9 @@ window.HERITAGE_PEOPLE = [
     "bio": [
       "Percy Millican, Index to Wills Proved in the Consistory Court of Norwich (1950): '1561 Brettingham, John, Plumstead-by-Holt, bachelor 349 Bircham'. Walter Rye, The Norwich Rate Book 1633–1634 (1903, p. 59): explicitly identifies 'Decarle' among Norwich French/Dutch/Walloon Strangers, listing 'John Decarle ... iiid.' at St Martin's by the Palace. By the 1734 Norwich Poll Book five Decarles voted as Norwich worsted-weavers."
     ],
-    "locations": [],
+    "locations": [
+      "se_plumstead_by_holt_norfolk"
+    ],
     "parents": [],
     "sources": [
       "Norwich Rate Book 1633–34 p. 59; Consistory Court of Norwich Wills 1561; Norwich Poll Book 1734"
@@ -20753,7 +20905,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "photos": [],
     "locations": [
-      "mid_drayton_daventry_wells"
+      "mid_drayton_daventry",
+      "loc_all_saints_braunston_pebody"
     ],
     "sources": [
       {
@@ -20788,7 +20941,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "photos": [],
     "locations": [
-      "mid_drayton_daventry_wells"
+      "mid_drayton_daventry"
     ],
     "sources": [
       {
@@ -20818,7 +20971,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "photos": [],
     "locations": [
-      "mid_drayton_daventry_wells"
+      "mid_drayton_daventry"
     ],
     "sources": [
       {
@@ -20944,7 +21097,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "photos": [],
     "locations": [
-      "nw_heywood_dawson_fold"
+      "nth_dawson_fold_heywood_land"
     ],
     "sources": [
       {
@@ -20976,7 +21129,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "photos": [],
     "locations": [
-      "nw_heywood_dawson_fold"
+      "nth_dawson_fold_heywood_land"
     ],
     "sources": [
       {
@@ -21036,7 +21189,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "photos": [],
     "locations": [
-      "mid_nuneaton_attleborough"
+      "mid_107_attleborough_rd_summers_cure"
     ],
     "sources": [
       {
@@ -21066,7 +21219,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "photos": [],
     "locations": [
-      "lon_91_new_bond_st_meredith"
+      "lon_91_new_bond_st"
     ],
     "sources": [
       {
@@ -21094,7 +21247,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "photos": [],
     "locations": [
-      "lon_91_new_bond_st_meredith"
+      "lon_91_new_bond_st"
     ],
     "sources": [
       {
@@ -21183,7 +21336,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "photos": [],
     "locations": [
-      "se_queenborough_sheppey_hall"
+      "se_queenborough_kent",
+      "loc_bethel_chapel_queenborough"
     ],
     "sources": [
       {
@@ -21218,7 +21372,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "photos": [],
     "locations": [
-      "se_queenborough_sheppey_hall"
+      "se_queenborough_kent",
+      "se_minster_sheppey_abbey"
     ],
     "sources": [
       {
@@ -21247,7 +21402,7 @@ window.HERITAGE_PEOPLE = [
     ],
     "photos": [],
     "locations": [
-      "aus_collaroy_sowerby"
+      "anz_85_pittwater_collaroy"
     ],
     "sources": [
       {
@@ -21285,6 +21440,9 @@ window.HERITAGE_PEOPLE = [
       "8× great-grandparents: James Laughton × Brigett Buller, m. 18 Nov 1670, St Martin, Owston (\"Ferry\")",
       "7× great-grandparents: James Laughton (bp. 17 Apr 1677) × Sarah Bate, m. 26 Nov 1698, St Martin, Owston (\"Ferry\")",
       "Twin sons James & Henry Laughton bp. 16 Jan 1702/3, St Martin, Owston (\"Ferry\")"
+    ],
+    "locations": [
+      "mid_owston_ferry_laughton"
     ]
   },
   {
@@ -21305,6 +21463,9 @@ window.HERITAGE_PEOPLE = [
     "facts": [
       "Daughter Ann Pebody bp. 2 Sep 1767, All Saints, Braunston, Northamptonshire (FreeREG)",
       "Sole matching Ann Pebody baptism across all of Northamptonshire (1758–1775)"
+    ],
+    "locations": [
+      "loc_all_saints_braunston_pebody"
     ]
   },
   {
@@ -21326,7 +21487,8 @@ window.HERITAGE_PEOPLE = [
       "Birth: Q3 1848 St Saviour Surrey (GRO Vol. 04 p. 515)",
       "1870 Probate Calendar: \"99 York-road, Waterloo-road, Shopman\", executor to James Farley",
       "Marriage: Q4 1872 Strand (FreeBMD 1b/939)"
-    ]
+    ],
+    "locations": []
   },
   {
     "id": "samuel_elizabeth_burch_whalley_1735",
@@ -21346,7 +21508,8 @@ window.HERITAGE_PEOPLE = [
     "facts": [
       "Marriage: 15 Apr 1735, St Mary & All Saints, Whalley (Lancashire OPC)",
       "Children at Brookhouses, Whalley: Ann (1735), John (1736), Miles (1738), William (1740/1)"
-    ]
+    ],
+    "locations": []
   },
   {
     "id": "john_matthews_queenborough",
@@ -21366,6 +21529,10 @@ window.HERITAGE_PEOPLE = [
     "facts": [
       "2 Jun 1804 Queenborough Bethel Independent register: \"Mother was the daughter of John Matthews\"",
       "20 Dec 1796 Queenborough wedding witnesses: Jno Matthews & Ann Matthews"
+    ],
+    "locations": [
+      "loc_bethel_chapel_queenborough",
+      "se_queenborough_kent"
     ]
   },
   {
@@ -21385,7 +21552,8 @@ window.HERITAGE_PEOPLE = [
     "facts": [
       "Marriage: 26 Apr 1752, St Mary & St Cuthbert, Chester-le-Street (FreeREG line 1267)",
       "Exact birth parish of Militiaman William Caselaw (b. c.1762)"
-    ]
+    ],
+    "locations": []
   },
   {
     "id": "ralph_jackson_jane_dormond_1715",
@@ -21404,6 +21572,7 @@ window.HERITAGE_PEOPLE = [
     "facts": [
       "Marriage: 13 Jun 1715, St Michael, Esh, Co. Durham (FreeREG)",
       "Son Bartholomew Jackson b. 24 Aug, bp. 24 Sep 1723, Esh; Ralph bur. 14 Jul 1741"
-    ]
+    ],
+    "locations": []
   }
 ];
