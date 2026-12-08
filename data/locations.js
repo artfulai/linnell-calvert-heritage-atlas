@@ -23721,5 +23721,30 @@ window.HERITAGE_LOCATIONS = [
         "branch": "paternal"
       }
     ]
+  },
+  {
+    "id": "sw_south_raglan_barracks_devonport",
+    "name": "South Raglan Barracks, Madden Road, Devonport, Plymouth, Devon PL1 4NE",
+    "region": "South-West England & Wales",
+    "lat": 50.371692,
+    "lon": -4.172396,
+    "branch": "paternal",
+    "people": [
+      "Frank ('Uncle Frank') Kay (1895–1968)"
+    ],
+    "summary": "Historic Victorian garrison barracks in Devonport (built 1853–58, Grade II listed gatehouse still standing on Madden Road) where 22-year-old textile chemist Pioneer 334895 Frank Kay (Room 49, C Coy, Special Brigade Royal Engineers) trained immediately before deploying to France in 1918! From here on Thursday 28 February 1918 — six months before he was gas-blinded on the Western Front — Frank wrote a lively YMCA Active Service letter (Handbag #2 Wave 3) to sister Nelly warning 'tell Mother not to be bamboozled by that pensions chap' over his 5/- weekly allotment, thanking Auntie Lily for a cake and cigarettes ('the way to a man's heart is through his tummy'), and teasing the K family over all the engagements and bottom-drawer preparations!",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.371692,-4.172396",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Nominatim Raglan Barracks Gatehouse PL1 4NE + Historic England + Pnr. Frank Kay's original 28 Feb 1918 YMCA Active Service letter ('Room 49, C Co., S.B. R.E., South Raglan Bks, Devonport', Handbag #2 Wave 3)",
+    "audit_note": "Raglan Barracks Gatehouse, Madden Road, Devonport, Plymouth PL1 4NE (South Raglan Barracks, Royal Engineers Special Brigade training depot 1918)",
+    "people_links": [
+      {
+        "id": "frank_kay_uncle_frank",
+        "name": "Frank ('Uncle Frank') Kay",
+        "kinship": "Geoff's uncle",
+        "branch": "paternal"
+      }
+    ]
   }
 ];
