@@ -5192,6 +5192,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/hb2_1911_sidney_bousfield_yau_inside.jpg",
         "caption": "INSIDE SIDNEY BOUSFIELD'S CARD (1910–1912): Purple floral 'Marks of Attendance' stamps (Dec 1910 – Feb 1912) preserved by the Kay household after young Sidney fell at Ypres in April 1915."
+      },
+      {
+        "src": "photos/clippings/hb2_1900_swannack_retford_furniture_bill.jpg",
+        "caption": "1 AUGUST 1900: E. & C. Swannack (East Retford) £16 13s. 0d. furniture bill for 'Mrs. Kay, West Field' — Saddle-Bag suite, carpet, overmantel & fire brasses paid 14 Aug 1900."
       }
     ],
     "locations": [
@@ -5227,7 +5231,8 @@ window.HERITAGE_PEOPLE = [
       "mid_84_lister_st_attleborough",
       "nth_111_linnett_st_clayton",
       "nth_kirby_house_pennington_walk_retford",
-      "nth_leyland_rubber_works_golden_hill"
+      "nth_leyland_rubber_works_golden_hill",
+      "mid_westfield_retford_1900"
     ],
     "bio": [
       "Born in Cheetham, Manchester to [[hilton_kay|Hilton Kay]] and Mary Ann Burch, Alfred began as a 17-year-old solicitor's clerk in Salford (1881) before managing works on Victoria Street, East Retford (likely the Northern Rubber Co., Victoria Works — continuing his father's rubber trade!).",
@@ -5252,7 +5257,8 @@ window.HERITAGE_PEOPLE = [
       "HANDBAG DOSE 18 — HARRY PARKER'S 4 MARCH 1898 RETFORD WELCOME LETTER & ALFRED'S HANDWRITTEN WWI PENSION PROTEST INSIDE AN ENVELOPE: Two deeply personal manuscripts from [[winifred_kay|Winifred]]'s handbag illuminate pivotal moments in Alfred's life. First, postmarked 'RETFORD 9 PM MR 4 [98]' (Queen Victoria 1d lilac stamp) — mailed the very same evening Francis Pegler typed Alfred's 4 March 1898 Northern Rubber Co. job offer — Retford friend Harry Parker of Kirby House, Pennington Walk wrote to 'Mr. A. Kay, 111 Linnett Street, Clayton, Manchester' (pinpointing the exact Manchester house number!): 'I have had several little chats to Mr Pegler about you. I am glad you have decided to come. I write especially to tell you that empty houses are scarce here at present. Do not bother about that. You can put up here for a few days until you have looked around, if you like. This also applies to Mrs Kay if she comes with you at first... I offer this in friendship's name, not from any selfish motive... If you let me know time and date that you are likely to arrive at Retford I will try and meet you.' Second, torn open from an old envelope addressed to 'Mrs Kay, 20 Attleboro Rd, Nuneaton, Warwickshire' (George V 1d red stamp), Alfred's own handwritten draft appeal ('To The Pen Com. / Ref No Z/R.D.C./1067, Sec 3.') is only the second surviving manuscript in his own hand, politely challenging the Ministry of Pensions' £35 gratuity cutoff: 'I have received your communication on A18/9 relating to the Gratuity award & note that this is in lieu of former awards. But I would point out that on my previous papers you state that I should have a medical examination before my pension ceased. & I should esteem it a favour if you will give me a full explanation as to whether my pension has finished & if so what is done with regard to the medical examination.'",
       "HANDBAG #2 DISCOVERIES — THE LEYLAND RUBBER LINK (1888–89) & BUXTON'S 1905–06 LIFELINE: Sister-in-law [[ada_maud_donnaven_gallagher|Ada Maud Donnaven]]'s 7 March 1890 Manchester letter reveals that [[eliza_ann_donnaven|Eliza Ann]] was commuting home to Manchester Victoria Station from Leyland — home of the expanding Leyland Rubber Company — immediately before sailing to New York to marry Alfred in October 1889, while Alfred's own portrait circulated back in Manchester ('Lizzie Brewton has seen Alf photo', even as Maud marvelled at having a brother-in-law she had never met!). Sixteen years later in Nuneaton, Cousin [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]]'s newly discovered Buxton covers trace Alfred's hard winter search for permanent work from 38 Oaston Street (10 October 1905) to 53 Victoria Street (11 January 1906 — delivered same-day in 3 hrs 45 mins), writing warmly: 'if Alfred can get regular employment as well things will be easier for you. I enclose the P.O. as usual with all good wishes.'",
       "HANDBAG #2 WAVE 2 — BUXTON'S AUTUMN 1905 LIFELINE & JUNE 1907 MILESTONES: On 10 October 1905 — two months before Winifred's birth — Cousin [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]] urged 'Alfred must put his best foot first & work as hard as he can & keep steady, if he will do that, we shall not let you starve if we can help it', sending weekly help with Esther until Christmas. By 13 June 1907 at 53 Victoria Street, Curnock was sending love to Alfred, Eliza Ann, and Marion while celebrating eldest son [[robert_kay_uncle_bob|Bob]]'s first job and 12-year-old [[frank_kay_uncle_frank|Frank]]'s Scholarship exam.",
-      "HANDBAG #2 WAVE 3 — WWI WAR GRATUITY CARD (1918), ESTHER'S RED TIE (XMAS 1905) & YOUNG SIDNEY BOUSFIELD (KIA YPRES 1915): Wave 3 yielded Alfred's original O.H.M.S. Post Office Savings Bank War Gratuity card (Army B No. 243972, printed 11/18, addressed '13572, Pte. A. Kay, 20 Attleboro Road, Nuneaton') inviting him to present his Protection Certificate at Nuneaton Post Office to collect his demobilisation account book. Also recovered: Cousin [[sarah_esther_kay_1865|Sarah Esther Kay]]'s delightful Christmas 1905 parcel letter sending Alfred a waistcoat and her favourite nearly-new red tie ('Mrs. Curnock always laughed at me when I put it on, or else I liked it very much'), plus a deeply poignant Nuneaton keepsake guarded by the Kay household for 111 years — the 1910–1912 'Young Abstainers' Union' membership card & envelope of teenager Sid Bousfield (updating his address from 20 Hinckley Rd to 20 Attlebrough Rd!), verified through CWGC as Private Sidney Robert Bousfield (No. 2446, 1st Battalion Royal Warwickshire Regiment — the exact battalion of [[harry_charles_linnell|Harry Charles Linnell Sr.]]!), killed in action at the Second Battle of Ypres on 26 April 1915 aged just 19 (Menin Gate, Panel 28)."
+      "HANDBAG #2 WAVE 3 — WWI WAR GRATUITY CARD (1918), ESTHER'S RED TIE (XMAS 1905) & YOUNG SIDNEY BOUSFIELD (KIA YPRES 1915): Wave 3 yielded Alfred's original O.H.M.S. Post Office Savings Bank War Gratuity card (Army B No. 243972, printed 11/18, addressed '13572, Pte. A. Kay, 20 Attleboro Road, Nuneaton') inviting him to present his Protection Certificate at Nuneaton Post Office to collect his demobilisation account book. Also recovered: Cousin [[sarah_esther_kay_1865|Sarah Esther Kay]]'s delightful Christmas 1905 parcel letter sending Alfred a waistcoat and her favourite nearly-new red tie ('Mrs. Curnock always laughed at me when I put it on, or else I liked it very much'), plus a deeply poignant Nuneaton keepsake guarded by the Kay household for 111 years — the 1910–1912 'Young Abstainers' Union' membership card & envelope of teenager Sid Bousfield (updating his address from 20 Hinckley Rd to 20 Attlebrough Rd!), verified through CWGC as Private Sidney Robert Bousfield (No. 2446, 1st Battalion Royal Warwickshire Regiment — the exact battalion of [[harry_charles_linnell|Harry Charles Linnell Sr.]]!), killed in action at the Second Battle of Ypres on 26 April 1915 aged just 19 (Menin Gate, Panel 28).",
+      "WESTFIELD, RETFORD PARLOUR SUITE (AUGUST 1900 · HANDBAG #2 WAVE 4): An illustrated £16 13s. 0d. bill from Retford's celebrated E. & C. Swannack (paid 14 August 1900 over a Victoria Penny Lilac) reveals the Kays lived at Westfield, Retford in 1900, furnishing their parlour with a £10 Saddle-Bag suite, overmantel, carpets, and fire brasses while Alfred ran operations at Northern Rubber Works."
     ],
     "parents": [
       "hilton_kay"
@@ -5443,6 +5449,26 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/hb2_1905_esther_kay_xmas_p1.jpg",
         "caption": "CHRISTMAS 1905 (TWO WEEKS AFTER WINIFRED'S BIRTH): Cousin Sarah Esther ('S. E. Kay') writing in her own hand from Ryecroft, Buxton sending baby frocks by train, stockings for Bobbie, fabric for Marion, and a waistcoat & red tie for Alfred!"
+      },
+      {
+        "src": "photos/clippings/hb2_1900_swannack_retford_furniture_bill.jpg",
+        "caption": "HANDBAG #2 WAVE 4 (1 AUGUST 1900 · E. & C. SWANNACK, EAST RETFORD): Ornate illustrated Victorian furniture invoice addressed to 'Mrs. Kay, West Field' (£16 13s. 0d., receipted 'Paid Thanks Aug 14/1900, E. Swannack' over a Victoria 1d Penny Lilac!) — listing a £10 'Suite in Saddle Bags', carpet, rug, overmantel (32/-), fender kerb & fire brasses."
+      },
+      {
+        "src": "photos/clippings/hb2_1911_david_116_carolgate_p12.jpg",
+        "caption": "HANDBAG #2 WAVE 4 (10 JUNE 1911 · 116 CAROLGATE, RETFORD): Retford friend David ('Doitt') enclosing the portrait of Alice as a 'Forget me Not' at Mayor Denman's Coronation Fancy Dress Ball (solving Handbag #1's A. Hinkins flower-girl photo!) and boasting of his new Motor Car!"
+      },
+      {
+        "src": "photos/clippings/hb2_1905_mary_116_carolgate_p4.jpg",
+        "caption": "c.1905 PENCIL LETTER FROM MARY & DAVID (116 CAROLGATE, RETFORD): Asking tenderly 'is my little name sake [Mary Irene \"Aunt Queen\" Kay!] the baby yet?' and wishing she could come 'wet your door mat' at their new Nuneaton home."
+      },
+      {
+        "src": "photos/clippings/hb2_1912_manchester_penalty_env_front.jpg",
+        "caption": "HANDBAG #2 WAVE 4 (13 MAY 1912 · MANCHESTER TO 20 ATTLEBOROUGH RD): Hilarious postal-penalty envelope stamped with a ½d green stamp and sealed shut ('Cannot get a stamp anywhere / sorry, s' on back flap) — earning TWO giant Manchester Post Office stamps: 'Closed contrary to regulations 498' and '1D TO PAY / LIABLE TO LETTER RATE. 498'!"
+      },
+      {
+        "src": "photos/clippings/hb2_1912_manchester_penalty_env_back.jpg",
+        "caption": "BACK OF 13 MAY 1912 PENALTY ENVELOPE: Sender's handwritten plea 'Cannot get a stamp anywhere / sorry, s' crossed by 'Closed contrary to regulations 498' and receiving cancel 'NUNEATON 10 AM MY 13 12'."
       }
     ],
     "locations": [
@@ -5463,7 +5489,8 @@ window.HERITAGE_PEOPLE = [
       "lon_caxton_house_westminster",
       "nth_leyland_rubber_works_golden_hill",
       "nth_19_paget_st_queens_park_manchester",
-      "nth_monsall_fever_hospital_newton_heath"
+      "nth_monsall_fever_hospital_newton_heath",
+      "mid_westfield_retford_1900"
     ],
     "bio": [
       "Born in Ancoats, Manchester (Q3 1868) to Dublin roller-skate inventor [[james_nicholas_donnaven|James Nicholas Donnaven]] and Elizabeth Smith, Eliza Ann grew up amidst sawmills, inventions, and 'The George' beerhouse before uniting with [[alfred_hilton_kay|Alfred Hilton Kay]] and raising seven bright, enterprising children (plus adopted son [[frederick_kay_uncle_fred|Fred]]) at 20 and 8 Attleborough Road, Nuneaton.",
@@ -5482,7 +5509,8 @@ window.HERITAGE_PEOPLE = [
       "1929 PROBATE GRANT & COMPLETE MANCHESTER SIBLING ROSTER: The 1929 Principal Probate Registry Calendar records: \"KAY Eliza Ann of 8 Attleborough-road Nuneaton Warwickshire widow died 13 January 1929; Administration (with Will) Birmingham 13 April [1929] to Marion Elizabeth Kay spinster. Effects £144 15s. 5d.\" — confirming both her final address at 8 Attleborough Road and that unmarried eldest daughter [[marion_kay_perry|Aunt Marion]] settled her estate. GRO Online also confirms all eight children born in Manchester to James Donnaven & Elizabeth Smith (MMN SMITH): Eliza Ann (Q3 1868), Florence (Q1 1871), Ada Maud (Q2 1873), Albert Nicholas (Q3 1877), infant Harry Stanley (Q2 1879 – Q1 1880), Florence Hill (Q2 1882), infant Bertha Ethel (Q2–Q3 1884), and James Herbert (Q3 1886).",
       "HANDBAG #2 DISCOVERIES — LEYLAND RUBBER WORKS (1888–89), WINSTON CHURCHILL'S 1906 CAMPAIGN & THE RETFORD CIRCLE: A second treasured family handbag unlocked three fresh chapters of Eliza Ann's life. First, younger sister [[ada_maud_donnaven_gallagher|Ada Maud Donnaven]]'s six-page transatlantic letter of 7 March 1890 (from 19 Paget Street, Queen's Park, Manchester) reveals how Eliza Ann lived and worked at Leyland (where the Leyland Rubber Company was expanding its waterproof India-rubber spreading rooms in 1888–89 — the exact trade of her future husband [[alfred_hilton_kay|Alfred Hilton Kay]]!), with Maud longing to kiss her at Liverpool Dock 'as I used to at Victoria Station when you were coming from Leyland' while Ancoats gossips told Nelly Mogg she had married 'some Yankee'. Second, two newly discovered Buxton letters from devoted Cousin [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]] chart the Kays' early Nuneaton months: an Edward VII cover postmarked 10 October 1905 to 'Mrs Alfred Kay, 38 Oaston Street, Nuneaton' (two months before Winifred's birth), followed on 11 January 1906 — delivered from Buxton to 53 Victoria Street in 3 hours 45 minutes — by a letter enclosing her regular Postal Order, cheering Eliza Ann's 'prospect of work on Monday' barely five weeks after giving birth to Winifred, and noting that cousin [[sarah_esther_kay_1865|Esther]] had missed hearing 'Mr Churchill' speak on the eve of his 13 January 1906 Manchester election victory. Third, a luminous cabinet portrait by Retford photographer A. Hinkins (Exchange St., c.1898–1902, companion to the girl-with-flowers portrait from Handbag #1) depicts a mother, blonde elder sister, and newborn girl inscribed 'She was born 15th July' from the Kays' Retford circle.",
       "HANDBAG #2 WAVE 2 — 'LIKE A CHILD LEFT IN THE DARK' (10 OCT 1905), HER SONS' 1907 MILESTONES & 'NURSE KAY' (27 MAR 1912): Three deeply moving letters from Handbag #2 Wave 2 illuminate Eliza Ann's grit and professional pride. On 10 October 1905 — seven months pregnant with [[winifred_kay|Winifred]] at 38 Oaston Street — Eliza Ann wrote to Buxton after losing her job, confessing she felt 'like a child left in the dark — afraid' (while still kindly sending Cousin Curnock a medical prescription!). Seventy-one-year-old Cousin [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]] answered by return of post promising that she and [[sarah_esther_kay_1865|Esther]] would send money every single week until Christmas: 'we shall not let you starve if we can help it.' Twenty months later (13 June 1907, to 53 Victoria Street), Curnock celebrated a family photograph, congratulated 14-year-old [[robert_kay_uncle_bob|Bob]] on landing his first job, and wished 12-year-old [[frank_kay_uncle_frank|Frank]] luck winning his Scholarship. Five years after that — postmarked 27 March 1912 — younger sister [[ivy_donovan|Ivy Donovan]] wrote from Monsall Fever Hospital, Newton Heath, Manchester to 'Nurse Kay, 20 Attleborough Rd., Nuneaton, Warwickshire' (our earliest surviving envelope giving Eliza Ann her professional Nurse title!) after Eliza Ann had journeyed north to visit Ivy's isolation ward.",
-      "HANDBAG #2 WAVE 3 — ELIZA ANN'S OWN HANDWRITTEN LETTER ('MY DEAR KIDDIES · GOOD NIGHT MAM', 3 AUGUST 1919) & CHRISTMAS 1905 PARCEL: Wave 3 revealed the very first complete personal letter written in Eliza Ann's own hand! Dated 3 August 1919 from 20 Attleborough Road, Nuneaton to 'My Dear Kiddies' on holiday in Blackpool ('even rough weather is glorious at Blackpool'), she names every beloved household nickname — Queenie, Nelly, Dolly, Aunty & Win, and Father — sends on a blue frock by Monday post, invents a two-word telegraph code ('Want some') if Nelly needs extra holiday money, and closes warmly 'Love from everybody here to you all. Good night Mam.' Fourteen years earlier (Christmas 1905, two weeks after delivering [[winifred_kay|Winifred]]), Cousin [[sarah_esther_kay_1865|Sarah Esther Kay]] sent a festive parcel by train from Buxton packed with little frocks, stockings for Bobbie, fabric for Marion, and Alfred's waistcoat and nearly-new red tie."
+      "HANDBAG #2 WAVE 3 — ELIZA ANN'S OWN HANDWRITTEN LETTER ('MY DEAR KIDDIES · GOOD NIGHT MAM', 3 AUGUST 1919) & CHRISTMAS 1905 PARCEL: Wave 3 revealed the very first complete personal letter written in Eliza Ann's own hand! Dated 3 August 1919 from 20 Attleborough Road, Nuneaton to 'My Dear Kiddies' on holiday in Blackpool ('even rough weather is glorious at Blackpool'), she names every beloved household nickname — Queenie, Nelly, Dolly, Aunty & Win, and Father — sends on a blue frock by Monday post, invents a two-word telegraph code ('Want some') if Nelly needs extra holiday money, and closes warmly 'Love from everybody here to you all. Good night Mam.' Fourteen years earlier (Christmas 1905, two weeks after delivering [[winifred_kay|Winifred]]), Cousin [[sarah_esther_kay_1865|Sarah Esther Kay]] sent a festive parcel by train from Buxton packed with little frocks, stockings for Bobbie, fabric for Marion, and Alfred's waistcoat and nearly-new red tie.",
+      "HANDBAG #2 WAVE 4 — WESTFIELD RETFORD FURNISHING BILL (AUG 1900), MARY & DAVID AT 116 CAROLGATE & THE 1912 POSTAL PENALTY: Wave 4 revealed the Kays' brand-new August 1900 Retford address ('Mrs. Kay, West Field') on an illustrated £16 13s. 0d. invoice from famed Retford furnishers E. & C. Swannack (23 Grove Street & 21 Bridgegate, receipted 14 August 1900 over a Penny Lilac for a £10 Saddle-Bag parlour suite, overmantel, carpets, and fire brasses). Two warm letters from dearest Retford friends Mary and David ('Doitt') at 116 Carolgate also survived: Mary's c.1905 pencil note asking 'is my little name sake [confirming [[mary_irene_kay|Mary Irene ('Aunt Queen') Kay]] was named after Mary of 116 Carolgate!] the baby yet?', and David's 10 June 1911 ink letter enclosing the A. Hinkins portrait of daughter Alice dressed as a 'Forget me Not' for Mayor T. Hercy Denman's Coronation Fancy Dress Ball (directly solving Handbag #1's flower-girl photo!) while crowing over his brand-new motor car ('like it much better than the Trap, but spoils so many clothes with driving!'). Rounding out the bundle: two 1908 piano-lesson practice slips ('God Bless The Prince of Wales' & Charles Rawlings's 'Nautch Revels' — underlined 'More practise') and a comical 13 May 1912 Manchester-to-Nuneaton envelope sealed on a ½d stamp ('Cannot get a stamp anywhere / sorry, s') and slammed with 'Closed contrary to regulations 498 / 1D TO PAY'!"
     ],
     "parents": [
       "james_nicholas_donnaven"
@@ -5686,7 +5714,7 @@ window.HERITAGE_PEOPLE = [
       },
       {
         "src": "photos/clippings/handbag4_rppc_girl_white_dress_hinkins_retford.jpg",
-        "caption": "WINIFRED'S HANDBAG (c. 1919–1922): 'A. Hinkins, Exchange St., Retford' portrait on Thomas Illingworth & Co. ('T.I.C.' Horseshoe) stock — teenage girl in tiered white dress with bouquet (candidate: teenage Winifred on a Retford visit, or a Retford friend/cousin of Nell & Queenie)."
+        "caption": "SOLVED BY HANDBAG #2 WAVE 4 (JUNE 1911 · A. HINKINS, EXCHANGE ST., RETFORD): Portrait of Retford friends David & Mary's daughter ALICE dressed as a 'Forget-me-Not' for East Retford Mayor T. Hercy Denman's June 1911 Coronation Fancy Dress Ball — directly identified by David's 10 June 1911 letter from 116 Carolgate, Retford ('Enclosed please find Photo which we hope you will accept. The Mayor H. Denman Esq gave a Coronation Fancy Dress Ball & Alice went as a Forget me Not')!"
       },
       {
         "src": "photos/clippings/handbag4_rppc_girl_black_dress_vanralty.jpg",
@@ -6153,6 +6181,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/handbag20_1927_marion_pioneer_receipt.jpg",
         "caption": "HANDBAG DOSE 20 · Pioneer Life Assurance receipt (O.D. 1026566, £4 7s. 4d., No. 200) paid 12 April 1927 by 'MISS M. E. KAY'."
+      },
+      {
+        "src": "photos/clippings/hb2_1908_piano_lesson10_jan28.jpg",
+        "caption": "HANDBAG #2 WAVE 4 (28 JAN 1908 · PIANO LESSON 10): Handwritten Nuneaton piano practice slip assigning Exercises 18–19, Major & Minor Scales up to G# Minor, 'God Bless The Prince [of Wales]', and Charles Rawlings's Edwardian salon piece 'Nautch Revels'."
+      },
+      {
+        "src": "photos/clippings/hb2_1908_piano_lesson11_feb04.jpg",
+        "caption": "4 FEBRUARY 1908 (PIANO LESSON 11): Assigning Exercise 20 (left hand only), 'God Bless The Prince of Wales' very carefully, 'Nautch Revels' parts 1–3 slowly — and the teacher's double-underlined verdict: 'More practise'!"
       }
     ],
     "locations": [
@@ -6176,7 +6212,8 @@ window.HERITAGE_PEOPLE = [
       "NINE UNBROKEN YEARS — 470 OUT OF 470 WEEKLY STAMPS & THE 20 → 8 ATTLEBOROUGH ROAD MOVE (JULY 1923 – 4 JULY 1926): A third original National Health Insurance Member's Record Card from [[winifred_kay|Winifred]]'s handbag (Liverpool Victoria Approved Society No. AS/110800, Nuneaton Agent John Morris, 9d./week) extends Marion's flawless work record across three more full contribution years: 53 weeks ending 6 July 1924 (27+26 — not missing a single stamp even the week father [[alfred_hilton_kay|Alfred]] died suddenly at Lister's Mills on 7 April 1924!), 52 weeks ending 5 July 1925 (26+26), and 52 weeks ending 4 July 1926 (26+26, right through the May 1926 General Strike), every half-year initialled 'J.M.' with Arrears Penalty: Nil. Together with her 1917–1923 cards (313/313), Marion logged 470 out of 470 consecutive weekly stamps across nine full years (July 1917 – July 1926)! Best of all, the card's front shows '20' struck through in ink and replaced with '8 Attleboro Road, Nuneaton' — direct contemporaneous proof of the widow Eliza Ann & Marion household downsizing down the street after Alfred's death.",
       "THE SECRET BEHIND MARION'S £11,414 ESTATE — PIONEER LIFE ASSURANCE ORDINARY-BRANCH SAVINGS (1929–1930): Two crisp annual renewal receipts from The Pioneer Life Assurance Company, Limited (67 Dale Street, Liverpool — telegraphic address 'FRUGALITY, LIVERPOOL', with embossed blue 2d Inland Revenue stamps, Policy No. O.D. 1026566, Agent Alf Jackson) plus a National Amalgamated Approved Society (Euston Square, Form 391) receipt envelope ('Miss Marion Kay Receipt') prove Marion was quietly investing £4 7s. 4d. every March (paid 5/4/1929 & 8 April 1930 — nearly a month's factory wages!) into an Ordinary-Branch life/endowment savings policy on top of her weekly Liverpool Victoria books.",
       "HANDBAG DOSE 20 — COMPLETE 1925–1930 PIONEER LIFE SAVINGS CHAIN (O.D. 1026566): Three earlier embossed-2d-stamp annual renewal receipts for Marion's Ordinary-Branch Pioneer Life Assurance policy (No. O.D. 1026566, £4 7s. 4d. due 15 March annually, signed by Nuneaton Agent Alf Jackson — who jotted '10 Marllow [Marlborough] Rd' at the foot of the 1926 receipt) — paid 31 March 1925, 6 April 1926, and 12 April 1927 — join the 1929 and 1930 receipts to prove Marion launched this disciplined savings policy within months of her father Alfred's April 1924 death.",
-      "CHRISTMAS 1905 PARCEL FROM BUXTON: Cousin [[sarah_esther_kay_1865|Sarah Esther Kay]] sent dressmaking cloth by train for 15-year-old Marion ('I had intended making a blouse for Marion, but seeing how much stuff there is, thought I had better send it & you can make her something out of it she really needs, perhaps a petticoat')."
+      "CHRISTMAS 1905 PARCEL FROM BUXTON: Cousin [[sarah_esther_kay_1865|Sarah Esther Kay]] sent dressmaking cloth by train for 15-year-old Marion ('I had intended making a blouse for Marion, but seeing how much stuff there is, thought I had better send it & you can make her something out of it she really needs, perhaps a petticoat').",
+      "1908 NUNEATON PIANO LESSONS & 1911 RETFORD MOTOR-CAR INVITATION (HANDBAG #2 WAVE 4): Two handwritten Nuneaton piano practice slips (Lessons 10 & 11, 28 Jan & 4 Feb 1908 — scales to G# Minor, 'God Bless The Prince of Wales', and Charles Rawlings's 'Nautch Revels', sternly underlined 'More practise') capture musical life in the Kay parlour, while Retford friend David ('Doitt', 116 Carolgate) wrote on 10 June 1911 inviting Marion back for the summer: 'tell her I have a Motor Car now & like it much better than the Trap, but spoils so many clothes with driving!'"
     ],
     "parents": [
       "alfred_hilton_kay",
@@ -6237,6 +6274,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/portraits/handbag16_queen_mary_irene_kay_dudley_c1915.jpg",
         "caption": "HANDBAG DOSE 16 · Teenage studio portrait of Mary Irene ('Aunt Queen') Kay (c.1914–1916, age ~13–15) by Horace Dudley (63 Abbey Street, Nuneaton) — right around her March 1915 Labour Certificate."
+      },
+      {
+        "src": "photos/clippings/hb2_1905_mary_116_carolgate_p4.jpg",
+        "caption": "c.1905 LETTER FROM MARY AT 116 CAROLGATE, RETFORD: Asking 'is my little name sake the baby yet?' — confirming Mary Irene ('Aunt Queen') Kay (b. 9 Sep 1901, Retford) was named after Eliza Ann's dearest Retford friend Mary!"
       }
     ],
     "locations": [
@@ -6250,7 +6291,8 @@ window.HERITAGE_PEOPLE = [
       "lon_54_chesterton_road_kensington",
       "mid_attleborough_council_school_nuneaton",
       "mid_20_attleborough_rd",
-      "mid_63_abbey_st_dudley"
+      "mid_63_abbey_st_dudley",
+      "mid_westfield_retford_1900"
     ],
     "bio": [
       "Born in East Retford on 9 September 1901 and employed at Lister's Mills in 1921, Mary Irene ('Aunt Queen / Queenie') married Edward ('Paddy') Wilkinson (1891–1974) in Nuneaton in 1928, living at 47 Beacon Road, Coventry in 1939 before relocating into brother [[frank_kay_uncle_frank|Frank]]'s Altrincham circle at 'The Cottage, Rear of Townfield Hall.'",
@@ -6259,7 +6301,8 @@ window.HERITAGE_PEOPLE = [
       "Addressed as \"Miss Polley Kay\" / \"Dear Polly\" in Aunt Emily Kay's July 1920 North Kensington letters (aged 18, acting as family correspondent while father Alfred was unable to write), and entered on 19 June 1920 (age 18, 1d./wk) in Marion's Liverpool Victoria family assurance book.",
       "ORIGINAL 26–27 MARCH 1915 SCHOOL-LEAVING LABOUR CERTIFICATE (AGE 13½ — ATTLEBOROUGH COUNCIL SCHOOL): Preserved in sister [[winifred_kay|Winifred]]'s handbag is Mary Irene Kay's original Board of Education Form 146a (1) Schedule III 'Labour Certificate, No. 1 (a) (for total exemption after 13 years of age)' issued by the Borough of Nuneaton Education Committee. Certifying her birth on 9 September 1901 (Attleborough Rd, Nuneaton) and five consecutive years of 350+ attendances at Attleborough Council School, Nuneaton (Park Avenue, opened 1907) — signed by Nuneaton Town Clerk F. S. Clay (effective 27 March 1915) and Education Officer Henry A. Smith (dated 26 March 1915) — the certificate legally exempted 13½-year-old Queenie from school to enter wartime employment (Lister's Attleborough Mills). Three years later, father [[alfred_hilton_kay|Alfred Hilton Kay]]'s 11 August 1918 letter from Longbridge P.O.W. Camp affectionately names her 'Pol' ('I suppose Pol will have come home by the time you get this letter, I hope she is not upset, she won't have the suspense to endure, as we have').",
       "TEENAGE HORACE DUDLEY STUDIO PORTRAIT (c.1914–1916 — 63 ABBEY STREET, NUNEATON): Dose 16 of [[winifred_kay|Winifred]]'s handbag recovers a crisp Real Photo Postcard stamped 'PHOTO BY HORACE DUDLEY · Partners: H. H. & A. J. C. DUDLEY' capturing teenage Mary Irene ('Aunt Queen') with long flowing dark wavy hair right around the exact age (13½) of her March 1915 Attleborough Council School Labour Certificate — completing the WWI Horace Dudley Nuneaton sister series alongside [[beatrice_kay_cure|Beatrice]] and [[maud_eleanor_kay|Aunt Nell]].",
-      "BLACKPOOL HOLIDAY (3 AUG 1919): In mother [[eliza_ann_donnaven|Eliza Ann]]'s 3 August 1919 letter to Blackpool, 17-year-old 'Queenie' had just travelled up with 'Manda' and shared news about '3 men in a fix'."
+      "BLACKPOOL HOLIDAY (3 AUG 1919): In mother [[eliza_ann_donnaven|Eliza Ann]]'s 3 August 1919 letter to Blackpool, 17-year-old 'Queenie' had just travelled up with 'Manda' and shared news about '3 men in a fix'.",
+      "ORIGIN OF HER NAME 'MARY' (HANDBAG #2 WAVE 4): A tender c.1905 pencil letter from Eliza Ann's dearest Retford friend Mary at 116 Carolgate ('My Dearest of Friends... give our love to children, is my little name sake the baby yet?') confirms that Retford-born Mary Irene ('Aunt Queen', b. 9 Sep 1901) was named directly after Mary of 116 Carolgate!"
     ],
     "parents": [
       "alfred_hilton_kay",
@@ -6309,6 +6352,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/hb2_1919_eliza_ann_blackpool_letter.jpg",
         "caption": "3 AUGUST 1919: Mother Eliza Ann's own letter from 20 Attleborough Road to her daughters holidaying at Blackpool — telling Nelly to stay longer if she likes and wire 'Want some' if she needs more money!"
+      },
+      {
+        "src": "photos/clippings/hb2_1908_piano_lesson10_jan28.jpg",
+        "caption": "HANDBAG #2 WAVE 4 (28 JAN 1908 · PIANO LESSON 10): Handwritten Nuneaton piano practice slip assigning Exercises 18–19, Major & Minor Scales up to G# Minor, 'God Bless The Prince [of Wales]', and Charles Rawlings's Edwardian salon piece 'Nautch Revels'."
+      },
+      {
+        "src": "photos/clippings/hb2_1908_piano_lesson11_feb04.jpg",
+        "caption": "4 FEBRUARY 1908 (PIANO LESSON 11): Assigning Exercise 20 (left hand only), 'God Bless The Prince of Wales' very carefully, 'Nautch Revels' parts 1–3 slowly — and the teacher's double-underlined verdict: 'More practise'!"
       }
     ],
     "locations": [
@@ -6423,6 +6474,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/handbag14_1924_alfred_kay_summers_funeral_bill.jpg",
         "caption": "WINIFRED'S HANDBAG ARCHIVE · Summers & Sons (107 Attleboro' Rd — Partners C. Cure & Wm. Summers) itemized £12 13s. 0d. funeral bill for Beatrice's father Alfred Hilton Kay (10 April 1924)."
+      },
+      {
+        "src": "photos/clippings/hb2_1908_piano_lesson10_jan28.jpg",
+        "caption": "HANDBAG #2 WAVE 4 (28 JAN 1908 · PIANO LESSON 10): Handwritten Nuneaton piano practice slip assigning Exercises 18–19, Major & Minor Scales up to G# Minor, 'God Bless The Prince [of Wales]', and Charles Rawlings's Edwardian salon piece 'Nautch Revels'."
+      },
+      {
+        "src": "photos/clippings/hb2_1908_piano_lesson11_feb04.jpg",
+        "caption": "4 FEBRUARY 1908 (PIANO LESSON 11): Assigning Exercise 20 (left hand only), 'God Bless The Prince of Wales' very carefully, 'Nautch Revels' parts 1–3 slowly — and the teacher's double-underlined verdict: 'More practise'!"
       }
     ],
     "locations": [

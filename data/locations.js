@@ -15583,7 +15583,7 @@ window.HERITAGE_LOCATIONS = [
       "Alfred Hilton Kay (Geoff's grandfather)",
       "Eliza Ann Donnaven (Geoff's grandmother)"
     ],
-    "summary": "Retford home of corn traveller Joseph John Wainwright & wife Mary Wainwright (née Hewitt, b. Gringley, Notts; 1911 Census RG14PN20199), Eliza Ann Kay's close Retford friend who wrote to 20 Attleborough Road in September 1911/12 (George V Downey Head 1d scarlet stamp!) describing her brother's dramatic jump-out motorcar crash and inviting Eliza & Alfred to visit Retford or Gringley Carr.",
+    "summary": "Retford home of corn traveller Joseph John Wainwright & wife Mary Wainwright (née Hewitt, b. Gringley, Notts; 1911 Census RG14PN20199), Eliza Ann Kay's close Retford friend who wrote to 20 Attleborough Road in September 1911/12 (George V Downey Head 1d scarlet stamp!) describing her brother's dramatic jump-out motorcar crash and inviting Eliza & Alfred to visit Retford or Gringley Carr. Handbag #2 Wave 4 added two earlier letters from the same beloved Retford household ('Mary and David/Doitt'): Mary's tender c.1905 pencil letter asking 'is my little name sake [Mary Irene \"Aunt Queen\" Kay, b. 9 Sep 1901!] the baby yet?', and David's 10 June 1911 letter enclosing a studio photo of daughter Alice dressed as a 'Forget me Not' for Retford Mayor T. Hercy Denman's Coronation Fancy Dress Ball (solving Handbag #1's A. Hinkins flower-girl RPPC!) and bragging about his brand-new Motor Car ('like it much better than the Trap, but spoils so many clothes with driving!').",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.31888,-0.94053",
     "precision": "building",
     "confidence": "[CONFIRMED]",
@@ -23743,6 +23743,45 @@ window.HERITAGE_LOCATIONS = [
         "id": "frank_kay_uncle_frank",
         "name": "Frank ('Uncle Frank') Kay",
         "kinship": "Geoff's uncle",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "mid_westfield_retford_1900",
+    "name": "Westfield (Mrs. Kay's 1900 Retford Home), East Retford, Nottinghamshire DN22 7BU",
+    "region": "Midlands (Northants, Warwicks, Leics & Notts)",
+    "lat": 53.318184,
+    "lon": -0.951487,
+    "branch": "paternal",
+    "people": [
+      "Eliza Ann Donnaven / Kay (1868–1929)",
+      "Alfred Hilton Kay (1864–1924)",
+      "Mary Irene ('Aunt Queen') Kay / Wilkinson (1901–1981)"
+    ],
+    "summary": "Newly uncovered August 1900 Retford residence of Alfred & Eliza Ann Kay ('Mrs. Kay, West Field'), revealed on an ornate illustrated billhead from famous Retford furnishers E. & C. Swannack (23 Grove Street & 21 Bridgegate, founded 1875 by Alderman & Mayor Edwin Swannack, trading 143 years until 2018)! Dated 1 August 1900 and receipted 'Paid Thanks Aug 14/1900, E. Swannack' over a Victoria 1d Penny Lilac stamp, the £16 13s. 0d. invoice records the Kays furnishing their Westfield parlour with a £10 'Suite in Saddle Bags', carpet (£2 12s. 6d.), rug (15/6), fender kerb & fire brasses (£1 3s. 0d.), overmantel (32/-), door mat (2/3), and floor cloth — one year before daughter Mary Irene ('Aunt Queen') was born in Retford!",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.318184,-0.951487",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Nominatim Westfield Retford DN22 7BU + Original 1 Aug 1900 E. & C. Swannack Furniture Invoice ('Mrs. Kay, West Field', Handbag #2 Wave 4)",
+    "audit_note": "Westfield, East Retford, Nottinghamshire DN22 7BU (near Great Northern Railway & Northern Rubber Works)",
+    "people_links": [
+      {
+        "id": "eliza_ann_donnaven",
+        "name": "Eliza Ann Donnaven",
+        "kinship": "Geoff's maternal grandmother",
+        "branch": "paternal"
+      },
+      {
+        "id": "alfred_hilton_kay",
+        "name": "Alfred Hilton Kay",
+        "kinship": "Geoff's maternal grandfather",
+        "branch": "paternal"
+      },
+      {
+        "id": "mary_irene_kay",
+        "name": "Mary Irene ('Aunt Queen') Kay",
+        "kinship": "Geoff's aunt",
         "branch": "paternal"
       }
     ]
