@@ -21714,13 +21714,14 @@ window.HERITAGE_LOCATIONS = [
   },
   {
     "id": "mid_84_lister_st_attleborough",
-    "name": "84 Lister Street, Attleborough, Nuneaton, Warwickshire CV11",
+    "name": "Lister Street (No. 84 & Sub-Post Office), Attleborough, Nuneaton CV11",
     "region": "Midlands Core (Northants, Oxon & Warwickshire)",
     "lat": 52.5179,
     "lon": -1.45656,
     "branch": "paternal",
     "people": [
-      "James Loughton Sr. (Geoff's 2× great-grandfather)"
+      "James Loughton Sr. (Geoff's 2× great-grandfather)",
+      "Alfred Hilton Kay (Geoff's grandfather)"
     ],
     "people_links": [
       {
@@ -21728,9 +21729,15 @@ window.HERITAGE_LOCATIONS = [
         "name": "James Loughton Sr.",
         "kinship": "Geoff's 2× great-grandfather",
         "branch": "paternal"
+      },
+      {
+        "id": "alfred_hilton_kay",
+        "name": "Alfred Hilton Kay",
+        "kinship": "Geoff's grandfather",
+        "branch": "paternal"
       }
     ],
-    "summary": "1901 Attleborough residence of LNWR locomotive fireman R. Loughton, steps from Lister's Attleborough Mills.",
+    "summary": "Attleborough street beside Lister's Mills: 1901 home of LNWR fireman R. Loughton (No. 84), and site of Lister Street Sub-Post Office where WWI veteran Alfred Hilton Kay walked every Wednesday from May to August 1919 (17 circular 'LISTER ST. NUNEATON' ink stamps on Certificate 492870) to collect his 6/10d. Royal Defence Corps disability pension.",
     "precision": "rooftop",
     "confidence": "[CONFIRMED]",
     "verified_by": "postcodes.io CV11 4NU + 1901 England Census",
