@@ -23785,5 +23785,83 @@ window.HERITAGE_LOCATIONS = [
         "branch": "paternal"
       }
     ]
+  },
+  {
+    "id": "mid_28_blucher_st_birmingham_donnaven",
+    "name": "28 Blucher Street (Holloway Head), Birmingham B1 1QJ",
+    "region": "Midlands (Northants, Warwicks, Leics & Notts)",
+    "lat": 52.47536,
+    "lon": -1.903884,
+    "branch": "paternal",
+    "people": [
+      "Elizabeth Smith / Donnaven (m. 1867)",
+      "James Nicholas Donnaven (1851–1907) — Inventor",
+      "Ada Maud (Donnaven) Gallagher (b. 1873)",
+      "Albert Nicholas Donovan (1877–1938)"
+    ],
+    "summary": "Final Birmingham family home of Irish roller-skate inventor James Nicholas Donnaven and Elizabeth (Smith) Donnaven — unlocked by TWO priceless handwritten letters from Elizabeth herself (16 November 1890 & 12 December 1890, Handbag #2 Wave 5), written just three to four months before Elizabeth passed away in Birmingham in Spring 1891 aged 39! From 28 Blucher Street (off Holloway Head), Elizabeth rejoiced over newborn granddaughter Marion Kay at 56 Hadfield Street, Harpurhey, reported 'Our Albert is going to buy it a bonnet next Saturday', worried that 'Dad has not had a full week this five weeks the engine keeps stopping', asked about 'Lever's Case' in Manchester, and lovingly invited poorly Annie and Baby home to Birmingham to be nursed ('our pillows are not feathers so suppose you bring one').",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.475360,-1.903884",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Nominatim Blucher Street Birmingham B1 1QJ + Elizabeth (Smith) Donnaven's original 16 Nov & 12 Dec 1890 letters ('28 Blucher St', Handbag #2 Wave 5)",
+    "audit_note": "28 Blucher Street, off Holloway Head / Bristol Street, central Birmingham B1 1QJ",
+    "people_links": [
+      {
+        "id": "elizabeth_smith_donnaven",
+        "name": "Elizabeth Smith",
+        "kinship": "Geoff's 2× great-grandmother",
+        "branch": "paternal"
+      },
+      {
+        "id": "james_nicholas_donnaven",
+        "name": "James Nicholas Donnaven",
+        "kinship": "Geoff's 2× great-grandfather",
+        "branch": "paternal"
+      },
+      {
+        "id": "ada_maud_donnaven_gallagher",
+        "name": "Ada Maud Gallagher",
+        "kinship": "Geoff's maternal great-aunt",
+        "branch": "paternal"
+      },
+      {
+        "id": "albert_nicholas_donovan",
+        "name": "Albert Nicholas Donovan",
+        "kinship": "Geoff's maternal great-uncle",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "nth_21_gladys_st_lightbowne_moston",
+    "name": "21 Gladys Street (off Lightbowne Road), Moston, Manchester M40 5HJ",
+    "region": "Northern England (Lancs, Cheshire & Yorks)",
+    "lat": 53.513755,
+    "lon": -2.185968,
+    "branch": "paternal",
+    "people": [
+      "Ada Maud (Donnaven) Gallagher (b. 1873)",
+      "James Richard Gallagher"
+    ],
+    "summary": "Edwardian family home of Ada Maud (Donnaven) Gallagher, husband Jack (James Richard Gallagher), and their children (including Molly & Bert) on Gladys Street, off Lightbowne Road, Moston — barely a mile from the Donnavens' 1890 home at 19 Paget Street! From here in January 1911 (Handbag #2 Wave 5), Maud wrote a lively four-page cross-written letter congratulating sister Eliza Ann on passing her 1910 Central Midwives Board exams ('I am glad you were successful in your exams'), recounting missing her Manchester excursion train in heavy fog when the Newton line blocked, getting portraits taken on Oldham Street, and promising to visit Nuneaton at Easter with daughter Molly.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.513755,-2.185968",
+    "precision": "neighborhood",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Nominatim Lightbowne Road Moston M40 5HJ + 1911 Manchester historic street records + Ada Maud Gallagher's original c.Jan 1911 letter ('21 Gladys Street, Lightbowne, Moston', Handbag #2 Wave 5)",
+    "audit_note": "Former Gladys Street terrace off Lightbowne Road, Moston, Manchester M40",
+    "people_links": [
+      {
+        "id": "ada_maud_donnaven_gallagher",
+        "name": "Ada Maud Gallagher",
+        "kinship": "Geoff's maternal great-aunt",
+        "branch": "paternal"
+      },
+      {
+        "id": "james_richard_gallagher",
+        "name": "James R. Gallagher",
+        "kinship": "Geoff's maternal great-uncle (by marriage)",
+        "branch": "paternal"
+      }
+    ]
   }
 ];
