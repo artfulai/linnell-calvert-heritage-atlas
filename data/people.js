@@ -5528,6 +5528,18 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/portraits/handbag15_1925_leeds_fielding_portrait.jpg",
         "caption": "WINIFRED'S HANDBAG (AUGUST 1925) · Glamour studio portrait by Fielding, Albion Place, Leeds inscribed 'To Dearest Aunty — Love, Lili [or Leli], August / 25' (unidentified Yorkshire/Manchester niece of Eliza Ann or Winifred's aunts)."
+      },
+      {
+        "src": "photos/portraits/handbag16_phillips_nottingham_leicester_woman_c1902.jpg",
+        "caption": "WINIFRED'S HANDBAG (c.1899–1908) · Cabinet card by Phillips & Co. (Market Place, Nottingham & New Walk, Leicester) — same young woman with velvet choker & fob watch as the matching couple portrait (No. 49654), awaiting family ID."
+      },
+      {
+        "src": "photos/portraits/handbag16_phillips_nottingham_leicester_couple_49654.jpg",
+        "caption": "WINIFRED'S HANDBAG (c.1899–1908, Neg. No. 49654) · Matching Phillips & Co. (Nottingham & Leicester) engagement/wedding couple portrait showing the same young woman (wearing a ring on her left ring finger) beside her seated partner."
+      },
+      {
+        "src": "photos/portraits/handbag16_cousins_bury_st_edmunds_cyclist_c1898.jpg",
+        "caption": "WINIFRED'S HANDBAG (c.1895–1903) · Cabinet card by G. S. Cousins (Bury St Edmunds, studio later destroyed by a 1915 Zeppelin raid) showing a young Victorian club cyclist in Norfolk tweed suit, patterned stockings, and winged-wheel cycling cap badge."
       }
     ],
     "locations": [
@@ -5959,6 +5971,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/handbag15_1915_mary_irene_kay_labour_cert.jpg",
         "caption": "PRIMARY LABOUR CERTIFICATE (26–27 MARCH 1915) · Board of Education Form 146a (1) exempting 13½-year-old Mary Irene Kay ('Aunt Queen', b. 9 Sep 1901) from Attleborough Council School, Nuneaton after five consecutive 350-attendance years."
+      },
+      {
+        "src": "photos/portraits/handbag16_queen_mary_irene_kay_dudley_c1915.jpg",
+        "caption": "HANDBAG DOSE 16 · Teenage studio portrait of Mary Irene ('Aunt Queen') Kay (c.1914–1916, age ~13–15) by Horace Dudley (63 Abbey Street, Nuneaton) — right around her March 1915 Labour Certificate."
       }
     ],
     "locations": [
@@ -5971,14 +5987,16 @@ window.HERITAGE_PEOPLE = [
       "eur_interlaken_grindelwald",
       "lon_54_chesterton_road_kensington",
       "mid_attleborough_council_school_nuneaton",
-      "mid_20_attleborough_rd"
+      "mid_20_attleborough_rd",
+      "mid_63_abbey_st_dudley"
     ],
     "bio": [
       "Born in East Retford on 9 September 1901 and employed at Lister's Mills in 1921, Mary Irene ('Aunt Queen / Queenie') married Edward ('Paddy') Wilkinson (1891–1974) in Nuneaton in 1928, living at 47 Beacon Road, Coventry in 1939 before relocating into brother [[frank_kay_uncle_frank|Frank]]'s Altrincham circle at 'The Cottage, Rear of Townfield Hall.'",
       "After co-administering sister [[marion_kay_perry|Marion]]'s estate in July 1960, Queenie jetted to Switzerland with [[maud_eleanor_kay|Aunt Nell]] and friend Nance (proven by the May 1960 Grossmünster stamp on her Interlaken/Grindelwald postcard to Paddy!). Paddy died on 4 January 1974 and Queenie on 1 April 1981 at 36 Willow Tree Road, Altrincham, leaving £46,673.",
       "Geoffrey's photo notes record how devoted Winifred and Queenie were — Winifred spoke on the telephone with Queenie in Altrincham every single day — and add the intriguing detail that singer Ronnie Hill worked for them at Altrincham (Ronnie Hill, 1911–1991, was a prominent BBC singer-composer who wrote the theme 'Here's Looking at You' for early BBC Television, alongside 1950s crooner Ronnie Hilton, born Adrian Hill).",
       "Addressed as \"Miss Polley Kay\" / \"Dear Polly\" in Aunt Emily Kay's July 1920 North Kensington letters (aged 18, acting as family correspondent while father Alfred was unable to write), and entered on 19 June 1920 (age 18, 1d./wk) in Marion's Liverpool Victoria family assurance book.",
-      "ORIGINAL 26–27 MARCH 1915 SCHOOL-LEAVING LABOUR CERTIFICATE (AGE 13½ — ATTLEBOROUGH COUNCIL SCHOOL): Preserved in sister [[winifred_kay|Winifred]]'s handbag is Mary Irene Kay's original Board of Education Form 146a (1) Schedule III 'Labour Certificate, No. 1 (a) (for total exemption after 13 years of age)' issued by the Borough of Nuneaton Education Committee. Certifying her birth on 9 September 1901 (Attleborough Rd, Nuneaton) and five consecutive years of 350+ attendances at Attleborough Council School, Nuneaton (Park Avenue, opened 1907) — signed by Nuneaton Town Clerk F. S. Clay (effective 27 March 1915) and Education Officer Henry A. Smith (dated 26 March 1915) — the certificate legally exempted 13½-year-old Queenie from school to enter wartime employment (Lister's Attleborough Mills). Three years later, father [[alfred_hilton_kay|Alfred Hilton Kay]]'s 11 August 1918 letter from Longbridge P.O.W. Camp affectionately names her 'Pol' ('I suppose Pol will have come home by the time you get this letter, I hope she is not upset, she won't have the suspense to endure, as we have')."
+      "ORIGINAL 26–27 MARCH 1915 SCHOOL-LEAVING LABOUR CERTIFICATE (AGE 13½ — ATTLEBOROUGH COUNCIL SCHOOL): Preserved in sister [[winifred_kay|Winifred]]'s handbag is Mary Irene Kay's original Board of Education Form 146a (1) Schedule III 'Labour Certificate, No. 1 (a) (for total exemption after 13 years of age)' issued by the Borough of Nuneaton Education Committee. Certifying her birth on 9 September 1901 (Attleborough Rd, Nuneaton) and five consecutive years of 350+ attendances at Attleborough Council School, Nuneaton (Park Avenue, opened 1907) — signed by Nuneaton Town Clerk F. S. Clay (effective 27 March 1915) and Education Officer Henry A. Smith (dated 26 March 1915) — the certificate legally exempted 13½-year-old Queenie from school to enter wartime employment (Lister's Attleborough Mills). Three years later, father [[alfred_hilton_kay|Alfred Hilton Kay]]'s 11 August 1918 letter from Longbridge P.O.W. Camp affectionately names her 'Pol' ('I suppose Pol will have come home by the time you get this letter, I hope she is not upset, she won't have the suspense to endure, as we have').",
+      "TEENAGE HORACE DUDLEY STUDIO PORTRAIT (c.1914–1916 — 63 ABBEY STREET, NUNEATON): Dose 16 of [[winifred_kay|Winifred]]'s handbag recovers a crisp Real Photo Postcard stamped 'PHOTO BY HORACE DUDLEY · Partners: H. H. & A. J. C. DUDLEY' capturing teenage Mary Irene ('Aunt Queen') with long flowing dark wavy hair right around the exact age (13½) of her March 1915 Attleborough Council School Labour Certificate — completing the WWI Horace Dudley Nuneaton sister series alongside [[beatrice_kay_cure|Beatrice]] and [[maud_eleanor_kay|Aunt Nell]]."
     ],
     "parents": [
       "alfred_hilton_kay",

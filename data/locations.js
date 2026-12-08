@@ -14740,6 +14740,7 @@ window.HERITAGE_LOCATIONS = [
       "Alfred Hilton Kay (Geoff's grandfather)",
       "Winifred Kay (Geoff's mother)",
       "Uncle Frank Kay ('OUR FRANK') (Geoff's uncle)",
+      "Aunt Queen Wilkinson (Geoff's aunt)",
       "Aunt Nell (Maud Eleanor Kay) (Geoff's aunt)",
       "Beatrice & Charles Cure (Geoff's aunt)"
     ],
@@ -14760,6 +14761,12 @@ window.HERITAGE_LOCATIONS = [
         "id": "frank_kay_uncle_frank",
         "name": "Uncle Frank Kay ('OUR FRANK')",
         "kinship": "Geoff's uncle",
+        "branch": "paternal"
+      },
+      {
+        "id": "mary_irene_kay",
+        "name": "Aunt Queen Wilkinson",
+        "kinship": "Geoff's aunt",
         "branch": "paternal"
       },
       {
