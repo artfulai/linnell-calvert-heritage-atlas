@@ -5633,6 +5633,22 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/portraits/handbag15_sharp_couple_rppc_c1920.jpg",
         "caption": "BEST GUESS CANDIDATE (c.1918–1922) · Crisp studio postcard couple from Winifred Kay’s handbag (moustached gentleman in tweed suit & woman in crocheted white blouse). The seated woman carries unmistakable Donnaven eyes, nose, and smile lines (aged ~35–45 in c.1920), pointing to one of Eliza Ann’s married sisters & husband — led by Florence Hill (Donnaven) Parkinson (b. 1882) & John William Parkinson (m. 1908) or Ada Maud (Donnaven) Gallagher (b. 1873) & James Richard Gallagher (with the moustached gentleman closely echoing the older uncle on the far right of Uncle Frank’s wedding group)."
+      },
+      {
+        "src": "photos/clippings/handbag20_1922_winnie_report_dec1922.jpg",
+        "caption": "HANDBAG DOSE 20 · Nuneaton High School for Girls Report Card (Term Ending Dec. 19, 1922) for 17-year-old 'Winnie Kay' (Form VB): 1st in English Literature (77%), 2nd in Geography, 3rd in Drawing, 4th in Exams, 0 absences/lates — signed by Headmistress Miss Muriel Davies."
+      },
+      {
+        "src": "photos/clippings/handbag20_1923_winnie_report_mar1923.jpg",
+        "caption": "HANDBAG DOSE 20 · Nuneaton High School for Girls Report Card (March 28, 1923, Form VB): climbing to 3rd of 22 (72%), featuring French teacher M. Barfield's priceless note ('She is very childish for her age, but her work has improved this term') and Headmistress Muriel Davies's call to 'sacrifice herself for the sake of her house'."
+      },
+      {
+        "src": "photos/clippings/handbag20_1922_winnie_report_env_front.jpg",
+        "caption": "HANDBAG DOSE 20 · Original Nuneaton High School for Girls report envelope addressed to 'Mr. A. H. Kay, 20 Attleborough Road, Nuneaton'."
+      },
+      {
+        "src": "photos/clippings/handbag20_1922_winnie_report_env_sums.jpg",
+        "caption": "HANDBAG DOSE 20 · Reverse of Winnie's school report envelope bearing Alfred Hilton Kay's pencilled £5 budget calculation (£3 15s. 0d. + 3/7 + 3/7½ + 12/6 = £4 14s. 8½d., leaving 5/3½ change)."
       }
     ],
     "locations": [
@@ -5650,7 +5666,8 @@ window.HERITAGE_PEOPLE = [
       "mid_38_oaston_rd_nuneaton",
       "sw_larkhill_29_camp",
       "lon_17_new_bridge_st_edbook",
-      "mid_singer_abbey_st_nuneaton"
+      "mid_singer_abbey_st_nuneaton",
+      "mid_nuneaton_high_school_for_girls"
     ],
     "bio": [
       "Youngest of [[alfred_hilton_kay|Alfred Hilton Kay]] and [[eliza_ann_donnaven|Eliza Ann Donnaven]]'s seven children, Winifred's extraordinary photo album brings interwar Nuneaton vividly alive: parasols in 1921, lawn tennis on the grounds of Gothic Revival Weddington Castle in 1923 (razed five years later), charabanc excursions, Higham Grange outings, and amateur pantomimes!",
@@ -5659,7 +5676,8 @@ window.HERITAGE_PEOPLE = [
       "A second trove from Winifred's handbag widened the portrait dramatically: the 13–14 December 1887 Warrington-to-Retford postal cover mailed thirteen days before grandfather Hilton's death; the engraved 'Office of the Board of Aldermen, No. 8 City Hall, City of New York' envelope that originally held her parents' newly discovered 18 October 1889 New York City Hall marriage certificate (officiated by Alderman Cornelius Flynn while Alfred, Eliza Ann & Uncle Robert lived in Astoria, Queens!); Lister & Co.'s 19 December 1916 wartime Christmas card and colour Manningham Mills trade card; the 1917 Larkhill Camp envelope unveiling father Alfred's voluntary WWI service as Private 13572 in the 253rd Royal Defence Corps; and three early Nuneaton Real-Photograph Postcards from Horace Dudley's 63 Abbey Street studio preserving teenage Aunt Nell, young Uncle Frank, and their sister.",
       "A third handbag packet brought Winifred's childhood world into touching focus: Eliza Ann Curnock's 22 May 1906 Buxton letter (sending winter gifts around five-month-old Winifred's December 1905 birth to 53 Victoria Street, Nuneaton); mother Eliza Ann's 1918–1919 £6 Educational Book Company receipts paying off Arthur Mee's 8-volume Children's Encyclopaedia when Winifred was thirteen; a Horace Dudley Royal Warwickshire Regiment portrait (strongest candidate for father Alfred in WWI uniform); and a 3 October 1917 Salisbury Plain farewell postcard signed 'Your Old Pal, Tom O'Connor' by three 2nd Australian Division diggers.",
       "HANDBAG ARCHIVE DOSE 5 (1912–1928): Also nestled inside Winifred's handbag were Mary Curnock's 12 August 1920 Epping letter sending Alfred his £25 7s. 2d. legacy and offering to return Cousin Eliza Ann Curnock's Electro-Silver Tea Tray to Eliza Ann Kay (naming Rochdale first cousins James Spencer & Sarah Esther Kay), sister [[marion_kay_perry|Marion]]'s two National Health Insurance Record Cards starting on Day One of the 1911 Act (15.7.12, 313/313 perfect weeks 1917–23), and brother [[frank_kay_uncle_frank|Frank Kay]]'s Liverpool Victoria sibling Funeral Expenses book opened 5 April 1924 (listing 18-year-old Winifred beside all five siblings just two days before their father Alfred died at Lister's Mills!).",
-      "HANDBAG DOSE 14 (1888–1924): Preserved inside Winifred's handbag alongside the earlier treasures were (1) mother [[eliza_ann_donnaven|Eliza Ann]]'s 3 October 1910 Central Midwives Board examination fee receipt (No. 11908, £1 1s. 0d.); (2) father [[alfred_hilton_kay|Alfred]]'s 10 April 1924 £12 13s. 0d. funeral bill from sister [[beatrice_kay_cure|Beatrice]]'s in-laws at Summers & Sons (107 Attleborough Road, Partners C. Cure & Wm. Summers); (3) Cousin [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]]'s 6-page 28 January 1888 lifetime buy-back promise over the pre-1588 Heywood land (plus 24 Jan Welshpool cover); and (4) an uncaptioned oval-mounted WWI soldier portrait in winter snow beside a corrugated-iron hut wearing a 5-pocket mounted leather bandolier, right-arm brassard, and round wreath-and-crown cap badge (Royal Engineers / RASC style — candidate for brother-in-law [[charles_cure_sr|Charles Cure Jr.]] or a wartime family friend, for family review)."
+      "HANDBAG DOSE 14 (1888–1924): Preserved inside Winifred's handbag alongside the earlier treasures were (1) mother [[eliza_ann_donnaven|Eliza Ann]]'s 3 October 1910 Central Midwives Board examination fee receipt (No. 11908, £1 1s. 0d.); (2) father [[alfred_hilton_kay|Alfred]]'s 10 April 1924 £12 13s. 0d. funeral bill from sister [[beatrice_kay_cure|Beatrice]]'s in-laws at Summers & Sons (107 Attleborough Road, Partners C. Cure & Wm. Summers); (3) Cousin [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]]'s 6-page 28 January 1888 lifetime buy-back promise over the pre-1588 Heywood land (plus 24 Jan Welshpool cover); and (4) an uncaptioned oval-mounted WWI soldier portrait in winter snow beside a corrugated-iron hut wearing a 5-pocket mounted leather bandolier, right-arm brassard, and round wreath-and-crown cap badge (Royal Engineers / RASC style — candidate for brother-in-law [[charles_cure_sr|Charles Cure Jr.]] or a wartime family friend, for family review).",
+      "HANDBAG DOSE 20 — NUNEATON HIGH SCHOOL FOR GIRLS REPORT CARDS (DEC 1922 & MAR 1923): Preserved inside her father's turquoise-addressed school envelope ('Mr. A. H. Kay, 20 Attleborough Road, Nuneaton', whose back carries Alfred's pencilled £5 note budget: £3 15s. 0d. term fees + 3/7 + 3/7½ + 12/6 = £4 14s. 8½d., leaving 5/3½ change!) are two priceless original Form VB report cards for 17-year-old 'Winnie Kay' signed by Headmistress Miss Muriel Davies, M.A. (Newnham College, Cambridge & England international hockey player, Headmistress 1920–26). In December 1922 (Term 72%, 5th of 22; Exam 53%, 4th of 21; 0 absences, 0 lates), Winnie placed 1st in the entire class in English Literature & Composition (77%, U. M. Edmonds), 2nd in Geography (59%), 3rd in Drawing (50%: 'Good if Winnie were more careful'), 7th in History ('Winnie has taken an intelligent interest in her work, & done well'), and 'Very good' in Gymnastics! By March 28, 1923 (0 absences, 0 lates), she climbed to 3rd overall in Form VB (72%) while drawing two unforgettable 1923 schoolroom notes: French mistress M. Barfield wrote 'She is very childish for her age, but her work has improved this term', and Headmistress Muriel Davies advised: 'She has worked well, but must make more effort with mathematics. She should be willing to sacrifice herself for the sake of her house.'"
     ],
     "parents": [
       "alfred_hilton_kay",
@@ -5880,6 +5898,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/handbag19_1917_frank_crawshawbooth_env.jpg",
         "caption": "HANDBAG DOSE 19 · Original November 1917 George V 1d scarlet envelope addressed in Frank Kay's own neat hand to 'Mrs. E A Kay, 20 Attleboro Rd, Nuneaton'."
+      },
+      {
+        "src": "photos/clippings/handbag20_1914_curnock_p23_frank_bravery.jpg",
+        "caption": "HANDBAG DOSE 20 (6 FEB 1914) · 80-year-old Cousin Eliza Ann Curnock writing from Ryecroft, Buxton to applaud young Frank Kay's Coton marl-pit drowning rescue ('proud of your Son's bravery, it was a good thing that he had learned to swim & so was successful')."
       }
     ],
     "locations": [
@@ -5922,7 +5944,8 @@ window.HERITAGE_PEOPLE = [
       "THREE OVERNIGHT HEROIC & BUSINESS DISCOVERIES: (1) Aged ~18 in Nov–Dec 1913 (Birmingham Mail 22 Nov & Midland Counties Tribune 12 Dec 1913 p. 4), young Frank Kay dived into a water-filled Coton sand/marl-pit to rescue a drowning child (spoiling his brand-new suit!), winning the Royal Humane Society vellum certificate and 15s. at Nuneaton Town Council. (2) Official War Office Weekly Casualty List (17 Sep 1918, p. 24, War Office Daily List of 12 Sep) prints 'WOUNDED — ROYAL ENGINEERS: Kay 334895 Pnr. F. (Nuneaton)', corroborating his 10 Aug 1918 gas-blinded postcard (TNA WO 372/11/98423). (3) Adopted as Conservative Parliamentary candidate for Farnworth in Oct 1948 (Midland Counties Tribune, 8 Oct 1948, p. 1), serving as Chairman & MD of Frank Kay Ltd., Townfield Hall Hotel (Altrincham), Brearley's (Ice Cream) Ltd., AND brother Fred's Frederick Kay (Engineering) Ltd. of London — while mailing annual £5 5s. Christmas gifts (1945–49) to Nuneaton's Poor Children's Boot Fund!",
       "1950 PARLIAMENTARY CANDIDATE, FIVE-COMPANY EMPIRE & £46,166 FORTUNE: Registered at birth in Ashton-under-Lyne (Q2 1895 8D/511, MMN Donnaren/Donnaven; 1939 Register at 5 Milwain Drive, Sale, Stockport: \"Director, Property Repair Co. Ltd.\"), Frank married Elsie Gregory in Q2 1925 (Foleshill 6D/1367), raising sons [[frank_clifton_kay|Clifton]] (b. 8 Dec 1934) and [[garth_kay|Garth]] (b. Q4 1939) at \"The Hawthorns\", 48 Heaton Moor Road, Stockport. As profiled in the Midland Counties Tribune (8 Oct 1948, p. 1), Frank rose to become Chairman and Managing Director of FIVE companies: Frank Kay Ltd. (14 Wilmslow Rd, Withington), Walton’s Property Repairing Ltd., Jervis’s Ltd. (Townfield Hall Hotel, Altrincham), Brearley’s (Ice Cream) Ltd., AND his adopted brother Uncle Fred’s Frederick Kay (Engineering) Ltd. of London! In the 23 February 1950 General Election, Frank stood as Conservative Parliamentary Candidate for Farnworth against the sitting Labour Cabinet Minister of Education, Rt. Hon. George Tomlinson, polling 14,266 votes and cutting Tomlinson’s majority from 13,892 to 11,109 (Stockport County Express, 2 Mar 1950). Two years after Elsie’s December 1945 passing, Frank married his longtime 14 Wilmslow Road company bookkeeper [[millicent_mallard_kay|Millicent Mallard]] (Q3 1947 Manchester 10E/727), retired with her to \"Withington\", Farnholme Gardens, Moorland Road, Poulton-le-Fylde, and died 28 July 1968 aged 73 leaving £46,166 (1969 Probate Calendar).",
       "11 AUGUST 1918 CANADIAN HOSPITAL UPDATE (FATHER'S LONGBRIDGE P.O.W. CAMP LETTER): On Sunday 11 August 1918 — the day after Frank dictated his gas-blinded Field Service Postcard — father [[alfred_hilton_kay|Alfred Hilton Kay]] wrote home from Longbridge P.O.W. Camp relieved to hear Frank was improving inside a Canadian Hospital in France ('some of our men who have been there... say it is very likely in Boulogne & that he will soon be in England, it is a very good hospital'), adding across the packet wrapper: 'Should be glad if only a card signed by him.'",
-      "HANDBAG DOSE 19 — 20 NOVEMBER 1917 CRAWSHAWBOOTH LETTER (918 BURNLEY ROAD & C.P.A. TRIBUNAL EXTENSION): Nine months before Pioneer Frank Kay (334895, RE Special Brigade) was gas-blinded in France, Winifred's handbag preserved Frank's own three-page cursive letter and George V 1d scarlet envelope addressed to 'Mrs. E A Kay, 20 Attleboro Rd, Nuneaton' from his Rossendale lodgings at '918 Burnley Rd, Crawshawbooth, Nr Manchester' (BB4 8QL — literally 300 yards down Burnley Road from the Calico Printers' Association's Love Clough Print Works where he trained as a textile chemist!). Dated 'Tues Nov 20/17', 22-year-old Frank thanks mother Eliza Ann for her parcel and reports his latest Military Service Tribunal deferral: \"I am off until Dec 3rd so that's another fortnight anyway & the firm are still trying for a further extention. I am going to start work again tomorrow morning.\" Requesting handkerchiefs, starched collars, another pair of working socks, his other white shirt, and under vest (\"If I get off for a longer period I can do with the whole lot but in any case I shall be home for New Year & so I shall have to manage until then. Well, of course everybody is surprised & all the rest of it but they will get over it\"), he signs 'your loving Son Frank' and closes with a mischievous brotherly postscript: \"Ask Woody if those photographs have come yet. Beg pardon, Hilda, sorry. — F\"."
+      "HANDBAG DOSE 19 — 20 NOVEMBER 1917 CRAWSHAWBOOTH LETTER (918 BURNLEY ROAD & C.P.A. TRIBUNAL EXTENSION): Nine months before Pioneer Frank Kay (334895, RE Special Brigade) was gas-blinded in France, Winifred's handbag preserved Frank's own three-page cursive letter and George V 1d scarlet envelope addressed to 'Mrs. E A Kay, 20 Attleboro Rd, Nuneaton' from his Rossendale lodgings at '918 Burnley Rd, Crawshawbooth, Nr Manchester' (BB4 8QL — literally 300 yards down Burnley Road from the Calico Printers' Association's Love Clough Print Works where he trained as a textile chemist!). Dated 'Tues Nov 20/17', 22-year-old Frank thanks mother Eliza Ann for her parcel and reports his latest Military Service Tribunal deferral: \"I am off until Dec 3rd so that's another fortnight anyway & the firm are still trying for a further extention. I am going to start work again tomorrow morning.\" Requesting handkerchiefs, starched collars, another pair of working socks, his other white shirt, and under vest (\"If I get off for a longer period I can do with the whole lot but in any case I shall be home for New Year & so I shall have to manage until then. Well, of course everybody is surprised & all the rest of it but they will get over it\"), he signs 'your loving Son Frank' and closes with a mischievous brotherly postscript: \"Ask Woody if those photographs have come yet. Beg pardon, Hilda, sorry. — F\".",
+      "HANDBAG DOSE 20 — 80-YEAR-OLD COUSIN ELIZA ANN CURNOCK APPLAUDS HIS 1913 RESCUE (6 FEB 1914): Two months after 18-year-old Frank received his Royal Humane Society vellum certificate for rescuing a drowning child from a Coton marl-pit (Nov–Dec 1913), his elderly wealthy cousin [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]] wrote warmly from Ryecroft, Buxton on 6 February 1914 to mother Eliza Ann Kay: \"I am sure you will have felt proud of your Son's bravery, it was a good thing that he had learned to swim & so was successful. I trust he will go on well in the future.\""
     ],
     "parents": [
       "alfred_hilton_kay",
@@ -6000,6 +6023,18 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/handbag13_1929_marion_pioneer_life_receipt.jpg",
         "caption": "WINIFRED'S HANDBAG ARCHIVE · Pioneer Life Assurance Co. Ltd. (67 Dale St, Liverpool; telegraphic address 'FRUGALITY') annual Ordinary-Branch receipt for Miss M. E. Kay (Policy O.D. 1026566, £4 7s. 4d., 15 Mar 1929, Agent Alf Jackson)."
+      },
+      {
+        "src": "photos/clippings/handbag20_1925_marion_pioneer_receipt.jpg",
+        "caption": "HANDBAG DOSE 20 · Pioneer Life Assurance Co. Ltd. Ordinary-Branch receipt (Policy O.D. 1026566, £4 7s. 4d.) paid 31 March 1925 by 'MISS M. E. KAY', signed by Agent Alf Jackson across an embossed blue 2d Inland Revenue stamp."
+      },
+      {
+        "src": "photos/clippings/handbag20_1926_marion_pioneer_receipt.jpg",
+        "caption": "HANDBAG DOSE 20 · Pioneer Life Assurance receipt (O.D. 1026566, £4 7s. 4d.) paid 6 April 1926 ('6/4/1926'), with Agent Alf Jackson's '10 Marllow [Marlborough] Rd' notation at the bottom right."
+      },
+      {
+        "src": "photos/clippings/handbag20_1927_marion_pioneer_receipt.jpg",
+        "caption": "HANDBAG DOSE 20 · Pioneer Life Assurance receipt (O.D. 1026566, £4 7s. 4d., No. 200) paid 12 April 1927 by 'MISS M. E. KAY'."
       }
     ],
     "locations": [
@@ -6021,7 +6056,8 @@ window.HERITAGE_PEOPLE = [
       "Payer of Miss M. E. Kay's 1917–1933 Liverpool Victoria family book (taking over from mother Eliza Ann after Eliza's 13 January 1929 death — when the original 1923–27 11d./wk book paid by Mrs E. Kay dropped to 8d./wk; weekly shillings continued across Oct 1930–Sep 1931 on Folio 49 with zero arrears) and recipient of Agent Matthew Pattison's 31 Aug 1933 (10 policies, 3 books) and 22 Aug 1935 Form 284a receipts.",
       "Also preserved in Winifred's handbag is Marion's Michaelmas 1931 Commercial Union Assurance Co. Ltd. (formerly Liverpool Victoria Insurance Corp.) Fire Renewal Receipt (No. 645, Policy E14240301, paid 1 Oct 1931: £150 sum insured, 3/- annual premium), signed by longtime Atherstone-born Nuneaton insurance collector Charles Everitt (1870–1942, 12 Earls Road).",
       "NINE UNBROKEN YEARS — 470 OUT OF 470 WEEKLY STAMPS & THE 20 → 8 ATTLEBOROUGH ROAD MOVE (JULY 1923 – 4 JULY 1926): A third original National Health Insurance Member's Record Card from [[winifred_kay|Winifred]]'s handbag (Liverpool Victoria Approved Society No. AS/110800, Nuneaton Agent John Morris, 9d./week) extends Marion's flawless work record across three more full contribution years: 53 weeks ending 6 July 1924 (27+26 — not missing a single stamp even the week father [[alfred_hilton_kay|Alfred]] died suddenly at Lister's Mills on 7 April 1924!), 52 weeks ending 5 July 1925 (26+26), and 52 weeks ending 4 July 1926 (26+26, right through the May 1926 General Strike), every half-year initialled 'J.M.' with Arrears Penalty: Nil. Together with her 1917–1923 cards (313/313), Marion logged 470 out of 470 consecutive weekly stamps across nine full years (July 1917 – July 1926)! Best of all, the card's front shows '20' struck through in ink and replaced with '8 Attleboro Road, Nuneaton' — direct contemporaneous proof of the widow Eliza Ann & Marion household downsizing down the street after Alfred's death.",
-      "THE SECRET BEHIND MARION'S £11,414 ESTATE — PIONEER LIFE ASSURANCE ORDINARY-BRANCH SAVINGS (1929–1930): Two crisp annual renewal receipts from The Pioneer Life Assurance Company, Limited (67 Dale Street, Liverpool — telegraphic address 'FRUGALITY, LIVERPOOL', with embossed blue 2d Inland Revenue stamps, Policy No. O.D. 1026566, Agent Alf Jackson) plus a National Amalgamated Approved Society (Euston Square, Form 391) receipt envelope ('Miss Marion Kay Receipt') prove Marion was quietly investing £4 7s. 4d. every March (paid 5/4/1929 & 8 April 1930 — nearly a month's factory wages!) into an Ordinary-Branch life/endowment savings policy on top of her weekly Liverpool Victoria books."
+      "THE SECRET BEHIND MARION'S £11,414 ESTATE — PIONEER LIFE ASSURANCE ORDINARY-BRANCH SAVINGS (1929–1930): Two crisp annual renewal receipts from The Pioneer Life Assurance Company, Limited (67 Dale Street, Liverpool — telegraphic address 'FRUGALITY, LIVERPOOL', with embossed blue 2d Inland Revenue stamps, Policy No. O.D. 1026566, Agent Alf Jackson) plus a National Amalgamated Approved Society (Euston Square, Form 391) receipt envelope ('Miss Marion Kay Receipt') prove Marion was quietly investing £4 7s. 4d. every March (paid 5/4/1929 & 8 April 1930 — nearly a month's factory wages!) into an Ordinary-Branch life/endowment savings policy on top of her weekly Liverpool Victoria books.",
+      "HANDBAG DOSE 20 — COMPLETE 1925–1930 PIONEER LIFE SAVINGS CHAIN (O.D. 1026566): Three earlier embossed-2d-stamp annual renewal receipts for Marion's Ordinary-Branch Pioneer Life Assurance policy (No. O.D. 1026566, £4 7s. 4d. due 15 March annually, signed by Nuneaton Agent Alf Jackson — who jotted '10 Marllow [Marlborough] Rd' at the foot of the 1926 receipt) — paid 31 March 1925, 6 April 1926, and 12 April 1927 — join the 1929 and 1930 receipts to prove Marion launched this disciplined savings policy within months of her father Alfred's April 1924 death."
     ],
     "parents": [
       "alfred_hilton_kay",
@@ -11953,6 +11989,18 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/handbag17_1879_eliza_nuttall_letter_to_alfred.jpg",
         "caption": "MAIDEN-NAME AUTOGRAPH (13 NOVEMBER 1879) · Signed 'Your affte. Cousin, Eliza A. Nuttall' to 15-year-old Alfred Hilton Kay before her marriage to Rev. George Curnock."
+      },
+      {
+        "src": "photos/clippings/handbag20_1914_curnock_p23_frank_bravery.jpg",
+        "caption": "HANDBAG DOSE 20 (6 FEB 1914 · RYECROFT, BUXTON) · 80-year-old Cousin Eliza Ann Curnock praising young Frank Kay's Royal Humane Society drowning rescue ('I am sure you will have felt proud of your Son's bravery, it was a good thing that he had learned to swim') and signing 'E. A. Curnock — 80 yrs. old.'"
+      },
+      {
+        "src": "photos/clippings/handbag20_1914_curnock_p1_ryecroft.jpg",
+        "caption": "HANDBAG DOSE 20 · Page 1 of Eliza Ann Curnock's embossed 'RYECROFT, BUXTON.' letter dated '6th 2nd 14' to 'Dear Mrs Kay'."
+      },
+      {
+        "src": "photos/clippings/handbag20_1914_curnock_env_20_attleborough.jpg",
+        "caption": "HANDBAG DOSE 20 · February 1914 George V 1d scarlet envelope from Ryecroft, Buxton to 'Mrs Kay, 20, Attleborough Road, Nuneaton, Warwickshire'."
       }
     ],
     "locations": [
@@ -11987,7 +12035,8 @@ window.HERITAGE_PEOPLE = [
       "28 JANUARY 1888 LIFETIME BUY-BACK LETTER (6 PAGES) & 24 JANUARY WELSHPOOL COVER: Dose 14 completes the four-letter January–February 1888 Heywood legal drama! After Alfred failed to answer her 21 January and 24 January ('WELSHPOOL B JA 24 88') letters, she instructed Manchester solicitor Alfred Grundy on Thursday 26 January to convey Robert's share alone — only for Grundy to write back Saturday morning 28 January threatening a compulsory mortgagee sale of BOTH shares ('I still think the best plan will be for me (A.G.) to sell to you as Mortgagee both shares'), observing that Grundy 'does not know you at all, what your position is, or what your habits are.' To shield Alfred from compulsory foreclosure, Eliza Ann enclosed her full schedule of rents and claims (noting Nov 1884 half-year expenses of £10 4s. 7d.), matched Robert's £110 cash payout over the £400 mortgage, and gave Alfred a remarkable written promise: 'I will promise you that you shall have the share back again at any time during my life, when you wish to redeem it — at what it shall cost me now, with any Interest that I may be out of pocket in the meantime' — closing firmly: 'Write as soon as you can. Don't treat me with contemptuous silence, an answer either way will oblige me.' Four days later (1 February 1888), Alfred said yes and she telegraphed Grundy to complete the purchase.",
       "Contemporary press obituaries illuminate both Eliza Ann and her husband Rev. George Curnock's remarkable public standing. Following George's death on 20 July 1887 (Herts Advertiser 23 Jul 1887, p. 5), St Albans mourned its beloved four-year Wesleyan minister and Precentor of the Wesleyan Conference. Thirty years later, the Buxton Herald (17 Oct 1917, p. 4) reported Eliza Ann's death on 15 October 1917 aged 81, celebrating her as a long-serving Wesleyan Circuit Stewardess ('a position not often held by a lady') and President of the local British Women's Temperance Association; she was brought home to Lancashire for burial at Heywood Cemetery on 18 October 1917, with her step-grandson Rev. Eric Waterhouse, M.A., B.D., assisting at the graveside.",
       "PARENTS & 1790 KAY LINK SOLVED: Original 1871 Broughton Census scan (RG10/4015 f.92 p.16) proves Eliza A. Nuttall (37, Unmarried Freeholder, b. Birtle-cum-Bamford) was a Nuttall by birth — daughter of [[thomas_betty_nuttall_bury|Thomas & Betty Nuttall]] of Barn Fold, Bury (adult bap. 22 Aug 1852) and granddaughter of Robert Nuttall & Susey Kay (married 4 Jan 1790 Bury)!",
-      "13 NOVEMBER 1879 MAIDEN-NAME LETTER TO 15-YEAR-OLD ALFRED: Preserved for over 145 years inside Winifred's handbag is Eliza Ann's earliest known letter — written while still unmarried and signed 'Your affte. Cousin, Eliza A. Nuttall' (confirming her maiden surname directly in her own hand before her 1880s marriage to Rev. George Curnock!) — praising 15-year-old [[alfred_hilton_kay|Alfred Hilton Kay]]'s fine penmanship as he began in business ('Work hard, be steady, fear God & you will prosper')."
+      "13 NOVEMBER 1879 MAIDEN-NAME LETTER TO 15-YEAR-OLD ALFRED: Preserved for over 145 years inside Winifred's handbag is Eliza Ann's earliest known letter — written while still unmarried and signed 'Your affte. Cousin, Eliza A. Nuttall' (confirming her maiden surname directly in her own hand before her 1880s marriage to Rev. George Curnock!) — praising 15-year-old [[alfred_hilton_kay|Alfred Hilton Kay]]'s fine penmanship as he began in business ('Work hard, be steady, fear God & you will prosper').",
+      "HANDBAG DOSE 20 — 6 FEBRUARY 1914 RYECROFT LETTER ('80 YRS. OLD') PRAISING FRANK'S BRAVERY: Writing on embossed 'RYECROFT, BUXTON.' stationery on 6 February 1914 ('6th 2nd 14', George V 1d cover to 'Mrs Kay, 20, Attleborough Road, Nuneaton, Warwickshire') — barely two months after 18-year-old [[frank_kay_uncle_frank|Frank Kay]] received the Royal Humane Society vellum certificate for rescuing a drowning child from a Coton marl-pit (Nov–Dec 1913) — Cousin Eliza Ann warmly applauded him: \"I am sure you will have felt proud of your Son's bravery, it was a good thing that he had learned to swim & so was successful. I trust he will go on well in the future.\" After noting a winter illness and chill ('my age is against me being very active or venturesome'), she signed off with her exact age: 'Yours sincerely, E. A. Curnock — 80 yrs. old.' — locking her birth tightly to 1833/early 1834!"
     ],
     "sources": [
       {
@@ -12316,7 +12365,12 @@ window.HERITAGE_PEOPLE = [
       "lon_54_chesterton_road_kensington",
       "nth_retford_victoria"
     ],
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/portraits/handbag20_1897_mountfort_birmingham_front.jpg",
+        "caption": "BEST GUESS CANDIDATE (15 FEB 1897 · BIRMINGHAM · HANDBAG DOSE 20) · Arnold G. Mountfort ('X RAYS STUDIO, 536 Coventry Road, Small Heath, Birmingham', pencilled 'No. 15 2 97', top initials 'F K' / 'E K') — strong candidate portrait for theatrical 17-year-old Eleanor ('Nellie') Kay (b. 1880, professional Actress in 1901) or 15-year-old Birmingham-raised Florence Hill Donnaven (b. 1882)."
+      }
+    ],
     "bio": [
       "Uncovered via Findmypast's 1901, 1911 & 1921 Censuses while decoding Aunt [[emily_coulter_kay|Emily Kay]]'s July 1920 letters from 54 Chesterton Road, W10, these three younger siblings of [[annie_kay_1879|Annie Kay]] (1879) were [[winifred_kay|Winifred]] and [[marion_kay_perry|Marion]]'s London first cousins!",
       "ELEANOR 'NELLIE' KAY (b. 1880): Recorded on the 1901 Census at 20 Wyleu Street, Honor Oak Park, Lewisham as a 20-year-old professional 'Actress'!",
@@ -17612,6 +17666,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/portraits/handbag15_sharp_couple_rppc_c1920.jpg",
         "caption": "BEST GUESS CANDIDATE (c.1918–1922) · Crisp studio postcard couple from Winifred Kay’s handbag (moustached gentleman in tweed suit & woman in crocheted white blouse). The seated woman carries unmistakable Donnaven eyes, nose, and smile lines (aged ~35–45 in c.1920), pointing to one of Eliza Ann’s married sisters & husband — led by Florence Hill (Donnaven) Parkinson (b. 1882) & John William Parkinson (m. 1908) or Ada Maud (Donnaven) Gallagher (b. 1873) & James Richard Gallagher (with the moustached gentleman closely echoing the older uncle on the far right of Uncle Frank’s wedding group)."
+      },
+      {
+        "src": "photos/portraits/handbag20_1897_mountfort_birmingham_front.jpg",
+        "caption": "BEST GUESS CANDIDATE (15 FEB 1897 · BIRMINGHAM · HANDBAG DOSE 20) · Striking cabinet card by famed Birmingham portrait painter Arnold G. Mountfort ('X RAYS STUDIO, 536 Coventry Road, Small Heath, Birmingham', active 1896–1900; pencilled 'No. 15 2 97' on back, inked 'F K' / 'E K' at top) showing a dark-eyed teenage girl (~15–18) in a pleated-ribbon hat and white fur boa. Leading candidates in 1897 Birmingham: Eliza Ann's youngest sister Florence Hill Donnaven (b. 1882, aged 15 in Feb 1897 — whose parents lived in Birmingham!) or Alfred's theatrical niece Eleanor ('Nellie') Kay (b. 1880, aged 17 in 1897, recorded as a professional Actress in 1901)."
+      },
+      {
+        "src": "photos/clippings/handbag20_1897_mountfort_birmingham_back.jpg",
+        "caption": "HANDBAG DOSE 20 (FEB 1897) · Reverse of Arnold G. Mountfort's 'X RAYS STUDIO, 536 Coventry Road, Small Heath, Birmingham' cabinet card showing faint pencil date/negative 'No. 15 2 97'."
       }
     ],
     "locations": [],

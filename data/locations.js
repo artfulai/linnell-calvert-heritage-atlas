@@ -23531,5 +23531,31 @@ window.HERITAGE_LOCATIONS = [
         "branch": "paternal"
       }
     ]
+  },
+  {
+    "id": "mid_nuneaton_high_school_for_girls",
+    "name": "Nuneaton High School for Girls (Leicester Road — now Etone College), Nuneaton CV11 6AA",
+    "region": "Midlands (Northants, Warwicks, Leics & Notts)",
+    "lat": 52.526144,
+    "lon": -1.458135,
+    "branch": "paternal",
+    "people": [
+      "Winifred Kay / Linnell (Geoff's mother)"
+    ],
+    "summary": "Secondary grammar school attended by Geoff's mother Winifred ('Winnie') Kay! Two original Form VB report cards preserved in Winifred's handbag (Dec. 19, 1922 & March 28, 1923, signed by Newnham-educated Headmistress & England hockey player Miss Muriel Davies, M.A., Headmistress 1920–26) show 17-year-old Winnie finishing 1st in English Literature (77%), 2nd in Geography, 3rd in Drawing, and climbing to 3rd overall in Form VB with zero absences and zero lates — alongside her father Alfred's pencilled £5 term-fee budget on the reverse of the school envelope (£3 15s. 0d. + 3/7 + 3/7½ + 12/6 = £4 14s. 8½d., leaving 5/3½ change) and French mistress M. Barfield's immortal verdict: 'She is very childish for her age, but her work has improved this term.'",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.526144,-1.458135",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Postcodes.io CV11 6AA + Original Dec 1922 & Mar 1923 Nuneaton High School for Girls report cards (Handbag Dose 20)",
+    "canonical_url": "https://api.postcodes.io/postcodes/CV116AA",
+    "audit_note": "Former Nuneaton High School for Girls (opened 1910, now Etone College), Leicester Road, Nuneaton CV11 6AA",
+    "people_links": [
+      {
+        "id": "winifred_kay",
+        "name": "Winifred Kay / Linnell",
+        "kinship": "Geoff's mother",
+        "branch": "paternal"
+      }
+    ]
   }
 ];
