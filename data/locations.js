@@ -6883,15 +6883,16 @@ window.HERITAGE_LOCATIONS = [
     "id": "lon_2_mead_place",
     "name": "2 Mead Place, Lambeth, London SE1",
     "region": "London & Greater London",
-    "lat": 51.49872,
-    "lon": -0.1112,
+    "lat": 51.49738,
+    "lon": -0.11104,
     "people": [
       "G. B. Sowerby I (Tessa's 3× great-grandfather)",
       "G. B. Sowerby II (Tessa's 2× great-grandfather)",
       "James Sowerby (Tessa's 4× great-grandfather)",
-      "Anne de Carle (Tessa's 4× great-grandmother)"
+      "Anne de Carle (Tessa's 4× great-grandmother)",
+      "James de Carle Sowerby (Tessa's 4× great-uncle)"
     ],
-    "summary": "Historic home, studio, and natural-history museum of James Sowerby, F.L.S. (1757–1822) and Anne Brettingham de Carle — where English Botany (2,592 plates) and Sowerby's Beaked Whale were published (near modern Mead Row / Westminster Bridge Road).",
+    "summary": "Home, studio, and famous natural-history museum of James Sowerby, F.L.S. (1757–1822) and Anne Brettingham de Carle — given as a 1786 wedding gift, with a dedicated garden museum added c.1796 (kept warm by a Tuesday fire for visiting scientists). Housed the Wold Cottage meteorite, ~200 pipe-clay British fungi models, and thousands of minerals, plants, and fossils; collections were dispersed after 1831 with core holdings acquired by the British Museum / Natural History Museum (1835–1860 & 1969). The house (modern Mead Row SE1) was destroyed by bombing in the WWII Blitz. Stood just 241m from the 1815 Bethlem Royal Hospital and 426m from Thomas Aris on Webber Row.",
     "precision": "rooftop",
     "verified_by": "Gazetteer/Historic Exact",
     "people_links": [
@@ -6918,11 +6919,17 @@ window.HERITAGE_LOCATIONS = [
         "name": "Anne de Carle",
         "kinship": "Tessa's 4× great-grandmother",
         "branch": "maternal"
+      },
+      {
+        "id": "james_de_carle_sowerby",
+        "name": "James de Carle Sowerby",
+        "kinship": "Tessa's 4× great-uncle",
+        "branch": "maternal"
       }
     ],
     "branch": "maternal",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.49872,-0.1112",
-    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.49872,-0.1112",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.49738,-0.11104",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.49738,-0.11104",
     "confidence": "[CONFIRMED]"
   },
   {
@@ -7048,7 +7055,7 @@ window.HERITAGE_LOCATIONS = [
       "James Sowerby (Tessa's 4× great-grandfather)",
       "John Calvert (Tessa's Calvert circle patriarch)"
     ],
-    "summary": "Houses James Sowerby's type specimens, Sowerby's Beaked Whale skull (1804), Sowerby & Fulton shell types (~720 species), and historic Calvert mineral/fossil records.",
+    "summary": "Preserves the heart of James Sowerby's Lambeth museum: the 56 lb Wold Cottage meteorite (bought 1835, on public display), ~200 unfired pipe-clay British fungi models (bought 1844 for £70), Sowerby's botanical herbarium & drawings (1859), ~5,000 Mineral Conchology type fossils (bought 1860 from James de Carle Sowerby), Sowerby's Beaked Whale skull (1804), the Sowerby Archive (acquired 1969), Sowerby & Fulton shell types (~720 species), and historic Calvert mineral/fossil records.",
     "precision": "rooftop",
     "verified_by": "ArcGIS POI (score 99.51) -> Natural History Museum",
     "people_links": [
@@ -7294,9 +7301,10 @@ window.HERITAGE_LOCATIONS = [
     "lat": 51.51549,
     "lon": -0.102,
     "people": [
-      "G. B. Sowerby I (Tessa's 3× great-grandfather)"
+      "G. B. Sowerby I (Tessa's 3× great-grandfather)",
+      "Thomas Aris (Coldbath Fields Governor) (Probable Aris kinsman)"
     ],
-    "summary": "Site of the April 1838 trial in which G. B. Sowerby I testified after rare shells were stolen from his Great Russell Street shop.",
+    "summary": "Site of G. B. Sowerby I's April 1838 prosecution for stolen shells from Great Russell Street, as well as John Aris's December 1801 prosecution (t18011202-19, sending apprentice-thief Charles Reid to Coldbath Fields) and dismissed Coldbath Fields Governor Thomas Aris's April 1813 appearance (t18130407-23, recorded living at Webber Row, Southwark).",
     "precision": "rooftop",
     "verified_by": "ArcGIS PostalExt (score 99.05) -> EC4M 7EH, London, England",
     "people_links": [
@@ -7304,6 +7312,12 @@ window.HERITAGE_LOCATIONS = [
         "id": "gb_sowerby_1",
         "name": "G. B. Sowerby I",
         "kinship": "Tessa's 3× great-grandfather",
+        "branch": "maternal"
+      },
+      {
+        "id": "thomas_aris_coldbath_1742",
+        "name": "Thomas Aris (Coldbath Fields)",
+        "kinship": "Probable Aris kinsman",
         "branch": "maternal"
       }
     ],
@@ -16719,5 +16733,169 @@ window.HERITAGE_LOCATIONS = [
     "confidence": "[CONFIRMED]",
     "verification_source": "Lloyd's Register of Shipping (1850–1864) + Mercantile Navy List ON 10768",
     "audit_note": "Moulmein (Mawlamyine), Tenasserim, Myanmar (historic teak shipyard)"
+  },
+  {
+    "id": "lon_webber_row_southwark_aris",
+    "name": "Webber Row, Southwark, London SE1 (Thomas Aris's Post-Prison Home)",
+    "region": "London & Greater London",
+    "lat": 51.50022,
+    "lon": -0.10691,
+    "branch": "maternal",
+    "people": [
+      "Thomas Aris (c.1742–post-1840) — Governor of Coldbath Fields Prison"
+    ],
+    "people_links": [
+      {
+        "id": "thomas_aris_coldbath_1742",
+        "name": "Thomas Aris (Coldbath Fields)",
+        "kinship": "Probable Aris kinsman",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Southwark street where dismissed Coldbath Fields Governor Thomas Aris lived in poverty from at least 1813 (Old Bailey t18130407-23) until 1839–40, when newspapers reported him as the oldest recipient of Royal Maundy / Royal Gate Alms aged 97 to 'nearly 100'. Located just 426m from James Sowerby's museum at 2 Mead Place and 502m from the 1815 Bethlem Royal Hospital.",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io SE1 8QS + Nominatim + Old Bailey t18130407-23 + London Evening Standard (1839–40)",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.50022,-0.10691",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.50022,-0.10691"
+  },
+  {
+    "id": "lon_bethlem_hospital_lambeth",
+    "name": "Bethlem Royal Hospital (1815, now Imperial War Museum), Lambeth Road, London SE1",
+    "region": "London & Greater London",
+    "lat": 51.49583,
+    "lon": -0.10861,
+    "branch": "maternal",
+    "people": [
+      "Thomas Aris (c.1742–post-1840) — Governor of Coldbath Fields Prison",
+      "James Sowerby (Tessa's 4× great-grandfather)"
+    ],
+    "people_links": [
+      {
+        "id": "thomas_aris_coldbath_1742",
+        "name": "Thomas Aris (Coldbath Fields)",
+        "kinship": "Probable Aris kinsman",
+        "branch": "maternal"
+      },
+      {
+        "id": "james_sowerby",
+        "name": "James Sowerby",
+        "kinship": "Tessa's 4× great-grandfather",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Opened in St George's Fields in 1815 (today the Imperial War Museum), standing 241m from James Sowerby's Lambeth museum and 502m from Thomas Aris on Webber Row. In June 1804 (TNA HO 42/79/45), Governor Aris had begged the Home Office to move delusional royal-assault prisoner Urban Metcalf from Coldbath Fields into Bethlem Hospital; Metcalf was later confined in this Lambeth building and published his 1818 exposé 'The Interior of Bethlem Hospital'.",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io SE1 6HZ + TNA HO 42/79/45 (9 June 1804)",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.49583,-0.10861",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.49583,-0.10861"
+  },
+  {
+    "id": "lon_5_rosoman_st_clerkenwell_aris",
+    "name": "5 Rosoman Street, Clerkenwell, London EC1 (Thomas Aris's Bakery, 1790–91)",
+    "region": "London & Greater London",
+    "lat": 51.52672,
+    "lon": -0.1082,
+    "branch": "maternal",
+    "people": [
+      "Thomas Aris (c.1742–post-1840) — Governor of Coldbath Fields Prison"
+    ],
+    "people_links": [
+      {
+        "id": "thomas_aris_coldbath_1742",
+        "name": "Thomas Aris (Coldbath Fields)",
+        "kinship": "Probable Aris kinsman",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Clerkenwell baker's shop insured by Thomas Aris in 1790–91 (Sun Fire Office MS 11936/369) shortly before his April 1794 appointment as Governor of Coldbath Fields Prison — located just 168m from the prison gates.",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "Nominatim + Sun Fire Office Policy MS 11936/369 (1790–91)",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.52672,-0.1082",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.52672,-0.1082"
+  },
+  {
+    "id": "lon_1_compton_st_clerkenwell_aris",
+    "name": "1 Compton Street, Clerkenwell, London EC1 (John Aris's Bakery, 1801)",
+    "region": "London & Greater London",
+    "lat": 51.52535,
+    "lon": -0.10027,
+    "branch": "maternal",
+    "people": [
+      "Thomas Aris (c.1742–post-1840) — Governor of Coldbath Fields Prison",
+      "Thomas Aris Sr. (Sandwich Gaol Governor) (Tessa's 3× great-grandfather)"
+    ],
+    "people_links": [
+      {
+        "id": "thomas_aris_coldbath_1742",
+        "name": "Thomas Aris (Coldbath Fields)",
+        "kinship": "Probable Aris kinsman",
+        "branch": "maternal"
+      },
+      {
+        "id": "thomas_aris_sr_sandwich",
+        "name": "Thomas Aris Sr. (Sandwich Gaol)",
+        "kinship": "Tessa's 3× great-grandfather",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Clerkenwell bakery of Aris kinsman John Aris, documented in the December 1801 Old Bailey trial (t18011202-19) after John Aris caught thief Charles Reid and had him committed straight to Coldbath Fields Prison under Thomas Aris.",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "Nominatim + Old Bailey Proceedings t18011202-19 (2 Dec 1801)",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.52535,-0.10027",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.52535,-0.10027"
+  },
+  {
+    "id": "lon_chapel_royal_whitehall_maundy",
+    "name": "Chapel Royal (Banqueting House) & Royal Almonry, Whitehall, London SW1",
+    "region": "London & Greater London",
+    "lat": 51.50454,
+    "lon": -0.12593,
+    "branch": "maternal",
+    "people": [
+      "Thomas Aris (c.1742–post-1840) — Governor of Coldbath Fields Prison"
+    ],
+    "people_links": [
+      {
+        "id": "thomas_aris_coldbath_1742",
+        "name": "Thomas Aris (Coldbath Fields)",
+        "kinship": "Probable Aris kinsman",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Historic Whitehall Chapel Royal and Royal Almonry where former Coldbath Fields Governor Thomas Aris of Webber Row received Queen Victoria's Royal Maundy / Royal Gate Alms bounty in March 1839 and April 1840 as the oldest pensioner on the list (reported aged 97 to 'nearly 100' in the London Evening Standard, Court Gazette, and London Courier).",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io SW1A 2ER + London Evening Standard (1839–40) + Court Gazette (1840)",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.50454,-0.12593",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.50454,-0.12593"
+  },
+  {
+    "id": "lon_brentford_hustings_1802",
+    "name": "Brentford Butts (Middlesex Election Hustings), Brentford, London TW8",
+    "region": "London & Greater London",
+    "lat": 51.48429,
+    "lon": -0.30931,
+    "branch": "maternal",
+    "people": [
+      "Thomas Aris (c.1742–post-1840) — Governor of Coldbath Fields Prison"
+    ],
+    "people_links": [
+      {
+        "id": "thomas_aris_coldbath_1742",
+        "name": "Thomas Aris (Coldbath Fields)",
+        "kinship": "Probable Aris kinsman",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Historic Middlesex County Election hustings where Sir Francis Burdett campaigned in 1802 and 1804 under the famous national election slogan 'Burdett and No Bastille!' — making Thomas Aris's management of Coldbath Fields Prison the defining political battleground of Regency London.",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "Nominatim + Middlesex Election Poll Records (1802 & 1804)",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.48429,-0.30931",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.48429,-0.30931"
   }
 ];
