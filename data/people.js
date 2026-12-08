@@ -4722,6 +4722,10 @@ window.HERITAGE_PEOPLE = [
     "tagline": "Early WWI volunteer who landed in France on 6 July 1915 with 1st Bn. Royal Warwickshire Regiment (#11350, earning the 1914–15 Star Trio) before serving as L.-Cpl. 414371 in 944th Artisan Company, Labour Corps — and returning as a Nuneaton Master Builder.",
     "photos": [
       {
+        "src": "photos/portraits/handbag16_phillips_nottingham_leicester_couple_49654.jpg",
+        "caption": "BEST GUESS CANDIDATE (c.1903–1905, Neg. 49654) · Cabinet card by Phillips & Co. (Market Place, Nottingham & New Walk, Leicester) preserved in Winifred Kay’s handbag. Leading visual match for young Harry Charles Linnell (1881–1951) and Sarah Ann Loughton (1886–1960) around their 1904 marriage: striking father–son facial resemblance between the seated man and Harry Wilfred Linnell, matching brow/nose/jaw with older Sarah Ann, gold ring on her left ring finger, and studio dates (1899–1908) aligning with the Leicester/Hinckley Loughton corridor."
+      },
+      {
         "src": "photos/clippings/wwi_harry_charles_linnell_11350_414371_mic.jpg",
         "caption": "PRIMARY WWI MEDAL INDEX CARD (TNA WO 372 / WO 329/2837 & 1834) · Harry C. Linnell: Pte. 11350, 1st Bn. Royal Warwickshire Regiment → 414371, Labour Corps — entered France 6 July 1915, earning the 1914–15 Star, British War Medal & Victory Medal (Class Z Reserve, 20 April 1919)."
       },
@@ -4816,6 +4820,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/sarah_ann_loughton_linnell_portrait.jpg",
         "caption": "Sarah Ann Linnell (née Loughton, 1886–1960). Dad's photo note: \"Dads dads mum ('educating them over their station'). Sarah Ann Loughton.\""
+      },
+      {
+        "src": "photos/portraits/handbag16_phillips_nottingham_leicester_woman_c1902.jpg",
+        "caption": "BEST GUESS CANDIDATE (c.1903–1905) · Matching solo portrait by Phillips & Co. (Market Place, Nottingham & New Walk, Leicester) from the exact same sitting as Neg. 49654 — leading visual match for young Sarah Ann (Loughton) Linnell around her 1904 marriage."
+      },
+      {
+        "src": "photos/portraits/handbag16_phillips_nottingham_leicester_couple_49654.jpg",
+        "caption": "BEST GUESS CANDIDATE (c.1903–1905, Neg. 49654) · Cabinet card by Phillips & Co. (Market Place, Nottingham & New Walk, Leicester) preserved in Winifred Kay’s handbag. Leading visual match for young Harry Charles Linnell (1881–1951) and Sarah Ann Loughton (1886–1960) around their 1904 marriage: striking father–son facial resemblance between the seated man and Harry Wilfred Linnell, matching brow/nose/jaw with older Sarah Ann, gold ring on her left ring finger, and studio dates (1899–1908) aligning with the Leicester/Hinckley Loughton corridor."
       }
     ],
     "locations": [
@@ -5291,6 +5303,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/handbag14_1910_central_midwives_board_receipt.jpg",
         "caption": "WINIFRED'S HANDBAG ARCHIVE · Central Midwives Board examination fee receipt (No. 11908, Caxton House, Westminster, stamped 3 OCT 1910, £1 1s. 0d., Secretary G. W. Duncan) proving Eliza Ann Kay sat and passed the statutory Midwives Act examination."
+      },
+      {
+        "src": "photos/portraits/handbag15_faded_woman_cdv_c1888.jpg",
+        "caption": "BEST GUESS CANDIDATE (c.1888–1890) · Faded Victorian carte-de-visite preserved in Winifred Kay’s handbag. Leading visual match for young Eliza Ann (Donnaven) Kay (1868–1929) aged ~20–22 around her October 1889 wedding (matching heavy arched dark brows, deep-set dark eyes, softly rounded nose tip, and upswept hair — echoing Cousin Eliza Ann Curnock’s September 1890 letter asking Alfred for her likeness; secondary candidate younger sister Ada Maud Donnaven, b. 1873)."
       }
     ],
     "locations": [
@@ -5546,19 +5562,27 @@ window.HERITAGE_PEOPLE = [
       },
       {
         "src": "photos/portraits/handbag15_1925_leeds_fielding_portrait.jpg",
-        "caption": "WINIFRED'S HANDBAG (AUGUST 1925) · Glamour studio portrait by Fielding, Albion Place, Leeds inscribed 'To Dearest Aunty — Love, Lili [or Leli], August / 25' (unidentified Yorkshire/Manchester niece of Eliza Ann or Winifred's aunts)."
+        "caption": "BEST GUESS CANDIDATE (August 1925) · Glamour studio portrait by Fielding, Albion Place, Leeds inscribed ‘To Dearest Aunty / Love, Lili, August / 25’ from Winifred Kay’s handbag. Expressive dark Donnaven eyes, arched brows, and bright smile (resembling Beatrice Kay) point to a teenage/early-20s Donnaven-side niece writing to Aunt Eliza Ann Kay — led by a daughter of Eliza Ann’s sister Lily Smith (Donnaven) Clay (m. Frank Clay, 1908)."
       },
       {
         "src": "photos/portraits/handbag16_phillips_nottingham_leicester_woman_c1902.jpg",
-        "caption": "WINIFRED'S HANDBAG (c.1899–1908) · Cabinet card by Phillips & Co. (Market Place, Nottingham & New Walk, Leicester) — same young woman with velvet choker & fob watch as the matching couple portrait (No. 49654), awaiting family ID."
+        "caption": "BEST GUESS CANDIDATE (c.1903–1905) · Matching solo portrait by Phillips & Co. (Market Place, Nottingham & New Walk, Leicester) from the exact same sitting as Neg. 49654 — leading visual match for young Sarah Ann (Loughton) Linnell around her 1904 marriage."
       },
       {
         "src": "photos/portraits/handbag16_phillips_nottingham_leicester_couple_49654.jpg",
-        "caption": "WINIFRED'S HANDBAG (c.1899–1908, Neg. No. 49654) · Matching Phillips & Co. (Nottingham & Leicester) engagement/wedding couple portrait showing the same young woman (wearing a ring on her left ring finger) beside her seated partner."
+        "caption": "BEST GUESS CANDIDATE (c.1903–1905, Neg. 49654) · Cabinet card by Phillips & Co. (Market Place, Nottingham & New Walk, Leicester) preserved in Winifred Kay’s handbag. Leading visual match for young Harry Charles Linnell (1881–1951) and Sarah Ann Loughton (1886–1960) around their 1904 marriage: striking father–son facial resemblance between the seated man and Harry Wilfred Linnell, matching brow/nose/jaw with older Sarah Ann, gold ring on her left ring finger, and studio dates (1899–1908) aligning with the Leicester/Hinckley Loughton corridor."
       },
       {
         "src": "photos/portraits/handbag16_cousins_bury_st_edmunds_cyclist_c1898.jpg",
-        "caption": "WINIFRED'S HANDBAG (c.1895–1903) · Cabinet card by G. S. Cousins (Bury St Edmunds, studio later destroyed by a 1915 Zeppelin raid) showing a young Victorian club cyclist in Norfolk tweed suit, patterned stockings, and winged-wheel cycling cap badge."
+        "caption": "BEST GUESS CANDIDATE (c.1895–1903) · Cabinet card by G. S. Cousins (Bury St Edmunds) of a young Victorian cycling-club member wearing a CTC winged-wheel cap badge. Leading candidates (born c.1874–1884): Cousin Eliza Ann (Nuttall) Curnock’s East Anglian Wesleyan step-grandsons Carl Nuttall Waterhouse (b. 1877) or Eric Strickland Waterhouse (b. 1879), or Alfred’s nephew Hilton Kay Jr. (b. 1882, Silvertown/London) touring Suffolk."
+      },
+      {
+        "src": "photos/portraits/handbag15_faded_woman_cdv_c1888.jpg",
+        "caption": "BEST GUESS CANDIDATE (c.1888–1890) · Faded Victorian carte-de-visite preserved in Winifred Kay’s handbag. Leading visual match for young Eliza Ann (Donnaven) Kay (1868–1929) aged ~20–22 around her October 1889 wedding (matching heavy arched dark brows, deep-set dark eyes, softly rounded nose tip, and upswept hair — echoing Cousin Eliza Ann Curnock’s September 1890 letter asking Alfred for her likeness; secondary candidate younger sister Ada Maud Donnaven, b. 1873)."
+      },
+      {
+        "src": "photos/portraits/handbag15_sharp_couple_rppc_c1920.jpg",
+        "caption": "BEST GUESS CANDIDATE (c.1918–1922) · Crisp studio postcard couple from Winifred Kay’s handbag (moustached gentleman in tweed suit & woman in crocheted white blouse). The seated woman carries unmistakable Donnaven eyes, nose, and smile lines (aged ~35–45 in c.1920), pointing to one of Eliza Ann’s married sisters & husband — led by Florence Hill (Donnaven) Parkinson (b. 1882) & John William Parkinson (m. 1908) or Ada Maud (Donnaven) Gallagher (b. 1873) & James Richard Gallagher (with the moustached gentleman closely echoing the older uncle on the far right of Uncle Frank’s wedding group)."
       }
     ],
     "locations": [
@@ -9600,6 +9624,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/freetown_sierra_leone_historic.jpg",
         "caption": "Original early-1930s real-photo postcard of Freetown Lighthouse beneath the misted Sierra Leone peninsula mountains — depicting colonial Freetown in the exact 1928–1945 era when James Albert ('Bert') Gallagher and Winifred Mary ('Pat') Dill married and lived in Sierra Leone."
+      },
+      {
+        "src": "photos/portraits/handbag15_sharp_couple_rppc_c1920.jpg",
+        "caption": "BEST GUESS CANDIDATE (c.1918–1922) · Crisp studio postcard couple from Winifred Kay’s handbag (moustached gentleman in tweed suit & woman in crocheted white blouse). The seated woman carries unmistakable Donnaven eyes, nose, and smile lines (aged ~35–45 in c.1920), pointing to one of Eliza Ann’s married sisters & husband — led by Florence Hill (Donnaven) Parkinson (b. 1882) & John William Parkinson (m. 1908) or Ada Maud (Donnaven) Gallagher (b. 1873) & James Richard Gallagher (with the moustached gentleman closely echoing the older uncle on the far right of Uncle Frank’s wedding group)."
       }
     ],
     "locations": [
@@ -13885,6 +13913,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/wwi_hilton_kay_m346757_swb_mic.jpg",
         "caption": "PRIMARY WWI MEDAL CARD (TNA WO 372/11/98853) · Pte. Hilton Kay, M/346757, Royal Army Service Corps (Mechanical Transport) — Silver War Badge List RASC/5227 (Badge #516394)."
+      },
+      {
+        "src": "photos/portraits/handbag16_cousins_bury_st_edmunds_cyclist_c1898.jpg",
+        "caption": "BEST GUESS CANDIDATE (c.1895–1903) · Cabinet card by G. S. Cousins (Bury St Edmunds) of a young Victorian cycling-club member wearing a CTC winged-wheel cap badge. Leading candidates (born c.1874–1884): Cousin Eliza Ann (Nuttall) Curnock’s East Anglian Wesleyan step-grandsons Carl Nuttall Waterhouse (b. 1877) or Eric Strickland Waterhouse (b. 1879), or Alfred’s nephew Hilton Kay Jr. (b. 1882, Silvertown/London) touring Suffolk."
       }
     ],
     "locations": [
@@ -17225,7 +17257,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Step-Grandson & Minister",
     "relation": "",
     "tagline": "CELEBRATED UNIVERSITY OF LONDON PROFESSOR, PRINCIPAL OF RICHMOND COLLEGE & BBC LECTURER: Proven GRO Q4 1879 Lutterworth (7A/2, MMN Curnock) step-grandson of [[eliza_ann_nuttall_curnock|Eliza Ann (Nuttall) Curnock]] who officiated her 1917 Heywood burial!",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/portraits/handbag16_cousins_bury_st_edmunds_cyclist_c1898.jpg",
+        "caption": "BEST GUESS CANDIDATE (c.1895–1903) · Cabinet card by G. S. Cousins (Bury St Edmunds) of a young Victorian cycling-club member wearing a CTC winged-wheel cap badge. Leading candidates (born c.1874–1884): Cousin Eliza Ann (Nuttall) Curnock’s East Anglian Wesleyan step-grandsons Carl Nuttall Waterhouse (b. 1877) or Eric Strickland Waterhouse (b. 1879), or Alfred’s nephew Hilton Kay Jr. (b. 1882, Silvertown/London) touring Suffolk."
+      }
+    ],
     "locations": [
       "nth_heywood_cemetery",
       "lon_richmond_college_waterhouse"
@@ -17441,7 +17478,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Sister of Eliza Ann Kay",
     "relation": "",
     "tagline": "Daughter of Dublin roller-skate patentee [[james_nicholas_donnaven|James Nicholas Donnaven]] & [[elizabeth_smith_donnaven|Elizabeth Smith]]; married Frank Clay in 1908.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/portraits/handbag15_1925_leeds_fielding_portrait.jpg",
+        "caption": "BEST GUESS CANDIDATE (August 1925) · Glamour studio portrait by Fielding, Albion Place, Leeds inscribed ‘To Dearest Aunty / Love, Lili, August / 25’ from Winifred Kay’s handbag. Expressive dark Donnaven eyes, arched brows, and bright smile (resembling Beatrice Kay) point to a teenage/early-20s Donnaven-side niece writing to Aunt Eliza Ann Kay — led by a daughter of Eliza Ann’s sister Lily Smith (Donnaven) Clay (m. Frank Clay, 1908)."
+      }
+    ],
     "locations": [],
     "bio": [
       "Daughter of Dublin roller-skate patentee [[james_nicholas_donnaven|James Nicholas Donnaven]] & [[elizabeth_smith_donnaven|Elizabeth Smith]]; married Frank Clay in 1908."
@@ -17465,7 +17507,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Sister of Eliza Ann Kay",
     "relation": "",
     "tagline": "Youngest daughter of [[james_nicholas_donnaven|James Nicholas Donnaven]] & [[elizabeth_smith_donnaven|Elizabeth Smith]]; married John Parkinson in 1908.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/portraits/handbag15_sharp_couple_rppc_c1920.jpg",
+        "caption": "BEST GUESS CANDIDATE (c.1918–1922) · Crisp studio postcard couple from Winifred Kay’s handbag (moustached gentleman in tweed suit & woman in crocheted white blouse). The seated woman carries unmistakable Donnaven eyes, nose, and smile lines (aged ~35–45 in c.1920), pointing to one of Eliza Ann’s married sisters & husband — led by Florence Hill (Donnaven) Parkinson (b. 1882) & John William Parkinson (m. 1908) or Ada Maud (Donnaven) Gallagher (b. 1873) & James Richard Gallagher (with the moustached gentleman closely echoing the older uncle on the far right of Uncle Frank’s wedding group)."
+      }
+    ],
     "locations": [],
     "bio": [
       "Youngest daughter of [[james_nicholas_donnaven|James Nicholas Donnaven]] & [[elizabeth_smith_donnaven|Elizabeth Smith]]; married John Parkinson in 1908."
@@ -17489,7 +17536,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Ancoats Restaurateur",
     "relation": "Daughter of James Nicholas Donnaven & Elizabeth Smith",
     "tagline": "Calico-printer salesman and Manchester restaurateur who married [[ada_maud_donnaven_gallagher|Ada Maud Donnaven]]; father of Sierra Leone pioneer Bert Gallagher.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/portraits/handbag15_sharp_couple_rppc_c1920.jpg",
+        "caption": "BEST GUESS CANDIDATE (c.1918–1922) · Crisp studio postcard couple from Winifred Kay’s handbag (moustached gentleman in tweed suit & woman in crocheted white blouse). The seated woman carries unmistakable Donnaven eyes, nose, and smile lines (aged ~35–45 in c.1920), pointing to one of Eliza Ann’s married sisters & husband — led by Florence Hill (Donnaven) Parkinson (b. 1882) & John William Parkinson (m. 1908) or Ada Maud (Donnaven) Gallagher (b. 1873) & James Richard Gallagher (with the moustached gentleman closely echoing the older uncle on the far right of Uncle Frank’s wedding group)."
+      }
+    ],
     "locations": [],
     "bio": [
       "Calico-printer salesman and Manchester restaurateur who married [[ada_maud_donnaven_gallagher|Ada Maud Donnaven]]; father of Sierra Leone pioneer Bert Gallagher."
@@ -18549,7 +18601,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Husband of Florence Donnaven",
     "relation": "",
     "tagline": "Married [[florence_hill_donnaven_parkinson|Florence Hill Donnaven]] in 1908.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/portraits/handbag15_sharp_couple_rppc_c1920.jpg",
+        "caption": "BEST GUESS CANDIDATE (c.1918–1922) · Crisp studio postcard couple from Winifred Kay’s handbag (moustached gentleman in tweed suit & woman in crocheted white blouse). The seated woman carries unmistakable Donnaven eyes, nose, and smile lines (aged ~35–45 in c.1920), pointing to one of Eliza Ann’s married sisters & husband — led by Florence Hill (Donnaven) Parkinson (b. 1882) & John William Parkinson (m. 1908) or Ada Maud (Donnaven) Gallagher (b. 1873) & James Richard Gallagher (with the moustached gentleman closely echoing the older uncle on the far right of Uncle Frank’s wedding group)."
+      }
+    ],
     "locations": [],
     "bio": [
       "Married [[florence_hill_donnaven_parkinson|Florence Hill Donnaven]] in 1908."
@@ -20268,7 +20325,12 @@ window.HERITAGE_PEOPLE = [
     "sources": [
       "GRO Birth Index Q3 1877 Lutterworth 7A/9"
     ],
-    "photos": []
+    "photos": [
+      {
+        "src": "photos/portraits/handbag16_cousins_bury_st_edmunds_cyclist_c1898.jpg",
+        "caption": "BEST GUESS CANDIDATE (c.1895–1903) · Cabinet card by G. S. Cousins (Bury St Edmunds) of a young Victorian cycling-club member wearing a CTC winged-wheel cap badge. Leading candidates (born c.1874–1884): Cousin Eliza Ann (Nuttall) Curnock’s East Anglian Wesleyan step-grandsons Carl Nuttall Waterhouse (b. 1877) or Eric Strickland Waterhouse (b. 1879), or Alfred’s nephew Hilton Kay Jr. (b. 1882, Silvertown/London) touring Suffolk."
+      }
+    ]
   },
   {
     "id": "george_higham_sarah_murcott",
