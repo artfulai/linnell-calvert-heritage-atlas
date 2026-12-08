@@ -5649,6 +5649,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/handbag20_1922_winnie_report_env_sums.jpg",
         "caption": "HANDBAG DOSE 20 · Reverse of Winnie's school report envelope bearing Alfred Hilton Kay's pencilled £5 budget calculation (£3 15s. 0d. + 3/7 + 3/7½ + 12/6 = £4 14s. 8½d., leaving 5/3½ change)."
+      },
+      {
+        "src": "photos/clippings/handbag_vessel1_1930s_black_clutch_and_purse.jpg",
+        "caption": "HANDBAG #1 ITSELF (1930s–1940s · 'British Made 22018') · The actual black embossed-floral zip clutch handbag and navy twill kiss-lock coin purse that safeguarded 140 years of Kay, Burch, Donnaven, Smith & Curnock manuscripts (1835–1935) across 20 Doses!"
+      },
+      {
+        "src": "photos/clippings/handbag_vessel1_phillips_nottingham_sleeve.jpg",
+        "caption": "HANDBAG #1 · Original translucent glassine studio delivery sleeve printed in red: 'Phillips & Co., Photographers, NOTTINGHAM & LEICESTER' (housing the c.1899–1904 Market Place Nottingham & New Walk Leicester portraits)."
       }
     ],
     "locations": [
