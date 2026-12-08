@@ -15516,7 +15516,7 @@ window.HERITAGE_LOCATIONS = [
     "people": [
       "Uncle Frank Kay ('OUR FRANK') (Geoff's uncle)"
     ],
-    "summary": "Historic Lancashire textile-printing plant (Loveclough / Rossendale Print Works, part of the Calico Printers' Association) where young Frank Kay trained as an industrial textile chemist prior to enlisting in the Royal Engineers Special Brigade (\"Chemists' Battalion\", No. 334895) — revealed by the Midland Counties Tribune of 9 August 1918!",
+    "summary": "Historic Lancashire textile-printing plant (Loveclough / Rossendale Print Works, part of the Calico Printers' Association) where young Frank Kay trained as an industrial textile chemist prior to enlisting in the Royal Engineers Special Brigade (\"Chemists' Battalion\", No. 334895) — revealed by the Midland Counties Tribune of 9 August 1918! Handbag Dose 19 preserves Frank's own 20 November 1917 letter from lodgings 300 yards away at 918 Burnley Road, Crawshawbooth reporting that 'the firm' had secured him a fortnight's Military Service Tribunal deferral until 3 December 1917 while seeking a further extension.",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.73659,-2.2844",
     "precision": "town",
     "confidence": "[CONFIRMED]",
@@ -16333,7 +16333,7 @@ window.HERITAGE_LOCATIONS = [
         "branch": "maternal"
       }
     ],
-    "summary": "Notorious Middlesex House of Correction ('The English Bastille') governed by Thomas Aris Sr. (Apr 1794 – Oct 1810), lampooned in James Gillray's 1799 caricature 'Citizens Visiting the Bastille' and Coleridge & Southey's 'The Devil's Thoughts', where Aris and his sons were finally dismissed after Bank of England forger Robert Roberts escaped through nine unlocked doors in August 1810.",
+    "summary": "Notorious Middlesex House of Correction ('The English Bastille') governed by Thomas Aris Sr. (Apr 1794 – Oct 1810), lampooned in James Gillray's 1799 caricature 'Citizens Visiting the Bastille' and Coleridge & Southey's 'The Devil's Thoughts', where Aris and his sons were finally dismissed after Bank of England forger Robert Roberts escaped through nine unlocked doors in August 1810. The National Archives (HO 42/79 f.480) preserves Governor Thomas Aris's own 8 June 1804 handwritten and signed letter from 'Ho. Cor. Cold Bath Fields' to Bow Street Chief Magistrate Sir Richard Ford requesting the transfer of royal knife-attacker Urbane Metcalf to Bethlem Hospital (Bedlam).",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.525722,-0.110023",
     "precision": "rooftop",
     "confidence": "high",
@@ -23505,5 +23505,31 @@ window.HERITAGE_LOCATIONS = [
     "confidence": "[CONFIRMED]",
     "verification_source": "Lancashire OPC (St Chad Cheetham RC Baptisms 1847–1856, p. 19 & p. 89)",
     "audit_note": "St Chad's RC Church, Cheetham Hill Road M8 8GG"
+  },
+  {
+    "id": "nth_918_burnley_rd_crawshawbooth",
+    "name": "918 Burnley Road, Crawshawbooth / Loveclough, Rossendale, Lancashire BB4 8QL",
+    "region": "Northern England (Lancs, Cheshire & Yorks)",
+    "lat": 53.734758,
+    "lon": -2.286862,
+    "branch": "paternal",
+    "people": [
+      "Uncle Frank Kay ('OUR FRANK') (Geoff's uncle)"
+    ],
+    "summary": "Wartime Lancashire lodgings of 22-year-old textile chemist Frank Kay (just 300 yards down Burnley Road from the Calico Printers' Association's Love Clough Print Works!). From here on Tuesday 20 November 1917 — nine months before he was gas-blinded as Pioneer 334895 in the Royal Engineers Special Brigade — Frank wrote home to mother 'Mrs. E A Kay, 20 Attleboro Rd, Nuneaton' (Handbag Dose 19) thanking her for her parcel, reporting his fortnight's tribunal extension until 3 December 1917 ('the firm are still trying for a further extention'), promising to be home for New Year, and teasing: 'Ask Woody if those photographs have come yet. Beg pardon, Hilda, sorry. — F'.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.734758,-2.286862",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Postcodes.io BB4 8QL + Original 20 Nov 1917 Crawshawbooth letter (Winifred Kay Handbag Dose 19)",
+    "canonical_url": "https://api.postcodes.io/postcodes/BB48QL",
+    "audit_note": "918 Burnley Road, Crawshawbooth / Loveclough, Rossendale BB4 8QL — exact postcode centroid",
+    "people_links": [
+      {
+        "id": "frank_kay_uncle_frank",
+        "name": "Uncle Frank Kay ('OUR FRANK')",
+        "kinship": "Geoff's uncle",
+        "branch": "paternal"
+      }
+    ]
   }
 ];

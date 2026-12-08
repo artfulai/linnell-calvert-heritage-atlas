@@ -4607,6 +4607,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/lanopc_1851_nicholas_donovan_st_chad.jpg",
         "caption": "ST CHAD'S CHEETHAM RC BAPTISM (11 MAY 1851) · Exact birth (6 May 1851) and parents John Donovan & Margaret Manning."
+      },
+      {
+        "src": "photos/portraits/handbag19_dublin_franco_art_family.jpg",
+        "caption": "BEST GUESS CANDIDATE (c.1917–1919 · DUBLIN KIN · HANDBAG DOSE 19) · Real-Photograph Postcard by The Franco Art Co., Grafton Studios (111 Grafton St., 85 Talbot St., 11 Lower Camden St., 39 Mary St., & 46 Harrington St., Dublin — Harry Cowan's five-branch imprint overlapping tightly in c.1917–1919, with 85 Talbot St. literally 200 yards from James Nicholas Donnaven's 1875–76 Dublin home at Northumberland Square!). Depicts a young mother (late 20s/early 30s) with an ~8–10yo boy in an Eton collar, ~3–4yo girl, and smiling baby (~6–10m), with mirrored darkroom order scratches along the top margin ('6 ...' & plate no.) — pointing to wider Dublin Donovan / Donnaven kin or Emily (Coulter) Kay's Irish relatives."
+      },
+      {
+        "src": "photos/clippings/handbag19_dublin_franco_art_back.jpg",
+        "caption": "HANDBAG DOSE 19 (c.1917–1919) · Five-branch Dublin studio reverse of Harry Cowan's The Franco Art Co., Grafton Studios (111 Grafton St., 85 Talbot St., 11 Lower Camden St., 39 Mary St., & 46 Harrington St., Dublin)."
       }
     ],
     "locations": [
@@ -5345,6 +5353,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/portraits/handbag15_faded_woman_cdv_c1888.jpg",
         "caption": "BEST GUESS CANDIDATE (c.1888–1890) · Faded Victorian carte-de-visite preserved in Winifred Kay’s handbag. Leading visual match for young Eliza Ann (Donnaven) Kay (1868–1929) aged ~20–22 around her October 1889 wedding (matching heavy arched dark brows, deep-set dark eyes, softly rounded nose tip, and upswept hair — echoing Cousin Eliza Ann Curnock’s September 1890 letter asking Alfred for her likeness; secondary candidate younger sister Ada Maud Donnaven, b. 1873)."
+      },
+      {
+        "src": "photos/clippings/handbag19_1917_frank_crawshawbooth_env.jpg",
+        "caption": "HANDBAG DOSE 19 (20 NOV 1917) · George V 1d scarlet envelope from son Frank Kay at 918 Burnley Road, Crawshawbooth addressed to 'Mrs. E A Kay, 20 Attleboro Rd, Nuneaton', thanking her for her parcel and requesting collars, socks, and his white shirt."
       }
     ],
     "locations": [
@@ -5856,6 +5868,18 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/handbag15_1918_alfred_longbridge_pow_p1.jpg",
         "caption": "FATHER'S 11 AUGUST 1918 LETTER · Alfred Hilton Kay writing from Longbridge P.O.W. Camp upon hearing gas-blinded son Frank had reached a Canadian Hospital ('very likely in Boulogne')."
+      },
+      {
+        "src": "photos/clippings/handbag19_1917_frank_crawshawbooth_p1.jpg",
+        "caption": "HANDBAG DOSE 19 · Frank Kay's own handwritten letter ('918 Burnley Rd, Crawshawbooth, Nr Manchester, Tues Nov 20/17') thanking Mother for her parcel and reporting that the Calico Printers' Association ('the firm') won him a fortnight's wartime exemption until 3 December 1917."
+      },
+      {
+        "src": "photos/clippings/handbag19_1917_frank_crawshawbooth_p23.jpg",
+        "caption": "HANDBAG DOSE 19 · Pages 2 & 3 of Frank Kay's 20 November 1917 Crawshawbooth letter promising to be home for New Year, signed 'your loving Son Frank', with the playful postscript: 'Ask Woody if those photographs have come yet. Beg pardon, Hilda, sorry. — F'."
+      },
+      {
+        "src": "photos/clippings/handbag19_1917_frank_crawshawbooth_env.jpg",
+        "caption": "HANDBAG DOSE 19 · Original November 1917 George V 1d scarlet envelope addressed in Frank Kay's own neat hand to 'Mrs. E A Kay, 20 Attleboro Rd, Nuneaton'."
       }
     ],
     "locations": [
@@ -5882,7 +5906,8 @@ window.HERITAGE_PEOPLE = [
       "nth_378_wilmslow_rd_withington",
       "nth_brearleys_milk_bar_levenshulme",
       "nth_southern_cemetery_mcr",
-      "nth_49_bispham_rd_carleton"
+      "nth_49_bispham_rd_carleton",
+      "nth_918_burnley_rd_crawshawbooth"
     ],
     "bio": [
       "Born in Ashton-under-Lyne (Q2 1895, GRO MMN 'DONNAREN' for Donnaven!) and educated at Vicarage Street Schools, Nuneaton, Frank worked beside his father [[alfred_hilton_kay|Alfred]] at Lister's Attleborough Mills before building an astonishing North-West empire from ~1929 onward: Chairman & Managing Director of Frank Kay Ltd. (Wilmslow Rd, Withington), Townfield Hall Hotel (Altrincham), Brearley's Ltd. (iconic Levenshulme Milk Bar just 1.2 miles from 4 Alford Rd!), Jervis's Ltd. (Blackpool Hotels), Walton's Property Repairing, and Frederick Kay (Engineering) Ltd. (Nashleigh Works, Chesham).",
@@ -5896,7 +5921,8 @@ window.HERITAGE_PEOPLE = [
       "PAYER OF FATHER ALFRED'S 10 APRIL 1924 FUNERAL BILL: Preserved in [[winifred_kay|Winifred]]'s handbag is the itemized £12 13s. 0d. funeral account from sister [[beatrice_kay_cure|Beatrice]]'s in-laws at Summers & Sons (107 Attleboro' Rd, Partners C. Cure & Wm. Summers), addressed personally to 'Mr. Frank Kay' and receipted 'Paid Ap 15 1924' across four 1/2d green George V stamps — showing 28-year-old Frank stepping immediately into the role of family breadwinner and protector ten days after insuring all six siblings in his Liverpool Victoria book.",
       "THREE OVERNIGHT HEROIC & BUSINESS DISCOVERIES: (1) Aged ~18 in Nov–Dec 1913 (Birmingham Mail 22 Nov & Midland Counties Tribune 12 Dec 1913 p. 4), young Frank Kay dived into a water-filled Coton sand/marl-pit to rescue a drowning child (spoiling his brand-new suit!), winning the Royal Humane Society vellum certificate and 15s. at Nuneaton Town Council. (2) Official War Office Weekly Casualty List (17 Sep 1918, p. 24, War Office Daily List of 12 Sep) prints 'WOUNDED — ROYAL ENGINEERS: Kay 334895 Pnr. F. (Nuneaton)', corroborating his 10 Aug 1918 gas-blinded postcard (TNA WO 372/11/98423). (3) Adopted as Conservative Parliamentary candidate for Farnworth in Oct 1948 (Midland Counties Tribune, 8 Oct 1948, p. 1), serving as Chairman & MD of Frank Kay Ltd., Townfield Hall Hotel (Altrincham), Brearley's (Ice Cream) Ltd., AND brother Fred's Frederick Kay (Engineering) Ltd. of London — while mailing annual £5 5s. Christmas gifts (1945–49) to Nuneaton's Poor Children's Boot Fund!",
       "1950 PARLIAMENTARY CANDIDATE, FIVE-COMPANY EMPIRE & £46,166 FORTUNE: Registered at birth in Ashton-under-Lyne (Q2 1895 8D/511, MMN Donnaren/Donnaven; 1939 Register at 5 Milwain Drive, Sale, Stockport: \"Director, Property Repair Co. Ltd.\"), Frank married Elsie Gregory in Q2 1925 (Foleshill 6D/1367), raising sons [[frank_clifton_kay|Clifton]] (b. 8 Dec 1934) and [[garth_kay|Garth]] (b. Q4 1939) at \"The Hawthorns\", 48 Heaton Moor Road, Stockport. As profiled in the Midland Counties Tribune (8 Oct 1948, p. 1), Frank rose to become Chairman and Managing Director of FIVE companies: Frank Kay Ltd. (14 Wilmslow Rd, Withington), Walton’s Property Repairing Ltd., Jervis’s Ltd. (Townfield Hall Hotel, Altrincham), Brearley’s (Ice Cream) Ltd., AND his adopted brother Uncle Fred’s Frederick Kay (Engineering) Ltd. of London! In the 23 February 1950 General Election, Frank stood as Conservative Parliamentary Candidate for Farnworth against the sitting Labour Cabinet Minister of Education, Rt. Hon. George Tomlinson, polling 14,266 votes and cutting Tomlinson’s majority from 13,892 to 11,109 (Stockport County Express, 2 Mar 1950). Two years after Elsie’s December 1945 passing, Frank married his longtime 14 Wilmslow Road company bookkeeper [[millicent_mallard_kay|Millicent Mallard]] (Q3 1947 Manchester 10E/727), retired with her to \"Withington\", Farnholme Gardens, Moorland Road, Poulton-le-Fylde, and died 28 July 1968 aged 73 leaving £46,166 (1969 Probate Calendar).",
-      "11 AUGUST 1918 CANADIAN HOSPITAL UPDATE (FATHER'S LONGBRIDGE P.O.W. CAMP LETTER): On Sunday 11 August 1918 — the day after Frank dictated his gas-blinded Field Service Postcard — father [[alfred_hilton_kay|Alfred Hilton Kay]] wrote home from Longbridge P.O.W. Camp relieved to hear Frank was improving inside a Canadian Hospital in France ('some of our men who have been there... say it is very likely in Boulogne & that he will soon be in England, it is a very good hospital'), adding across the packet wrapper: 'Should be glad if only a card signed by him.'"
+      "11 AUGUST 1918 CANADIAN HOSPITAL UPDATE (FATHER'S LONGBRIDGE P.O.W. CAMP LETTER): On Sunday 11 August 1918 — the day after Frank dictated his gas-blinded Field Service Postcard — father [[alfred_hilton_kay|Alfred Hilton Kay]] wrote home from Longbridge P.O.W. Camp relieved to hear Frank was improving inside a Canadian Hospital in France ('some of our men who have been there... say it is very likely in Boulogne & that he will soon be in England, it is a very good hospital'), adding across the packet wrapper: 'Should be glad if only a card signed by him.'",
+      "HANDBAG DOSE 19 — 20 NOVEMBER 1917 CRAWSHAWBOOTH LETTER (918 BURNLEY ROAD & C.P.A. TRIBUNAL EXTENSION): Nine months before Pioneer Frank Kay (334895, RE Special Brigade) was gas-blinded in France, Winifred's handbag preserved Frank's own three-page cursive letter and George V 1d scarlet envelope addressed to 'Mrs. E A Kay, 20 Attleboro Rd, Nuneaton' from his Rossendale lodgings at '918 Burnley Rd, Crawshawbooth, Nr Manchester' (BB4 8QL — literally 300 yards down Burnley Road from the Calico Printers' Association's Love Clough Print Works where he trained as a textile chemist!). Dated 'Tues Nov 20/17', 22-year-old Frank thanks mother Eliza Ann for her parcel and reports his latest Military Service Tribunal deferral: \"I am off until Dec 3rd so that's another fortnight anyway & the firm are still trying for a further extention. I am going to start work again tomorrow morning.\" Requesting handkerchiefs, starched collars, another pair of working socks, his other white shirt, and under vest (\"If I get off for a longer period I can do with the whole lot but in any case I shall be home for New Year & so I shall have to manage until then. Well, of course everybody is surprised & all the rest of it but they will get over it\"), he signs 'your loving Son Frank' and closes with a mischievous brotherly postscript: \"Ask Woody if those photographs have come yet. Beg pardon, Hilda, sorry. — F\"."
     ],
     "parents": [
       "alfred_hilton_kay",
@@ -8983,6 +9009,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/handbag18_1867_nicholas_donnavan_elizabeth_smith_cert.jpg",
         "caption": "ORIGINAL CHRISTMAS DAY 1867 MARRIAGE CERTIFICATE · Preserved in Winifred Kay's handbag: Nicholas Donnavan & Elizabeth Smith, married 25 December 1867 at Manchester Cathedral by Rev. J. Troutbeck M.A."
+      },
+      {
+        "src": "photos/portraits/handbag19_bradford_appleton_cdv_front.jpg",
+        "caption": "BEST GUESS CANDIDATE (c.1872–1876 · HANDBAG DOSE 19) · Crisp early-1870s carte-de-visite by Appleton & Co., Horton Lane, Bradford showing a young woman (~19–25) in a dark velvet bodice, white lace collar, and heavy bullion-fringed bustle skirt (fashion & engraved building reverse firmly dated c.1872–1876). Leading handbag candidates aged 18–25 in 1872–76: Geoff's great-grandmother Elizabeth (Smith) Donnaven (b. 1851 Manchester — whose own 1867 wedding certificate & parents' 1835 certificate survived in this same handbag) or Aunt Emily (Coulter) Kay (b. c.1856)."
+      },
+      {
+        "src": "photos/clippings/handbag19_bradford_appleton_cdv_back.jpg",
+        "caption": "HANDBAG DOSE 19 (c.1872–1876) · Ornate terracotta architectural reverse of Appleton & Co.'s glass-roofed studio on Horton Lane, Bradford (a studio imprint tracked in National Science & Media Museum holdings specifically to c.1872–1880)."
       }
     ],
     "locations": [
@@ -20881,7 +20915,8 @@ window.HERITAGE_PEOPLE = [
       "BUCKINGHAMSHIRE ORIGINS & 1763 BAKERY APPRENTICESHIP: In his own sworn Old Bailey testimony on 7 April 1813 (t18130407-23), Thomas Aris revealed his Buckinghamshire roots: asked whether he had any sister, he answered verbatim: 'Yes, her name is Mary. I believe she is seventy-four [b. c.1739]. She live in the town of Buckingham. She was in town three or four or five and forty years ago [c.1768].' Findmypast's Buckinghamshire Burial Index matches her directly to [[mary_aris_buckingham_1739|Mary Aris]] of Buckingham, buried 5 June 1817 aged 75 (D/A/T/209/1). Moving to London as a youth, Thomas Aris was bound apprentice baker in 1763 (TNA IR 1/23 f.141, SoG Vol. 34 p. 26 #205980) to senior kinsman [[samuel_aris_baker_1710|Samuel Aris, Baker of St Giles in the Fields]] (bap. 31 Dec 1710 Ludgershall, Bucks; bur. 5 Apr 1781 Compton St Clerkenwell aged 71) for a nominal £1 family premium.",
       "CLERKENWELL BAKER, MARRIAGES AT HORNSEY & PRISON BREAD CONTRACT (1769–1793): Thomas married first Sarah Dyson on 30 July 1769 at St Mary, Hornsey, and second [[priscilla_perkins_aris|Priscilla Perkins]] (c.1748–1793) by Vicar-General Licence (6 Aug 1771) at St Mary, Hornsey on 11 August 1771 — the exact church where his master Samuel Aris had married Grace Wilkes in 1755. By August–September 1773 (London Lives LMSMPS50632PS506320009 & 0025), 'Thos Aris of St. James Clerkenwell, Baker' was bailed by fellow Clerkenwell baker [[john_aris_compton_1740|John Aris of Wood's Close]] (later 1 Compton Street). Sun Fire Policy 408306 (23 August 1779, £400) insures 'THOMAS ARIS, BAKER, ROSAMONDS STREET, CLERKENWELL' — renewed at 5 Rosomon Street in January 1790, literally one day after infant daughter Priscilla Aris was buried from Rosomon Street (3 Jan 1790). In December 1782 he petitioned to become Baker to the Prisons (LMSMPS50761PS507610151) and won the Clerkenwell New Prison and House of Correction bread contract in May 1786 by offering a 7% discount on best wheaten bread (LMSMGO55609GO556090245).",
       "GOVERNOR OF COLDBATH FIELDS PRISON — GILLRAY, COLERIDGE & PARLIAMENTARY INQUIRIES (1793–1810): Barely a month after wife [[priscilla_perkins_aris|Priscilla]] died aged 45 and was buried at Bunhill Fields Dissenters' Burial Ground on 4 September 1793 (TNA RG4/3987 p. 100), Middlesex magistrates elected Thomas Aris Governor of the brand-new Coldbath Fields House of Correction in October 1793 by a landslide ballot of 41 votes to 12 (LMSMGO55610GO556100326), taking office in April 1794 (while Charles John Aris submitted the £191 prison bread bills). Nicknamed 'the English Bastille' while holding Col. Edward Marcus Despard, United Irishmen, Nore mutineers, and royal knife-attacker Urban Metcalf (HO 42/79/45), Coldbath Fields inspired James Gillray's celebrated 16 January 1799 etching 'Citizens Visiting the Bastille' (depicting MP Sir Francis Burdett at the studded prison gate) and Coleridge & Southey's 1799 satire 'The Devil's Thoughts': 'As he went through Cold-Bath Fields he saw / A solitary cell; / And the Devil was pleased, for it gave him a hint / For improving his prisons in Hell.'",
-      "FAMILY COMPACT, 1810 FALL & QUEEN VICTORIA'S ROYAL MAUNDY (1810–1840): Inside Coldbath Fields, Thomas established what Sir Francis Burdett called in the Commons (3 Jul 1812) 'a sort of family compact': eldest son [[samuel_aris_1770|Samuel Aris]] (1770–1850) served as Office Clerk & Chapel Clerk (praised by the 1809 Parliamentary Commission before moving to govern Canterbury County Gaol in July 1808); sons James (OBP t18020428-50) and Daniel Aris served as turnkeys; son-in-law Thomas Amos (m. daughter Sarah Aris, Nov 1800) served as storekeeper and taskmaster; and younger son Thomas Aris Jr. (b. c.1783) lodged in the Governor's house. Thomas Aris was finally dismissed in October 1810 after Bank of England forger Robert Roberts escaped through nine unlocked doors following a midnight conversation with son Daniel (HO 42/108/52). Retiring 'over the water' to Webber Row, Southwark/Lambeth — where his April 1813 Old Bailey testimony (t18130407-23) noted he had eight legitimate children plus children by Sarah Evans — Thomas lived to extraordinary longevity, featured across nearly fifty British newspapers in March 1839 (aged 97) and April 1840 (London Courier, 20 Apr 1840: 'nearly in the hundredth year of his age') as the oldest recipient of Queen Victoria's Royal Maundy Alms before dying in Lambeth in Q4 1840 (GRO Vol. 4, p. 151; absent from the June 1841 Census)."
+      "FAMILY COMPACT, 1810 FALL & QUEEN VICTORIA'S ROYAL MAUNDY (1810–1840): Inside Coldbath Fields, Thomas established what Sir Francis Burdett called in the Commons (3 Jul 1812) 'a sort of family compact': eldest son [[samuel_aris_1770|Samuel Aris]] (1770–1850) served as Office Clerk & Chapel Clerk (praised by the 1809 Parliamentary Commission before moving to govern Canterbury County Gaol in July 1808); sons James (OBP t18020428-50) and Daniel Aris served as turnkeys; son-in-law Thomas Amos (m. daughter Sarah Aris, Nov 1800) served as storekeeper and taskmaster; and younger son Thomas Aris Jr. (b. c.1783) lodged in the Governor's house. Thomas Aris was finally dismissed in October 1810 after Bank of England forger Robert Roberts escaped through nine unlocked doors following a midnight conversation with son Daniel (HO 42/108/52). Retiring 'over the water' to Webber Row, Southwark/Lambeth — where his April 1813 Old Bailey testimony (t18130407-23) noted he had eight legitimate children plus children by Sarah Evans — Thomas lived to extraordinary longevity, featured across nearly fifty British newspapers in March 1839 (aged 97) and April 1840 (London Courier, 20 Apr 1840: 'nearly in the hundredth year of his age') as the oldest recipient of Queen Victoria's Royal Maundy Alms before dying in Lambeth in Q4 1840 (GRO Vol. 4, p. 151; absent from the June 1841 Census).",
+      "SURVIVING 8 JUNE 1804 AUTOGRAPH LETTER (TNA HO 42/79 f.480): Among the Home Office Domestic Entry Papers at The National Archives survives Tessa’s 5× great-grandfather’s own crisp handwritten letter from 'Ho. Cor. Cold Bath Fields, 8th June 1804', addressed to Bow Street Chief Magistrate Sir Richard Ford (docketed f.481) and bold-signed in his own hand 'Thomas Aris': \"Hon.ble Sir, I think it my duty to inform you the Deranged state of mind, of Urban Metcalf, whom you Com.d to my Custody nearly three Years ago for an Assault upon his Majesty at Weymouth - at various times since his Commitment, he has been very much deranged, but for this last three weeks he has been raving Mad, and put the Prison in great disorder - having no convenient place for a Man of his description, I leave it for your consideration whether Bethalem Hospital, would not be a proper place.\" Forwarded the next morning by Sir Richard Ford (ff.478–479) to Home Secretary Lord Hawkesbury with the docket note 'Metcalfe the Lunatic mentioned within, is the Person who threw a Knife at His Majesty when at the Theatre at Weymouth' — triggering the immediate Home Office removal warrant (f.484: 'Warrant Certain to be removed to Bedlam without Delay') — Thomas Aris’s letter initiated Urbane Metcalf’s celebrated transfer to Bethlem Hospital, where Metcalf later wrote his landmark 1818 memoir 'The Interior of Bethlehem Hospital'."
     ],
     "locations": [
       "lon_coldbath_fields_clerkenwell",
@@ -20902,9 +20937,14 @@ window.HERITAGE_PEOPLE = [
     ],
     "parents": [],
     "sources": [
-      "TNA TS 11/1066/4908, HO 42/50; Morning Post 30 Oct 1810; London Evening Standard 29 Mar 1839"
+      "TNA TS 11/1066/4908, HO 42/50; Morning Post 30 Oct 1810; London Evening Standard 29 Mar 1839",
+      "TNA HO 42/79 ff. 478–484 (8–9 June 1804 — Governor Thomas Aris autograph letter & Sir Richard Ford docket)"
     ],
     "photos": [
+      {
+        "src": "photos/clippings/aris_1804_thomas_coldbath_autograph_ho42_79.jpg",
+        "caption": "ORIGINAL AUTOGRAPH LETTER (8 JUNE 1804 · TNA HO 42/79 f.480) · Tessa's 5× great-grandfather Governor Thomas Aris's own handwriting and bold signature ('Ho. Cor. Cold Bath Fields, 8th June 1804 ... I am Sir, Yr. Faithful, Hble. Servant, Thomas Aris') writing to Bow Street Chief Magistrate Sir Richard Ford to transfer royal attacker Urbane Metcalf to Bethlem Hospital (Bedlam)."
+      },
       {
         "src": "photos/historical/gillray_1799_coldbath_bastille_aris.jpg",
         "caption": "MUSEUM PRINT · James Gillray, 'Citizens Visiting the Bastille' (16 January 1799, British Museum 1868,0808.6813): Satirising Coldbath Fields Prison during Thomas Aris's governorship, with an unlabelled burly gaoler barring Sir Francis Burdett at the iron-studded gate."
@@ -20940,6 +20980,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/aris_1840_thomas_royal_maundy_100th.jpg",
         "caption": "LONDON COURIER (20 APR 1840, p. 4) · Final Royal Maundy report profiling former Coldbath Fields Governor Thomas Aris \"nearly in the hundredth year of his age\", months before his Q4 1840 Lambeth death."
+      },
+      {
+        "src": "photos/clippings/aris_1804_ford_docket_ho42_79_f481.jpg",
+        "caption": "HOME OFFICE DOCKET (8 JUNE 1804 · TNA HO 42/79 f.481) · Reverse endorsement of Thomas Aris's letter to Sir Richard Ford, Kt.: 'Metcalfe the Lunatic mentioned within, is the Person who threw a Knife at His Majesty when at the Theatre at Weymouth' — prompting the 9 June 1804 Bedlam removal warrant (f.484)."
       }
     ],
     "spouses": [
@@ -22427,7 +22471,7 @@ window.HERITAGE_PEOPLE = [
     "tier": "compact",
     "dates": "fl. 1848 – 1853 · St Chad Cheetham & Collyhurst, Manchester",
     "roleShort": "Manchester Catholic Parents of James Nicholas Donnaven",
-    "relation": "Geoff's Maternal 3× Great-Grandparents (Donovan–Manning Line)",
+    "relation": "Geoff's Maternal 2× Great-Grandparents (Philip's 3× — Donovan–Manning Line)",
     "kinship": "Geoff’s 2× great-grandparents (Philip’s 3×)",
     "parents": [],
     "spouses": [],
@@ -22457,7 +22501,7 @@ window.HERITAGE_PEOPLE = [
     "tier": "compact",
     "dates": "c.1811 (Lancashire) – Q3 1860 (Manchester) · m. 1835",
     "roleShort": "Manchester Plumber, Glazier & Painter (Charred 1835 Cert)",
-    "relation": "Geoff's Maternal 3× Great-Grandfather (Smith Line)",
+    "relation": "Geoff's Maternal 2× Great-Grandfather (Philip's 3× — Smith Line)",
     "kinship": "Geoff’s 2× great-grandfather (Philip’s 3×)",
     "parents": [],
     "spouses": [
