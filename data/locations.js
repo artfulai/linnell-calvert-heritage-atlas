@@ -6635,7 +6635,7 @@ window.HERITAGE_LOCATIONS = [
       "WOII Roy Austin Sowerby (1908–1970)",
       "Matron Elizabeth Sowerby (c.1904–1997, PNG) (Tessa's half-1st cousin once removed (by marriage))"
     ],
-    "summary": "North-coast Papua New Guinea town where carpentry instructor Roy Austin Sowerby (likely son of G.B. Sowerby IV) lived and died in 1970 with WWII Army Theatre Sister Matron Elizabeth Kiernan [LIKELY / STRONG LEAD].",
+    "summary": "Post-war Papua New Guinea home of Tamworth-born WWII veteran WOII Roy Austin Sowerby (1908–1970, Madang Slipways & Technical School carpentry teacher, PNG golf & swimming champion) and legendary wife Matron Elizabeth (Kiernan) Sowerby (1904–1997), who rebuilt Madang European Hospital, founded the Mobile Baby Clinic, and created the famed Elizabeth Sowerby Orchid Collection at Madang Resort Hotel.",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-5.21670,145.80000",
     "precision": "city",
     "confidence": "[LIKELY / STRONG LEAD]",
@@ -14232,19 +14232,19 @@ window.HERITAGE_LOCATIONS = [
   },
   {
     "id": "se_margate_weston_rd",
-    "name": "Birchington & Margate (Gordon Roland Calvert, 1959–2005), Kent",
+    "name": "115 Station Road, Birchington-on-Sea, Kent CT7 (Gordon Roland Calvert)",
     "region": "South East & South West England",
-    "lat": 51.3849,
-    "lon": 1.3768,
+    "lat": 51.37606,
+    "lon": 1.30436,
     "people": [
       "Gordon Roland Calvert (Tessa's uncle)"
     ],
     "summary": "Thanet coast (Weston Rd, Margate 1959–60; 115 Station Rd, Birchington with Ethel Margaret Calvert 1913–2003; Fairview Close, Margate) where Tessa's uncle Gordon Roland Calvert lived until December 2005 aged 93.",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.38490,1.37680",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.37606,1.30436",
     "precision": "street",
     "confidence": "[CONFIRMED]",
     "verification_source": "Phase 7 Primary Archival & OSM Verified Coordinates",
-    "canonical_url": "https://www.britishnewspaperarchive.com/",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.37606,1.30436",
     "audit_note": "Weston Road, Margate, Kent (Phase 7 verified)",
     "people_links": [
       {
@@ -14253,7 +14253,8 @@ window.HERITAGE_LOCATIONS = [
         "kinship": "Tessa's uncle",
         "branch": "maternal"
       }
-    ]
+    ],
+    "verified_by": "postcodes.io CT7 9RE (115 Station Road, Birchington-on-Sea)"
   },
   {
     "id": "mid_braunston_cross_guns",
@@ -20359,5 +20360,2200 @@ window.HERITAGE_LOCATIONS = [
     "verified_by": "Wikipedia / Archaeological Survey (36.71125, 117.10650)",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.71125,117.1065",
     "canonical_url": "https://www.google.com/maps/search/?api=1&query=36.71125,117.1065"
+  },
+  {
+    "id": "lon_regents_park_botanic_sowerby",
+    "name": "Royal Botanic Society Gardens (Inner Circle, Regent's Park), London NW1",
+    "region": "London & Greater London",
+    "lat": 51.52844,
+    "lon": -0.14992,
+    "branch": "maternal",
+    "people": [
+      "James de Carle Sowerby (1787–1871) (Tessa's 4× great-uncle)",
+      "William Sowerby (1827–1906) — Jellyfish Discoverer (Tessa's 1st cousins 4× removed)"
+    ],
+    "people_links": [
+      {
+        "id": "james_de_carle_sowerby",
+        "name": "James de Carle Sowerby",
+        "kinship": "Tessa's 4× great-uncle",
+        "branch": "maternal"
+      },
+      {
+        "id": "william_sowerby_jellyfish",
+        "name": "William Sowerby",
+        "kinship": "Tessa's 1st cousins 4× removed",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Co-founded in 1839 by James de Carle Sowerby (Secretary 1839–69), succeeded by son William Sowerby (Secretary 1869–95) — inside whose Victoria amazonica lily house William famously discovered the freshwater jellyfish Craspedacusta sowerbii on 10 June 1880.",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io NW1 4NR + Nature (17 June 1880)",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.52844,-0.14992",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.52844,-0.14992"
+  },
+  {
+    "id": "lon_11_chandos_st_rpsl",
+    "name": "11 Chandos Street, Cavendish Square, London W1 (Royal Philatelic Society, 1920–25)",
+    "region": "London & Greater London",
+    "lat": 51.51737,
+    "lon": -0.14479,
+    "branch": "maternal",
+    "people": [
+      "George Calvert, F.R.P.S.L. (1878–1959) (Tessa's grandfather)"
+    ],
+    "people_links": [
+      {
+        "id": "george_calvert",
+        "name": "George Calvert",
+        "kinship": "Tessa's grandfather",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Marylebone headquarters of the Royal Philatelic Society London during Tessa's grandfather George Calvert's peak FRPSL years (1920–25), cited across The London Philatelist meeting rolls.",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io W1G 9DP + The London Philatelist (1920–25)",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.51737,-0.14479",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.51737,-0.14479"
+  },
+  {
+    "id": "lon_birkbeck_college_lacey",
+    "name": "Birkbeck College (University of London), Malet Street, Bloomsbury, London WC1",
+    "region": "London & Greater London",
+    "lat": 51.52189,
+    "lon": -0.13033,
+    "branch": "maternal",
+    "people": [
+      "Dr. Margaret Sowerby Lacey, DSc (1893–1992) (Tessa's half-1st cousin once removed)"
+    ],
+    "people_links": [
+      {
+        "id": "dr_margaret_sowerby_lacey",
+        "name": "Dr. Margaret Lacey (Nature 1946)",
+        "kinship": "Tessa's half-1st cousin once removed",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Bloomsbury college where Tessa's half-cousin Dr. Margaret Sowerby Lacey, DSc (1893–1992) earned First Class Honours BSc in botany (1914) before pioneering plant bacteriology at Imperial College.",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io WC1E 7HX + University of London Graduates List",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.52189,-0.13033",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.52189,-0.13033"
+  },
+  {
+    "id": "lon_kings_college_strand",
+    "name": "King's College London (Strand Building), Strand, London WC2",
+    "region": "London & Greater London",
+    "lat": 51.51161,
+    "lon": -0.11623,
+    "branch": "maternal",
+    "people": [
+      "Albert Frederick Calvert (1872–1946) (Tessa's 1st cousin 2× removed)",
+      "2nd Lt. Cecilius ('Cecil') F. H. Calvert, R.E. (1894–1915, KIA Somme) (Tessa's 2nd cousin once removed)"
+    ],
+    "people_links": [
+      {
+        "id": "albert_frederick_calvert",
+        "name": "Albert Frederick Calvert",
+        "kinship": "Tessa's 1st cousin 2× removed",
+        "branch": "maternal"
+      },
+      {
+        "id": "cecil_f_h_calvert",
+        "name": "2nd Lt. Cecil Calvert (KIA 1915)",
+        "kinship": "Tessa's 2nd cousin once removed",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Alma mater of prolific author/explorer Albert Frederick Calvert (1872–1946) and his eldest son 2nd Lt. Cecilius ('Cecil') F. H. Calvert, R.E. (KIA Somme 1915, honoured on the Strand Building Engineering Society Plaque, IWM WMR 104446).",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io WC2R 2LS + IWM WMR 104446",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.51161,-0.11623",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.51161,-0.11623"
+  },
+  {
+    "id": "lon_royal_school_of_mines",
+    "name": "Royal School of Mines (Imperial College), Prince Consort Road, South Kensington, London SW7",
+    "region": "London & Greater London",
+    "lat": 51.49975,
+    "lon": -0.17614,
+    "branch": "maternal",
+    "people": [
+      "Albert Frederick Calvert (1872–1946) (Tessa's 1st cousin 2× removed)",
+      "2nd Lt. Cecilius ('Cecil') F. H. Calvert, R.E. (1894–1915, KIA Somme) (Tessa's 2nd cousin once removed)",
+      "Dr. Margaret Sowerby Lacey, DSc (1893–1992) (Tessa's half-1st cousin once removed)"
+    ],
+    "people_links": [
+      {
+        "id": "albert_frederick_calvert",
+        "name": "Albert Frederick Calvert",
+        "kinship": "Tessa's 1st cousin 2× removed",
+        "branch": "maternal"
+      },
+      {
+        "id": "cecil_f_h_calvert",
+        "name": "2nd Lt. Cecil Calvert (KIA 1915)",
+        "kinship": "Tessa's 2nd cousin once removed",
+        "branch": "maternal"
+      },
+      {
+        "id": "dr_margaret_sowerby_lacey",
+        "name": "Dr. Margaret Lacey (Nature 1946)",
+        "kinship": "Tessa's half-1st cousin once removed",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "South Kensington mining and scientific college where Albert Frederick Calvert and 2nd Lt. Cecil Calvert trained in mining engineering — and where Dr. Margaret Sowerby Lacey later researched plant pathology.",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io SW7 2BP + Northern Mine Research Society",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.49975,-0.17614",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.49975,-0.17614"
+  },
+  {
+    "id": "lon_archway_hospital_n19",
+    "name": "Archway Hospital (Whittington Hospital), Highgate Hill, Islington, London N19",
+    "region": "London & Greater London",
+    "lat": 51.56648,
+    "lon": -0.13907,
+    "branch": "maternal",
+    "people": [
+      "Albert Frederick Calvert (1872–1946) (Tessa's 1st cousin 2× removed)"
+    ],
+    "people_links": [
+      {
+        "id": "albert_frederick_calvert",
+        "name": "Albert Frederick Calvert",
+        "kinship": "Tessa's 1st cousin 2× removed",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "North London hospital where explorer, mining promoter, and author of 100+ books Albert Frederick Calvert (1872–1946) died on 27 June 1946 aged 73.",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io N19 5NF + Australian Dictionary of Biography",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.56648,-0.13907",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.56648,-0.13907"
+  },
+  {
+    "id": "lon_faraday_house_wc1",
+    "name": "Faraday House Electrical Engineering College, Southampton Row, London WC1",
+    "region": "London & Greater London",
+    "lat": 51.51818,
+    "lon": -0.1204,
+    "branch": "maternal",
+    "people": [
+      "Paul John Calvert (1907–1963) — Admiralty Research (Tessa's 2nd cousins once removed)"
+    ],
+    "people_links": [
+      {
+        "id": "paul_john_calvert_1907",
+        "name": "Paul John Calvert",
+        "kinship": "Tessa's 2nd cousins once removed",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Pioneering Bloomsbury electrical engineering college where Albert Frederick Calvert's son Paul John Calvert (1907–1963, AMIEE) trained before WWII Admiralty Compass Observatory service.",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io WC1B 4AE",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.51818,-0.1204",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.51818,-0.1204"
+  },
+  {
+    "id": "lon_grocers_company_school_e5",
+    "name": "Grocers' Company's School (Historic Site), Hackney Downs, London E5",
+    "region": "London & Greater London",
+    "lat": 51.55275,
+    "lon": -0.05941,
+    "branch": "maternal",
+    "people": [
+      "Charles George Bossey (b. 1909) (Tessa's paternal uncle (by marriage))",
+      "Iris Clara (Calvert) Bossey (1908–post-1992) (Tessa's aunt)"
+    ],
+    "people_links": [
+      {
+        "id": "charles_george_bossey",
+        "name": "Charles George Bossey",
+        "kinship": "Tessa's paternal uncle (by marriage)",
+        "branch": "maternal"
+      },
+      {
+        "id": "iris_clara_calvert",
+        "name": "Iris Calvert & Charles Bossey",
+        "kinship": "Tessa's aunt",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Historic Hackney secondary school attended by Charles George Bossey (b. 1909, Hackney), husband of Iris Clara Calvert and director of C. J. Bossey & Sons Ltd.",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io E5 8NP + Bossey Family Scroll",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.55275,-0.05941",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.55275,-0.05941"
+  },
+  {
+    "id": "lon_164_borough_high_st",
+    "name": "164 Borough High Street, Southwark, London SE1",
+    "region": "London & Greater London",
+    "lat": 51.50258,
+    "lon": -0.09257,
+    "branch": "maternal",
+    "people": [
+      "Eudolphine John ('Dolphe') Calvert (1875–1950) (Tessa's 1st cousin 2× removed)"
+    ],
+    "people_links": [
+      {
+        "id": "eudolphine_john_calvert",
+        "name": "Eudolphine ('Dolphe') Calvert",
+        "kinship": "Tessa's 1st cousin 2× removed",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "1921 England Census residence in St George the Martyr, Southwark of George Calvert's elder brother Eudolphine John ('Dolphe') Calvert (1875–1950).",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io SE1 1LB + 1921 England Census",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.50258,-0.09257",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.50258,-0.09257"
+  },
+  {
+    "id": "lon_48_parliament_st_red_lion",
+    "name": "The Red Lion, 48 Parliament Street, Westminster, London SW1",
+    "region": "London & Greater London",
+    "lat": 51.50213,
+    "lon": -0.1257,
+    "branch": "maternal",
+    "people": [
+      "Thomas Aris Jr. (b. 1832, Sandwich) — Customs Gauger (Tessa's 2× great-grandfather)",
+      "Thomas Aris Sr. (c.1800–1855) — Sandwich Gaol Governor (Tessa's 3× great-grandfather)"
+    ],
+    "people_links": [
+      {
+        "id": "thomas_aris",
+        "name": "Thomas Aris Jr.",
+        "kinship": "Tessa's 2× great-grandfather",
+        "branch": "maternal"
+      },
+      {
+        "id": "thomas_aris_sr_sandwich",
+        "name": "Thomas Aris Sr. (1804)",
+        "kinship": "Tessa's 3× great-grandfather",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Iconic Whitehall pub opposite Downing Street where Aris grandson Robert Aris (b. c.1859) worked as a barman in the 1881 Census.",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io SW1A 2NH + 1881 England Census",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.50213,-0.1257",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.50213,-0.1257"
+  },
+  {
+    "id": "lon_st_barts_hospital_ec1",
+    "name": "St Bartholomew's Hospital, West Smithfield, City of London EC1",
+    "region": "London & Greater London",
+    "lat": 51.51775,
+    "lon": -0.10038,
+    "branch": "maternal",
+    "people": [
+      "Thomas Aris (c.1742–post-1840) — Governor of Coldbath Fields Prison (Probable kinsman of Thomas Aris Sr.)"
+    ],
+    "people_links": [
+      {
+        "id": "thomas_aris_coldbath_1742",
+        "name": "Thos. Aris (Coldbath)",
+        "kinship": "Probable kinsman of Thomas Aris Sr.",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Historic Smithfield hospital where Clerkenwell prison officer Benjamin Aris died on 12 September 1805 following a fatal assault near Lincoln's Inn Fields (Old Bailey Proceedings).",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io EC1A 7BE + Old Bailey Proceedings (1805)",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.51775,-0.10038",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.51775,-0.10038"
+  },
+  {
+    "id": "lon_grays_inn_chapel_wc1",
+    "name": "Gray's Inn Chapel, Gray's Inn Square, Holborn, London WC1",
+    "region": "London & Greater London",
+    "lat": 51.5191,
+    "lon": -0.11203,
+    "branch": "maternal",
+    "people": [
+      "Richard Sowerby (d. 1746, Strand) — Looking Glass Maker (Probable 6× great-grandfather)",
+      "Elizabeth (Hodgkin) Sowerby (m. 1703, Holborn) (Tessa's 5× great-grandmother)"
+    ],
+    "people_links": [
+      {
+        "id": "richard_sowerby_holborn",
+        "name": "Richard Sowerby",
+        "kinship": "Probable 6× great-grandfather",
+        "branch": "maternal"
+      },
+      {
+        "id": "elizabeth_hodgkin_sowerby",
+        "name": "Elizabeth (Hodgkin) Sowerby",
+        "kinship": "Tessa's 5× great-grandmother",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Historic Inn of Court chapel where Tessa's 5×/6× great-grandparents Richard Sowerby (looking-glass maker of Holborn) and Elizabeth Hodgkin married in 1703 (Boyd's Marriage Index).",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io WC1R 5ET + Boyd's Marriage Index (1703)",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.5191,-0.11203",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.5191,-0.11203"
+  },
+  {
+    "id": "lon_greenwich_rd_chapel_se10",
+    "name": "Greenwich Road Independent Chapel (Site), Greenwich, London SE10",
+    "region": "London & Greater London",
+    "lat": 51.4776,
+    "lon": -0.01472,
+    "branch": "maternal",
+    "people": [
+      "Rev. Thomas Hitchin (c.1772–1858) — 55-Year Independent Minister (Tessa's 3× great-grandfather)",
+      "Margaret (Hitchin) Sowerby (c.1811–1899) (Tessa's 2× great-grandmother)"
+    ],
+    "people_links": [
+      {
+        "id": "rev_thomas_hitchen",
+        "name": "Rev. Thomas Hitchin (1772–1858)",
+        "kinship": "Tessa's 3× great-grandfather",
+        "branch": "maternal"
+      },
+      {
+        "id": "margaret_hitchen_sowerby",
+        "name": "Margaret Hitchin Sowerby",
+        "kinship": "Tessa's 2× great-grandmother",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Nonconformist chapel in Greenwich where Congregational minister Rev. Thomas Hitchin (father of Tessa's direct 2× great-grandmother Margaret Hitchin Sowerby) was buried on 9 October 1841 (TNA RG4/1662; The Patriot, 7 Oct 1841).",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io SE10 8JA + TNA RG4/1662",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.4776,-0.01472",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.4776,-0.01472"
+  },
+  {
+    "id": "lon_swallow_st_scotch_church",
+    "name": "Swallow Street Scotch Church (Site), Piccadilly, London W1",
+    "region": "London & Greater London",
+    "lat": 51.50937,
+    "lon": -0.13763,
+    "branch": "maternal",
+    "people": [
+      "Nicholas Meredith (1754–1830) — Royal Instrument Maker to the Duke of York (Tessa's 4× great-grandfather)",
+      "Elizabeth (Meredith) Sowerby (m. 1811) (Tessa's 3× great-grandmother)"
+    ],
+    "people_links": [
+      {
+        "id": "nicholas_meredith_bond_st",
+        "name": "Nicholas Meredith (1754–1830)",
+        "kinship": "Tessa's 4× great-grandfather",
+        "branch": "maternal"
+      },
+      {
+        "id": "elizabeth_meredith_sowerby",
+        "name": "Elizabeth Meredith",
+        "kinship": "Tessa's 3× great-grandmother",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Historic West End Presbyterian chapel off Piccadilly where royal optical instrument maker Nicholas Meredith registered his children (including Elizabeth Meredith, future wife of G. B. Sowerby I).",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io W1B 4DE + TNA RG4 Non-Parochial Registers",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.50937,-0.13763",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.50937,-0.13763"
+  },
+  {
+    "id": "lon_hamber_court_e1",
+    "name": "Hamber Court (Commercial Road / St George-in-the-East), London E1",
+    "region": "London & Greater London",
+    "lat": 51.51405,
+    "lon": -0.05411,
+    "branch": "maternal",
+    "people": [
+      "William Ruddiman (c.1775–1849) & Elizabeth Margaret (Tincking) (Tessa's 4× great-grandparents)",
+      "John Taylor (c.1801–1868) & Elizabeth (Ruddiman) Taylor (c.1811–1881) (Tessa's 3× great-grandparents)"
+    ],
+    "people_links": [
+      {
+        "id": "william_ruddiman_tincking",
+        "name": "W. Ruddiman & E. Tincking",
+        "kinship": "Tessa's 4× great-grandparents",
+        "branch": "maternal"
+      },
+      {
+        "id": "john_elizabeth_taylor_limehouse",
+        "name": "John Taylor & Eliz. Ruddiman",
+        "kinship": "Tessa's 3× great-grandparents",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "1841 Census East End home of William Ruddiman (c.1775–1849, Tessa's maternal ancestor through Sarah Ann Taylor Aris).",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io E1 2PY + 1841 England Census",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.51405,-0.05411",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.51405,-0.05411"
+  },
+  {
+    "id": "lon_egremont_house_piccadilly",
+    "name": "Egremont House (Naval & Military Club), 94 Piccadilly, Mayfair, London W1",
+    "region": "London & Greater London",
+    "lat": 51.50498,
+    "lon": -0.14732,
+    "branch": "maternal",
+    "people": [
+      "Matthew Brettingham the Elder (1699–1769) (Tessa's 5×–6× great-kin (Holkham))"
+    ],
+    "people_links": [
+      {
+        "id": "de_carle_brettingham",
+        "name": "Matthew Brettingham",
+        "kinship": "Tessa's 5×–6× great-kin (Holkham)",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Grade I listed Palladian Mayfair mansion (#1226748) designed by Matthew Brettingham the Elder (great-uncle of Anne Brettingham de Carle Sowerby), with surviving 1774–79 building bills.",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io W1J 7BX + NHLE #1226748",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.50498,-0.14732",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.50498,-0.14732"
+  },
+  {
+    "id": "lon_york_house_pall_mall",
+    "name": "York House (Site of Royal Automobile Club), 89 Pall Mall, London SW1",
+    "region": "London & Greater London",
+    "lat": 51.5061,
+    "lon": -0.13496,
+    "branch": "maternal",
+    "people": [
+      "Matthew Brettingham the Elder (1699–1769) (Tessa's 5×–6× great-kin (Holkham))"
+    ],
+    "people_links": [
+      {
+        "id": "de_carle_brettingham",
+        "name": "Matthew Brettingham",
+        "kinship": "Tessa's 5×–6× great-kin (Holkham)",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Royal Palladian town palace on Pall Mall built for Prince Edward, Duke of York by architect Matthew Brettingham the Elder (British Museum drawing 1880,1113.2157).",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io SW1Y 5HS + British Museum 1880,1113.2157",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.5061,-0.13496",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.5061,-0.13496"
+  },
+  {
+    "id": "lon_caxton_house_westminster",
+    "name": "Caxton House, Tothill Street, Westminster, London SW1",
+    "region": "London & Greater London",
+    "lat": 51.50017,
+    "lon": -0.13129,
+    "branch": "paternal",
+    "people": [
+      "Eliza Ann Donnaven / Kay (1868–1929) (Geoff's grandmother)"
+    ],
+    "people_links": [
+      {
+        "id": "eliza_ann_donnaven",
+        "name": "Eliza Ann Donnaven",
+        "kinship": "Geoff's grandmother",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "Headquarters of the Central Midwives Board, preserved on the original 3 October 1910 examination fee receipt (No. 11908, £1 1s. 0d.) inside Winifred Kay's handbag for Eliza Ann (Donnaven) Kay.",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io SW1H 9NA + Original 3 Oct 1910 CMB Receipt",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.50017,-0.13129",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.50017,-0.13129"
+  },
+  {
+    "id": "lon_islington_coroners_court",
+    "name": "Islington Coroner's Court (St Mary's / Upper Street), Islington, London N1",
+    "region": "London & Greater London",
+    "lat": 51.53945,
+    "lon": -0.10396,
+    "branch": "maternal",
+    "people": [
+      "Grace Henrietta Easley / Calvert (1852–1892) (Tessa's 2× great-aunt)"
+    ],
+    "people_links": [
+      {
+        "id": "grace_henrietta_easley",
+        "name": "Grace Henrietta Easley",
+        "kinship": "Tessa's 2× great-aunt",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Coroner's court where Dr. William Wynn Westcott (celebrated coroner and co-founder of the Hermetic Order of the Golden Dawn) conducted the February 1892 inquest into the tragic death of Grace Henrietta (Easley) Calvert.",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io N1 1TA + Islington Gazette (Feb 1892)",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.53945,-0.10396",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.53945,-0.10396"
+  },
+  {
+    "id": "lon_st_pauls_camden_square",
+    "name": "St Paul's Church (Site), Camden Square, Camden, London NW1",
+    "region": "London & Greater London",
+    "lat": 51.54578,
+    "lon": -0.13075,
+    "branch": "maternal",
+    "people": [
+      "Alice Aris / 'Stella Bedford' (1863–1950) (Tessa's great-grandmother)",
+      "Ideal Rose Bedford / Calvert (1889–1952) (Tessa's grandmother)",
+      "Sweet Patience Bedford (1890–1973) (Tessa's great-aunt)",
+      "Violet Bedford / Pickworth / Robinson (1892–1970) (Tessa's great-aunt)"
+    ],
+    "people_links": [
+      {
+        "id": "stella_bedford",
+        "name": "Stella Bedford (Alice Aris)",
+        "kinship": "Tessa's great-grandmother",
+        "branch": "maternal"
+      },
+      {
+        "id": "ideal_rose_bedford",
+        "name": "Ideal Rose Bedford",
+        "kinship": "Tessa's grandmother",
+        "branch": "maternal"
+      },
+      {
+        "id": "sweet_patience_bedford",
+        "name": "Sweet Patience Bedford",
+        "kinship": "Tessa's great-aunt",
+        "branch": "maternal"
+      },
+      {
+        "id": "violet_bedford",
+        "name": "Violet Bedford",
+        "kinship": "Tessa's great-aunt",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Gothic Revival parish church directly opposite Stella Bedford's 50-year family home at 25 Camden Square (1849 British Museum lithograph; demolished after WWII Blitz damage).",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io NW1 9XG + British Museum 1880,1113.55",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.54578,-0.13075",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.54578,-0.13075"
+  },
+  {
+    "id": "lon_warley_barracks_brentwood",
+    "name": "Warley Barracks (Essex Regiment Depot), Brentwood, Essex CM13",
+    "region": "London & Greater London",
+    "lat": 51.60173,
+    "lon": 0.30054,
+    "branch": "maternal",
+    "people": [
+      "Capt. Derrick George Calvert (1909–1944) (Tessa's father)"
+    ],
+    "people_links": [
+      {
+        "id": "derrick_george_calvert",
+        "name": "Capt. Derrick Calvert",
+        "kinship": "Tessa's father",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Regimental depot of the Essex Regiment where Tessa's father Capt. Derrick George Calvert was commissioned in August 1939 (LG 34657) and mobilized on 3 September 1939.",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io CM13 3BH + London Gazette 34657",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.60173,0.30054",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.60173,0.30054"
+  },
+  {
+    "id": "lon_ealing_college_bossey",
+    "name": "Ealing College (University of West London), St Mary's Road, Ealing, London W5",
+    "region": "London & Greater London",
+    "lat": 51.50726,
+    "lon": -0.30299,
+    "branch": "maternal",
+    "people": [
+      "Adrian Bossey (b. 1965) — Living Maternal 2nd Cousin (Philip & Kristian's 2nd cousin (Tessa's 1C1R))"
+    ],
+    "people_links": [
+      {
+        "id": "adrian_bossey",
+        "name": "Adrian Bossey (Cornwall)",
+        "kinship": "Philip & Kristian's 2nd cousin (Tessa's 1C1R)",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "West London college attended by Tessa's Bossey cousin Adrian Bossey (recorded on the Bossey scroll before his UK music-industry and university leadership career).",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io W5 5RF + Bossey Family Scroll",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.50726,-0.30299",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.50726,-0.30299"
+  },
+  {
+    "id": "se_freemens_school_ashtead",
+    "name": "City of London Freemen's School, Ashtead Park, Surrey KT21",
+    "region": "Southern & Eastern England, Wales & Cornwall",
+    "lat": 51.30786,
+    "lon": -0.2871,
+    "branch": "maternal",
+    "people": [
+      "Adrian Bossey (b. 1965) — Living Maternal 2nd Cousin (Philip & Kristian's 2nd cousin (Tessa's 1C1R))"
+    ],
+    "people_links": [
+      {
+        "id": "adrian_bossey",
+        "name": "Adrian Bossey (Cornwall)",
+        "kinship": "Philip & Kristian's 2nd cousin (Tessa's 1C1R)",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Surrey independent school attended by cousin Adrian Bossey (b. 1965, recorded on the Bossey family scroll).",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io KT21 1ET + Bossey Family Scroll",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.30786,-0.2871",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.30786,-0.2871"
+  },
+  {
+    "id": "se_reigate_college_surrey",
+    "name": "Reigate College, Castlefield Road, Reigate, Surrey RH2",
+    "region": "Southern & Eastern England, Wales & Cornwall",
+    "lat": 51.23963,
+    "lon": -0.20244,
+    "branch": "maternal",
+    "people": [
+      "Adrian Bossey (b. 1965) — Living Maternal 2nd Cousin (Philip & Kristian's 2nd cousin (Tessa's 1C1R))"
+    ],
+    "people_links": [
+      {
+        "id": "adrian_bossey",
+        "name": "Adrian Bossey (Cornwall)",
+        "kinship": "Philip & Kristian's 2nd cousin (Tessa's 1C1R)",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Surrey sixth-form college attended by cousin Adrian Bossey prior to Ealing College.",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io RH2 0SD + Bossey Family Scroll",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.23963,-0.20244",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.23963,-0.20244"
+  },
+  {
+    "id": "se_thanet_magistrates_broadstairs",
+    "name": "Thanet Magistrates' Court, Broadstairs, Kent CT10",
+    "region": "Southern & Eastern England, Wales & Cornwall",
+    "lat": 51.35759,
+    "lon": 1.39665,
+    "branch": "maternal",
+    "people": [
+      "Gordon Roland Calvert (1912–2005) (Tessa's uncle)"
+    ],
+    "people_links": [
+      {
+        "id": "gordon_roland_calvert",
+        "name": "Gordon Roland Calvert",
+        "kinship": "Tessa's uncle",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Kent court where Tessa's uncle Gordon Roland Calvert ('of Weston-road, Margate') was fined £2 for exceeding the speed limit in a goods van on Canterbury Road.",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io CT10 2QG + Kentish Gazette / Thanet press",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.35759,1.39665",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.35759,1.39665"
+  },
+  {
+    "id": "se_myrtle_cottage_cambridge",
+    "name": "Myrtle Cottage, Hills Road, Cambridge CB2",
+    "region": "Southern & Eastern England, Wales & Cornwall",
+    "lat": 52.19529,
+    "lon": 0.13126,
+    "branch": "maternal",
+    "people": [
+      "Rev. Arthur Sowerby (1857–1934, Shanxi China) (Tessa's 2nd cousin 3× removed)"
+    ],
+    "people_links": [
+      {
+        "id": "rev_arthur_sowerby_china",
+        "name": "Rev. Arthur Sowerby (China)",
+        "kinship": "Tessa's 2nd cousin 3× removed",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Final retirement home where 40-year Shanxi China missionary and Imperial tutor Rev. Arthur Sowerby died on 27 June 1934 aged 76 (Reuter cable, Hong Kong Daily Press 30 Jun 1934).",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io CB2 1NT + 1934 Probate & Hong Kong Daily Press",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.19529,0.13126",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=52.19529,0.13126"
+  },
+  {
+    "id": "se_holkham_house_cow_hill_norwich",
+    "name": "Holkham House (15–17 Cow Hill) & 15–17 Surrey Street, Norwich NR2",
+    "region": "Southern & Eastern England, Wales & Cornwall",
+    "lat": 52.62996,
+    "lon": 1.28696,
+    "branch": "maternal",
+    "people": [
+      "Matthew Brettingham the Elder (1699–1769) (Tessa's 5×–6× great-kin (Holkham))"
+    ],
+    "people_links": [
+      {
+        "id": "de_carle_brettingham",
+        "name": "Matthew Brettingham",
+        "kinship": "Tessa's 5×–6× great-kin (Holkham)",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Grade II* listed Norwich Georgian townhouses (#1206535) designed by Matthew Brettingham the Elder alongside his lifelong work on Holkham Hall.",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "Nominatim (Cow Hill, Norwich NR2 1HR) + NHLE #1206535",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.62996,1.28696",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=52.62996,1.28696"
+  },
+  {
+    "id": "se_langley_park_norfolk",
+    "name": "Langley Park (Langley Hall), Loddon, Norfolk NR14",
+    "region": "Southern & Eastern England, Wales & Cornwall",
+    "lat": 52.55299,
+    "lon": 1.46695,
+    "branch": "maternal",
+    "people": [
+      "Matthew Brettingham the Elder (1699–1769) (Tessa's 5×–6× great-kin (Holkham))"
+    ],
+    "people_links": [
+      {
+        "id": "de_carle_brettingham",
+        "name": "Matthew Brettingham",
+        "kinship": "Tessa's 5×–6× great-kin (Holkham)",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Grade I listed Palladian Norfolk country house (#1306509) designed by Matthew Brettingham the Elder in the 1740s.",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io NR14 6BJ + NHLE #1306509",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.55299,1.46695",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=52.55299,1.46695"
+  },
+  {
+    "id": "se_norwich_theatre_1758",
+    "name": "Theatre Royal (1758 Norwich Theatre) & St Giles's Gates, Norwich NR2",
+    "region": "Southern & Eastern England, Wales & Cornwall",
+    "lat": 52.62718,
+    "lon": 1.28998,
+    "branch": "maternal",
+    "people": [
+      "Matthew Brettingham the Elder (1699–1769) (Tessa's 5×–6× great-kin (Holkham))",
+      "Anne Brettingham de Carle (1764–1815) (Tessa's 4× great-grandmother)"
+    ],
+    "people_links": [
+      {
+        "id": "de_carle_brettingham",
+        "name": "Matthew Brettingham",
+        "kinship": "Tessa's 5×–6× great-kin (Holkham)",
+        "branch": "maternal"
+      },
+      {
+        "id": "anne_brettingham_de_carle",
+        "name": "Anne de Carle",
+        "kinship": "Tessa's 4× great-grandmother",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Historic Norwich theatre whose 1758 structural safety certificate was signed by master bricklayer de Carle (1724–1776) of St Giles's Gates (father of sculptor Robert Brettingham de Carle and Anne de Carle Sowerby).",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io NR2 1RL + 1758 Norwich Theatre Structural Certificate",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.62718,1.28998",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=52.62718,1.28998"
+  },
+  {
+    "id": "se_truro_county_court",
+    "name": "Truro & Falmouth County Court, Truro, Cornwall TR1",
+    "region": "Southern & Eastern England, Wales & Cornwall",
+    "lat": 50.26262,
+    "lon": -5.04967,
+    "branch": "maternal",
+    "people": [
+      "Roderick ('Rodrigo') Frank Calvert (1907–1953) — RHS Daffodil Breeder (Tessa's 2nd cousins once removed)"
+    ],
+    "people_links": [
+      {
+        "id": "albert_calvert_younger_sons",
+        "name": "Roderick Calvert",
+        "kinship": "Tessa's 2nd cousins once removed",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Cornwall court recording the 1940–41 proceedings (No. 1 of 1940, Edinburgh Gazette) of Coverack horticulturalist Roderick Frank Calvert.",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io TR1 2LL + Edinburgh Gazette (1941)",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.26262,-5.04967",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=50.26262,-5.04967"
+  },
+  {
+    "id": "se_nene_lodge_sutton_bridge",
+    "name": "Nene Lodge, Bridge Road, Sutton Bridge, Lincolnshire PE12",
+    "region": "Northern England, East Midlands & Scotland",
+    "lat": 52.77116,
+    "lon": 0.18053,
+    "branch": "paternal",
+    "people": [
+      "James Loughton (b. c.1819, Gedney) (Geoff's 2× great-grandfather)"
+    ],
+    "people_links": [
+      {
+        "id": "james_loughton_sr",
+        "name": "James Loughton Sr.",
+        "kinship": "Geoff's 2× great-grandfather",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "South Lincolnshire Fenland farm held by Mr. Peter Loughton in the 1941–43 National Farm Survey (TNA MAF 32/789/7/53) within the exact Holbeach–Gedney Loughton corridor.",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io PE12 9SG + TNA MAF 32/789/7/53",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.77116,0.18053",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=52.77116,0.18053"
+  },
+  {
+    "id": "se_plumtree_house_gedney",
+    "name": "Plumtree House, Gedney, Lincolnshire PE12",
+    "region": "Northern England, East Midlands & Scotland",
+    "lat": 52.80087,
+    "lon": 0.0906,
+    "branch": "paternal",
+    "people": [
+      "Cook Blythe Chapman (bap. 20 Mar 1782, Old Leake) (Geoff's 3× great-grandfather)",
+      "Martha Mowbray Chapman / Loughton (1819–1901) (Geoff's 2× great-grandmother)"
+    ],
+    "people_links": [
+      {
+        "id": "cook_blythe_chapman_1782",
+        "name": "Cook Blythe Chapman",
+        "kinship": "Geoff's 3× great-grandfather",
+        "branch": "paternal"
+      },
+      {
+        "id": "martha_mowbray_chapman",
+        "name": "Martha Mowbray Chapman",
+        "kinship": "Geoff's 2× great-grandmother",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "Gedney Fenland farm worked by Chapman Bros in the 1941–43 National Farm Survey (TNA MAF 32/781/3/21), carrying forward the Gedney Chapman farming line.",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io PE12 0BL + TNA MAF 32/781/3/21",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.80087,0.0906",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=52.80087,0.0906"
+  },
+  {
+    "id": "mid_sheaf_st_chapels_daventry",
+    "name": "Sheaf Street Independent & Wesleyan Chapels, Daventry, Northamptonshire NN11",
+    "region": "Midlands Core (Northants, Oxon & Warwickshire)",
+    "lat": 52.25709,
+    "lon": -1.1636,
+    "branch": "paternal",
+    "people": [
+      "William Wells (1764–post-1813) & Ann (Pebody) Wells (Geoff's 4× great-grandparents)",
+      "Mary Ann (Faulkner) Murcott (1827–c.1866, NZ) (Geoff's 1st cousin 4× removed)"
+    ],
+    "people_links": [
+      {
+        "id": "william_ann_wells_daventry",
+        "name": "Wm. Wells & Ann Pebody",
+        "kinship": "Geoff's 4× great-grandparents",
+        "branch": "paternal"
+      },
+      {
+        "id": "mary_ann_faulkner_murcott",
+        "name": "Mary Ann Faulkner",
+        "kinship": "Geoff's 1st cousin 4× removed",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "Historic Daventry nonconformist chapels where Drayton pig-dealer William Wells (5 Sep 1764, TNA RG4/75) and New Zealand Emma Colvin pioneer Mary Ann Faulkner (9 Apr 1827, TNA RG4/1270) were baptized.",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io NN11 4AA + TNA RG4/75 & RG4/1270",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.25709,-1.1636",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=52.25709,-1.1636"
+  },
+  {
+    "id": "mid_23_high_st_daventry",
+    "name": "23 High Street (Bird & Sons, Fruiterers & Florists), Daventry, Northamptonshire NN11",
+    "region": "Midlands Core (Northants, Oxon & Warwickshire)",
+    "lat": 52.25805,
+    "lon": -1.16128,
+    "branch": "paternal",
+    "people": [
+      "Eliza Wells / Linnell (1827–1881) (Geoff's 2× great-grandmother)",
+      "Charles Linnell (1799–1863) — The Excavated Molten Lead Plumber (Geoff's 3× great-grandfather)"
+    ],
+    "people_links": [
+      {
+        "id": "eliza_wells_linnell",
+        "name": "Eliza Wells (1827)",
+        "kinship": "Geoff's 2× great-grandmother",
+        "branch": "paternal"
+      },
+      {
+        "id": "charles_linnell",
+        "name": "Charles Linnell",
+        "kinship": "Geoff's 3× great-grandfather",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "Daventry High Street fruiterers and florists shop operated by Daventry Linnell-in-law Bird & Sons (London Gazette, 7 June 1927).",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io NN11 4BG + London Gazette (7 Jun 1927)",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.25805,-1.16128",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=52.25805,-1.16128"
+  },
+  {
+    "id": "mid_half_moon_inn_daventry",
+    "name": "The Half Moon Inn, Daventry, Northamptonshire NN11",
+    "region": "Midlands Core (Northants, Oxon & Warwickshire)",
+    "lat": 52.25542,
+    "lon": -1.16403,
+    "branch": "paternal",
+    "people": [
+      "Charles Linnell (1799–1863) — The Excavated Molten Lead Plumber (Geoff's 3× great-grandfather)"
+    ],
+    "people_links": [
+      {
+        "id": "charles_linnell",
+        "name": "Charles Linnell",
+        "kinship": "Geoff's 3× great-grandfather",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "Daventry inn at the centre of plumber Charles Linnell's colourful 29 October 1859 Northampton Mercury bad-beer assault case.",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io NN11 4AD + Northampton Mercury (29 Oct 1859)",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.25542,-1.16403",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=52.25542,-1.16403"
+  },
+  {
+    "id": "mid_kettering_ship_money_1638",
+    "name": "Kettering Market Place, Kettering, Northamptonshire NN16",
+    "region": "Midlands Core (Northants, Oxon & Warwickshire)",
+    "lat": 52.39749,
+    "lon": -0.72807,
+    "branch": "paternal",
+    "people": [
+      "House of Lunel / Luvel — Ancient Linnell Roots (Geoff's medieval surname roots (1181))",
+      "Elisha Linnell Sr. (c.1758–1829) (Geoff's 4× great-grandfather)"
+    ],
+    "people_links": [
+      {
+        "id": "ancient_linnell",
+        "name": "Ancient Linnell (de Lunel)",
+        "kinship": "Geoff's medieval surname roots (1181)",
+        "branch": "ancient"
+      },
+      {
+        "id": "elisha_linnell_sr",
+        "name": "Elisha Linnell Sr.",
+        "kinship": "Geoff's 4× great-grandfather",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "Site of the dramatic 6 September 1638 Ship Money riot in which Northamptonshire Parish Constable Samuel Linell was assaulted while enforcing King Charles I's tax warrant (TNA State Papers Domestic).",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io NN16 0AJ + TNA State Papers Domestic (6 Sep 1638)",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.39749,-0.72807",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=52.39749,-0.72807"
+  },
+  {
+    "id": "mid_st_andrews_priory_northampton",
+    "name": "St Andrew's Cluniac Priory (Site, Grafton Street), Northampton NN1",
+    "region": "Midlands Core (Northants, Oxon & Warwickshire)",
+    "lat": 52.24333,
+    "lon": -0.89958,
+    "branch": "paternal",
+    "people": [
+      "Walter Lunel (1181 Pipe Roll, Farthingstone) (Medieval Lunel ancestor)",
+      "House of Lunel / Luvel — Ancient Linnell Roots (Geoff's medieval surname roots (1181))"
+    ],
+    "people_links": [
+      {
+        "id": "walter_lunel_1181",
+        "name": "Walter Lunel (1181)",
+        "kinship": "Medieval Lunel ancestor",
+        "branch": "paternal"
+      },
+      {
+        "id": "ancient_linnell",
+        "name": "Ancient Linnell (de Lunel)",
+        "kinship": "Geoff's medieval surname roots (1181)",
+        "branch": "ancient"
+      }
+    ],
+    "summary": "Medieval Cluniac priory in Northampton to which knight Walter Lunel (1181 Pipe Roll) granted land in Kislingbury.",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io NN1 2EN + VCH Northants Vol. 2",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.24333,-0.89958",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=52.24333,-0.89958"
+  },
+  {
+    "id": "mid_kedleston_hall_derbyshire",
+    "name": "Kedleston Hall, Quarndon, Derbyshire DE22",
+    "region": "Northern England, East Midlands & Scotland",
+    "lat": 52.95944,
+    "lon": -1.53654,
+    "branch": "maternal",
+    "people": [
+      "Matthew Brettingham the Elder (1699–1769) (Tessa's 5×–6× great-kin (Holkham))"
+    ],
+    "people_links": [
+      {
+        "id": "de_carle_brettingham",
+        "name": "Matthew Brettingham",
+        "kinship": "Tessa's 5×–6× great-kin (Holkham)",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Grade I listed National Trust neoclassical masterpiece (#1311507) initially designed by Matthew Brettingham the Elder (1759) before Robert Adam completed the south front.",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io DE22 5JH + NHLE #1311507",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.95944,-1.53654",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=52.95944,-1.53654"
+  },
+  {
+    "id": "mid_coton_carriage_works",
+    "name": "Coton Carriage Works & Bridge Street, Chilvers Coton, Nuneaton CV11",
+    "region": "Midlands Core (Northants, Oxon & Warwickshire)",
+    "lat": 52.52515,
+    "lon": -1.47544,
+    "branch": "paternal",
+    "people": [
+      "Charles Cure (c.1895–1954) (Geoff's maternal uncle (by marriage))",
+      "Alfred Hilton Kay (1864–1924) (Geoff's grandfather)"
+    ],
+    "people_links": [
+      {
+        "id": "charles_cure_sr",
+        "name": "Charles Cure (Oddfellows PGM)",
+        "kinship": "Geoff's maternal uncle (by marriage)",
+        "branch": "paternal"
+      },
+      {
+        "id": "alfred_hilton_kay",
+        "name": "Alfred Hilton Kay",
+        "kinship": "Geoff's grandfather",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "Nuneaton workshop and Chilvers Coton hub whose colleagues turned out in force for the funeral of WWI signals veteran and local craftsman Charles Cure.",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io CV11 5JB",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.52515,-1.47544",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=52.52515,-1.47544"
+  },
+  {
+    "id": "mid_41_clifton_rd_rugby",
+    "name": "41 Clifton Road, Rugby, Warwickshire CV21",
+    "region": "Midlands Core (Northants, Oxon & Warwickshire)",
+    "lat": 52.37208,
+    "lon": -1.25673,
+    "branch": "paternal",
+    "people": [
+      "Edward Linnell (1831–1854) — Copying Clerk (Geoff's 3× great-uncles)",
+      "Edward George Linnell (b. 1854, Rugby) (Geoff's 2× great-uncles & aunt)"
+    ],
+    "people_links": [
+      {
+        "id": "edward_linnell_1831",
+        "name": "Edward Linnell (1831)",
+        "kinship": "Geoff's 3× great-uncles",
+        "branch": "paternal"
+      },
+      {
+        "id": "edward_george_charles_linnell",
+        "name": "Edward George Linnell",
+        "kinship": "Geoff's 2× great-uncles & aunt",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "Rugby family address of Margaret Elizabeth Linnell, widow of WWI Rugby Linnell casualty commemorated by the CWGC at St Sever Cemetery Extension, Rouen.",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io CV21 3PY + CWGC",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.37208,-1.25673",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=52.37208,-1.25673"
+  },
+  {
+    "id": "mid_5_cambridge_st_rugby",
+    "name": "5 Cambridge Street, Rugby, Warwickshire CV21",
+    "region": "Midlands Core (Northants, Oxon & Warwickshire)",
+    "lat": 52.37459,
+    "lon": -1.24748,
+    "branch": "paternal",
+    "people": [
+      "Edward Linnell (1831–1854) — Copying Clerk (Geoff's 3× great-uncles)"
+    ],
+    "people_links": [
+      {
+        "id": "edward_linnell_1831",
+        "name": "Edward Linnell (1831)",
+        "kinship": "Geoff's 3× great-uncles",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "1881 Census Rugby residence (RG11/2457 f.102 p.29) of Shuckburgh-born railway engine driver Edward Linnell and wife Elizabeth.",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io CV21 3NH + 1881 England Census",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.37459,-1.24748",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=52.37459,-1.24748"
+  },
+  {
+    "id": "mid_84_lister_st_attleborough",
+    "name": "84 Lister Street, Attleborough, Nuneaton, Warwickshire CV11",
+    "region": "Midlands Core (Northants, Oxon & Warwickshire)",
+    "lat": 52.5179,
+    "lon": -1.45656,
+    "branch": "paternal",
+    "people": [
+      "James Loughton (b. c.1819, Gedney) (Geoff's 2× great-grandfather)"
+    ],
+    "people_links": [
+      {
+        "id": "james_loughton_sr",
+        "name": "James Loughton Sr.",
+        "kinship": "Geoff's 2× great-grandfather",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "1901 Attleborough residence of LNWR locomotive fireman R. Loughton, steps from Lister's Attleborough Mills.",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io CV11 4NU + 1901 England Census",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.5179,-1.45656",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=52.5179,-1.45656"
+  },
+  {
+    "id": "nth_14_chancery_ln_manchester",
+    "name": "14 Chancery Lane, Manchester M2",
+    "region": "Northern England, East Midlands & Scotland",
+    "lat": 53.48042,
+    "lon": -2.24257,
+    "branch": "paternal",
+    "people": [
+      "Hilton Kay, Esq. (1816–1887) (Geoff's great-grandfather)"
+    ],
+    "people_links": [
+      {
+        "id": "hilton_kay",
+        "name": "Hilton Kay",
+        "kinship": "Geoff's great-grandfather",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "Central Manchester commercial office where Hilton Kay, Esq. continued trading following the 1851 three-brother bankruptcy (London Gazette, Issue 22009, p. 2036).",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "Nominatim (Chancery Lane, Manchester M2) + London Gazette 22009",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.48042,-2.24257",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=53.48042,-2.24257"
+  },
+  {
+    "id": "nth_378_wilmslow_rd_withington",
+    "name": "378 & 440 Wilmslow Road (Frank Kay Ltd.), Withington, Manchester M20",
+    "region": "Northern England, East Midlands & Scotland",
+    "lat": 53.43706,
+    "lon": -2.2242,
+    "branch": "paternal",
+    "people": [
+      "Frank ('Uncle Frank') Kay (1895–1968) (Geoff's uncle)"
+    ],
+    "people_links": [
+      {
+        "id": "frank_kay_uncle_frank",
+        "name": "Uncle Frank Kay ('OUR FRANK')",
+        "kinship": "Geoff's uncle",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "Main South Manchester property and estate-agency offices of Uncle Frank Kay's firm Frank Kay Ltd. (established c.1929 across Nos. 14, 378, 382 & 440 Wilmslow Road, 'solving housing problems for twenty-four years').",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io M20 3NA + Manchester Evening News (Feb 1954)",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.43706,-2.2242",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=53.43706,-2.2242"
+  },
+  {
+    "id": "nth_brearleys_milk_bar_levenshulme",
+    "name": "Brearley's Milk Bar, Stockport Road, Levenshulme, Manchester M19",
+    "region": "Northern England, East Midlands & Scotland",
+    "lat": 53.44454,
+    "lon": -2.19192,
+    "branch": "paternal",
+    "people": [
+      "Frank ('Uncle Frank') Kay (1895–1968) (Geoff's uncle)"
+    ],
+    "people_links": [
+      {
+        "id": "frank_kay_uncle_frank",
+        "name": "Uncle Frank Kay ('OUR FRANK')",
+        "kinship": "Geoff's uncle",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "Iconic mid-century Levenshulme Milk Bar directed by Uncle Frank Kay (Brearley's Bars Ltd.), barely 1.2 miles up Stockport Road from 4 Alford Road, Heaton Chapel.",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io M19 3AB",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.44454,-2.19192",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=53.44454,-2.19192"
+  },
+  {
+    "id": "nth_southern_cemetery_mcr",
+    "name": "Southern Cemetery, Barlow Moor Road, Chorlton-cum-Hardy, Manchester M21",
+    "region": "Northern England, East Midlands & Scotland",
+    "lat": 53.42795,
+    "lon": -2.26124,
+    "branch": "paternal",
+    "people": [
+      "Elsie Gregory (1902–1945) (Geoff's maternal aunt (by marriage))",
+      "Frank ('Uncle Frank') Kay (1895–1968) (Geoff's uncle)"
+    ],
+    "people_links": [
+      {
+        "id": "elsie_gregory_kay",
+        "name": "Elsie Gregory Kay",
+        "kinship": "Geoff's maternal aunt (by marriage)",
+        "branch": "paternal"
+      },
+      {
+        "id": "frank_kay_uncle_frank",
+        "name": "Uncle Frank Kay ('OUR FRANK')",
+        "kinship": "Geoff's uncle",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "Historic Manchester municipal cemetery where Elsie (Gregory) Kay (1902–1945, first wife of Uncle Frank Kay of 'The Hawthorns', Heaton Moor) was interred.",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io M21 7GL + Manchester press funeral notice (1945)",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.42795,-2.26124",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=53.42795,-2.26124"
+  },
+  {
+    "id": "nth_34_thomas_st_broughton",
+    "name": "34 Thomas Street, Lower Broughton, Salford M7",
+    "region": "Northern England, East Midlands & Scotland",
+    "lat": 53.49432,
+    "lon": -2.25943,
+    "branch": "paternal",
+    "people": [
+      "Eliza Ann (Nuttall) Curnock ('Mrs Curnock') (Geoff's 1st cousin 3× removed (Hilton Kay's maternal first cousin))"
+    ],
+    "people_links": [
+      {
+        "id": "eliza_ann_nuttall_curnock",
+        "name": "Eliza Ann Curnock",
+        "kinship": "Geoff's 1st cousin 3× removed (Hilton Kay's maternal first cousin)",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "1871 Census residence (RG10/4015 f.92 p.16) of Hilton Kay's wealthy first cousin Eliza Ann Nuttall (later Mrs. Curnock), whose 1888 and 1920 letters survived inside Winifred Kay's handbag.",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "Nominatim (Lower Broughton, Salford M7) + 1871 Census RG10/4015",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.49432,-2.25943",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=53.49432,-2.25943"
+  },
+  {
+    "id": "nth_bury_grammar_school",
+    "name": "Bury Grammar School, Tenterden Street, Bury, Lancashire BL9",
+    "region": "Northern England, East Midlands & Scotland",
+    "lat": 53.59087,
+    "lon": -2.30503,
+    "branch": "paternal",
+    "people": [
+      "Hilton Kay, Esq. (1816–1887) (Geoff's great-grandfather)",
+      "John Hilton Kay, Esq. (1784–1845) (Geoff's 2× great-grandfather)"
+    ],
+    "people_links": [
+      {
+        "id": "hilton_kay",
+        "name": "Hilton Kay",
+        "kinship": "Geoff's great-grandfather",
+        "branch": "paternal"
+      },
+      {
+        "id": "john_hilton_kay",
+        "name": "John Hilton Kay",
+        "kinship": "Geoff's 2× great-grandfather",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "Ancient Lancashire grammar school attended by Heywood Hall cotton-mill scion Hilton Kay (Bury Grammar School Archive, removed Lower School October 1839).",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io BL9 0HN + Bury Grammar School Archive",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.59087,-2.30503",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=53.59087,-2.30503"
+  },
+  {
+    "id": "nth_bury_union_workhouse",
+    "name": "Bury Union Workhouse (Jericho, Bury Old Road), Bury, Lancashire BL9",
+    "region": "Northern England, East Midlands & Scotland",
+    "lat": 53.60044,
+    "lon": -2.25562,
+    "branch": "paternal",
+    "people": [
+      "Hilton Kay, Esq. (1816–1887) (Geoff's great-grandfather)"
+    ],
+    "people_links": [
+      {
+        "id": "hilton_kay",
+        "name": "Hilton Kay",
+        "kinship": "Geoff's great-grandfather",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "Poor Law Union headquarters on Bury Old Road where cotton-mill gentleman Hilton Kay, Esq. served as Poor Law Guardian for Heap (1850 Bury Directory).",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io BL9 7TD + 1850 Bury Directory",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.60044,-2.25562",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=53.60044,-2.25562"
+  },
+  {
+    "id": "nth_burnley_county_court",
+    "name": "Burnley County Court, Bankhouse Street, Burnley, Lancashire BB11",
+    "region": "Northern England, East Midlands & Scotland",
+    "lat": 53.78774,
+    "lon": -2.24715,
+    "branch": "paternal",
+    "people": [
+      "Hilton Kay, Esq. (1816–1887) (Geoff's great-grandfather)"
+    ],
+    "people_links": [
+      {
+        "id": "hilton_kay",
+        "name": "Hilton Kay",
+        "kinship": "Geoff's great-grandfather",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "East Lancashire courtroom where Hilton Kay waged his 24 May 1873 legal battle following his insolvency proceedings.",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io BB11 1XD + Lancashire press (24 May 1873)",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.78774,-2.24715",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=53.78774,-2.24715"
+  },
+  {
+    "id": "nth_hartford_works_oldham",
+    "name": "Hartford Works (Platt Brothers & Co.), Werneth, Oldham, Lancashire OL9",
+    "region": "Northern England, East Midlands & Scotland",
+    "lat": 53.53277,
+    "lon": -2.13767,
+    "branch": "paternal",
+    "people": [
+      "Richard Burch (c.1800–1870) — Three-Patent Inventor (Geoff's 2× great-grandfather (Philip's 3× great-grandfather))"
+    ],
+    "people_links": [
+      {
+        "id": "richard_burch_1837",
+        "name": "Richard Burch",
+        "kinship": "Geoff's 2× great-grandfather (Philip's 3× great-grandfather)",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "World-famous Oldham textile-machinery works of Platt Brothers & Co., where John Platt partnered with Geoff's three-patent ancestor Richard Burch on British Patent No. 13,677 (July 1851 fancy power loom).",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io OL9 7BY + UK Patent No. 13,677 (1851)",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.53277,-2.13767",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=53.53277,-2.13767"
+  },
+  {
+    "id": "nth_ormskirk_sawmill",
+    "name": "Ormskirk Sawmill, Ormskirk, Lancashire L39",
+    "region": "Northern England, East Midlands & Scotland",
+    "lat": 53.56878,
+    "lon": -2.88115,
+    "branch": "paternal",
+    "people": [
+      "James Nicholas Donnaven (1851–1907) — Inventor (Geoff's great-grandfather)"
+    ],
+    "people_links": [
+      {
+        "id": "james_nicholas_donnaven",
+        "name": "James N. Donnaven",
+        "kinship": "Geoff's great-grandfather",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "West Lancashire timber and sawmill partnership operated in the late 1870s by Dublin-born inventor James Nicholas Donnaven upon returning to Manchester.",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io L39 2YN",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.56878,-2.88115",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=53.56878,-2.88115"
+  },
+  {
+    "id": "nth_st_annes_on_sea_latham",
+    "name": "St Annes-on-Sea, Fylde Coast, Lancashire FY8",
+    "region": "Northern England, East Midlands & Scotland",
+    "lat": 53.74529,
+    "lon": -3.02578,
+    "branch": "paternal",
+    "people": [
+      "Jane Elizabeth (Burch) Latham (c.1836–1912) (Geoff's 2× great-aunts & 2× great-uncles (Philip's 3× great-aunts/uncles))",
+      "Sarah Burch (c.1830–1900, Ardwick) (Geoff's 2× great-aunts & 2× great-uncles (Philip's 3× great-aunts/uncles))"
+    ],
+    "people_links": [
+      {
+        "id": "jane_elizabeth_burch_latham",
+        "name": "Jane E. Latham",
+        "kinship": "Geoff's 2× great-aunts & 2× great-uncles (Philip's 3× great-aunts/uncles)",
+        "branch": "paternal"
+      },
+      {
+        "id": "burch_aunts_latham",
+        "name": "Sarah Burch",
+        "kinship": "Geoff's 2× great-aunts & 2× great-uncles (Philip's 3× great-aunts/uncles)",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "Fylde Coast retirement home of Jane Elizabeth (Burch) Latham (1836–1912, eldest daughter of three-patent inventor Richard Burch), who left £2,453 at probate.",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io FY8 1NW + 1912 National Probate Calendar",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.74529,-3.02578",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=53.74529,-3.02578"
+  },
+  {
+    "id": "nth_49_bispham_rd_carleton",
+    "name": "49 Bispham Road, Carleton, Poulton-le-Fylde, Lancashire FY6",
+    "region": "Northern England, East Midlands & Scotland",
+    "lat": 53.85412,
+    "lon": -3.01,
+    "branch": "paternal",
+    "people": [
+      "Frank ('Uncle Frank') Kay (1895–1968) (Geoff's uncle)",
+      "Edward Hilton Kay (Geoff's maternal 1st cousin)"
+    ],
+    "people_links": [
+      {
+        "id": "frank_kay_uncle_frank",
+        "name": "Uncle Frank Kay ('OUR FRANK')",
+        "kinship": "Geoff's uncle",
+        "branch": "paternal"
+      },
+      {
+        "id": "edward_hilton_kay",
+        "name": "Edward Hilton Kay",
+        "kinship": "Geoff's maternal 1st cousin",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "Fylde home of Annette Pavey (aged 22, daughter of engineer Norman Pavey) recorded at her marriage into the Poulton-le-Fylde Kay family.",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io FY6 7PE",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.85412,-3.01",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=53.85412,-3.01"
+  },
+  {
+    "id": "nth_warrington_cemetery",
+    "name": "Warrington Cemetery, Manchester Road, Warrington, Cheshire WA1",
+    "region": "Northern England, East Midlands & Scotland",
+    "lat": 53.39653,
+    "lon": -2.57292,
+    "branch": "paternal",
+    "people": [
+      "Mary Ann Burch / Kay (c.1829–1867) (Geoff's great-grandmother)",
+      "Hilton Kay, Esq. (1816–1887) (Geoff's great-grandfather)"
+    ],
+    "people_links": [
+      {
+        "id": "mary_ann_burch_kay",
+        "name": "Mary Ann Burch",
+        "kinship": "Geoff's great-grandmother",
+        "branch": "paternal"
+      },
+      {
+        "id": "hilton_kay",
+        "name": "Hilton Kay",
+        "kinship": "Geoff's great-grandfather",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "Municipal burial ground (opened 1857) serving Latchford and Warrington where the December 1887 Burch/Kay family funeral took place (preserved on original Warrington undertaker accounts in Winifred's handbag).",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io WA1 3BG + Dec 1887 Funeral Receipt",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.39653,-2.57292",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=53.39653,-2.57292"
+  },
+  {
+    "id": "nth_st_wilfrids_grappenhall",
+    "name": "St Wilfrid's Church, Church Lane, Grappenhall, Warrington WA4",
+    "region": "Northern England, East Midlands & Scotland",
+    "lat": 53.37211,
+    "lon": -2.54504,
+    "branch": "paternal",
+    "people": [
+      "Hilton Kay, Esq. (1816–1887) (Geoff's great-grandfather)",
+      "Alfred Hilton Kay (1864–1924) (Geoff's grandfather)"
+    ],
+    "people_links": [
+      {
+        "id": "hilton_kay",
+        "name": "Hilton Kay",
+        "kinship": "Geoff's great-grandfather",
+        "branch": "paternal"
+      },
+      {
+        "id": "alfred_hilton_kay",
+        "name": "Alfred Hilton Kay",
+        "kinship": "Geoff's grandfather",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "Historic Cheshire village church beside Latchford where Capt. Sylvanus Reynolds, J.P. (Chairman of Latchford's rubber works employing the Kays) was buried amid huge civic mourning in 1887.",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io WA4 3EP",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.37211,-2.54504",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=53.37211,-2.54504"
+  },
+  {
+    "id": "nth_kirklees_college_huddersfield",
+    "name": "Kirklees College, Waterfront Quarter, Huddersfield, West Yorkshire HD1",
+    "region": "Northern England, East Midlands & Scotland",
+    "lat": 53.64152,
+    "lon": -1.78633,
+    "branch": "paternal",
+    "people": [
+      "Dr. Arthur Robin Gallagher (2026 PhD, York St John) (Geoff's maternal 2nd cousin)"
+    ],
+    "people_links": [
+      {
+        "id": "arthur_robin_gallagher",
+        "name": "Dr. Arthur Robin Gallagher",
+        "kinship": "Geoff's maternal 2nd cousin",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "Yorkshire college where retired chartered accountant and Donnaven–Kay cousin Dr. Arthur Robin Gallagher enrolled in Creative Writing at age 73 before earning his MA and 2026 PhD at York St John University.",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io HD1 3LD",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.64152,-1.78633",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=53.64152,-1.78633"
+  },
+  {
+    "id": "nth_235_hyde_park_rd_leeds",
+    "name": "235 Hyde Park Road, Woodhouse, Leeds, West Yorkshire LS6",
+    "region": "Northern England, East Midlands & Scotland",
+    "lat": 53.81369,
+    "lon": -1.56324,
+    "branch": "maternal",
+    "people": [
+      "Joseph Macklam (1909–1954) (Tessa's uncle)",
+      "Norah Anastasia Hearne / Macklam (Tessa's aunt (m.))"
+    ],
+    "people_links": [
+      {
+        "id": "joseph_macklam",
+        "name": "Joseph Macklam",
+        "kinship": "Tessa's uncle",
+        "branch": "maternal"
+      },
+      {
+        "id": "norah_hearne_macklam",
+        "name": "Norah Hearne Macklam",
+        "kinship": "Tessa's aunt (m.)",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Leeds address where Joseph Macklam (1909–1954, brother of Mary Macklam Calvert and of 57 Farm Hill, Meanwood) died on 13 February 1954 aged 44 (London Probate 26 Apr 1954).",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io LS6 1AG + 1954 Probate Calendar",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.81369,-1.56324",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=53.81369,-1.56324"
+  },
+  {
+    "id": "ne_pigs_hall_newburn",
+    "name": "Pigs Hall, Newburn, Newcastle upon Tyne NE15",
+    "region": "Northern England, East Midlands & Scotland",
+    "lat": 54.98131,
+    "lon": -1.73756,
+    "branch": "maternal",
+    "people": [
+      "John Caselaw (1793–1852) (Tessa's 3× great-grandfather)"
+    ],
+    "people_links": [
+      {
+        "id": "john_caselaw_newburn",
+        "name": "John Caselaw",
+        "kinship": "Tessa's 3× great-grandfather",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Exact Tyne Valley birthplace recorded at the 31 March 1793 baptism of Tessa's direct ancestor John Caselaw (later merchant tailor at Stella, Ryton).",
+    "precision": "village",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io NE15 8LN + Newburn Parish Register (31 Mar 1793)",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=54.98131,-1.73756",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=54.98131,-1.73756"
+  },
+  {
+    "id": "ne_62_hart_rd_hartlepool",
+    "name": "62 Hart Road, Central Estate, Hartlepool, County Durham TS26",
+    "region": "Northern England, East Midlands & Scotland",
+    "lat": 54.68708,
+    "lon": -1.21921,
+    "branch": "maternal",
+    "people": [
+      "Sgt. Charles Norman Macklam (1907–1944, KIA Normandy) (Tessa's Durham Macklam cousin)"
+    ],
+    "people_links": [
+      {
+        "id": "charles_norman_macklam",
+        "name": "Sgt. Charles Macklam (KIA 1944)",
+        "kinship": "Tessa's Durham Macklam cousin",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Family home of Sgt. Charles Norman Macklam (37, Durham Light Infantry), killed in action in Northwest Europe on 18 July 1944 (Northern Daily Mail, 11 Aug 1944, p. 3).",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io TS26 8PG + Northern Daily Mail (11 Aug 1944)",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=54.68708,-1.21921",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=54.68708,-1.21921"
+  },
+  {
+    "id": "ne_durham_county_court",
+    "name": "Durham County Court, Old Elvet, Durham DH1",
+    "region": "Northern England, East Midlands & Scotland",
+    "lat": 54.77274,
+    "lon": -1.56944,
+    "branch": "maternal",
+    "people": [
+      "George John Ogilvie (bap. 1843–Apr 1915, Winlaton) (Tessa's maternal great-great-uncle)"
+    ],
+    "people_links": [
+      {
+        "id": "george_john_ogilvie_winlaton",
+        "name": "George John Ogilvie",
+        "kinship": "Tessa's maternal great-great-uncle",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "County Durham courthouse recording the 1918 Durham County Court litigation involving the Birtley/Winlaton Ogilvie branch.",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io DH1 3RG (Durham Assize / County Court, Old Elvet)",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=54.77274,-1.56944",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=54.77274,-1.56944"
+  },
+  {
+    "id": "scot_st_stephens_rc_blairgowrie",
+    "name": "St Stephen's Roman Catholic Church, John Street, Blairgowrie, Perthshire PH10",
+    "region": "Northern England, East Midlands & Scotland",
+    "lat": 56.59072,
+    "lon": -3.34253,
+    "branch": "maternal",
+    "people": [
+      "Sarah Livingston Ogilvie / Macklam (1848–1903) (Tessa's great-grandmother)",
+      "Christian / Christina Donaldson (1781–1859) (Tessa's 3× great-grandmother)"
+    ],
+    "people_links": [
+      {
+        "id": "sarah_livingston_ogilvie",
+        "name": "Sarah Livingston Ogilvie",
+        "kinship": "Tessa's great-grandmother",
+        "branch": "maternal"
+      },
+      {
+        "id": "christian_donaldson",
+        "name": "Christian Donaldson",
+        "kinship": "Tessa's 3× great-grandmother",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Historic W. E. Pugin Catholic church (opened 13 January 1856) serving Blairgowrie's Ogilvie and Catholic Highland community.",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io PH10 6HS",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=56.59072,-3.34253",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=56.59072,-3.34253"
+  },
+  {
+    "id": "scot_gourock_pier",
+    "name": "Gourock Pier (Clyde Troopship Terminal), Inverclyde, Scotland PA19",
+    "region": "Northern England, East Midlands & Scotland",
+    "lat": 55.95938,
+    "lon": -4.81452,
+    "branch": "maternal",
+    "people": [
+      "Dvr. John Keith Sowerby, 9th Div. AIF (1905–1951 — Rat of Tobruk) (Tessa's 1st cousin once removed)"
+    ],
+    "people_links": [
+      {
+        "id": "john_keith_sowerby_aif",
+        "name": "John Keith Sowerby (Tobruk)",
+        "kinship": "Tessa's 1st cousin once removed",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Firth of Clyde port where Australian cousin Driver John Keith Sowerby (NX10120, 9th Div. AIF — future 'Rat of Tobruk') landed in Britain on 18 June 1940.",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io PA19 1QP + NAA B883 NX10120",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=55.95938,-4.81452",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=55.95938,-4.81452"
+  },
+  {
+    "id": "nth_liverpool_pier_head",
+    "name": "Liverpool Pier Head (Princes Landing Stage), Liverpool L3",
+    "region": "Northern England, East Midlands & Scotland",
+    "lat": 53.4046,
+    "lon": -2.99716,
+    "branch": "maternal",
+    "people": [
+      "Capt. Derrick George Calvert (1909–1944) (Tessa's father)"
+    ],
+    "people_links": [
+      {
+        "id": "derrick_george_calvert",
+        "name": "Capt. Derrick Calvert",
+        "kinship": "Tessa's father",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Mersey transatlantic and West African liner dock from which Capt. Derrick George Calvert sailed aboard Elder Dempster's M.V. Adda (1937) and returned aboard M.V. Apapa (1938) on his Gold Coast mining career (TNA BT 27 / BT 26).",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "postcodes.io L3 1DP + TNA BT 27 / BT 26",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.4046,-2.99716",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=53.4046,-2.99716"
+  },
+  {
+    "id": "eur_dowler_camp_taranto",
+    "name": "Dowler Camp & Port of Taranto, Apulia, Italy",
+    "region": "Continental Europe",
+    "lat": 40.54882,
+    "lon": 17.08058,
+    "branch": "maternal",
+    "people": [
+      "Capt. Derrick George Calvert (1909–1944) (Tessa's father)"
+    ],
+    "people_links": [
+      {
+        "id": "derrick_george_calvert",
+        "name": "Capt. Derrick Calvert",
+        "kinship": "Tessa's father",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Southern Italian WWII staging camp and port from which Capt. Derrick George Calvert and 2nd Bn. Bedfordshire & Hertfordshire Regt. embarked aboard Elder Dempster's HMT Banfora for Athens in December 1944.",
+    "precision": "city",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "Nominatim (Taranto, Apulia) + 4th Inf Div / WO 170/1360",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.54882,17.08058",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=40.54882,17.08058"
+  },
+  {
+    "id": "eur_citta_santangelo_abruzzo",
+    "name": "Città Sant'Angelo, Abruzzo, Italy",
+    "region": "Continental Europe",
+    "lat": 42.51814,
+    "lon": 14.0592,
+    "branch": "maternal",
+    "people": [
+      "Capt. Derrick George Calvert (1909–1944) (Tessa's father)"
+    ],
+    "people_links": [
+      {
+        "id": "derrick_george_calvert",
+        "name": "Capt. Derrick Calvert",
+        "kinship": "Tessa's father",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Adriatic rest sector in Italy where Capt. Derrick George Calvert's battalion regrouped in late 1944 before entraining via Ortona to Taranto for urgent deployment to Greece.",
+    "precision": "village",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "Nominatim (Città Sant'Angelo, Abruzzo) + WO 170/1360",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=42.51814,14.0592",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=42.51814,14.0592"
+  },
+  {
+    "id": "eur_st_sever_cemetery_rouen",
+    "name": "St Sever Cemetery Extension (CWGC), Rouen, Normandy, France",
+    "region": "Continental Europe",
+    "lat": 49.41047,
+    "lon": 1.06672,
+    "branch": "paternal",
+    "people": [
+      "Edward George Linnell (b. 1854, Rugby) (Geoff's 2× great-uncles & aunt)"
+    ],
+    "people_links": [
+      {
+        "id": "edward_george_charles_linnell",
+        "name": "Edward George Linnell",
+        "kinship": "Geoff's 2× great-uncles & aunt",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "Commonwealth War Graves Commission cemetery in Normandy holding the WWI grave of Rugby-born Linnell (husband of Margaret Elizabeth Linnell of 41 Clifton Road, Rugby).",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "Nominatim (Cimetière Saint-Sever, Rouen) + CWGC",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=49.41047,1.06672",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=49.41047,1.06672"
+  },
+  {
+    "id": "aus_st_nicholas_tamworth",
+    "name": "St Nicholas' Anglican Church, Marius Street, Tamworth NSW, Australia",
+    "region": "Australia, New Zealand & Papua New Guinea",
+    "lat": -31.08909,
+    "lon": 150.93161,
+    "branch": "maternal",
+    "people": [
+      "George Brettingham Sowerby IV (1874–1950) — Sydney Dentist (Tessa's half-great-uncle)",
+      "Brett Sowerby Sr. — G. B. Sowerby V (b. 1904, NSW) (Tessa's half-1st cousin once removed)",
+      "Dvr. John Keith Sowerby, 9th Div. AIF (1905–1951 — Rat of Tobruk) (Tessa's 1st cousin once removed)",
+      "WOII Roy Austin Sowerby (1908–1970, RAAF & ANGAU PNG) (Tessa's 1st cousin once removed)"
+    ],
+    "people_links": [
+      {
+        "id": "gb_sowerby_4",
+        "name": "G. B. Sowerby IV (Sydney)",
+        "kinship": "Tessa's half-great-uncle",
+        "branch": "maternal"
+      },
+      {
+        "id": "brett_sowerby_sr_gbs5",
+        "name": "Brett Sowerby Sr. (GBS V)",
+        "kinship": "Tessa's half-1st cousin once removed",
+        "branch": "maternal"
+      },
+      {
+        "id": "john_keith_sowerby_aif",
+        "name": "John Keith Sowerby (Tobruk)",
+        "kinship": "Tessa's 1st cousin once removed",
+        "branch": "maternal"
+      },
+      {
+        "id": "roy_austin_sowerby",
+        "name": "WOII Roy Austin Sowerby (PNG)",
+        "kinship": "Tessa's 1st cousin once removed",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Tamworth parish church where Sydney dentist G. B. Sowerby IV's family worshipped during their 1901–1918 prime (when sons Brett, John Keith, and Roy were born) and ran WWI Red Cross street stalls.",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "Nominatim (Marius St, Tamworth NSW) + Trove",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-31.08909,150.93161",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=-31.08909,150.93161"
+  },
+  {
+    "id": "aus_prince_henry_hosp_sydney",
+    "name": "Prince Henry Hospital (Site), Little Bay, Sydney NSW, Australia",
+    "region": "Australia, New Zealand & Papua New Guinea",
+    "lat": -33.98343,
+    "lon": 151.24703,
+    "branch": "maternal",
+    "people": [
+      "Dvr. John Keith Sowerby, 9th Div. AIF (1905–1951 — Rat of Tobruk) (Tessa's 1st cousin once removed)"
+    ],
+    "people_links": [
+      {
+        "id": "john_keith_sowerby_aif",
+        "name": "John Keith Sowerby (Tobruk)",
+        "kinship": "Tessa's 1st cousin once removed",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Coastal Sydney hospital where 9th Div. AIF 'Rat of Tobruk' Driver John Keith Sowerby (1905–1951) passed away on 17 April 1951 aged only 45 (Sydney Morning Herald, 18 Apr 1951, p. 30).",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "Nominatim (Little Bay, Sydney NSW) + SMH (18 Apr 1951)",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-33.98343,151.24703",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=-33.98343,151.24703"
+  },
+  {
+    "id": "aus_oran_park_raceway",
+    "name": "Oran Park Raceway (Historic Circuit), Narellan NSW, Australia",
+    "region": "Australia, New Zealand & Papua New Guinea",
+    "lat": -33.99493,
+    "lon": 150.74036,
+    "branch": "maternal",
+    "people": [
+      "Brett Sowerby Jr. (c.1939–2024) — Australian Sowerby Branch (Tessa's half-2nd cousin)"
+    ],
+    "people_links": [
+      {
+        "id": "brett_sowerby_jr",
+        "name": "Brett Sowerby Jr. (Sydney)",
+        "kinship": "Tessa's half-2nd cousin",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Iconic Sydney motorsport circuit where industrial chemist and Sowerby cousin Brett Sowerby Jr. (c.1939–2024) raced his Warwick Green fibreglass Buckle Coupe #93-888 at the circuit's inaugural 1962 race meeting.",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "Nominatim (Oran Park NSW)",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-33.99493,150.74036",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=-33.99493,150.74036"
+  },
+  {
+    "id": "aus_catalina_park_katoomba",
+    "name": "Catalina Park Racing Circuit, Katoomba, Blue Mountains NSW, Australia",
+    "region": "Australia, New Zealand & Papua New Guinea",
+    "lat": -33.71404,
+    "lon": 150.3116,
+    "branch": "maternal",
+    "people": [
+      "Brett Sowerby Jr. (c.1939–2024) — Australian Sowerby Branch (Tessa's half-2nd cousin)"
+    ],
+    "people_links": [
+      {
+        "id": "brett_sowerby_jr",
+        "name": "Brett Sowerby Jr. (Sydney)",
+        "kinship": "Tessa's half-2nd cousin",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Dramatic Blue Mountains racing circuit where Australian Sowerby cousin Brett Sowerby Jr. raced his Warwick Green Buckle Coupe #93-888 in the early 1960s.",
+    "precision": "village",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "Nominatim (Katoomba NSW)",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-33.71404,150.3116",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=-33.71404,150.3116"
+  },
+  {
+    "id": "aus_warwick_farm_raceway",
+    "name": "Warwick Farm Raceway, Sydney NSW, Australia",
+    "region": "Australia, New Zealand & Papua New Guinea",
+    "lat": -33.91333,
+    "lon": 150.9351,
+    "branch": "maternal",
+    "people": [
+      "Brett Sowerby Jr. (c.1939–2024) — Australian Sowerby Branch (Tessa's half-2nd cousin)"
+    ],
+    "people_links": [
+      {
+        "id": "brett_sowerby_jr",
+        "name": "Brett Sowerby Jr. (Sydney)",
+        "kinship": "Tessa's half-2nd cousin",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Historic Australian Grand Prix circuit in southwestern Sydney where Brett Sowerby Jr. competed in his fibreglass Buckle Coupe #93-888.",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "Nominatim (Warwick Farm NSW)",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-33.91333,150.9351",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=-33.91333,150.9351"
+  },
+  {
+    "id": "aus_milne_bay_png",
+    "name": "Milne Bay, Papua New Guinea (WWII New Guinea Campaign)",
+    "region": "Australia, New Zealand & Papua New Guinea",
+    "lat": -10.30609,
+    "lon": 150.4464,
+    "branch": "maternal",
+    "people": [
+      "AB James de Carle (\"Jim\") Sowerby, RANR (b. 9 May 1924, Bondi) (Tessa's 1st cousin once removed (youngest son of G. B. Sowerby IV))",
+      "WOII Roy Austin Sowerby (1908–1970, RAAF & ANGAU PNG) (Tessa's 1st cousin once removed)"
+    ],
+    "people_links": [
+      {
+        "id": "james_de_carle_sowerby_ranr",
+        "name": "J. de Carle Sowerby (RANR)",
+        "kinship": "Tessa's 1st cousin once removed (youngest son of G. B. Sowerby IV)",
+        "branch": "maternal"
+      },
+      {
+        "id": "roy_austin_sowerby",
+        "name": "WOII Roy Austin Sowerby (PNG)",
+        "kinship": "Tessa's 1st cousin once removed",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Site of the first decisive Allied land victory over Japan in the Pacific (Aug–Sep 1942), where Australian Sowerby cousin AB James de Carle ('Jim') Sowerby, RANR deployed during the New Guinea campaign.",
+    "precision": "city",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "Nominatim (Alotau, Milne Bay PNG) + NAA Service Records",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-10.30609,150.4464",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=-10.30609,150.4464"
+  },
+  {
+    "id": "aus_finschhafen_png",
+    "name": "Finschhafen & Sattelberg, Morobe Province, Papua New Guinea",
+    "region": "Australia, New Zealand & Papua New Guinea",
+    "lat": -6.60409,
+    "lon": 147.85369,
+    "branch": "maternal",
+    "people": [
+      "AB James de Carle (\"Jim\") Sowerby, RANR (b. 9 May 1924, Bondi) (Tessa's 1st cousin once removed (youngest son of G. B. Sowerby IV))",
+      "WOII Roy Austin Sowerby (1908–1970, RAAF & ANGAU PNG) (Tessa's 1st cousin once removed)"
+    ],
+    "people_links": [
+      {
+        "id": "james_de_carle_sowerby_ranr",
+        "name": "J. de Carle Sowerby (RANR)",
+        "kinship": "Tessa's 1st cousin once removed (youngest son of G. B. Sowerby IV)",
+        "branch": "maternal"
+      },
+      {
+        "id": "roy_austin_sowerby",
+        "name": "WOII Roy Austin Sowerby (PNG)",
+        "kinship": "Tessa's 1st cousin once removed",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Huon Peninsula WWII battleground (1943–44) where Australian Sowerby cousin AB Jim Sowerby, RANR served during the New Guinea campaign.",
+    "precision": "city",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "Nominatim (Finschhafen, Morobe PNG) + NAA Service Records",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-6.60409,147.85369",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=-6.60409,147.85369"
+  },
+  {
+    "id": "asia_shanghai_general_hosp",
+    "name": "Shanghai General Hospital (North Suzhou Road), Hongkou, Shanghai, China",
+    "region": "Asia",
+    "lat": 31.24624,
+    "lon": 121.48484,
+    "branch": "maternal",
+    "people": [
+      "Arthur de Carle Sowerby (1885–1954 — Explorer & Smithsonian) (Tessa's 3rd cousin 2× removed)"
+    ],
+    "people_links": [
+      {
+        "id": "arthur_de_carle_sowerby",
+        "name": "Arthur de Carle Sowerby (China)",
+        "kinship": "Tessa's 3rd cousin 2× removed",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Historic Suzhou Creek hospital where naturalist-explorer Arthur de Carle Sowerby was held/treated alongside Lincoln Avenue Camp during Japanese WWII internment until liberation in August 1945.",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "Nominatim (North Suzhou Rd, Hongkou, Shanghai)",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.24624,121.48484",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=31.24624,121.48484"
+  },
+  {
+    "id": "asia_shanxi_univ_taiyuan",
+    "name": "Shanxi University (Imperial University of Shansi), Taiyuan, China",
+    "region": "Asia",
+    "lat": 37.80013,
+    "lon": 112.58167,
+    "branch": "maternal",
+    "people": [
+      "Rev. Arthur Sowerby (1857–1934, Shanxi China) (Tessa's 2nd cousin 3× removed)"
+    ],
+    "people_links": [
+      {
+        "id": "rev_arthur_sowerby_china",
+        "name": "Rev. Arthur Sowerby (China)",
+        "kinship": "Tessa's 2nd cousin 3× removed",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Founded in Taiyuan in 1901–02 with Boxer indemnity funds to foster modern education rather than vengeance, right in Rev. Arthur Sowerby's 40-year Shanxi mission station.",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "Nominatim (Shanxi University, Taiyuan)",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=37.80013,112.58167",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=37.80013,112.58167"
+  },
+  {
+    "id": "nz_seaview_cemetery_stoke",
+    "name": "Seaview Cemetery, Stoke, Nelson, New Zealand",
+    "region": "Australia, New Zealand & Papua New Guinea",
+    "lat": -41.30552,
+    "lon": 173.22464,
+    "branch": "paternal",
+    "people": [
+      "Henry Murcott (1888–1951 — The Prow Pioneer Hero) (Geoff's 3rd cousin 2× removed)"
+    ],
+    "people_links": [
+      {
+        "id": "henry_murcott_nz",
+        "name": "Henry Murcott (NZ Hero)",
+        "kinship": "Geoff's 3rd cousin 2× removed",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "Nelson South Island cemetery where one-handed pioneer hero Henry Murcott (1888–25 Aug 1951, profiled by Nelson Provincial Museum's The Prow) is buried.",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "Nominatim (Seaview Rd, Stoke, Nelson NZ) + The Prow",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-41.30552,173.22464",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=-41.30552,173.22464"
+  },
+  {
+    "id": "nz_st_pauls_brightwater",
+    "name": "St Paul's Anglican Churchyard, Brightwater, Nelson, New Zealand",
+    "region": "Australia, New Zealand & Papua New Guinea",
+    "lat": -41.37488,
+    "lon": 173.10656,
+    "branch": "paternal",
+    "people": [
+      "Mary Ann (Faulkner) Murcott (1827–c.1866, NZ) (Geoff's 1st cousin 4× removed)",
+      "Henry Murcott (1888–1951 — The Prow Pioneer Hero) (Geoff's 3rd cousin 2× removed)"
+    ],
+    "people_links": [
+      {
+        "id": "mary_ann_faulkner_murcott",
+        "name": "Mary Ann Faulkner",
+        "kinship": "Geoff's 1st cousin 4× removed",
+        "branch": "paternal"
+      },
+      {
+        "id": "henry_murcott_nz",
+        "name": "Henry Murcott (NZ Hero)",
+        "kinship": "Geoff's 3rd cousin 2× removed",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "Historic Brightwater churchyard where 1856 Emma Colvin pioneer George Murcott (b. 1824 Preston Capes; d. 31 July 1899) is buried.",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verified_by": "Nominatim (Brightwater, Tasman NZ)",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-41.37488,173.10656",
+    "canonical_url": "https://www.google.com/maps/search/?api=1&query=-41.37488,173.10656"
   }
 ];
