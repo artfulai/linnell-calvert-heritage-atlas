@@ -23689,5 +23689,37 @@ window.HERITAGE_LOCATIONS = [
         "branch": "paternal"
       }
     ]
+  },
+  {
+    "id": "nth_monsall_fever_hospital_newton_heath",
+    "name": "Monsall Fever Hospital, Monsall Road, Newton Heath, Manchester M40 8WR",
+    "region": "Northern England (Lancs, Cheshire & Yorks)",
+    "lat": 53.504226,
+    "lon": -2.204703,
+    "branch": "paternal",
+    "people": [
+      "Ivy Donovan (b. c.1885–89 · fl. 1912)",
+      "Eliza Ann Donnaven / Kay (1868–1929)"
+    ],
+    "summary": "Manchester's historic infectious-diseases isolation hospital (opened 1871 as the Barnes House of Recovery; formally named Monsall Fever Hospital 1897; closed 1993), standing barely half a mile from the Donnaven family's 1890 home at 19 Paget Street, Queen's Park! From Monsall Fever Hospital on 27 March 1912 (postmarked MANCHESTER 1:30 AM MAR 27 12A), younger sister Ivy Donovan wrote directly to 'Nurse Kay, 20 Attleborough Rd., Nuneaton, Warwickshire' after Eliza Ann had journeyed up to visit her — apologising for saying little 'since my throat has been bad' (scarlet fever / diphtheria ward) and sending love and kisses to Alfred and the children.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.504226,-2.204703",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Nominatim Monsall Hospital Manchester + TNA/Wikipedia + Ivy Donovan's original 27 March 1912 letter ('Monsall Fever Hospital, Newton Heath, M.C.', Handbag #2 Wave 2)",
+    "audit_note": "Historic site of Monsall Fever Hospital (1871–1993), Monsall Road, Newton Heath, Manchester M40 8WR",
+    "people_links": [
+      {
+        "id": "ivy_donovan",
+        "name": "Ivy Donovan",
+        "kinship": "Geoff's maternal great-aunt",
+        "branch": "paternal"
+      },
+      {
+        "id": "eliza_ann_donnaven",
+        "name": "Eliza Ann Donnaven",
+        "kinship": "Geoff's maternal grandmother",
+        "branch": "paternal"
+      }
+    ]
   }
 ];

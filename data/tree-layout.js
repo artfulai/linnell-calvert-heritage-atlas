@@ -5517,6 +5517,15 @@ window.HERITAGE_LAYOUT = {
       "col": "P4",
       "role": "direct",
       "dx": 0
+    },
+    "ivy_donovan": {
+      "x": 5465,
+      "y": 3783,
+      "direct": false,
+      "tier": "mini",
+      "col": "P2",
+      "role": "singleton_blood",
+      "dx": 125
     }
   },
   "FAMILIES": [
@@ -5874,7 +5883,8 @@ window.HERITAGE_LAYOUT = {
         "lily_smith_donnaven_clay",
         "florence_hill_donnaven_parkinson",
         "florence_donnaven_1871",
-        "charles_albert_donnaven_1875"
+        "charles_albert_donnaven_1875",
+        "ivy_donovan"
       ],
       "directChild": "eliza_ann_donnaven",
       "branch": "paternal",
