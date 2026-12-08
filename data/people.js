@@ -982,6 +982,9 @@ window.HERITAGE_PEOPLE = [
         "src": "photos/clippings/john_calvert_1853_gold_rocks_title.jpg",
         "caption": "Title Page: John Calvert, The Gold Rocks of Great Britain and Ireland (Chapman & Hall, 1853, Oxford copy)"
       }
+    ],
+    "facts": [
+      "1890 AUSTRALIAN WORLD TOUR WITH 12-YEAR-OLD GEORGE CALVERT ('MASTER G. SOWERBY') & JOHN WALLACE: Sailed London 15 May 1890 aboard R.M.S. Ionic via Tenerife (22 May) and Cape Town (7 Jun) to Hobart, Tasmania (25 Jun 1890; The Mercury 26 Jun), thence s.s. Mararoa to Melbourne (Menzies Hotel, Table Talk 1 Aug 1890) and Sydney (Hotel Metropole, 2,488-word Australian Star interview 3 Sep 1890), and homeward via P.&O. R.M.S. Carthage (22 Sep Sydney -> 27 Sep Melbourne -> Adelaide 29 Sep–7 Oct 1890, South Australian Register 'A Noted Gold Discoverer', prevented from reaching WA by the 1890 Maritime Strike) back to 72 Caversham Road before 5 April 1891."
     ]
   },
   {
@@ -1907,7 +1910,8 @@ window.HERITAGE_PEOPLE = [
     "facts": [
       "40+ verified UK, US, French, Swiss, Austrian, Canadian, Australian, Spanish & Danish patents (1905–1921)",
       "1905–07: Bastian Meter Co., Bartholomew Works, Lawford Rd, Kentish Town (exact street of future wife Ideal Rose Bedford!)",
-      "1907–17: \"The Metropolitan Laboratories\", 100 Evering Rd, Stoke Newington; 1917–21: \"Elmhurst\", Arlington Rd, Twickenham Park"
+      "1907–17: \"The Metropolitan Laboratories\", 100 Evering Rd, Stoke Newington; 1917–21: \"Elmhurst\", Arlington Rd, Twickenham Park",
+      "PROVEN DAY-BY-DAY 1890 WORLD TOUR (TNA BT 27 & AUSTRALIAN TROVE): Newly traced shipping manifests prove that aged 11, George sailed from Royal Albert Dock, London on 15 May 1890 (Plymouth 17 May) aboard Shaw, Savill & Albion's R.M.S. Ionic under his birth-certificate surname 'Master G. Sowerby' (2nd Saloon, TNA/BT27/0026000022/00095) alongside 'Mr. John Calvert' (1st Saloon, 00120) and 18-year-old cousin [[john_alfred_wallace|John Wallace]] — calling at Tenerife (22 May) and Cape Town (7 June) before landing at Hobart, Tasmania at 9:30 p.m. on 25 June 1890 (The Mercury 26 Jun 1890), where George spent his 12th birthday on 28 June 1890! Crossing to Melbourne on s.s. Mararoa (1 July; Menzies Hotel, reuniting with Samuel & William Calvert while John Wallace opened Australia's first stamp shop at 562 Collins St), they continued via Sydney (Hotel Metropole, Sep 1890) and embarked homeward aboard P.&O. R.M.S. Carthage (Sydney 22 Sep -> Melbourne 27 Sep as 'Masters Sowerby and A. Kirby' & 'Calvert' -> Adelaide/Largs Bay 29 Sep–7 Oct 1890, halted from Western Australia by the 1890 Maritime Strike), returning via the Suez Canal in time for the 5 April 1891 Census at 72 Caversham Road! For his subsequent North American travels ('America, Mexico, and Canada'), TNA BT 27 & Ellis Island confirm a London-linked Southampton -> New York crossing in 1906 (Geo Calvert, b. 1878, TNA/BT27/0515000022/00283; US/PASS/NY/ELLIS2/008083233/1)."
     ],
     "gallery": [
       {

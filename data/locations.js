@@ -7189,9 +7189,10 @@ window.HERITAGE_LOCATIONS = [
     "lat": 45.50318,
     "lon": -73.56981,
     "people": [
-      "Sweet Patience Bedford (Tessa's great-aunt)"
+      "Sweet Patience Bedford (Tessa's great-aunt)",
+      "George Calvert, F.R.P.S.L. (Tessa's grandfather, 1878–1959)"
     ],
-    "summary": "Transatlantic destination to which Sweet Patience Bedford sailed from Southampton in 1957 (TNA BT 27 passenger manifest).",
+    "summary": "Transatlantic destination to which Sweet Patience Bedford sailed from Southampton in 1957 (TNA BT 27 passenger manifest). Also anchors the Canadian leg of Tessa's grandfather George Calvert's youthful North American travels recorded in his signed June 1920 Preface ('I toured America, Mexico, and Canada, previous to my final settlement in England'; candidate 1907 S.S. Virginian Montreal–Liverpool & 1910–13 Quebec/Halifax manifests).",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=45.50318,-73.56981",
     "precision": "city",
     "confidence": "[CONFIRMED]",
@@ -7202,6 +7203,12 @@ window.HERITAGE_LOCATIONS = [
         "id": "sweet_patience_bedford",
         "name": "Sweet Patience Bedford",
         "kinship": "Tessa's great-aunt",
+        "branch": "maternal"
+      },
+      {
+        "id": "george_calvert",
+        "name": "George Calvert, F.R.P.S.L.",
+        "kinship": "Tessa's grandfather (1878–1959)",
         "branch": "maternal"
       }
     ],
@@ -13241,9 +13248,11 @@ window.HERITAGE_LOCATIONS = [
     "lat": -34.9257,
     "lon": 138.59615,
     "people": [
-      "John Calvert (Tessa's Calvert circle patriarch)"
+      "John Calvert (Tessa's Calvert circle patriarch)",
+      "George Calvert, F.R.P.S.L. (Tessa's grandfather (1878–1959))",
+      "John Wallace ('Stamp King') (Tessa's 1st cousin 2× removed)"
     ],
-    "summary": "South Australian capital where John Calvert stayed in 1843 with artist George French Angas and again in 1850 during his 'Run for Gold' caricature episode.",
+    "summary": "South Australian capital where John Calvert stayed in 1843 with artist George French Angas and again in 1850 during his 'Run for Gold' caricature episode. Also visited 29 Sep – 7 Oct 1890 during John Calvert & 12-year-old George Calvert's ('Master Sowerby') homeward voyage aboard P.&O. R.M.S. Carthage (Largs Bay call; cousin John Wallace disembarking at Adelaide and John Calvert interviewed by the South Australian Register on 7 Oct 1890 as 'A Noted Gold Discoverer', halted from Western Australia by the 1890 Maritime Strike).",
     "precision": "rooftop",
     "verified_by": "ArcGIS Locality (score 100) -> Adelaide, South Australia",
     "people_links": [
@@ -13251,6 +13260,18 @@ window.HERITAGE_LOCATIONS = [
         "id": "john_calvert",
         "name": "John Calvert",
         "kinship": "Tessa's Calvert circle patriarch",
+        "branch": "maternal"
+      },
+      {
+        "id": "george_calvert",
+        "name": "George Calvert, F.R.P.S.L.",
+        "kinship": "Tessa's grandfather (1878–1959)",
+        "branch": "maternal"
+      },
+      {
+        "id": "john_alfred_wallace",
+        "name": "John Wallace ('Stamp King')",
+        "kinship": "Tessa's 1st cousin 2× removed",
         "branch": "maternal"
       }
     ],
@@ -24037,5 +24058,318 @@ window.HERITAGE_LOCATIONS = [
         "branch": "maternal"
       }
     ]
+  },
+  {
+    "id": "lon_royal_albert_dock_1890",
+    "name": "Royal Albert Dock (1890 R.M.S. Ionic Departure), London E16",
+    "region": "London & Greater London",
+    "lat": 51.5067,
+    "lon": 0.0445,
+    "people": [
+      "George Calvert, F.R.P.S.L. (Tessa's grandfather, age 11 as 'Master G. Sowerby')",
+      "John Frederick Calvert (Tessa's 2× great-grandfather)",
+      "John Wallace ('Stamp King') (Tessa's 1st cousin 2× removed)"
+    ],
+    "summary": "Thames departure dock from which Shaw, Savill & Albion Line's 4,753-ton R.M.S. Ionic sailed on 15 May 1890 (via Plymouth 17 May) carrying 11-year-old George Calvert ('Master G. Sowerby', 2nd Saloon, TNA BT27/0026000022/00095), John Calvert (1st Saloon, 00120), and 18-year-old cousin John Alfred Grace Wallace on their 1890 Australian world tour.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.5067,0.0445",
+    "precision": "site",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "TNA BT 27/0026000022/00095 & /00120; The Press (Christchurch) 25 Jun 1890",
+    "canonical_url": "https://trove.nla.gov.au/newspaper/article/9237413",
+    "audit_note": "Royal Albert Dock, Newham, London E16 (Shaw, Savill & Albion berth, 15 May 1890)",
+    "people_links": [
+      {
+        "id": "george_calvert",
+        "name": "George Calvert, F.R.P.S.L.",
+        "kinship": "Tessa's grandfather (1878–1959)",
+        "branch": "maternal"
+      },
+      {
+        "id": "john_calvert",
+        "name": "John Frederick Calvert",
+        "kinship": "Tessa's 2× great-grandfather (c.1811–1897)",
+        "branch": "maternal"
+      },
+      {
+        "id": "john_alfred_wallace",
+        "name": "John Wallace ('Stamp King')",
+        "kinship": "Tessa's 1st cousin 2× removed",
+        "branch": "maternal"
+      }
+    ],
+    "branch": "maternal"
+  },
+  {
+    "id": "eur_tenerife_ionic_1890",
+    "name": "Santa Cruz de Tenerife (1890 R.M.S. Ionic Call), Canary Islands",
+    "region": "Europe & Mediterranean",
+    "lat": 28.4682,
+    "lon": -16.247,
+    "people": [
+      "George Calvert, F.R.P.S.L. (Tessa's grandfather, age 11)",
+      "John Frederick Calvert (Tessa's 2× great-grandfather)",
+      "John Wallace ('Stamp King') (Tessa's 1st cousin 2× removed)"
+    ],
+    "summary": "Atlantic coaling port where Shaw, Savill & Albion's R.M.S. Ionic called on 22 May 1890 carrying 11-year-old George Calvert ('Master G. Sowerby'), John Calvert, and cousin John Wallace on the first overseas leg of their 1890 round-the-world voyage to Australia.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=28.4682,-16.2470",
+    "precision": "port",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "The Mercury (Hobart) 26 Jun 1890 p.2 R.M.S. Ionic voyage log",
+    "canonical_url": "https://trove.nla.gov.au/newspaper/article/9237413",
+    "audit_note": "Port of Santa Cruz de Tenerife, Canary Islands (R.M.S. Ionic 22 May 1890)",
+    "people_links": [
+      {
+        "id": "george_calvert",
+        "name": "George Calvert, F.R.P.S.L.",
+        "kinship": "Tessa's grandfather (1878–1959)",
+        "branch": "maternal"
+      },
+      {
+        "id": "john_calvert",
+        "name": "John Frederick Calvert",
+        "kinship": "Tessa's 2× great-grandfather (c.1811–1897)",
+        "branch": "maternal"
+      },
+      {
+        "id": "john_alfred_wallace",
+        "name": "John Wallace ('Stamp King')",
+        "kinship": "Tessa's 1st cousin 2× removed",
+        "branch": "maternal"
+      }
+    ],
+    "branch": "maternal"
+  },
+  {
+    "id": "afr_cape_town_table_bay_1890",
+    "name": "Cape Town & Table Bay (1890 R.M.S. Ionic Call & Sowerby South African Shells), South Africa",
+    "region": "Africa & Middle East",
+    "lat": -33.9036,
+    "lon": 18.4209,
+    "people": [
+      "George Calvert, F.R.P.S.L. (Tessa's grandfather, age 11)",
+      "John Frederick Calvert (Tessa's 2× great-grandfather)",
+      "John Wallace ('Stamp King') (Tessa's 1st cousin 2× removed)",
+      "George Brettingham Sowerby III (Tessa's great-grandfather — Marine Shells of South Africa, 1892)"
+    ],
+    "summary": "Southern Hemisphere coaling port where R.M.S. Ionic arrived on 7 June 1890 carrying 11-year-old George Calvert ('Master G. Sowerby'), John Calvert, and cousin John Wallace bound for Tasmania — in the very South African waters whose molluscs George's biological father G. B. Sowerby III catalogued in Marine Shells of South Africa (1892).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-33.9036,18.4209",
+    "precision": "port",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "The Mercury (Hobart) 26 Jun 1890 p.2 R.M.S. Ionic Cape Town call; G.B. Sowerby III (1892)",
+    "canonical_url": "https://trove.nla.gov.au/newspaper/article/9237413",
+    "audit_note": "Table Bay / Victoria & Alfred Basin, Cape Town, South Africa (7 June 1890)",
+    "people_links": [
+      {
+        "id": "george_calvert",
+        "name": "George Calvert, F.R.P.S.L.",
+        "kinship": "Tessa's grandfather (1878–1959)",
+        "branch": "maternal"
+      },
+      {
+        "id": "john_calvert",
+        "name": "John Frederick Calvert",
+        "kinship": "Tessa's 2× great-grandfather (c.1811–1897)",
+        "branch": "maternal"
+      },
+      {
+        "id": "john_alfred_wallace",
+        "name": "John Wallace ('Stamp King')",
+        "kinship": "Tessa's 1st cousin 2× removed",
+        "branch": "maternal"
+      },
+      {
+        "id": "gbsowerby3",
+        "name": "George Brettingham Sowerby III",
+        "kinship": "Tessa's great-grandfather (1843–1921)",
+        "branch": "maternal"
+      }
+    ],
+    "branch": "maternal"
+  },
+  {
+    "id": "anz_hobart_tasmania_1890",
+    "name": "Sullivan's Cove, Hobart (1890 R.M.S. Ionic Arrival & George's 12th Birthday), Tasmania, Australia",
+    "region": "Australia, New Zealand & Papua New Guinea",
+    "lat": -42.8826,
+    "lon": 147.334,
+    "people": [
+      "George Calvert, F.R.P.S.L. (Tessa's grandfather — turned 12 in Hobart on 28 June 1890!)",
+      "John Frederick Calvert (Tessa's 2× great-grandfather)",
+      "John Wallace ('Stamp King') (Tessa's 1st cousin 2× removed)"
+    ],
+    "summary": "Tasmanian port where R.M.S. Ionic docked at 9:30 p.m. on 25 June 1890 disembarking 'Mr. J. Calvert' (1st Saloon) and 'Messrs. J. Wallace, F. Wallace, G. Sowersby' (2nd Saloon; The Mercury 26 Jun 1890 p.2). Young George Calvert spent his 12th birthday right in Hobart on 28 June 1890 before the party embarked for Melbourne aboard Union S.S. Co.'s s.s. Mararoa on 1 July 1890.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-42.8826,147.3340",
+    "precision": "port",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "The Mercury (Hobart) 26 & 27 Jun 1890; Tasmanian News 2 Jul 1890 (s.s. Mararoa)",
+    "canonical_url": "https://trove.nla.gov.au/newspaper/article/9237413",
+    "audit_note": "Sullivan's Cove / Elizabeth Street Pier, Hobart TAS 7000 (25 June – 1 July 1890)",
+    "people_links": [
+      {
+        "id": "george_calvert",
+        "name": "George Calvert, F.R.P.S.L.",
+        "kinship": "Tessa's grandfather (1878–1959)",
+        "branch": "maternal"
+      },
+      {
+        "id": "john_calvert",
+        "name": "John Frederick Calvert",
+        "kinship": "Tessa's 2× great-grandfather (c.1811–1897)",
+        "branch": "maternal"
+      },
+      {
+        "id": "john_alfred_wallace",
+        "name": "John Wallace ('Stamp King')",
+        "kinship": "Tessa's 1st cousin 2× removed",
+        "branch": "maternal"
+      }
+    ],
+    "branch": "maternal"
+  },
+  {
+    "id": "anz_menzies_hotel_melbourne_1890",
+    "name": "Menzies Hotel (Site), Bourke & William Streets (1890 Calvert–Wallace Headquarters), Melbourne, Victoria",
+    "region": "Australia, New Zealand & Papua New Guinea",
+    "lat": -37.8152,
+    "lon": 144.9597,
+    "people": [
+      "George Calvert, F.R.P.S.L. (Tessa's grandfather, age 12)",
+      "John Frederick Calvert (Tessa's 2× great-grandfather)",
+      "John Wallace ('Stamp King') (Tessa's 1st cousin 2× removed)",
+      "Samuel Calvert (AU) (Melbourne wood-engraver & biographer)",
+      "William Calvert (AU) (Melbourne collateral cousin)"
+    ],
+    "summary": "Melbourne's premier Victorian hotel where John Calvert stayed in July–August 1890 (Table Talk 1 Aug 1890; Perth Inquirer 27 Aug 1890) after arriving from Hobart aboard s.s. Mararoa with 12-year-old George Calvert and cousin John Wallace — reuniting with brothers Samuel & William Calvert while John Wallace opened Melbourne's first stamp shop at 562 Collins St. George and Uncle John cleared Melbourne homeward aboard P.&O. R.M.S. Carthage on 27 September 1890 ('Masters Sowerby and A. Kirby' & 'Calvert'; The Age 29 Sep 1890).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-37.8152,144.9597",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Table Talk (Melbourne) 1 Aug 1890 pp.13-14; The Age 29 Sep 1890 p.4; The Argus 7 Oct 1890 p.9",
+    "canonical_url": "https://trove.nla.gov.au/newspaper/article/147282573",
+    "audit_note": "Former Menzies Hotel site, NW corner Bourke St & William St, Melbourne VIC 3000",
+    "people_links": [
+      {
+        "id": "george_calvert",
+        "name": "George Calvert, F.R.P.S.L.",
+        "kinship": "Tessa's grandfather (1878–1959)",
+        "branch": "maternal"
+      },
+      {
+        "id": "john_calvert",
+        "name": "John Frederick Calvert",
+        "kinship": "Tessa's 2× great-grandfather (c.1811–1897)",
+        "branch": "maternal"
+      },
+      {
+        "id": "john_alfred_wallace",
+        "name": "John Wallace ('Stamp King')",
+        "kinship": "Tessa's 1st cousin 2× removed",
+        "branch": "maternal"
+      },
+      {
+        "id": "samuel_calvert_melbourne",
+        "name": "Samuel Calvert (AU)",
+        "kinship": "St Winnow collateral cousin",
+        "branch": "maternal"
+      },
+      {
+        "id": "william_calvert_torpedo",
+        "name": "William Calvert (AU)",
+        "kinship": "St Winnow collateral cousin",
+        "branch": "maternal"
+      }
+    ],
+    "branch": "maternal"
+  },
+  {
+    "id": "anz_hotel_metropole_sydney_1890",
+    "name": "Hotel Metropole (Site), Bent & Phillip Streets (1890 Sydney Visit & R.M.S. Carthage Sailing), Sydney, NSW",
+    "region": "Australia, New Zealand & Papua New Guinea",
+    "lat": -33.8648,
+    "lon": 151.2116,
+    "people": [
+      "George Calvert, F.R.P.S.L. (Tessa's grandfather, age 12)",
+      "John Frederick Calvert (Tessa's 2× great-grandfather)",
+      "John Wallace ('Stamp King') (Tessa's 1st cousin 2× removed)"
+    ],
+    "summary": "Grand Sydney hotel where John Calvert stayed in September 1890, gave his 2,488-word Australian Star interview (3 Sep 1890), met NSW Treasurer William McMillan, and interceded for early gold pioneers Tom and Lister. On 22 September 1890, Sydney Morning Herald listed 'Mr. Calvert, Mr. Sowerby' booked Sydney-to-London aboard P.&O. R.M.S. Carthage (with 'Mr. Wallace' sailing Sydney-to-Adelaide).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-33.8648,151.2116",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "The Australian Star (Sydney) 3 Sep 1890 p.7; Sydney Morning Herald 20 & 22 Sep 1890",
+    "canonical_url": "https://trove.nla.gov.au/newspaper/article/227485155",
+    "audit_note": "Former Hotel Metropole site, Bent St & Phillip St, Sydney NSW 2000",
+    "people_links": [
+      {
+        "id": "george_calvert",
+        "name": "George Calvert, F.R.P.S.L.",
+        "kinship": "Tessa's grandfather (1878–1959)",
+        "branch": "maternal"
+      },
+      {
+        "id": "john_calvert",
+        "name": "John Frederick Calvert",
+        "kinship": "Tessa's 2× great-grandfather (c.1811–1897)",
+        "branch": "maternal"
+      },
+      {
+        "id": "john_alfred_wallace",
+        "name": "John Wallace ('Stamp King')",
+        "kinship": "Tessa's 1st cousin 2× removed",
+        "branch": "maternal"
+      }
+    ],
+    "branch": "maternal"
+  },
+  {
+    "id": "amr_ellis_island_ny_george_calvert",
+    "name": "Port of New York & Ellis Island (George Calvert's American Travels, 1906), New York, USA",
+    "region": "Americas & Caribbean",
+    "lat": 40.6995,
+    "lon": -74.0396,
+    "people": [
+      "George Calvert, F.R.P.S.L. (Tessa's grandfather, 1878–1959)"
+    ],
+    "summary": "American arrival port anchoring George Calvert's youthful North American travels described in his signed June 1920 Preface ('my own travels in which I toured America, Mexico, and Canada, previous to my final settlement in England'). Confirmed London-linked transatlantic crossing in 1906: Geo Calvert (b. 1878), Southampton to New York (TNA BT27/0515000022/00283; New York Passenger Lists US/PASS/NY/ELLIS2/008083233/1 matching London, England), plus candidate 1902 Southampton–New York sailing.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.6995,-74.0396",
+    "precision": "port",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "TNA BT27/0515000022/00283; NYC Passenger Lists US/PASS/NY/ELLIS2/008083233/1; George Calvert June 1920 Preface",
+    "canonical_url": "https://archive.org/details/catalogueof1017b00calvrich",
+    "audit_note": "Ellis Island / Port of New York, NY (confirmed 1906 London-linked arrival of George Calvert, b. 1878)",
+    "people_links": [
+      {
+        "id": "george_calvert",
+        "name": "George Calvert, F.R.P.S.L.",
+        "kinship": "Tessa's grandfather (1878–1959)",
+        "branch": "maternal"
+      }
+    ],
+    "branch": "maternal"
+  },
+  {
+    "id": "amr_mexico_george_calvert",
+    "name": "Mexico (George Calvert's Youthful Tour, 1890s–1900s), Mexico",
+    "region": "Americas & Caribbean",
+    "lat": 19.4326,
+    "lon": -99.1332,
+    "people": [
+      "George Calvert, F.R.P.S.L. (Tessa's grandfather, 1878–1959)"
+    ],
+    "summary": "Country-level heritage pin commemorating the Mexican leg of Tessa's grandfather George Calvert's youthful travels documented in his own signed June 1920 Preface to A Catalogue of 1017 Books: 'and subsequently my own travels in which I toured America, Mexico, and Canada, previous to my final settlement in England.' (Pinned at Mexico City as a regional marker; pre-1906 overland US–Mexico border manifests do not survive online.)",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=19.4326,-99.1332",
+    "precision": "country",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "George Calvert signed June 1920 Preface (A Catalogue of 1017 Books, London, 1920)",
+    "canonical_url": "https://archive.org/details/catalogueof1017b00calvrich",
+    "audit_note": "Country-level marker for George Calvert's documented 1890s–1900s tour of Mexico (exact cities unrecorded in surviving manifests)",
+    "people_links": [
+      {
+        "id": "george_calvert",
+        "name": "George Calvert, F.R.P.S.L.",
+        "kinship": "Tessa's grandfather (1878–1959)",
+        "branch": "maternal"
+      }
+    ],
+    "branch": "maternal"
   }
 ];
