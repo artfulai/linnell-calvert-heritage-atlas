@@ -4317,9 +4317,7 @@ window.HERITAGE_PEOPLE = [
       "On the 1881 Census Ann was enumerated aged 57 beside Charles while caring for 7-year-old grandson Levi Charles Watkins — named in honour of their 17-year-old son [[levi_watkins|Levi]], who perished in the 1864 Claydon well rescue.",
       "Northamptonshire newspaper archives capture the rough reality of the Hellidon Watkins–Perkins trades: on 24 January 1874 (Northampton Mercury, p. 8), pump-makers John and Thomas Watkins sued local relative/employer Edward Newitt Perkins over well-and-pump work described in court as 'nasty and dangerous,' testifying to the customary wage of '3s. a day in money and 1s. a day for beer.'"
     ],
-    "parents": [
-      "hellidon_perkins_watkins_1700"
-    ],
+    "parents": [],
     "sources": [
       {
         "label": "1881 Census: Cox's Lane, Hellidon",
@@ -13278,7 +13276,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1975%2F3%2FAZ%2F000866%2F107"
       }
     ],
-    "tier": "mini",
+    "tier": "standard",
     "kinship": "Philip & Kristian's paternal 1st cousins"
   },
   {
@@ -13310,7 +13308,7 @@ window.HERITAGE_PEOPLE = [
         "url": "https://www.findmypast.co.uk/transcript?id=BMD%2FB%2F1956%2F4%2FAZ%2F000786%2F082"
       }
     ],
-    "tier": "mini",
+    "tier": "standard",
     "kinship": "Geoff's paternal 1st cousins"
   },
   {
@@ -18560,17 +18558,17 @@ window.HERITAGE_PEOPLE = [
     "direct": false,
     "dates": "fl. 1874, Hellidon",
     "roleShort": "Hellidon Perkins Kinsman",
-    "relation": "",
-    "tagline": "Hellidon employer and Perkins kinsman sued by pump-makers John & Thomas Watkins on 24 January 1874 (Northampton Mercury, p. 8).",
+    "relation": "Collateral Hellidon Perkins kinsman (Ann Perkins's village clan)",
+    "tagline": "Collateral Hellidon Perkins kinsman & Wesleyan Daventry Circuit resident (61 High Street, Daventry) sued by pump-makers John & Thomas Watkins on 24 January 1874 (Northampton Mercury, p. 8).",
     "photos": [],
     "locations": [],
     "bio": [
-      "Hellidon employer and Perkins kinsman sued by pump-makers John & Thomas Watkins on 24 January 1874 (Northampton Mercury, p. 8)."
+      "Collateral kinsman from the small Hellidon parish Perkins clan (tracing back to 1626 in Hellidon alongside Geoff's 2× great-grandmother [[ann_perkins_watkins|Ann (Perkins) Watkins]], though his exact sibling/cousin degree to Ann is unrecorded in surviving Hellidon registers). The Wesleyan Methodist Historic Roll (Daventry Circuit) records Edward Newitt Perkins (with Emily Perkins) at 61 High Street, Daventry — carrying the local Northamptonshire 'Newitt' maternal surname — and the Northampton Mercury (24 January 1874, p. 8) reports village pump-makers John & Thomas Watkins suing him at Daventry County Court over pump work in Hellidon."
     ],
     "parents": [],
     "sources": [],
     "tier": "mini",
-    "kinship": "Hellidon Perkins kin"
+    "kinship": "Collateral Hellidon Perkins kinsman"
   },
   {
     "id": "joan_lynell_1516",

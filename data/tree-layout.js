@@ -1,3 +1,4 @@
+// Auto-maintained layout geometry for The Linnell & Calvert Grand Family Tree
 window.HERITAGE_LAYOUT = {
   "STAGE_W": 16220,
   "STAGE_H": 5500,
@@ -64,13 +65,13 @@ window.HERITAGE_LAYOUT = {
       "dx": -42
     },
     "harry_donovan_linnell": {
-      "x": 6872,
-      "y": 2805,
+      "x": 7460,
+      "y": 2895,
       "direct": false,
       "tier": "standard",
-      "col": "P0",
+      "col": "PGP_KIDS",
       "role": "married_blood",
-      "dx": 12
+      "dx": 0
     },
     "frank_clifton_kay": {
       "x": 6812,
@@ -181,11 +182,11 @@ window.HERITAGE_LAYOUT = {
       "dx": 20
     },
     "harry_wilfred_linnell": {
-      "x": 6220,
+      "x": 7200,
       "y": 3068,
       "direct": true,
       "tier": "featured",
-      "col": "P1",
+      "col": "PGP",
       "role": "direct",
       "dx": 0
     },
@@ -199,11 +200,11 @@ window.HERITAGE_LAYOUT = {
       "dx": -112
     },
     "winifred_kay": {
-      "x": 6220,
+      "x": 7200,
       "y": 3216,
       "direct": true,
       "tier": "featured",
-      "col": "P1",
+      "col": "PGP",
       "role": "direct",
       "dx": 0
     },
@@ -1009,13 +1010,13 @@ window.HERITAGE_LAYOUT = {
       "dx": 48
     },
     "rosemary_anne_baker": {
-      "x": 8722,
-      "y": 3479,
+      "x": 7950,
+      "y": 3405,
       "direct": false,
       "tier": "standard",
-      "col": "M0",
+      "col": "MGP_KIDS",
       "role": "singleton_blood",
-      "dx": 42
+      "dx": 0
     },
     "james_g_macklam_1935": {
       "x": 8642,
@@ -1207,11 +1208,11 @@ window.HERITAGE_LAYOUT = {
       "dx": 122
     },
     "derrick_george_calvert": {
-      "x": 9320,
+      "x": 8340,
       "y": 3068,
       "direct": true,
       "tier": "featured",
-      "col": "M1",
+      "col": "MGP",
       "role": "direct",
       "dx": 0
     },
@@ -1261,11 +1262,11 @@ window.HERITAGE_LAYOUT = {
       "dx": 32
     },
     "mary_macklam": {
-      "x": 9320,
+      "x": 8340,
       "y": 3216,
       "direct": true,
       "tier": "featured",
-      "col": "M1",
+      "col": "MGP",
       "role": "direct",
       "dx": 0
     },
@@ -2017,17 +2018,17 @@ window.HERITAGE_LAYOUT = {
       "dx": 0
     },
     "matthew_rebecca_linnell": {
-      "x": 7312,
-      "y": 2619,
+      "x": 7770,
+      "y": 2742,
       "direct": false,
       "tier": "standard",
-      "col": "PM1",
+      "col": "PGP_GKIDS",
       "role": "sibling_box",
-      "dx": -48
+      "dx": 0
     },
     "suzanne_christine_linnell": {
       "x": 6898,
-      "y": 2539,
+      "y": 2515,
       "direct": false,
       "tier": "standard",
       "col": "P0",
@@ -2180,11 +2181,11 @@ window.HERITAGE_LAYOUT = {
     },
     "marilyn_coton_julie_deborah_kay": {
       "x": 7312,
-      "y": 4026,
+      "y": 4010,
       "direct": false,
       "tier": "compact",
       "col": "PM1",
-      "role": "sibling_box",
+      "role": "singleton_blood",
       "dx": -48
     },
     "gillian_jeanette_cure_1944": {
@@ -2567,7 +2568,7 @@ window.HERITAGE_LAYOUT = {
     },
     "thomas_willars_jr": {
       "x": 6194,
-      "y": 1945,
+      "y": 1966,
       "direct": false,
       "tier": "mini",
       "col": "P1",
@@ -2576,7 +2577,7 @@ window.HERITAGE_LAYOUT = {
     },
     "dennis_willars": {
       "x": 6194,
-      "y": 1984,
+      "y": 2006,
       "direct": false,
       "tier": "mini",
       "col": "P1",
@@ -2584,19 +2585,19 @@ window.HERITAGE_LAYOUT = {
       "dx": -26
     },
     "rebecca_elizabeth_linnell_1975": {
-      "x": 7312,
-      "y": 2687,
+      "x": 7770,
+      "y": 2832,
       "direct": false,
-      "tier": "mini",
-      "col": "PM1",
+      "tier": "standard",
+      "col": "PGP_GKIDS",
       "role": "sibling_box",
-      "dx": -48
+      "dx": 0
     },
     "christine_l_linnell_1956": {
       "x": 6898,
-      "y": 2607,
+      "y": 2603,
       "direct": false,
-      "tier": "mini",
+      "tier": "standard",
       "col": "P0",
       "role": "sibling_box",
       "dx": 38
@@ -2909,7 +2910,7 @@ window.HERITAGE_LAYOUT = {
     },
     "julie_m_kay_1960": {
       "x": 7312,
-      "y": 4071,
+      "y": 4078,
       "direct": false,
       "tier": "mini",
       "col": "PM1",
@@ -2918,7 +2919,7 @@ window.HERITAGE_LAYOUT = {
     },
     "deborah_j_kay_1961": {
       "x": 7312,
-      "y": 4110,
+      "y": 4120,
       "direct": false,
       "tier": "mini",
       "col": "PM1",
@@ -3592,13 +3593,13 @@ window.HERITAGE_LAYOUT = {
       "dx": -134
     },
     "alan_baker_st_albans": {
-      "x": 9186,
-      "y": 3410,
+      "x": 8340,
+      "y": 3345,
       "direct": false,
       "tier": "mini",
-      "col": "M1",
+      "col": "MGP",
       "role": "inlaw",
-      "dx": -134
+      "dx": 0
     },
     "annie_daglish_ogilvie": {
       "x": 10966,
@@ -4204,13 +4205,13 @@ window.HERITAGE_LAYOUT = {
       "dx": -32
     },
     "edward_newitt_perkins_1874": {
-      "x": 3528,
-      "y": 2216,
+      "x": 3060,
+      "y": 2864,
       "direct": false,
       "tier": "mini",
-      "col": "P4",
+      "col": null,
       "role": "singleton_blood",
-      "dx": -32
+      "dx": 0
     },
     "joan_lynell_1516": {
       "x": 1064,
@@ -4303,13 +4304,13 @@ window.HERITAGE_LAYOUT = {
       "dx": 134
     },
     "henry_mowbray_1819": {
-      "x": 2568,
-      "y": 2110,
+      "x": 2200,
+      "y": 3128,
       "direct": false,
       "tier": "mini",
-      "col": "P5",
+      "col": null,
       "role": "singleton_blood",
-      "dx": -112
+      "dx": 0
     },
     "roger_lynell_1654": {
       "x": 1064,
@@ -4574,7 +4575,7 @@ window.HERITAGE_LAYOUT = {
     },
     "charles_harris_jr_1934": {
       "x": 6108,
-      "y": 2045,
+      "y": 2058,
       "direct": false,
       "tier": "mini",
       "col": "P1",
@@ -6033,9 +6034,7 @@ window.HERITAGE_LAYOUT = {
         "hellidon_perkins_watkins_1700"
       ],
       "children": [
-        "charles_watkins",
-        "ann_perkins_watkins",
-        "edward_newitt_perkins_1874"
+        "ann_perkins_watkins"
       ],
       "directChild": "ann_perkins_watkins",
       "branch": "paternal",
@@ -7335,43 +7334,68 @@ window.HERITAGE_LAYOUT = {
       ]
     },
     {
-      "id": "fam_harris_willars_kids",
+      "id": "fam_annie_harris_kids",
       "parents": [
         "annie_e_linnell_harris",
-        "margaret_linnell_1887"
+        "charles_harris_nuneaton"
       ],
       "children": [
         "harris_willars_linnell_cousins",
         "sidney_harris_1905",
         "marjorie_harris_1913",
-        "thomas_willars_jr",
-        "dennis_willars"
+        "charles_harris_jr_1934"
       ],
       "branch": "paternal",
+      "label": "Children of Annie (Linnell) & Charles Harris",
       "showBox": true,
       "boxMembers": [
         "harris_willars_linnell_cousins",
         "sidney_harris_1905",
-        "marjorie_harris_1913",
+        "marjorie_harris_1913"
+      ]
+    },
+    {
+      "id": "fam_margaret_willars_kids",
+      "parents": [
+        "margaret_linnell_1887"
+      ],
+      "children": [
+        "thomas_willars_jr",
+        "dennis_willars"
+      ],
+      "branch": "paternal",
+      "label": "Sons of Margaret (Linnell) Willars",
+      "showBox": true,
+      "boxMembers": [
         "thomas_willars_jr",
         "dennis_willars"
       ]
     },
     {
-      "id": "fam_bob_kay_grandkids",
+      "id": "fam_winifred_coton_kids",
       "parents": [
-        "winifred_gladys_coton_kay",
+        "winifred_gladys_coton_kay"
+      ],
+      "children": [
+        "marilyn_coton_julie_deborah_kay"
+      ],
+      "branch": "paternal",
+      "label": "Children of Winifred (Kay) Coton",
+      "showBox": false
+    },
+    {
+      "id": "fam_edward_hilton_kay_kids",
+      "parents": [
         "edward_hilton_kay"
       ],
       "children": [
-        "marilyn_coton_julie_deborah_kay",
         "julie_m_kay_1960",
         "deborah_j_kay_1961"
       ],
       "branch": "paternal",
+      "label": "Daughters of Edward Hilton Kay",
       "showBox": true,
       "boxMembers": [
-        "marilyn_coton_julie_deborah_kay",
         "julie_m_kay_1960",
         "deborah_j_kay_1961"
       ]
@@ -7620,8 +7644,7 @@ window.HERITAGE_LAYOUT = {
         "jane_chapman_old_leake"
       ],
       "children": [
-        "cook_blythe_chapman_1782",
-        "henry_mowbray_1819"
+        "cook_blythe_chapman_1782"
       ],
       "branch": "paternal",
       "showBox": false,
@@ -7692,18 +7715,6 @@ window.HERITAGE_LAYOUT = {
         "david_ogilvie_grandson_1915"
       ],
       "branch": "maternal",
-      "showBox": false
-    },
-    {
-      "id": "fam_annie_e_linnell_harris_charles_harris_jr_1934",
-      "parents": [
-        "annie_e_linnell_harris",
-        "charles_harris_nuneaton"
-      ],
-      "children": [
-        "charles_harris_jr_1934"
-      ],
-      "branch": "paternal",
       "showBox": false
     },
     {
@@ -8681,6 +8692,18 @@ window.HERITAGE_LAYOUT = {
       "to": "samuel_aris_baker_1710",
       "style": "kin",
       "branch": "maternal"
+    },
+    {
+      "from": "ann_perkins_watkins",
+      "to": "edward_newitt_perkins_1874",
+      "style": "kin",
+      "branch": "paternal"
+    },
+    {
+      "from": "mary_mowbray_chapman",
+      "to": "henry_mowbray_1819",
+      "style": "kin",
+      "branch": "paternal"
     }
   ],
   "COL_BOUNDS": {
@@ -8767,6 +8790,26 @@ window.HERITAGE_LAYOUT = {
     "M9": {
       "minL": 15677,
       "maxR": 15883
+    },
+    "PGP": {
+      "minL": 7098,
+      "maxR": 7302
+    },
+    "PGP_KIDS": {
+      "minL": 7366,
+      "maxR": 7554
+    },
+    "PGP_GKIDS": {
+      "minL": 7676,
+      "maxR": 7864
+    },
+    "MGP": {
+      "minL": 8238,
+      "maxR": 8442
+    },
+    "MGP_KIDS": {
+      "minL": 7856,
+      "maxR": 8044
     }
   }
 };

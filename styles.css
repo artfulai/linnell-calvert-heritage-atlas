@@ -250,12 +250,9 @@ body {
   -webkit-user-select: none;
   touch-action: none;
   background-color: #d9c398;
-  background-image:
-    radial-gradient(ellipse at 50% 48%, rgba(255, 249, 234, 0.20) 0%, rgba(112, 74, 30, 0.24) 100%),
-    url('photos/parchment_bg.jpg');
-  background-size: cover, cover;
-  background-position: center, center;
-  box-shadow: inset 0 0 95px rgba(72, 46, 16, 0.34);
+  background-image: url('photos/parchment_bg.jpg');
+  background-size: cover;
+  background-position: center;
 }
 
 /* Simple Top-Center Zoom In / Zoom Out Controls (Elderly-Friendly) */
@@ -503,17 +500,32 @@ body {
   text-overflow: ellipsis;
 }
 
-/* Mild vertical parchment vignette: keeps the central horizontal core line crystal clear
-   while softly drawing the eye away from the furthest upper/lower vertical fringes */
-.core-vignette {
+/* Atmospheric realistic museum reading-table shadow (multiply) + warm cursor lantern glow */
+.atmosphere-shadow {
   position: absolute;
   inset: 0;
+  width: 100%;
+  height: 100%;
   pointer-events: none;
   z-index: 12;
-  transition: opacity 0.25s ease;
+  mix-blend-mode: multiply;
+  transition: opacity 0.35s ease;
 }
-.parchment-viewport.direct-only-mode .core-vignette {
-  opacity: 0;
+.atmosphere-glow {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 13;
+  mix-blend-mode: soft-light;
+  transition: opacity 0.35s ease;
+}
+.parchment-viewport.direct-only-mode .atmosphere-shadow {
+  opacity: 0.22;
+}
+.parchment-viewport.direct-only-mode .atmosphere-glow {
+  opacity: 0.45;
 }
 
 .tree-lines {

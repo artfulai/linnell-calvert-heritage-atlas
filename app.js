@@ -37,24 +37,26 @@
 
   const viewport = document.getElementById('parchment-viewport');
   const stage = document.getElementById('tree-stage');
-  const coreVignette = document.getElementById('core-vignette');
+  const shadowCanvas = document.getElementById('atmosphere-shadow');
+  const glowCanvas = document.getElementById('atmosphere-glow');
   const groupsWrap = document.getElementById('tree-groups');
   const svgLines = document.getElementById('tree-lines');
   const nodesWrap = document.getElementById('tree-nodes');
   const drawer = document.getElementById('person-drawer');
   const ancientDrawer = document.getElementById('ancient-drawer');
 
-  // Mild vertical vignette distance attenuation: keeps the key horizontal core band crisp (1.0)
-  // while gently softening the furthest upper/lower collateral fringes without hurting legibility.
+  // Atmospheric distance attenuation: keeps central direct ancestors at 1.0 and gives
+  // distant vertical collaterals subtle depth until illuminated by the living cursor lantern.
   const MAX_VERT_SPAN = Math.max(CY - 120, STAGE_H - CY - 120, 1200);
+  const renderedNodeEntries = [];
   function verticalFadeFor(y, isDirect, isFeatured) {
     if (isDirect) return 1;
-    const clearBand = 430;
+    const clearBand = 460;
     const dy = Math.abs(y - CY);
     if (dy <= clearBand) return 1;
     const t = Math.min(1, (dy - clearBand) / Math.max(1, MAX_VERT_SPAN - clearBand));
-    const eased = Math.pow(t, 1.22);
-    const maxDrop = isFeatured ? 0.22 : 0.40;
+    const eased = Math.pow(t, 1.3);
+    const maxDrop = isFeatured ? 0.16 : 0.28;
     return Number((1 - eased * maxDrop).toFixed(3));
   }
 
@@ -315,7 +317,10 @@
       // Parent anchor & non-overlapping gold couple marriage bar (stagger-safe across partial columns!)
       let trunkStartX, trunkStartY;
       const parentCol = LAYOUT[pPts[0].id] ? LAYOUT[pPts[0].id].col : null;
-      const childCol = LAYOUT[cPts[0].id] ? LAYOUT[cPts[0].id].col : null;
+      const collatKidsPre = cPts.filter(c => c.id !== fam.directChild);
+      const childCol = (collatKidsPre.length && LAYOUT[collatKidsPre[0].id] && LAYOUT[collatKidsPre[0].id].col)
+        ? LAYOUT[collatKidsPre[0].id].col
+        : (LAYOUT[cPts[0].id] ? LAYOUT[cPts[0].id].col : null);
       const parentColX = pPts[0].pt.x;
 
       if (pPts.length === 2) {
@@ -550,7 +555,9 @@
       el.dataset.pid = id;
       el.style.left = `${pos.x}px`;
       el.style.top = `${pos.y}px`;
-      el.style.setProperty('--v-fade', String(verticalFadeFor(pos.y, !!pos.direct, tier === 'featured')));
+      const baseFade = verticalFadeFor(pos.y, !!pos.direct, tier === 'featured');
+      el.style.setProperty('--v-fade', String(baseFade));
+      renderedNodeEntries.push({ el, x: pos.x, y: pos.y, baseFade, curFade: baseFade, isDirect: !!pos.direct });
 
       const photos = p.photos || [];
       const locs = p.locations || [];
@@ -656,37 +663,253 @@
 
   function getDefaultScale() {
     const r = viewport.getBoundingClientRect();
-    if (r.width < 720) return Math.max(0.24, Math.min(0.38, r.width / 1600));
-    if (r.width < 1180) return 0.34;
-    return Math.max(0.38, Math.min(0.45, r.width / 3560));
+    if (r.width < 720) return Math.max(0.32, Math.min(0.46, r.width / 1280));
+    if (r.width < 1180) return 0.48;
+    return Math.max(0.54, Math.min(0.66, r.width / 2320));
   }
 
   function clampScale(s) {
     return Math.max(getMinScale(), Math.min(1.65, s));
   }
 
+  // =========================================================================
+  // REALISTIC ATMOSPHERIC READING-TABLE SHADOW + LIVING CURSOR LANTERN LIGHT
+  // =========================================================================
+  const lantern = {
+    x: 0, y: 0,
+    targetX: 0, targetY: 0,
+    active: false,
+    intensity: 0.42,
+    targetIntensity: 0.42,
+    rafId: null,
+    dirty: true
+  };
+
+  // Pre-build a subtle organic antique-vellum grain pattern (zero synthetic CSS gradient banding)
+  let shadowGrainPattern = null;
+  function getShadowGrainPattern(ctx) {
+    if (shadowGrainPattern) return shadowGrainPattern;
+    const g = document.createElement('canvas');
+    g.width = 256; g.height = 256;
+    const gx = g.getContext('2d');
+    const img = gx.createImageData(256, 256);
+    const d = img.data;
+    // Smooth low-frequency organic mottling + fine archival grain
+    let seed = 1337;
+    const rand = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
+    const grid = 16;
+    const coarse = new Float32Array(grid * grid);
+    for (let i = 0; i < coarse.length; i++) coarse[i] = rand();
+    for (let y = 0; y < 256; y++) {
+      const fy = (y / 256) * grid;
+      const y0 = Math.floor(fy) % grid, y1 = (y0 + 1) % grid, ty0 = fy - Math.floor(fy);
+      const sy = ty0 * ty0 * (3 - 2 * ty0);
+      for (let x = 0; x < 256; x++) {
+        const fx = (x / 256) * grid;
+        const x0 = Math.floor(fx) % grid, x1 = (x0 + 1) % grid, tx0 = fx - Math.floor(fx);
+        const sx = tx0 * tx0 * (3 - 2 * tx0);
+        const v00 = coarse[y0 * grid + x0], v10 = coarse[y0 * grid + x1];
+        const v01 = coarse[y1 * grid + x0], v11 = coarse[y1 * grid + x1];
+        const mottle = (v00 * (1 - sx) + v10 * sx) * (1 - sy) + (v01 * (1 - sx) + v11 * sx) * sy;
+        const micro = rand();
+        const shade = Math.round(220 + (mottle * 0.72 + micro * 0.28) * 35);
+        const idx = (y * 256 + x) * 4;
+        d[idx] = shade;
+        d[idx + 1] = Math.round(shade * 0.96);
+        d[idx + 2] = Math.round(shade * 0.89);
+        d[idx + 3] = 255;
+      }
+    }
+    gx.putImageData(img, 0, 0);
+    shadowGrainPattern = ctx.createPattern(g, 'repeat');
+    return shadowGrainPattern;
+  }
+
+  function resizeAtmosphere() {
+    if (!shadowCanvas || !glowCanvas) return;
+    const w = Math.max(1, viewport.clientWidth || window.innerWidth);
+    const h = Math.max(1, viewport.clientHeight || window.innerHeight);
+    const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+    const pw = Math.round(w * dpr), ph = Math.round(h * dpr);
+    if (shadowCanvas.width !== pw || shadowCanvas.height !== ph) {
+      shadowCanvas.width = pw; shadowCanvas.height = ph;
+      glowCanvas.width = pw; glowCanvas.height = ph;
+    }
+    if (!lantern.active) {
+      lantern.x = lantern.targetX = w * 0.5;
+      lantern.y = lantern.targetY = h * 0.48;
+    }
+    lantern.dirty = true;
+  }
+
+  function renderAtmosphere() {
+    if (!shadowCanvas || !glowCanvas) return;
+    const w = Math.max(1, viewport.clientWidth || window.innerWidth);
+    const h = Math.max(1, viewport.clientHeight || window.innerHeight);
+    const dpr = shadowCanvas.width / w;
+    const sctx = shadowCanvas.getContext('2d');
+    const gctx = glowCanvas.getContext('2d');
+
+    sctx.save();
+    sctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    sctx.clearRect(0, 0, w, h);
+
+    // 1) Realistic warm sepia-umber ambient reading-room shadow (multiply blend preserves parchment grain!)
+    const coreScreenY = ty + CY * scale;
+    const clearHalf = Math.max(135, Math.min(h * 0.40, 440 * scale));
+    const falloffSpan = Math.max(220, Math.min(h * 0.85, 1300 * scale));
+
+    // Soften vertical band gently when user deliberately pans far away from CY so vertical exploration feels natural
+    const panDistY = Math.abs(coreScreenY - h * 0.5);
+    const vertDepthScale = Math.max(0.58, 1 - Math.min(1, panDistY / (h * 1.4)) * 0.34);
+
+    // Physically curved multi-stop vertical shadow (cubic S-curve, warm archival umber rather than muddy tan)
+    const vGrad = sctx.createLinearGradient(0, coreScreenY - clearHalf - falloffSpan, 0, coreScreenY + clearHalf + falloffSpan);
+    const maxV = 0.44 * vertDepthScale;
+    const midV = 0.16 * vertDepthScale;
+    const softV = 0.04 * vertDepthScale;
+    const totalSpan = Math.max(1, 2 * (clearHalf + falloffSpan));
+    const cTop = Math.max(0, Math.min(1, falloffSpan / totalSpan));
+    const cBot = Math.max(0, Math.min(1, (falloffSpan + 2 * clearHalf) / totalSpan));
+    vGrad.addColorStop(0, `rgba(44, 27, 13, ${maxV.toFixed(3)})`);
+    vGrad.addColorStop(Math.max(0, cTop * 0.42), `rgba(54, 34, 16, ${midV.toFixed(3)})`);
+    vGrad.addColorStop(Math.max(0, cTop * 0.78), `rgba(64, 41, 20, ${softV.toFixed(3)})`);
+    vGrad.addColorStop(cTop, 'rgba(64, 41, 20, 0)');
+    vGrad.addColorStop(cBot, 'rgba(64, 41, 20, 0)');
+    vGrad.addColorStop(Math.min(1, cBot + (1 - cBot) * 0.22), `rgba(64, 41, 20, ${softV.toFixed(3)})`);
+    vGrad.addColorStop(Math.min(1, cBot + (1 - cBot) * 0.58), `rgba(54, 34, 16, ${midV.toFixed(3)})`);
+    vGrad.addColorStop(1, `rgba(44, 27, 13, ${maxV.toFixed(3)})`);
+    sctx.fillStyle = vGrad;
+    sctx.fillRect(0, 0, w, h);
+
+    // 2) Authentic museum table-corner & edge falloff (natural inverse-square overhead lamp dome!)
+    const diag = Math.hypot(w, h) * 0.62;
+    const domeY = Math.max(h * 0.25, Math.min(h * 0.75, coreScreenY * 0.35 + h * 0.5 * 0.65));
+    const rGrad = sctx.createRadialGradient(w * 0.5, domeY, diag * 0.24, w * 0.5, domeY, diag * 1.12);
+    rGrad.addColorStop(0, 'rgba(38, 22, 10, 0)');
+    rGrad.addColorStop(0.55, 'rgba(44, 26, 12, 0.04)');
+    rGrad.addColorStop(0.78, 'rgba(40, 23, 10, 0.16)');
+    rGrad.addColorStop(0.92, 'rgba(34, 19, 8, 0.30)');
+    rGrad.addColorStop(1, 'rgba(28, 15, 6, 0.42)');
+    sctx.fillStyle = rGrad;
+    sctx.fillRect(0, 0, w, h);
+
+    // Subtle organic vellum mottling blended into shadow only (eliminates flat digital gradient feel!)
+    sctx.globalCompositeOperation = 'source-atop';
+    sctx.globalAlpha = 0.22;
+    sctx.fillStyle = getShadowGrainPattern(sctx);
+    sctx.fillRect(0, 0, w, h);
+    sctx.globalAlpha = 1;
+
+    // 3) LIVING CURSOR LANTERN: physically carves crystal-clear warm lamplight straight through the shadow!
+    const lx = lantern.x, ly = lantern.y;
+    const lRad = Math.max(320, Math.min(520, Math.min(w, h) * 0.54));
+    sctx.globalCompositeOperation = 'destination-out';
+    const carve = sctx.createRadialGradient(lx, ly, 0, lx, ly, lRad);
+    const pwr = Math.min(1, lantern.intensity);
+    carve.addColorStop(0, `rgba(0, 0, 0, ${(0.98 * pwr).toFixed(3)})`);
+    carve.addColorStop(0.32, `rgba(0, 0, 0, ${(0.92 * pwr).toFixed(3)})`);
+    carve.addColorStop(0.58, `rgba(0, 0, 0, ${(0.60 * pwr).toFixed(3)})`);
+    carve.addColorStop(0.82, `rgba(0, 0, 0, ${(0.20 * pwr).toFixed(3)})`);
+    carve.addColorStop(1, 'rgba(0, 0, 0, 0)');
+    sctx.fillStyle = carve;
+    sctx.beginPath();
+    sctx.arc(lx, ly, lRad, 0, Math.PI * 2);
+    sctx.fill();
+    sctx.restore();
+
+    // 4) Delicate warm brass-lamp golden filament glow on the soft-light companion layer
+    gctx.save();
+    gctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    gctx.clearRect(0, 0, w, h);
+    if (pwr > 0.05) {
+      const gRad = lRad * 0.78;
+      const glow = gctx.createRadialGradient(lx, ly, 0, lx, ly, gRad);
+      glow.addColorStop(0, `rgba(255, 240, 198, ${(0.36 * pwr).toFixed(3)})`);
+      glow.addColorStop(0.38, `rgba(255, 224, 158, ${(0.18 * pwr).toFixed(3)})`);
+      glow.addColorStop(0.72, `rgba(245, 198, 120, ${(0.05 * pwr).toFixed(3)})`);
+      glow.addColorStop(1, 'rgba(245, 198, 120, 0)');
+      gctx.fillStyle = glow;
+      gctx.beginPath();
+      gctx.arc(lx, ly, gRad, 0, Math.PI * 2);
+      gctx.fill();
+    }
+    gctx.restore();
+
+    // 5) Real-time node illumination: smoothly lift opacity of distant cards inside the lantern beam!
+    const worldRad = lRad / Math.max(0.08, scale);
+    const worldRadSq = worldRad * worldRad;
+    const lwx = (lx - tx) / Math.max(0.08, scale);
+    const lwy = (ly - ty) / Math.max(0.08, scale);
+    for (let i = 0; i < renderedNodeEntries.length; i++) {
+      const n = renderedNodeEntries[i];
+      if (n.isDirect || n.baseFade >= 0.995) continue;
+      const dx = n.x - lwx, dy = n.y - lwy;
+      const d2 = dx * dx + dy * dy;
+      let target = n.baseFade;
+      if (d2 < worldRadSq) {
+        const u = 1 - Math.sqrt(d2) / worldRad;
+        const boost = u * u * (3 - 2 * u) * pwr;
+        target = n.baseFade + (1 - n.baseFade) * boost;
+      }
+      if (Math.abs(target - n.curFade) > 0.015) {
+        n.curFade = target;
+        n.el.style.setProperty('--v-fade', target.toFixed(3));
+      }
+    }
+  }
+
+  function scheduleAtmosphere() {
+    lantern.dirty = true;
+    if (lantern.rafId) return;
+    function tick() {
+      const dx = lantern.targetX - lantern.x;
+      const dy = lantern.targetY - lantern.y;
+      const di = lantern.targetIntensity - lantern.intensity;
+      lantern.x += dx * 0.18;
+      lantern.y += dy * 0.18;
+      lantern.intensity += di * 0.14;
+      renderAtmosphere();
+      if (Math.abs(dx) > 0.4 || Math.abs(dy) > 0.4 || Math.abs(di) > 0.008) {
+        lantern.rafId = requestAnimationFrame(tick);
+      } else {
+        lantern.x = lantern.targetX;
+        lantern.y = lantern.targetY;
+        lantern.intensity = lantern.targetIntensity;
+        renderAtmosphere();
+        lantern.rafId = null;
+      }
+    }
+    lantern.rafId = requestAnimationFrame(tick);
+  }
+
+  viewport.addEventListener('pointermove', (e) => {
+    const r = viewport.getBoundingClientRect();
+    lantern.active = true;
+    lantern.targetX = e.clientX - r.left;
+    lantern.targetY = e.clientY - r.top;
+    lantern.targetIntensity = 1.0;
+    scheduleAtmosphere();
+  }, { passive: true });
+
+  viewport.addEventListener('pointerleave', () => {
+    const w = viewport.clientWidth || window.innerWidth;
+    const h = viewport.clientHeight || window.innerHeight;
+    lantern.targetX = w * 0.5;
+    lantern.targetY = h * 0.48;
+    lantern.targetIntensity = 0.45;
+    scheduleAtmosphere();
+  }, { passive: true });
+
+  window.addEventListener('resize', () => {
+    resizeAtmosphere();
+    scheduleAtmosphere();
+  });
+
   function applyTransform() {
     stage.style.transform = `translate(${tx}px, ${ty}px) scale(${scale})`;
-    if (coreVignette) {
-      const vh = viewport.clientHeight || 800;
-      const coreScreenY = ty + CY * scale;
-      // Clear corridor keeps the horizontal key family line bright & unobstructed while
-      // mildly feathering the furthest vertical upper & lower edges into warm parchment.
-      const clearHalf = Math.max(105, Math.min(vh * 0.42, 430 * scale));
-      const featherSpan = Math.max(140, Math.min(vh * 0.65, 1150 * scale));
-      const topOuter = Math.round(coreScreenY - clearHalf - featherSpan);
-      const topInner = Math.round(coreScreenY - clearHalf);
-      const botInner = Math.round(coreScreenY + clearHalf);
-      const botOuter = Math.round(coreScreenY + clearHalf + featherSpan);
-      coreVignette.style.background =
-        `linear-gradient(180deg,` +
-        ` rgba(154, 122, 76, 0.30) ${topOuter}px,` +
-        ` rgba(176, 146, 98, 0.12) ${Math.round((topOuter + topInner) / 2)}px,` +
-        ` rgba(176, 146, 98, 0) ${topInner}px,` +
-        ` rgba(176, 146, 98, 0) ${botInner}px,` +
-        ` rgba(176, 146, 98, 0.12) ${Math.round((botInner + botOuter) / 2)}px,` +
-        ` rgba(154, 122, 76, 0.30) ${botOuter}px)`;
-    }
+    resizeAtmosphere();
+    renderAtmosphere();
   }
 
   function stopAnim() {
