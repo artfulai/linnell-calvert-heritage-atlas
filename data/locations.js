@@ -1145,7 +1145,7 @@ window.HERITAGE_LOCATIONS = [
   },
   {
     "id": "lon_croydon",
-    "name": "Croydon, South London (Surrey)",
+    "name": "Croydon & Holy Innocents, South Norwood (Croydon Cemetery)",
     "region": "London & Greater London",
     "lat": 51.3737,
     "lon": -0.10031,
@@ -1154,7 +1154,7 @@ window.HERITAGE_LOCATIONS = [
       "Iris Calvert & Charles Bossey (Tessa's aunt)",
       "Marjorie Joan Calvert (Tessa's aunt)"
     ],
-    "summary": "South London district where Ideal Rose Calvert settled after separating from George Calvert (d. Q4 1952), close to daughters Iris Bossey and Marjorie Thompson.",
+    "summary": "South London borough where Ideal Rose Calvert settled after separating from George Calvert (enduring Croydon's summer 1944 V-1 bombardment before spending 1945 at 176 Finborough Rd beside newly widowed Mary & baby Tessa), living in the parish of Holy Innocents, South Norwood close to daughters Iris Bossey and Marjorie Thompson before passing on 23 November 1952 aged 63 and being laid to rest in Croydon Cemetery (Croydon Advertiser 5 Dec 1952 p. 3; Croydon Times 6 Dec 1952 p. 6).",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.37370,-0.10031",
     "precision": "city",
     "confidence": "[CONFIRMED]",
@@ -5196,11 +5196,13 @@ window.HERITAGE_LOCATIONS = [
     "people": [
       "Joseph Macklam (Tessa's uncle)",
       "Norah Hearne Macklam (Tessa's aunt (m.))",
+      "James Macklam (Tessa's grandfather)",
+      "Mary ('Marie') Tobin (Tessa's grandmother)",
       "James G. Macklam (Tessa's first cousin)",
       "Vincent D. Macklam (Tessa's first cousin)",
       "Isobel M. Macklam (Tessa's first cousin)"
     ],
-    "summary": "Meanwood, Leeds family home of Mary Macklam's brother Joseph Macklam (d. 13 Feb 1954, aged 44, estate £1,909) and his wife Norah Hearne in St Urban's Catholic parish.",
+    "summary": "Meanwood, Leeds family home of Mary Macklam's brother Joseph Macklam (d. 13 Feb 1954, aged 44, Requiem Mass St Urban's, estate £1,909) and wife Norah Hearne — where Tessa's grandparents James & Marie Macklam also retired from Langley Park (verified by Marie's 15 & 22 April 1950 Dundee Weekly News prize wins from '57 Farm Hill, Meanwood, Leeds 7').",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.82496,-1.55995",
     "precision": "street",
     "confidence": "[CONFIRMED]",
@@ -5217,6 +5219,18 @@ window.HERITAGE_LOCATIONS = [
         "id": "norah_hearne_macklam",
         "name": "Norah Hearne Macklam",
         "kinship": "Tessa's aunt (m.)",
+        "branch": "maternal"
+      },
+      {
+        "id": "james_macklam",
+        "name": "James Macklam",
+        "kinship": "Tessa's grandfather",
+        "branch": "maternal"
+      },
+      {
+        "id": "marie_tobin",
+        "name": "Mary ('Marie') Tobin",
+        "kinship": "Tessa's grandmother",
         "branch": "maternal"
       },
       {
@@ -6814,9 +6828,12 @@ window.HERITAGE_LOCATIONS = [
     "lat": 51.59347,
     "lon": -0.16359,
     "people": [
-      "Capt. Derrick Calvert (Tessa's father)"
+      "Ideal Rose Bedford (Tessa's grandmother)",
+      "Capt. Derrick Calvert (Tessa's father)",
+      "Iris Calvert & Charles Bossey (Tessa's aunt)",
+      "Marjorie Joan Calvert (Tessa's aunt)"
     ],
-    "summary": "1937–1938 London address ('62, Hertford Road, E. Finchley, London N.2') recorded by Derrick George Calvert ('Manager.') on BOTH his 18 August 1937 outbound M.V. Adda manifest to Takoradi (TNA BT 27) and his 21 August 1938 return M.V. Apapa manifest from the Gold Coast (TNA BT 26/1148/32) — standing empty five weeks after his 23 August 1939 Essex Regiment commission in the September 1939 Register (RG101/0773I/010/18).",
+    "summary": "1937–1938 reunited Calvert family home verified in London Electoral Registers (Ancestry dbid=1795) for Ideal Rose Calvert alongside Derrick George, Iris Clara, and Marjorie Joan Calvert — and recorded by Derrick ('Manager.') on BOTH his 18 August 1937 outbound M.V. Adda manifest to Takoradi (TNA BT 27) and 21 August 1938 return M.V. Apapa manifest (BT 26/1148/32), standing empty by September 1939 after Derrick moved to 19 Belsize Crescent, Hampstead & received his Essex Regiment commission, Iris married Charles Bossey (12 Aug 1939), and Ideal Rose & Marjorie moved south to Croydon.",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.59347,-0.16359",
     "precision": "building",
     "confidence": "[CONFIRMED]",
@@ -6824,9 +6841,27 @@ window.HERITAGE_LOCATIONS = [
     "canonical_url": "https://www.findmypast.co.uk/",
     "people_links": [
       {
+        "id": "ideal_rose_bedford",
+        "name": "Ideal Rose Bedford",
+        "kinship": "Tessa's grandmother",
+        "branch": "maternal"
+      },
+      {
         "id": "derrick_george_calvert",
         "name": "Capt. Derrick Calvert",
         "kinship": "Tessa's father",
+        "branch": "maternal"
+      },
+      {
+        "id": "iris_clara_calvert",
+        "name": "Iris Calvert & Charles Bossey",
+        "kinship": "Tessa's aunt",
+        "branch": "maternal"
+      },
+      {
+        "id": "marjorie_joan_calvert",
+        "name": "Marjorie Joan Calvert",
+        "kinship": "Tessa's aunt",
         "branch": "maternal"
       }
     ],
