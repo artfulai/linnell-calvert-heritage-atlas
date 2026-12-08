@@ -1010,11 +1010,11 @@ window.HERITAGE_LAYOUT = {
       "dx": 48
     },
     "rosemary_anne_baker": {
-      "x": 7950,
-      "y": 3405,
+      "x": 8340,
+      "y": 3402,
       "direct": false,
-      "tier": "standard",
-      "col": "MGP_KIDS",
+      "tier": "mini",
+      "col": "MGP",
       "role": "singleton_blood",
       "dx": 0
     },

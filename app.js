@@ -402,7 +402,20 @@
 
       // B) Collateral Wing Tributaries: dedicated spine cleanly inside the obstacle-free gutter!
       const collatKids = cPts.filter(c => c.id !== fam.directChild);
-      if (collatKids.length) {
+      if (collatKids.length && fam.id === 'fam_mary_baker_halfsib') {
+        // Tuck Rosemary Anne Baker ('Annie') neatly underneath Alan Baker, routing cleanly into her left edge
+        const kidPt = collatKids[0].pt;
+        const dropX = trunkStartX - 22;
+        const d = orthoPath([
+          [trunkStartX, trunkStartY],
+          [dropX, trunkStartY],
+          [dropX, kidPt.y],
+          [kidPt.edgeL, kidPt.y]
+        ], 7);
+        const colFade = verticalFadeFor((trunkStartY + kidPt.y) / 2, false, false);
+        const lineOp = Number((0.76 * colFade).toFixed(2));
+        emitSvg(`<path class="line-collateral" d="${d}" fill="none" stroke="${sibColor}" stroke-width="1.5" opacity="${lineOp}" />`, Math.min(dropX, trunkStartX, kidPt.edgeL), Math.min(trunkStartY, kidPt.y), Math.max(dropX, trunkStartX, kidPt.edgeL), Math.max(trunkStartY, kidPt.y), false);
+      } else if (collatKids.length) {
         const allColYs = [trunkStartY, ...collatKids.map(c => c.pt.y)];
         const cyMin = Math.min(...allColYs), cyMax = Math.max(...allColYs);
         const colFade = verticalFadeFor((cyMin + cyMax) / 2, false, false);
