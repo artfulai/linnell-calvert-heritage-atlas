@@ -10966,6 +10966,7 @@ window.HERITAGE_LOCATIONS = [
       "Eliza Ann Donnaven (Geoff's grandmother)",
       "Winifred Kay (Geoff's mother)",
       "Uncle Frank Kay ('OUR FRANK') (Geoff's uncle)",
+      "Aunt Queen Wilkinson (Geoff's aunt)",
       "Uncle Fred (Adopted Son) (Geoff's uncle / cousin)",
       "Bryan Kay (Geoff's cousin)"
     ],
@@ -10995,6 +10996,12 @@ window.HERITAGE_LOCATIONS = [
         "id": "frank_kay_uncle_frank",
         "name": "Uncle Frank Kay ('OUR FRANK')",
         "kinship": "Geoff's uncle",
+        "branch": "paternal"
+      },
+      {
+        "id": "mary_irene_kay",
+        "name": "Aunt Queen Wilkinson",
+        "kinship": "Geoff's aunt",
         "branch": "paternal"
       },
       {
@@ -15478,7 +15485,7 @@ window.HERITAGE_LOCATIONS = [
   },
   {
     "id": "mid_longbridge_austin_guard_1918",
-    "name": "Longbridge Camp & Austin Motor Co. Munitions Works (Alfred Kay Guard Duty, 1918), Birmingham",
+    "name": "Longbridge P.O.W. Camp & Austin Motor Co. Guard (Alfred Kay, Aug 1918), Birmingham B31",
     "region": "Midlands Core (Northants, Oxon & Warwickshire)",
     "lat": 52.39705,
     "lon": -1.98616,
@@ -15488,7 +15495,7 @@ window.HERITAGE_LOCATIONS = [
       "Eliza Ann Donnaven (Geoff's grandmother)",
       "Uncle Frank Kay ('OUR FRANK') (Geoff's uncle)"
     ],
-    "summary": "Massive WWI aero-engine, aircraft, and shell munitions complex where 54-year-old Royal Defence Corps soldier Alfred Hilton Kay stood armed guard duty in August 1918! From Longbridge Camp on Saturday 10 August 1918 (postmarked Northfield 10 AU 18) — the very morning after the Midland Counties Tribune reported son Pioneer Frank Kay (334895, Royal Engineers) dangerously ill from gas poisoning in France — Alfred wrote the ONLY known letter in his own handwriting (\"Dear Mam... It was a great relief to me to hear the news... she will have to phone Austin Motor Co., Longbridge (Guard)... Yours, Dad\").",
+    "summary": "WWI munitions works and prisoner-of-war camp in South Birmingham where 54-year-old Royal Defence Corps soldier Alfred Hilton Kay (13572, 253rd RDC) stood armed guard and POW escort duty — writing two surviving pencil letters home on 10 August ('Longbridge Camp', Northfield cancel) and 11 August 1918 ('Longbridge P of W Camp', Birmingham 12 Aug cancel) while son Pioneer Frank Kay lay gassed in France.",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.39705,-1.98616",
     "precision": "building",
     "confidence": "[CONFIRMED]",
@@ -23043,6 +23050,65 @@ window.HERITAGE_LOCATIONS = [
         "name": "Samuel Aris (1770)",
         "kinship": "Aris Prison Dynasty Bridge (1770–1850)",
         "branch": "maternal"
+      }
+    ]
+  },
+  {
+    "id": "mid_attleborough_council_school_nuneaton",
+    "name": "Attleborough Council School (Park Avenue), Nuneaton, Warwickshire CV11",
+    "region": "Northern England & Midlands",
+    "lat": 52.51666,
+    "lon": -1.45497,
+    "summary": "Historic Attleborough board/council school on Park Avenue (opened 1907) where Mary Irene ('Aunt Queen') Kay completed five consecutive 350-attendance years (1910–1915) before receiving her original 26–27 March 1915 Board of Education Labour Certificate exempting her at age 13½ for wartime employment.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.51666,-1.45497",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Postcodes.io CV11 4PQ + Original 26–27 Mar 1915 Labour Certificate Form 146a (1)",
+    "canonical_url": "",
+    "audit_note": "Attleborough Council School, Park Avenue, Nuneaton CV11 4PQ",
+    "branch": "paternal",
+    "people": [
+      "Aunt Queen Wilkinson (Geoff's aunt)"
+    ],
+    "people_links": [
+      {
+        "id": "mary_irene_kay",
+        "name": "Aunt Queen Wilkinson",
+        "kinship": "Geoff's aunt",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "nw_lytham_nuttall_eckley_fy8",
+    "name": "Lytham (1861 Nuttall Home & T. Eckley Studio, Market Square), Lancashire FY8",
+    "region": "Northern England & Midlands",
+    "lat": 53.73703,
+    "lon": -2.96433,
+    "summary": "Fylde coastal town where Hilton Kay's aunt Betty / Elizabeth (Dawson) Nuttall (b. 1793), Cousin Eliza Ann (Nuttall) Curnock, and niece Sarah Kay lived on the 1861 Census (RG9/3147), and site of 1860s photographer T. Eckley's Portrait Rooms on Market Square whose Victorian widow carte-de-visite survived in Winifred Kay's handbag.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.73703,-2.96433",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Postcodes.io FY8 5LW + 1861 Census RG9/3147 + T. Eckley Market Square Lytham CDV",
+    "canonical_url": "",
+    "audit_note": "Market Square, Lytham FY8 5LW",
+    "branch": "paternal",
+    "people": [
+      "Eliza Ann Curnock (Geoff's 1st cousin 3× removed (Hilton Kay's maternal first cousin))",
+      "Betty (Dawson) Nuttall (Geoff's 3× great-aunt (Ann Dawson's sister))"
+    ],
+    "people_links": [
+      {
+        "id": "eliza_ann_nuttall_curnock",
+        "name": "Eliza Ann Curnock",
+        "kinship": "Geoff's 1st cousin 3× removed (Hilton Kay's maternal first cousin)",
+        "branch": "paternal"
+      },
+      {
+        "id": "betty_dawson_nuttall",
+        "name": "Betty (Dawson) Nuttall",
+        "kinship": "Geoff's 3× great-aunt (Ann Dawson's sister)",
+        "branch": "paternal"
       }
     ]
   }

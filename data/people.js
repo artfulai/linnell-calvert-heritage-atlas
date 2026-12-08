@@ -5067,6 +5067,18 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/handbag14_1924_alfred_kay_summers_funeral_bill.jpg",
         "caption": "WINIFRED'S HANDBAG ARCHIVE · Alfred Hilton Kay's itemized 10 April 1924 funeral bill (£12 13s. 0d., paid 15 Apr 1924) from Summers & Sons, 107 Attleboro' Road — Partners C. Cure (Beatrice's father-in-law) & Wm. Summers."
+      },
+      {
+        "src": "photos/clippings/handbag15_1918_alfred_longbridge_pow_p1.jpg",
+        "caption": "SECOND HANDWRITTEN LETTER · Datelined 'Longbridge P of W Camp / Sunday 11th Aug/18': Alfred Hilton Kay writes home off guard duty relieved that gassed son Frank has reached a Canadian Hospital (likely Boulogne) before Monday's all-day POW escort shift."
+      },
+      {
+        "src": "photos/clippings/handbag15_1918_alfred_longbridge_pow_p2_wrapper.jpg",
+        "caption": "BACK OF 11 AUGUST 1918 LETTER · Running out of paper, Alfred wrote sideways across the printed 'Superfine Cream Laid Note Paper' cover ('Should be glad if only a card signed by him... I suppose Pol will have come home... Excuse paper... Love to all, Dad')."
+      },
+      {
+        "src": "photos/clippings/handbag15_1918_alfred_envelope_birmingham_12aug.jpg",
+        "caption": "WWI ENVELOPE (BIRMINGHAM, 12 AUG 1918) · Torn George V 1½d wartime-rate envelope addressed in pencil by Alfred to 'Mrs Kay, 20 Attleboro Rd, Nuneaton, Warwicks.'"
       }
     ],
     "locations": [
@@ -5116,7 +5128,8 @@ window.HERITAGE_PEOPLE = [
       "£110 CASH FROM THE HEYWOOD BUYOUT (JAN 1888) & 38 OASTON ROAD, NUNEATON (SEPT 1905): Cousin [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]]'s 21 January 1888 letter from Ivy House, Middletown proves the exact buyout payout that financed both brothers' 1888–89 New York voyages: £220 over Grundy's £400 mortgage, giving Alfred and [[robert_dawson_kay|Robert]] £110 cash each! A second newly recovered letter from Eliza Ann postmarked September 1905 ('SP 05') pinpoints a fifth verified Nuneaton address for Alfred & [[eliza_ann_donnaven|Eliza Ann]] — 38 Oaston Road, Nuneaton (between 1904 Tuttle Hill and May 1906 53 Victoria Street, just three months before Winifred's birth) — while revealing how an unnamed borrower (almost certainly Robert!) had persuaded Eliza Ann to send £10 (after asking for £20) on the pretext of furnishing an India-rubber shop with Alfred as manager.",
       "HISTORICAL INTERSECTION — THOMAS EDISON, NIKOLA TESLA & THE 'WAR OF THE CURRENTS' OUTSIDE CITY HALL (11–18 OCT 1889): Exactly seven days before Alfred and [[eliza_ann_donnaven|Eliza Ann]] climbed the steps of New York City Hall (No. 8 City Hall) to marry on 18 October 1889, lineman John Feeks was publicly electrocuted on overhead AC wires at Centre & Chambers Streets — right across the north edge of City Hall Park (11 October 1889) — igniting New York's infamous 'Electric Wire Panic.' That very week, emergency crews were chopping down overhead wires outside City Hall while Nikola Tesla ran his lab 6 blocks south at 89 Liberty Street and Thomas Edison's Pearl Street Station stood 4 blocks east.",
       "10 APRIL 1924 FUNERAL BILL (SUMMERS & SONS — THE CURE FAMILY WORKSHOP) & 28 JANUARY 1888 LIFETIME BUY-BACK PROMISE: Dose 14 recovers two extraordinary bookends of Alfred's life. First, his itemized 10 April 1924 funeral bill (£12 13s. 0d., billed to son [[frank_kay_uncle_frank|Frank Kay]], receipted 'Paid Ap 15 1924' over four 1/2d green George V stamps and hand-delivered unposted down Attleborough Road from No. 107 to No. 20) from 'SUMMERS & SONS, Wheelwrights and General Smiths, Waggon, Van, Cart and Lorry Builders, 107 Attleboro' Road, Nuneaton — Partners: C. Cure & Wm. Summers' — co-owned by daughter [[beatrice_kay_cure|Beatrice]]'s father-in-law Charles Cure Sr. (1858–1925), where son-in-law [[charles_cure_sr|Charles Cure Jr.]] worked as a wheelwright! They crafted Alfred's 'Polished Elm Coffin with Electro Brass Fittings' (£6 10s. 0d.), supplied 'A Best Satin fronted Shroud' (10s. 0d.), and provided the 'hearse with Pair of horses & 2 Coaches with Single horses & Conducting funeral at the Nuneaton Cemetery' (£5 13s. 0d., incl. £1 18s. 6d. cemetery/minister fees & 4s. 6d. church fees) — uncannily just two shillings less than his father [[hilton_kay|Hilton Kay]]'s £12 15s. 0d. funeral in 1887. Second, Cousin [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]]'s 6-page 28 January 1888 Ivy House letter (plus 24 Jan Welshpool cover) explains why Alfred guarded her Heywood letters for 36 years: when solicitor Alfred Grundy threatened a compulsory mortgagee sale of both brothers' shares, she offered Alfred £110 cash PLUS a written lifetime promise to let him buy back his ancestral Tudor land at exact cost plus out-of-pocket interest whenever he could afford it.",
-      "MANHATTAN WEDDING & ASTORIA RUBBER PIPELINE SOLVED (1889–1894): NYC Civil Marriage Certificate #11934 (FS/MAR/39321649/1) proves 'Alfred Kay' (26, s/o Hilton Kay & Mary Ann Burch) married [[eliza_ann_donnaven|Eliza Donnaven]] (22, d/o James Nicholas Donnaven & Elizabeth Smith) on 18 October 1889 in Manhattan — just six weeks before US newspapers (Baltimore Sun, Dec 1889) exposed the London Rubber Clothing Company of Astoria, Long Island recruiting ~20 skilled Manchester waterproofers via agent John Roller right before a destructive 30 December 1889 East River factory fire! Likely returned to Liverpool aboard SS Southwark (24 Apr 1894, BT 26/50/37)."
+      "MANHATTAN WEDDING & ASTORIA RUBBER PIPELINE SOLVED (1889–1894): NYC Civil Marriage Certificate #11934 (FS/MAR/39321649/1) proves 'Alfred Kay' (26, s/o Hilton Kay & Mary Ann Burch) married [[eliza_ann_donnaven|Eliza Donnaven]] (22, d/o James Nicholas Donnaven & Elizabeth Smith) on 18 October 1889 in Manhattan — just six weeks before US newspapers (Baltimore Sun, Dec 1889) exposed the London Rubber Clothing Company of Astoria, Long Island recruiting ~20 skilled Manchester waterproofers via agent John Roller right before a destructive 30 December 1889 East River factory fire! Likely returned to Liverpool aboard SS Southwark (24 Apr 1894, BT 26/50/37).",
+      "NEXT-MORNING SEQUEL LETTER FROM LONGBRIDGE P.O.W. CAMP (SUNDAY 11 AUGUST 1918 — WRITTEN ON A NOTE-PAPER WRAPPER): Dose 15 of [[winifred_kay|Winifred]]'s handbag recovers a SECOND handwritten pencil letter from Alfred — penned less than 24 hours after his Saturday 10 August letter, datelined 'Longbridge P of W Camp / Sunday 11th Aug/18' and mailed in a George V 1½d envelope postmarked Birmingham 12 AU[G 18] to 'Mrs Kay, 20 Attleboro Rd, Nuneaton'. Revealing he was guarding and escorting German prisoners of war at Longbridge P.O.W. Camp ('I have come off guard this morning, & am for escort duty to-morrow Monday all day so I don't get back until about 6 o'clock to-morrow night. I go on duty at 8 A.M... no one seems to care about you [at all] here, it is all duty'), Alfred rejoices that badly gassed son [[frank_kay_uncle_frank|Frank]] had reached a Canadian Hospital ('some of our men who have been there... say it is very likely in Boulogne & that he will soon be in England, it is a very good hospital'), runs out of paper and scribbles sideways across the printed 'Superfine Cream Laid Note Paper' packet cover ('Should be glad if only a card signed by him'), and closes tenderly about 16-year-old daughter [[mary_irene_kay|'Pol' (Mary Irene / Aunt Queen)]]: 'I suppose Pol will have come home by the time you get this letter, I hope she is not upset, she won't have the suspense to endure, as we have. Excuse paper, I must have a rest now, I have written this early hours to catch post, Love to all, Dad.'"
     ],
     "parents": [
       "hilton_kay"
@@ -5511,6 +5524,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/handbag14_wwi_soldier_oval_portrait.jpg",
         "caption": "CANDIDATE PORTRAIT (WINIFRED'S HANDBAG, WWI — FOR FAMILY REVIEW): Smiling British WWI soldier in winter snow beside a camp hut wearing a 5-pocket leather bandolier, right-sleeve brassard, and round wreath-and-crown cap badge (RE / RASC style). Uncle Bob is ruled out (miner in 1918) and facial morphology differs from Frank Kay; leading candidates are brother-in-law Charles Cure Jr. (WO 329 RE/RASC medal rolls) or a Kay-family WWI friend."
+      },
+      {
+        "src": "photos/portraits/handbag15_1925_leeds_fielding_portrait.jpg",
+        "caption": "WINIFRED'S HANDBAG (AUGUST 1925) · Glamour studio portrait by Fielding, Albion Place, Leeds inscribed 'To Dearest Aunty — Love, Lili [or Leli], August / 25' (unidentified Yorkshire/Manchester niece of Eliza Ann or Winifred's aunts)."
       }
     ],
     "locations": [
@@ -5742,6 +5759,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/overnight_frank_kay_1948_mp.jpg",
         "caption": "PRIMARY CLIPPING · Midland Counties Tribune (8 Oct 1948, p. 1): Frank Kay adopted to oppose Education Minister George Tomlinson at Farnworth — naming his chairmanship of Frederick Kay (Engineering) Ltd."
+      },
+      {
+        "src": "photos/clippings/handbag15_1918_alfred_longbridge_pow_p1.jpg",
+        "caption": "FATHER'S 11 AUGUST 1918 LETTER · Alfred Hilton Kay writing from Longbridge P.O.W. Camp upon hearing gas-blinded son Frank had reached a Canadian Hospital ('very likely in Boulogne')."
       }
     ],
     "locations": [
@@ -5781,7 +5802,8 @@ window.HERITAGE_PEOPLE = [
       "PIONEER FRANK KAY'S GAS-BLINDED HOSPITAL POSTCARD FROM FRANCE (10 AUGUST 1918 — PASSED BY CENSOR NO. 1095): Preserved inside [[winifred_kay|Winifred]]'s handbag is the actual faded pencil Field Service Postcard dictated by badly gassed 23-year-old Pioneer Frank Kay (334895, Royal Engineers Special Brigade 'Chemists' Battalion') from hospital in France — purple-stamped 10 AUG 1918 (the exact day father [[alfred_hilton_kay|Alfred]] wrote home from Longbridge Camp!) and stamped PASSED BY CENSOR No. 1095 to 'Mrs. Kay, 20 Attleboro Rd, Nuneaton, Warwicksh.': 'Dear Mother and all, I am still getting on alright but still I cannot see. I am being looked after alright and expecting to come to Blighty as soon as I can be moved so you will soon be seeing me again. I will close now with fondest love from Frank.' (Honest WWI timeline check: although Frank served in Britain's chemical-warfare Special Brigade, he had already been blinded and evacuated home two full months before Adolf Hitler was temporarily blinded by British mustard gas near Wervik on 13–14 October 1918.)",
       "PAYER OF FATHER ALFRED'S 10 APRIL 1924 FUNERAL BILL: Preserved in [[winifred_kay|Winifred]]'s handbag is the itemized £12 13s. 0d. funeral account from sister [[beatrice_kay_cure|Beatrice]]'s in-laws at Summers & Sons (107 Attleboro' Rd, Partners C. Cure & Wm. Summers), addressed personally to 'Mr. Frank Kay' and receipted 'Paid Ap 15 1924' across four 1/2d green George V stamps — showing 28-year-old Frank stepping immediately into the role of family breadwinner and protector ten days after insuring all six siblings in his Liverpool Victoria book.",
       "THREE OVERNIGHT HEROIC & BUSINESS DISCOVERIES: (1) Aged ~18 in Nov–Dec 1913 (Birmingham Mail 22 Nov & Midland Counties Tribune 12 Dec 1913 p. 4), young Frank Kay dived into a water-filled Coton sand/marl-pit to rescue a drowning child (spoiling his brand-new suit!), winning the Royal Humane Society vellum certificate and 15s. at Nuneaton Town Council. (2) Official War Office Weekly Casualty List (17 Sep 1918, p. 24, War Office Daily List of 12 Sep) prints 'WOUNDED — ROYAL ENGINEERS: Kay 334895 Pnr. F. (Nuneaton)', corroborating his 10 Aug 1918 gas-blinded postcard (TNA WO 372/11/98423). (3) Adopted as Conservative Parliamentary candidate for Farnworth in Oct 1948 (Midland Counties Tribune, 8 Oct 1948, p. 1), serving as Chairman & MD of Frank Kay Ltd., Townfield Hall Hotel (Altrincham), Brearley's (Ice Cream) Ltd., AND brother Fred's Frederick Kay (Engineering) Ltd. of London — while mailing annual £5 5s. Christmas gifts (1945–49) to Nuneaton's Poor Children's Boot Fund!",
-      "1950 PARLIAMENTARY CANDIDATE, FIVE-COMPANY EMPIRE & £46,166 FORTUNE: Registered at birth in Ashton-under-Lyne (Q2 1895 8D/511, MMN Donnaren/Donnaven; 1939 Register at 5 Milwain Drive, Sale, Stockport: \"Director, Property Repair Co. Ltd.\"), Frank married Elsie Gregory in Q2 1925 (Foleshill 6D/1367), raising sons [[frank_clifton_kay|Clifton]] (b. 8 Dec 1934) and [[garth_kay|Garth]] (b. Q4 1939) at \"The Hawthorns\", 48 Heaton Moor Road, Stockport. As profiled in the Midland Counties Tribune (8 Oct 1948, p. 1), Frank rose to become Chairman and Managing Director of FIVE companies: Frank Kay Ltd. (14 Wilmslow Rd, Withington), Walton’s Property Repairing Ltd., Jervis’s Ltd. (Townfield Hall Hotel, Altrincham), Brearley’s (Ice Cream) Ltd., AND his adopted brother Uncle Fred’s Frederick Kay (Engineering) Ltd. of London! In the 23 February 1950 General Election, Frank stood as Conservative Parliamentary Candidate for Farnworth against the sitting Labour Cabinet Minister of Education, Rt. Hon. George Tomlinson, polling 14,266 votes and cutting Tomlinson’s majority from 13,892 to 11,109 (Stockport County Express, 2 Mar 1950). Two years after Elsie’s December 1945 passing, Frank married his longtime 14 Wilmslow Road company bookkeeper [[millicent_mallard_kay|Millicent Mallard]] (Q3 1947 Manchester 10E/727), retired with her to \"Withington\", Farnholme Gardens, Moorland Road, Poulton-le-Fylde, and died 28 July 1968 aged 73 leaving £46,166 (1969 Probate Calendar)."
+      "1950 PARLIAMENTARY CANDIDATE, FIVE-COMPANY EMPIRE & £46,166 FORTUNE: Registered at birth in Ashton-under-Lyne (Q2 1895 8D/511, MMN Donnaren/Donnaven; 1939 Register at 5 Milwain Drive, Sale, Stockport: \"Director, Property Repair Co. Ltd.\"), Frank married Elsie Gregory in Q2 1925 (Foleshill 6D/1367), raising sons [[frank_clifton_kay|Clifton]] (b. 8 Dec 1934) and [[garth_kay|Garth]] (b. Q4 1939) at \"The Hawthorns\", 48 Heaton Moor Road, Stockport. As profiled in the Midland Counties Tribune (8 Oct 1948, p. 1), Frank rose to become Chairman and Managing Director of FIVE companies: Frank Kay Ltd. (14 Wilmslow Rd, Withington), Walton’s Property Repairing Ltd., Jervis’s Ltd. (Townfield Hall Hotel, Altrincham), Brearley’s (Ice Cream) Ltd., AND his adopted brother Uncle Fred’s Frederick Kay (Engineering) Ltd. of London! In the 23 February 1950 General Election, Frank stood as Conservative Parliamentary Candidate for Farnworth against the sitting Labour Cabinet Minister of Education, Rt. Hon. George Tomlinson, polling 14,266 votes and cutting Tomlinson’s majority from 13,892 to 11,109 (Stockport County Express, 2 Mar 1950). Two years after Elsie’s December 1945 passing, Frank married his longtime 14 Wilmslow Road company bookkeeper [[millicent_mallard_kay|Millicent Mallard]] (Q3 1947 Manchester 10E/727), retired with her to \"Withington\", Farnholme Gardens, Moorland Road, Poulton-le-Fylde, and died 28 July 1968 aged 73 leaving £46,166 (1969 Probate Calendar).",
+      "11 AUGUST 1918 CANADIAN HOSPITAL UPDATE (FATHER'S LONGBRIDGE P.O.W. CAMP LETTER): On Sunday 11 August 1918 — the day after Frank dictated his gas-blinded Field Service Postcard — father [[alfred_hilton_kay|Alfred Hilton Kay]] wrote home from Longbridge P.O.W. Camp relieved to hear Frank was improving inside a Canadian Hospital in France ('some of our men who have been there... say it is very likely in Boulogne & that he will soon be in England, it is a very good hospital'), adding across the packet wrapper: 'Should be glad if only a card signed by him.'"
     ],
     "parents": [
       "alfred_hilton_kay",
@@ -5933,6 +5955,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/queenie_colour_family_group.jpg",
         "caption": "Colour family gathering — Dad's face key identifies Aunt Queenie standing third from right."
+      },
+      {
+        "src": "photos/clippings/handbag15_1915_mary_irene_kay_labour_cert.jpg",
+        "caption": "PRIMARY LABOUR CERTIFICATE (26–27 MARCH 1915) · Board of Education Form 146a (1) exempting 13½-year-old Mary Irene Kay ('Aunt Queen', b. 9 Sep 1901) from Attleborough Council School, Nuneaton after five consecutive 350-attendance years."
       }
     ],
     "locations": [
@@ -5943,13 +5969,16 @@ window.HERITAGE_PEOPLE = [
       "nth_36_willow_tree_altrincham",
       "eur_zurich_grossmunster",
       "eur_interlaken_grindelwald",
-      "lon_54_chesterton_road_kensington"
+      "lon_54_chesterton_road_kensington",
+      "mid_attleborough_council_school_nuneaton",
+      "mid_20_attleborough_rd"
     ],
     "bio": [
       "Born in East Retford on 9 September 1901 and employed at Lister's Mills in 1921, Mary Irene ('Aunt Queen / Queenie') married Edward ('Paddy') Wilkinson (1891–1974) in Nuneaton in 1928, living at 47 Beacon Road, Coventry in 1939 before relocating into brother [[frank_kay_uncle_frank|Frank]]'s Altrincham circle at 'The Cottage, Rear of Townfield Hall.'",
       "After co-administering sister [[marion_kay_perry|Marion]]'s estate in July 1960, Queenie jetted to Switzerland with [[maud_eleanor_kay|Aunt Nell]] and friend Nance (proven by the May 1960 Grossmünster stamp on her Interlaken/Grindelwald postcard to Paddy!). Paddy died on 4 January 1974 and Queenie on 1 April 1981 at 36 Willow Tree Road, Altrincham, leaving £46,673.",
       "Geoffrey's photo notes record how devoted Winifred and Queenie were — Winifred spoke on the telephone with Queenie in Altrincham every single day — and add the intriguing detail that singer Ronnie Hill worked for them at Altrincham (Ronnie Hill, 1911–1991, was a prominent BBC singer-composer who wrote the theme 'Here's Looking at You' for early BBC Television, alongside 1950s crooner Ronnie Hilton, born Adrian Hill).",
-      "Addressed as \"Miss Polley Kay\" / \"Dear Polly\" in Aunt Emily Kay's July 1920 North Kensington letters (aged 18, acting as family correspondent while father Alfred was unable to write), and entered on 19 June 1920 (age 18, 1d./wk) in Marion's Liverpool Victoria family assurance book."
+      "Addressed as \"Miss Polley Kay\" / \"Dear Polly\" in Aunt Emily Kay's July 1920 North Kensington letters (aged 18, acting as family correspondent while father Alfred was unable to write), and entered on 19 June 1920 (age 18, 1d./wk) in Marion's Liverpool Victoria family assurance book.",
+      "ORIGINAL 26–27 MARCH 1915 SCHOOL-LEAVING LABOUR CERTIFICATE (AGE 13½ — ATTLEBOROUGH COUNCIL SCHOOL): Preserved in sister [[winifred_kay|Winifred]]'s handbag is Mary Irene Kay's original Board of Education Form 146a (1) Schedule III 'Labour Certificate, No. 1 (a) (for total exemption after 13 years of age)' issued by the Borough of Nuneaton Education Committee. Certifying her birth on 9 September 1901 (Attleborough Rd, Nuneaton) and five consecutive years of 350+ attendances at Attleborough Council School, Nuneaton (Park Avenue, opened 1907) — signed by Nuneaton Town Clerk F. S. Clay (effective 27 March 1915) and Education Officer Henry A. Smith (dated 26 March 1915) — the certificate legally exempted 13½-year-old Queenie from school to enter wartime employment (Lister's Attleborough Mills). Three years later, father [[alfred_hilton_kay|Alfred Hilton Kay]]'s 11 August 1918 letter from Longbridge P.O.W. Camp affectionately names her 'Pol' ('I suppose Pol will have come home by the time you get this letter, I hope she is not upset, she won't have the suspense to endure, as we have')."
     ],
     "parents": [
       "alfred_hilton_kay",
@@ -11780,7 +11809,8 @@ window.HERITAGE_PEOPLE = [
       "nth_palatine_buildings_blackpool",
       "kendalcroft_epping_essex",
       "lon_242_cable_st_curnock",
-      "nth_34_thomas_st_broughton"
+      "nth_34_thomas_st_broughton",
+      "nw_lytham_nuttall_eckley_fy8"
     ],
     "bio": [
       "Unmasked from [[hilton_kay|Hilton Kay]]'s 30 November 1887 Latchford deathbed letter ('Mrs Curnock came & stopt all day with us. She told me that she has made a fresh Will, since Curnock's Death... Mrs Curnock has got him [Alfred Grundy] to reduce his Interest from 5 £% to £4% that will save me £4 a Year'), Eliza Ann Nuttall (b. c.1833–34, Birtle-cum-Bamford / Heap) was Hilton Kay's prosperous maternal first cousin!",
@@ -11890,13 +11920,24 @@ window.HERITAGE_PEOPLE = [
     ],
     "locations": [
       "nth_dawson_fold_heywood_land",
-      "nth_heywood_wrigley_brook"
+      "nth_heywood_wrigley_brook",
+      "nw_lytham_nuttall_eckley_fy8"
     ],
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/portraits/handbag15_1860s_lytham_eckley_cdv.jpg",
+        "caption": "1860s LYTHAM CARTE-DE-VISITE · Elderly Victorian widow photographed at 'T. Eckley, Portrait Rooms, Market Square, Lytham' (active 1864–65+) — prime candidate Betty / Elizabeth (Dawson) Nuttall (b. 1793), enumerated as a widowed freeholder in Lytham in 1861."
+      },
+      {
+        "src": "photos/clippings/handbag15_1860s_lytham_eckley_backmark.jpg",
+        "caption": "STUDIO BACKMARK · 'T. Eckley, Portrait Rooms, Market Square, Lytham — Duplicates May Be Had At Any Time.'"
+      }
+    ],
     "bio": [
       "Born 25 July 1793 into the three-century [[dawson_fold_heywood_1588|Dawson Fold, Heywood]] freehold family, Betty Dawson was the younger sister of Geoff's 2× great-grandmother [[ann_dawson_kay|Ann (Dawson) Kay]] (1791–1832) — establishing the exact blood link explaining why Betty's daughter [[eliza_ann_nuttall_curnock|Eliza Ann (Nuttall) Curnock]] was [[hilton_kay|Hilton Kay]]'s maternal first cousin (and Geoff's 1st cousin 3× removed!).",
       "Recorded in the 1851 Colchester Census (HO107/1781D) and 1861 Lytham Census (RG9/3147) as widowed 'Elizabeth Nuttall, aged 67, Freeholder, born Heywood,' she lived with daughter [[eliza_ann_nuttall_curnock|Eliza Ann Nuttall]] AND took in her late sister Ann's unmarried daughter Sarah Kay (aged 30, b. Heap — explicitly listed as 'Niece').",
-      "Through Betty's undivided co-ownership of the ancestral Heywood freehold building land, her daughter Eliza Ann inherited both the financial independence (£7,376 estate) and fierce pride in the 300-year Dawson land that led her to rescue [[alfred_hilton_kay|Alfred Hilton Kay]]'s share in February 1888."
+      "Through Betty's undivided co-ownership of the ancestral Heywood freehold building land, her daughter Eliza Ann inherited both the financial independence (£7,376 estate) and fierce pride in the 300-year Dawson land that led her to rescue [[alfred_hilton_kay|Alfred Hilton Kay]]'s share in February 1888.",
+      "MID-1860s LYTHAM CARTE-DE-VISITE CANDIDATE (T. ECKLEY, MARKET SQUARE, LYTHAM): Preserved in [[winifred_kay|Winifred]]'s handbag is an original 1860s carte-de-visite of an elderly Victorian widow in black silk and white ruffled widow's cap holding a small book, stamped on the reverse 'T. ECKLEY, PORTRAIT ROOMS, MARKET SQUARE, LYTHAM' (Lancashire OPC parish records prove photographer Thomas Eckley operated in Lytham in 1864–1865+). Because Betty / Elizabeth (Dawson) Nuttall (b. 1793, aged ~71–73 in the mid-1860s) is the exact elderly widowed matriarch of the Kay/Dawson family enumerated in Lytham on the 1861 Census (RG9/3147, with daughter [[eliza_ann_nuttall_curnock|Eliza Ann Nuttall / Curnock]]), she is the prime historical candidate for this treasured Lytham portrait (alongside Ann Hope Burch, c.1805–1875, if visiting)."
     ],
     "sources": [
       {
