@@ -4873,7 +4873,7 @@ window.HERITAGE_LAYOUT = {
       "x": 3560,
       "y": 3672,
       "direct": true,
-      "tier": "mini",
+      "tier": "compact",
       "col": "P4",
       "role": "direct",
       "dx": 0
@@ -5086,13 +5086,13 @@ window.HERITAGE_LAYOUT = {
       "dx": 0
     },
     "thomas_aris_coldbath_1742": {
-      "x": 13772,
-      "y": 1840,
-      "direct": false,
-      "tier": "compact",
-      "col": "M6",
-      "role": "singleton_blood",
-      "dx": 72
+      "x": 14460,
+      "y": 2665,
+      "direct": true,
+      "tier": "featured",
+      "col": "M7",
+      "role": "direct",
+      "dx": 0
     },
     "emily_elizabeth_aris_1835": {
       "x": 12102,
@@ -5426,6 +5426,96 @@ window.HERITAGE_LAYOUT = {
       "col": "M8",
       "role": "married_blood",
       "dx": -14
+    },
+    "alderman_john_aris_1807": {
+      "x": 13240,
+      "y": 2919,
+      "direct": false,
+      "tier": "compact",
+      "col": "M5",
+      "role": "sibling_box",
+      "dx": 130
+    },
+    "samuel_aris_1770": {
+      "x": 13700,
+      "y": 2735,
+      "direct": true,
+      "tier": "featured",
+      "col": "M6",
+      "role": "direct",
+      "dx": 0
+    },
+    "elizabeth_middleton_fairweather_aris": {
+      "x": 13700,
+      "y": 2855,
+      "direct": true,
+      "tier": "standard",
+      "col": "M6",
+      "role": "direct",
+      "dx": 0
+    },
+    "priscilla_perkins_aris": {
+      "x": 14460,
+      "y": 2790,
+      "direct": true,
+      "tier": "standard",
+      "col": "M7",
+      "role": "direct",
+      "dx": 0
+    },
+    "mary_aris_buckingham_1739": {
+      "x": 14575,
+      "y": 2515,
+      "direct": false,
+      "tier": "mini",
+      "col": "M7",
+      "role": "singleton_blood",
+      "dx": 115
+    },
+    "john_aris_compton_1740": {
+      "x": 14575,
+      "y": 2450,
+      "direct": false,
+      "tier": "mini",
+      "col": "M7",
+      "role": "singleton_blood",
+      "dx": 115
+    },
+    "samuel_aris_baker_1710": {
+      "x": 15160,
+      "y": 2675,
+      "direct": false,
+      "tier": "compact",
+      "col": "M8",
+      "role": "singleton_blood",
+      "dx": 0
+    },
+    "buckinghamshire_oxon_aris_cradle_1555": {
+      "x": 15780,
+      "y": 2675,
+      "direct": false,
+      "tier": "compact",
+      "col": "M9",
+      "role": "singleton_blood",
+      "dx": 0
+    },
+    "oswald_smith_1811": {
+      "x": 3560,
+      "y": 3748,
+      "direct": true,
+      "tier": "compact",
+      "col": "P4",
+      "role": "direct",
+      "dx": 0
+    },
+    "john_donovan_margaret_manning": {
+      "x": 3560,
+      "y": 3930,
+      "direct": true,
+      "tier": "compact",
+      "col": "P4",
+      "role": "direct",
+      "dx": 0
     }
   },
   "FAMILIES": [
@@ -8237,6 +8327,54 @@ window.HERITAGE_LAYOUT = {
       ],
       "branch": "maternal",
       "showBox": false
+    },
+    {
+      "id": "fam_samuel_aris_canterbury",
+      "parents": [
+        "samuel_aris_1770",
+        "elizabeth_middleton_fairweather_aris"
+      ],
+      "children": [
+        "thomas_aris_sr_sandwich",
+        "alderman_john_aris_1807"
+      ],
+      "branch": "maternal",
+      "direct": true
+    },
+    {
+      "id": "fam_thomas_aris_coldbath",
+      "parents": [
+        "thomas_aris_coldbath_1742",
+        "priscilla_perkins_aris"
+      ],
+      "children": [
+        "samuel_aris_1770"
+      ],
+      "branch": "maternal",
+      "direct": true
+    },
+    {
+      "id": "fam_oswald_smith_manchester",
+      "parents": [
+        "oswald_smith_1811",
+        "mary_ann_smith_ancoats"
+      ],
+      "children": [
+        "elizabeth_smith_donnaven"
+      ],
+      "branch": "paternal",
+      "direct": true
+    },
+    {
+      "id": "fam_john_donovan_cheetham",
+      "parents": [
+        "john_donovan_margaret_manning"
+      ],
+      "children": [
+        "james_nicholas_donnaven"
+      ],
+      "branch": "paternal",
+      "direct": true
     }
   ],
   "EXTRA_LINKS": [
@@ -8514,17 +8652,35 @@ window.HERITAGE_LAYOUT = {
       "branch": "paternal"
     },
     {
-      "from": "thomas_aris_coldbath_1742",
-      "to": "thomas_aris_sr_sandwich",
-      "style": "kin",
-      "branch": "maternal"
-    },
-    {
       "from": "frank_kay_uncle_frank",
       "to": "millicent_mallard_kay",
       "style": "spouse",
       "branch": "paternal",
       "label": "m. 1947"
+    },
+    {
+      "from": "mary_aris_buckingham_1739",
+      "to": "thomas_aris_coldbath_1742",
+      "style": "kin",
+      "branch": "maternal"
+    },
+    {
+      "from": "john_aris_compton_1740",
+      "to": "thomas_aris_coldbath_1742",
+      "style": "kin",
+      "branch": "maternal"
+    },
+    {
+      "from": "samuel_aris_baker_1710",
+      "to": "thomas_aris_coldbath_1742",
+      "style": "kin",
+      "branch": "maternal"
+    },
+    {
+      "from": "buckinghamshire_oxon_aris_cradle_1555",
+      "to": "samuel_aris_baker_1710",
+      "style": "kin",
+      "branch": "maternal"
     }
   ],
   "COL_BOUNDS": {

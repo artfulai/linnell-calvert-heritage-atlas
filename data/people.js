@@ -1468,7 +1468,8 @@ window.HERITAGE_PEOPLE = [
       "BORN INSIDE SANDWICH JAIL & 1915 PROBATE: FreeREG St Clement, Sandwich records his baptism on 7 January 1833 with \"Abode: Jail, Sandwich · Father occupation: Jailer\"! Married Limehouse hairdresser’s daughter [[sarah_a_aris|Sarah Ann Taylor]] in Q2 1861 (Bethnal Green 1C/525). Retired to 39 Wimborne Road, Southend-on-Sea, Essex, dying 10 May 1915 aged 82 (Probate London 24 Jun 1915, £408 10s. to widow Sarah Ann, who died 28 April 1920 leaving £847 12s. 6d.)."
     ],
     "parents": [
-      "ancient_sowerby_ogilvie_macklam"
+      "thomas_aris_sr_sandwich",
+      "emily_hall_aris"
     ],
     "sources": [
       {
@@ -1477,7 +1478,10 @@ window.HERITAGE_PEOPLE = [
       }
     ],
     "tier": "standard",
-    "kinship": "Tessa's 2× great-grandfather"
+    "kinship": "Tessa's 2× great-grandfather",
+    "spouses": [
+      "sarah_a_aris"
+    ]
   },
   {
     "id": "walter_bedford",
@@ -4567,7 +4571,7 @@ window.HERITAGE_PEOPLE = [
     "gen": 3,
     "branch": "paternal",
     "direct": true,
-    "dates": "Q2 1851 Manchester – Q1 1907 Liverpool",
+    "dates": "6 May 1851 (Manchester) – Q1 1907 (Liverpool)",
     "roleShort": "Roller-Skate Patentee & Sawmill Owner",
     "relation": "Geoff's Great-Grandfather",
     "tagline": "COMPLETE LIFE RECONSTRUCTED: Born Q2 1851 Manchester (MMN Mannon); Ancoats machine joiner (1871); 1876 Dublin Roller Skate Patent #1701 (losing infant Charles Albert in Dublin); 1886 'Simplex Tap' inventor; moved to Birmingham (1891) & Liverpool (d. 1907 aged 56).",
@@ -4595,6 +4599,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/overnight_donnaven_1886_simplex_tap.jpg",
         "caption": "PRIMARY CLIPPING · Empire News & The Umpire (25 Apr 1886, p. 8): Display advertisement for 'THE SIMPLEX TAP IS PERFECTION' by N. Donnaven, 15 Wilkinson Street, Rochdale Road, Manchester."
+      },
+      {
+        "src": "photos/clippings/handbag18_1867_nicholas_donnavan_elizabeth_smith_cert.jpg",
+        "caption": "ORIGINAL 25 DECEMBER 1867 MARRIAGE CERTIFICATE (HANDBAG DOSE 18) · Nicholas Donnavan & Elizabeth Smith at Manchester Cathedral, stamped \"Dec 25/67 C.A.\""
+      },
+      {
+        "src": "photos/clippings/lanopc_1851_nicholas_donovan_st_chad.jpg",
+        "caption": "ST CHAD'S CHEETHAM RC BAPTISM (11 MAY 1851) · Exact birth (6 May 1851) and parents John Donovan & Margaret Manning."
       }
     ],
     "locations": [
@@ -4609,16 +4621,19 @@ window.HERITAGE_PEOPLE = [
       "nth_everton_liverpool_donnaven",
       "nth_15_wilkinson_st_manchester",
       "nth_ardwick_cemetery_mcr",
-      "nth_ormskirk_sawmill"
+      "nth_ormskirk_sawmill",
+      "nth_st_chad_cheetham_donovan",
+      "nth_manchester_cathedral_collegiate"
     ],
     "bio": [
       "Geoffrey Linnell's hunch that his maternal grandmother was a Donovan proved 100% right — hidden behind the Victorian spelling DONNAVEN! Married to Elizabeth Smith at Manchester Cathedral (Q4 1867), inventive machinist James Nicholas Donnaven was living at Northumberland Square, Dublin at the fever pitch of 1876's 'Rinkomania' craze when the Crown granted him UK Patent No. 1701 for 'improvements in the construction of roller skates' (London Gazette, 5 May 1876).",
       "Returning to Manchester, he operated the City Sawing, Plane, and Moulding Mills at 52 Lever Street with American partner Edward Kirk Chamberlin (1877–79), kept 'The George' beerhouse at 15 George Leigh Street, Ancoats in 1881, and by 1886 promoted 'The Simplex Tap' — an automatic beer-measuring bar tap from 16 Wilkinson Street! His children were [[eliza_ann_donnaven|Eliza Ann]], Ada Maud (whose son married in Sierra Leone!), and Slough factory founder [[albert_nicholas_donovan|Albert Nicholas Donovan]].",
       "1879 TIMBER DISSOLUTION & 1884 MANCHESTER CLUB VENTURE: Findmypast Newspapers add two new business records: dissolution of his Manchester timber-merchant partnership 'J. N. Donnaven and L. R. Chamberlin' (York Herald, 8 Feb 1879, p. 7) and his subscription as wood merchant/machinist to a Manchester social club company (Financial News, 10 May 1884; Manchester Courier, 12 May 1884).",
-      "COMPLETE BIRTH-TO-GRAVE RECONSTRUCTION (1851–1907): Born Q2 1851 Manchester (20/708, MMN Mannon); wed [[elizabeth_smith_donnaven|Elizabeth Smith]] on Christmas Day 1867 (Manchester 8D/435). The 1871 Census (40 Henry St, Ancoats, RG10/4028) records him (as 'Michael Donaven', 20, Machine Joiner) with Elizabeth, widowed needlewoman mother-in-law [[mary_ann_smith_ancoats|Mary Ann Smith]], and daughters Eliza Ann & Florence. By April 1876 he lived at Northumberland Square, Dublin, filing Roller Skate Patent #1701 (The Engineer, 19 May 1876, p. 383) just as 8-month-old son [[charles_albert_donnaven_1875|Charles Albert]] died in Dublin North (bur. 23 Mar 1876 Ardwick Cemetery, Manchester). Returning to Manchester (timber/Ormskirk sawmill partner 1877–79), he marketed his automatic beer-measuring 'SIMPLEX TAP' from 15 Wilkinson Street, Rochdale Road (Empire News, 25 Apr 1886, p. 8). Moved to Blucher Street, Birmingham by 1891 (where Elizabeth died Q2 1891 aged 39), then to Everton, Liverpool (57 Phoebe Ann St) with 2nd wife [[edith_alice_walker_donovan|Edith Alice Walker]] and four more children, dying Q1 1907 West Derby aged 56 (8B/340)."
+      "COMPLETE BIRTH-TO-GRAVE RECONSTRUCTION (1851–1907): Born Q2 1851 Manchester (20/708, MMN Mannon); wed [[elizabeth_smith_donnaven|Elizabeth Smith]] on Christmas Day 1867 (Manchester 8D/435). The 1871 Census (40 Henry St, Ancoats, RG10/4028) records him (as 'Michael Donaven', 20, Machine Joiner) with Elizabeth, widowed needlewoman mother-in-law [[mary_ann_smith_ancoats|Mary Ann Smith]], and daughters Eliza Ann & Florence. By April 1876 he lived at Northumberland Square, Dublin, filing Roller Skate Patent #1701 (The Engineer, 19 May 1876, p. 383) just as 8-month-old son [[charles_albert_donnaven_1875|Charles Albert]] died in Dublin North (bur. 23 Mar 1876 Ardwick Cemetery, Manchester). Returning to Manchester (timber/Ormskirk sawmill partner 1877–79), he marketed his automatic beer-measuring 'SIMPLEX TAP' from 15 Wilkinson Street, Rochdale Road (Empire News, 25 Apr 1886, p. 8). Moved to Blucher Street, Birmingham by 1891 (where Elizabeth died Q2 1891 aged 39), then to Everton, Liverpool (57 Phoebe Ann St) with 2nd wife [[edith_alice_walker_donovan|Edith Alice Walker]] and four more children, dying Q1 1907 West Derby aged 56 (8B/340).",
+      "HANDBAG DOSE 18 & ST CHAD CHEETHAM RC BAPTISM (1851–1886): Winifred Kay's handbag preserved his original Christmas Day 1867 Manchester Cathedral marriage certificate ('Nicholas Donnavan, Bachelor, and Elizabeth Smith, Spinster, 25 December 1867, by Rev. J. Troutbeck M.A., Minor Canon'). Lancashire OPC original registers simultaneously unlocked his exact birth and Catholic baptism at St Chad's, Cheetham — born 6 May 1851, baptised 11 May 1851 as 'Nicholas Donovan', son of [[john_donovan_margaret_manning|John Donovan & Margaret (formerly Manning)]] (godparents Pat. Donovan & Margaret Sullivan) — plus three St Paul, Manchester baptisms tracing his Manchester career: Machine Joiner at 32 Henry St (Florence, bp. 29 Jan 1871), Timber Merchant at 30 Henry St ([[albert_nicholas_donovan|Albert Nicholas]], b. 1 Jun 1877, bp. 28 Apr 1878), and Publican at The Crown, Oldham Road (James Herbert, b. 15 Aug, bp. 31 Oct 1886)!"
     ],
     "parents": [
-      "ancient_paternal_allied"
+      "john_donovan_margaret_manning"
     ],
     "sources": [
       {
@@ -4639,7 +4654,11 @@ window.HERITAGE_PEOPLE = [
       }
     ],
     "tier": "featured",
-    "kinship": "Geoff's great-grandfather"
+    "kinship": "Geoff's great-grandfather",
+    "spouses": [
+      "elizabeth_smith_donnaven",
+      "edith_alice_walker_donovan"
+    ]
   },
   {
     "id": "henry_linnell",
@@ -5107,6 +5126,22 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/handbag17_1920_29jan_burton_court_medical_board.jpg",
         "caption": "FINAL PENSION RULING (29 JANUARY 1920) · Burton Court confirming Alfred's 25 January 1919 medical board assessed disablement under 20% (£35 final gratuity) and explaining his Local War Pensions Committee appeal right."
+      },
+      {
+        "src": "photos/clippings/handbag18_1898_retford_envelope_111_linnett.jpg",
+        "caption": "HANDBAG DOSE 18 (4 MARCH 1898) · Retford envelope addressed to \"Mr. A. Kay, 111 Linnett Street, Clayton, Manchester\" — posted at 9 PM the exact evening Francis Pegler offered Alfred his Retford job."
+      },
+      {
+        "src": "photos/clippings/handbag18_1898_harry_parker_letter_p1.jpg",
+        "caption": "HARRY PARKER'S RETFORD LETTER (PAGE 1 · 4 MAR 1898) · \"Kirby House, Pennington Walk, Retford — Dear Alfred, I have had several little chats to Mr Pegler about you. I am glad you have decided to come.\""
+      },
+      {
+        "src": "photos/clippings/handbag18_1898_harry_parker_letter_p23.jpg",
+        "caption": "HARRY PARKER'S RETFORD LETTER (PAGES 2–3) · Offering Alfred and Eliza Ann lodgings \"in friendship's name, not from any selfish motive\" while house-hunting in Retford."
+      },
+      {
+        "src": "photos/clippings/handbag18_1919_alfred_kay_inside_envelope_appeal.jpg",
+        "caption": "ALFRED HILTON KAY'S OWN HANDWRITING (LATE 1919 / EARLY 1920) · Draft protest letter to the Pensions Committee (\"Ref No Z/R.D.C./1067, Sec 3.\") written inside a torn-open envelope addressed to Mrs Kay at 20 Attleborough Road, Nuneaton."
       }
     ],
     "locations": [
@@ -5139,7 +5174,9 @@ window.HERITAGE_PEOPLE = [
       "mid_107_attleborough_rd_summers_cure",
       "mid_coton_carriage_works",
       "nth_st_wilfrids_grappenhall",
-      "mid_84_lister_st_attleborough"
+      "mid_84_lister_st_attleborough",
+      "nth_111_linnett_st_clayton",
+      "nth_kirby_house_pennington_walk_retford"
     ],
     "bio": [
       "Born in Cheetham, Manchester to [[hilton_kay|Hilton Kay]] and Mary Ann Burch, Alfred began as a 17-year-old solicitor's clerk in Salford (1881) before managing works on Victoria Street, East Retford (likely the Northern Rubber Co., Victoria Works — continuing his father's rubber trade!).",
@@ -5160,7 +5197,8 @@ window.HERITAGE_PEOPLE = [
       "MANHATTAN WEDDING & ASTORIA RUBBER PIPELINE SOLVED (1889–1894): NYC Civil Marriage Certificate #11934 (FS/MAR/39321649/1) proves 'Alfred Kay' (26, s/o Hilton Kay & Mary Ann Burch) married [[eliza_ann_donnaven|Eliza Donnaven]] (22, d/o James Nicholas Donnaven & Elizabeth Smith) on 18 October 1889 in Manhattan — just six weeks before US newspapers (Baltimore Sun, Dec 1889) exposed the London Rubber Clothing Company of Astoria, Long Island recruiting ~20 skilled Manchester waterproofers via agent John Roller right before a destructive 30 December 1889 East River factory fire! Likely returned to Liverpool aboard SS Southwark (24 Apr 1894, BT 26/50/37).",
       "NEXT-MORNING SEQUEL LETTER FROM LONGBRIDGE P.O.W. CAMP (SUNDAY 11 AUGUST 1918 — WRITTEN ON A NOTE-PAPER WRAPPER): Dose 15 of [[winifred_kay|Winifred]]'s handbag recovers a SECOND handwritten pencil letter from Alfred — penned less than 24 hours after his Saturday 10 August letter, datelined 'Longbridge P of W Camp / Sunday 11th Aug/18' and mailed in a George V 1½d envelope postmarked Birmingham 12 AU[G 18] to 'Mrs Kay, 20 Attleboro Rd, Nuneaton'. Revealing he was guarding and escorting German prisoners of war at Longbridge P.O.W. Camp ('I have come off guard this morning, & am for escort duty to-morrow Monday all day so I don't get back until about 6 o'clock to-morrow night. I go on duty at 8 A.M... no one seems to care about you [at all] here, it is all duty'), Alfred rejoices that badly gassed son [[frank_kay_uncle_frank|Frank]] had reached a Canadian Hospital ('some of our men who have been there... say it is very likely in Boulogne & that he will soon be in England, it is a very good hospital'), runs out of paper and scribbles sideways across the printed 'Superfine Cream Laid Note Paper' packet cover ('Should be glad if only a card signed by him'), and closes tenderly about 16-year-old daughter [[mary_irene_kay|'Pol' (Mary Irene / Aunt Queen)]]: 'I suppose Pol will have come home by the time you get this letter, I hope she is not upset, she won't have the suspense to endure, as we have. Excuse paper, I must have a rest now, I have written this early hours to catch post, Love to all, Dad.'",
       "OLDEST PERSONAL LETTER IN THE HANDBAG (13 NOVEMBER 1879 — TO 15-YEAR-OLD ALFRED): Tucked inside Alfred's Ministry of National Service envelope survived a cherished one-page letter dated 'November 13th 1879' from his unmarried cousin [[eliza_ann_nuttall_curnock|Eliza A. Nuttall]] (later Mrs. Curnock), praising 15-year-old Alfred as he entered Manchester business life: 'My dear Alfred — I am very much pleased to see that you can write such a nice hand. I consider the letter I recd from you yesterday does you very great credit. I hope you will do well in business. Work hard, be steady, fear God & you will prosper. Accept love from Your affte. Cousin, Eliza A. Nuttall.' Alfred kept it for forty-five years until his death.",
-      "COMPLETE 1919–1920 WWI DISABILITY PENSION FILE, BLUE EYES & PRIOR ROYAL WARWICKSHIRE REGIMENT SERVICE (HANDBAG DOSE 17): An entire Ministry of National Service OHMS envelope (5 Queen's Road, Coventry) preserved Alfred's complete post-war military pension dossier (Ref Z/R.D.C./1067, Identity Certificate S.F.L. 26813), unlocking his full four-stage WWI career: (1) Former service in the Royal Warwickshire Regiment (confirmed by Burton Court's 13 June 1919 Form 104c requesting a certified copy of his discharge relating to 'your former service in the Warwick Regt.' — matching the 1914–16 Supernumerary Protection Companies amalgamated into the RDC in March 1916, AND strongly identifying Dose 3's Horace Dudley Nuneaton portrait of a blue-eyed, moustached ~50-year-old soldier in Royal Warwickshire antelope cap badge as Alfred himself!); (2) 253rd Company RDC at Larkhill (1917); (3) 260th Company RDC ('Late of Royal Defence Corp 260 Coy', Form 105 A, 31 Mar 1919) at Longbridge P.O.W. Camp (1918); and (4) Medical Board examination on 25 January 1919 and discharge with a Temporary Allowance Pension of 6/10d. a week from 26 February 1919 (first lump sum £3 1s. 6d. on 23 Apr 1919) for himself and 'One' child (13-year-old [[winifred_kay|Winifred]]). Certificate of Identity I.C. 5 records his physical description ('Eyes: Blue · Age: 54 years'), and its inside grid carries 18 consecutive weekly Post Office ink stamps (30 Apr – 22 Aug 1919: first at Attleborough, then 17 weekly Wednesdays at Lister Street Post Office, Nuneaton). On 24 September 1919 Burton Court revised his weekly pension to a final £35 Gratuity (disablement assessed under 20%), formally reiterated on 29 January 1920 after Alfred queried the cutoff on 5 January 1920."
+      "COMPLETE 1919–1920 WWI DISABILITY PENSION FILE, BLUE EYES & PRIOR ROYAL WARWICKSHIRE REGIMENT SERVICE (HANDBAG DOSE 17): An entire Ministry of National Service OHMS envelope (5 Queen's Road, Coventry) preserved Alfred's complete post-war military pension dossier (Ref Z/R.D.C./1067, Identity Certificate S.F.L. 26813), unlocking his full four-stage WWI career: (1) Former service in the Royal Warwickshire Regiment (confirmed by Burton Court's 13 June 1919 Form 104c requesting a certified copy of his discharge relating to 'your former service in the Warwick Regt.' — matching the 1914–16 Supernumerary Protection Companies amalgamated into the RDC in March 1916, AND strongly identifying Dose 3's Horace Dudley Nuneaton portrait of a blue-eyed, moustached ~50-year-old soldier in Royal Warwickshire antelope cap badge as Alfred himself!); (2) 253rd Company RDC at Larkhill (1917); (3) 260th Company RDC ('Late of Royal Defence Corp 260 Coy', Form 105 A, 31 Mar 1919) at Longbridge P.O.W. Camp (1918); and (4) Medical Board examination on 25 January 1919 and discharge with a Temporary Allowance Pension of 6/10d. a week from 26 February 1919 (first lump sum £3 1s. 6d. on 23 Apr 1919) for himself and 'One' child (13-year-old [[winifred_kay|Winifred]]). Certificate of Identity I.C. 5 records his physical description ('Eyes: Blue · Age: 54 years'), and its inside grid carries 18 consecutive weekly Post Office ink stamps (30 Apr – 22 Aug 1919: first at Attleborough, then 17 weekly Wednesdays at Lister Street Post Office, Nuneaton). On 24 September 1919 Burton Court revised his weekly pension to a final £35 Gratuity (disablement assessed under 20%), formally reiterated on 29 January 1920 after Alfred queried the cutoff on 5 January 1920.",
+      "HANDBAG DOSE 18 — HARRY PARKER'S 4 MARCH 1898 RETFORD WELCOME LETTER & ALFRED'S HANDWRITTEN WWI PENSION PROTEST INSIDE AN ENVELOPE: Two deeply personal manuscripts from [[winifred_kay|Winifred]]'s handbag illuminate pivotal moments in Alfred's life. First, postmarked 'RETFORD 9 PM MR 4 [98]' (Queen Victoria 1d lilac stamp) — mailed the very same evening Francis Pegler typed Alfred's 4 March 1898 Northern Rubber Co. job offer — Retford friend Harry Parker of Kirby House, Pennington Walk wrote to 'Mr. A. Kay, 111 Linnett Street, Clayton, Manchester' (pinpointing the exact Manchester house number!): 'I have had several little chats to Mr Pegler about you. I am glad you have decided to come. I write especially to tell you that empty houses are scarce here at present. Do not bother about that. You can put up here for a few days until you have looked around, if you like. This also applies to Mrs Kay if she comes with you at first... I offer this in friendship's name, not from any selfish motive... If you let me know time and date that you are likely to arrive at Retford I will try and meet you.' Second, torn open from an old envelope addressed to 'Mrs Kay, 20 Attleboro Rd, Nuneaton, Warwickshire' (George V 1d red stamp), Alfred's own handwritten draft appeal ('To The Pen Com. / Ref No Z/R.D.C./1067, Sec 3.') is only the second surviving manuscript in his own hand, politely challenging the Ministry of Pensions' £35 gratuity cutoff: 'I have received your communication on A18/9 relating to the Gratuity award & note that this is in lieu of former awards. But I would point out that on my previous papers you state that I should have a medical examination before my pension ceased. & I should esteem it a favour if you will give me a full explanation as to whether my pension has finished & if so what is done with regard to the medical examination.'"
     ],
     "parents": [
       "hilton_kay"
@@ -6077,6 +6115,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/handbag2_rppc_nell_and_sister_dudley.jpg",
         "caption": "WINIFRED'S HANDBAG (c. 1915–1918): 'From the Studio of HORACE DUDLEY' (63 Abbey Street, Nuneaton) — Aunt Nell standing right in a large dark hair-ribbon bow beside one of her sisters (strong visual match to the sister photographed with young Uncle Frank — prime candidate Beatrice Kay)."
+      },
+      {
+        "src": "photos/clippings/handbag18_1935_maud_e_kay_liverpool_victoria_51_coton.jpg",
+        "caption": "HANDBAG DOSE 18 (10 AUG 1935) · Liverpool Victoria Friendly Society Endowment Policy No. N3303533614 for Maud E. Kay at 51 Coton Road, Nuneaton (£25 for 10 years at 4s. 5d. every four weeks)."
       }
     ],
     "locations": [
@@ -6087,13 +6129,15 @@ window.HERITAGE_PEOPLE = [
       "eur_zurich_grossmunster",
       "mid_242_greenmoor_rd",
       "mid_63_abbey_st_dudley",
-      "eur_grindelwald"
+      "eur_grindelwald",
+      "mid_51_coton_rd_nuneaton"
     ],
     "bio": [
       "Born in East Retford on 5 February 1899 (GRO MMN Donnaven), Maud Eleanor ('Aunt Nell') worked at Lister & Co. Attleborough Mills in 1921 before becoming a dedicated Nuneaton Sickness Visitor — living right with [[harry_wilfred_linnell|Harry Wilfred]] and [[winifred_kay|Winifred]] at 242 Greenmoor Road in September 1939!",
       "Remaining unmarried all her life, she joined [[mary_irene_kay|Aunt Queen]] on their 1960 Swiss holiday and resided at 87 Brookdale Road, Nuneaton until passing away on 3 March 1973 in Stockport RD aged 74, leaving £18,922.",
       "Beneath her hand-tinted studio portrait in the family album, Geoffrey preserved her unforgettable family catchphrase: \"Aunt Nell 'move me I'm burning'.\"",
-      "Two Real-Photograph Postcards from Winifred's handbag bearing the studio imprint of Midlands photographer Horace Henry Dudley (1877–1945), whose Nuneaton branch stood just fifteen minutes' walk from Attleborough Road at 63 Abbey Street, capture teenage Aunt Nell (c. 1914–1918) both solo with flowing curly hair and standing beside one of her sisters (prime candidate Beatrice Kay)."
+      "Two Real-Photograph Postcards from Winifred's handbag bearing the studio imprint of Midlands photographer Horace Henry Dudley (1877–1945), whose Nuneaton branch stood just fifteen minutes' walk from Attleborough Road at 63 Abbey Street, capture teenage Aunt Nell (c. 1914–1918) both solo with flowing curly hair and standing beside one of her sisters (prime candidate Beatrice Kay).",
+      "HANDBAG DOSE 18 — 1935 LIVERPOOL VICTORIA ENDOWMENT POLICY AT 51 COTON ROAD, NUNEATON: Winifred's handbag preserved Aunt Nell's original Liverpool Victoria Friendly Society Industrial Branch Endowment Policy (No. N3303533614, Table 30a O.L., entered 10 August 1935, issued 23 August 1935) insuring 'MAUD E KAY' of '51 COTON RD.' [Nuneaton] for £25 over a 10-year term (maturing August 1945) at 4s. 5d. every four weeks — pinpointing her exact 1935 Nuneaton address between 8 Attleborough Road (1929) and 242 Greenmoor Road (Sept 1939)."
     ],
     "parents": [
       "alfred_hilton_kay",
@@ -8089,7 +8133,7 @@ window.HERITAGE_PEOPLE = [
     "branch": "maternal",
     "direct": true,
     "tier": "standard",
-    "dates": "b. c.1804 (Clerkenwell) – 13 Aug 1855 (Sandwich)",
+    "dates": "bp. 22 Mar 1802 (Clerkenwell) – 13 Aug 1855 (Sandwich, age 55)",
     "roleShort": "Governor of Sandwich Gaol (1832–51)",
     "relation": "Tessa's 3× great-grandfather",
     "tagline": "Served for two decades as Governor of Sandwich Gaol in Kent; grandfather of Camden Square's Stella Bedford (Alice Aris).",
@@ -8114,24 +8158,26 @@ window.HERITAGE_PEOPLE = [
       "lon_coldbath_fields_clerkenwell",
       "se_st_augustines_gaol_canterbury",
       "lon_1_compton_st_clerkenwell_aris",
-      "lon_clerkenwell_new_prison",
       "lon_48_parliament_st_red_lion",
-      "lon_st_james_clerkenwell_ec1"
+      "lon_st_james_clerkenwell_ec1",
+      "se_st_pauls_and_st_georges_canterbury",
+      "lon_hoxton_miles_asylum"
     ],
     "bio": [
-      "Presided over Sandwich Gaol in Kent from at least 1832 through 1851, baptizing son [[thomas_aris|Thomas Aris Jr.]] (later London Customs Gauger) at Norman St Clement's Church, Sandwich — the furthest verifiable anchor of the Aris / Bedford line.",
-      "Kentish newspapers pin down both his exact death and his wife's official role: the Dover Telegraph (25 August 1855, p. 8) announces 'Aug. 13, of apoplexy, Mr. Thomas Aris, Governor of Sandwich Prison, aged 55 years', while the Kent Herald (18 October 1855, p. 3) confirms that Mrs. Aris served officially alongside him as Matron of Sandwich Gaol. Earlier Quarter Sessions and Assizes reports (1830, 1841, 1843) record Thomas testifying as gaoler.",
-      "EXACT DEATH & COLDBATH FIELDS DYNASTY LINK: Dover Telegraph (25 Aug 1855, p. 8) records: 'Aug. 13, of apoplexy, Mr. Thomas Aris, Governor of Sandwich Prison, aged 55 years.' TNA HO 18/137/51 (1844) records his transfer of insane prisoner Edward Curling to Hoxton House Asylum, while HO 18/86/36 (1842) cites 'William Aris, keeper of Sandwich Gaol.' Born c.1800 in Clerkenwell during the tenure of notorious Coldbath Fields Governor [[thomas_aris_coldbath_1742|Thomas Aris]] (1790–1810).",
-      "TNA ROYAL NAVY CONFIRMATION (ADM 139/348/34723): His son [[john_aris_rn_1843|John Harris Aris]]'s 1857 Royal Navy engagement paper explicitly records his birthplace as \"In the Sandwich Jail, of which his Father was Governor\", witnessed by Rector Horace Gilder of St Peter's, Sandwich.",
-      "CLERKENWELL ORIGIN & THE SIX-MAN ARIS PRISON-GOVERNOR DYNASTY (1794–1855): The 1851 Census at Sandwich Gaol (Knight Rider St, HO107/1631/168/42) reveals Thomas Aris was born c.1804 in Clerkenwell, Middlesex — the exact London parish of Coldbath Fields Prison, where famous Governor Thomas Aris (c.1742–1839) established what Sir Francis Burdett called in the House of Commons (3 Jul 1812) \"a sort of family compact of the business\"! TNA Home Office records trace SIX Aris men running prisons from Clerkenwell to Kent: Thomas (Coldbath Fields 1794–1810), sons James (1800) & Daniel (HO 42/108/52), Benjamin (Clerkenwell New Prison 1800), Samuel (Keeper of St Augustine’s Gaol, Canterbury 1809–21), and William (1842) alongside our Thomas Aris at Sandwich Gaol (HO 18/137/51, 26 Jul 1844). Married [[emily_hall_aris|Emily Hall]] on 2 July 1832 at St Clement, Sandwich; died suddenly in office of apoplexy on 13 August 1855 aged 55 (Dover Telegraph, 25 Aug 1855).",
-      "1839 INSPECTORS OF PRISONS PORTRAIT & CANTERBURY BRIDGE: Kinsman Samuel Aris bridged the family from Clerkenwell to East Kent as First Governor of St. Augustine's County Gaol, Canterbury (1808–1821, £200/yr; Neild 1812, HO 42/99/70, HO 44/10/55), just 12 miles from Sandwich. When Clerkenwell-born Thomas Aris opened the brand-new 16-cell radial Sandwich Borough Gaol in May 1831 (serving until his sudden apoplexy death on 13 August 1855), the 1839 Report of the Inspectors of Prisons shows him consciously reacting against Coldbath Fields' infamous turnkey scandals: he refused to hire any turnkey or prisoner-trustee ('prefers trusting to his own vigilance'), kept honest scales so inmates could check their bread weight, lived in the central hub where 'he can hear in his apartment at night any knock upon the walls or cell doors', and had his wife [[emily_hall_aris|Matron Emily Aris]] personally attend all female prisoners.",
-      "CLERKENWELL BRIDGE TO SAMUEL ARIS (1770–1850): Second cousin Josephine Gallagher's 2015 Ancestry/LMA research cites Thomas Aris Sr.'s exact baptism as 22 March 1802 at St James's Church, Clerkenwell (400 metres from Coldbath Fields Prison!) and identifies him as son of [[samuel_aris_1770|Samuel Aris (1770–1850)]] (LMA 1802 scan still paywalled on Ancestry, awaiting visual confirmation). Independently, Findmypast's Goldsmiths' Company Register (GC/TR/1/2/10, 3 June 1789) now proves Samuel Aris of Rosoman Street, Clerkenwell WAS the son of 'Thomas Aris, Baker' — i.e. Coldbath Fields Governor [[thomas_aris_coldbath_1742|Thomas Aris]]! That links three consecutive generations of prison governors: Coldbath Fields (Thomas) → Canterbury County Gaol (Samuel) → Sandwich Borough Gaol (Thomas Sr.)."
+      "Presided over Sandwich Borough Gaol in Kent from May 1831 until his sudden death in office on 13 August 1855, baptising son [[thomas_aris|Thomas Aris Jr.]] (later London Customs Gauger) at St Clement's Church, Sandwich on 7 January 1833.",
+      "IRONCLAD FOUR-GENERATION PROOF (COLDBATH FIELDS -> CANTERBURY -> SANDWICH): Born in Clerkenwell (bp. 22 Mar 1802, St James Clerkenwell; 1851 Census HO107/1631 f.168 p.42 records birthplace 'Middlesex Clerkenwell'), Thomas Aris Sr. was the son of First Canterbury County Gaol Governor [[samuel_aris_1770|Samuel Aris (1770–1850)]] and [[elizabeth_middleton_fairweather_aris|Elizabeth Middleton Fairweather (c.1767–1839)]], and grandson of Coldbath Fields Governor [[thomas_aris_coldbath_1742|Thomas Aris (c.1742–1840)]] and [[priscilla_perkins_aris|Priscilla Perkins (c.1748–1793)]]. Thomas and [[emily_hall_aris|Emily Hall]] named two of their Sandwich-born daughters [[hannah_middleton_aris_1838|Hannah Middleton Aris]] (Q1 1838) and [[mary_ann_elizabeth_aris_1839|Elizabeth Middleton Aris]] (c.1841) directly after his mother Elizabeth Middleton Fairweather — and in July 1844 (TNA HO 18/137/51) Thomas transferred Sandwich prisoner Edward Curling to Sir Jonathan Miles' Asylum in Hoxton, the exact institution where his mother had died in January 1839. His younger Clerkenwell-born brother [[alderman_john_aris_1807|John Aris, Esq. (1806/07–1878)]] rose to become Alderman, J.P., and 28-year Clerk to the City Justices of Canterbury.",
+      "THE 1839 INSPECTORS OF PRISONS PORTRAIT: When Thomas Aris opened Sandwich's new 16-cell radial Borough Gaol in May 1831 alongside his wife [[emily_hall_aris|Matron Emily Aris]] (married 2 July 1832 at St Clement, Sandwich), the 1839 Report of the Inspectors of Prisons praised his rigorous personal oversight: he refused to hire prisoner-trustees ('prefers trusting to his own vigilance'), kept honest scales so inmates could verify their bread rations, lived in the central hub where 'he can hear in his apartment at night any knock upon the walls or cell doors', and ensured Emily personally attended all female inmates. TNA Royal Navy engagement paper ADM 139/348/34723 for son [[john_aris_rn_1843|John Harris Aris]] (b. 6 Jul 1843) explicitly enters his birthplace as 'In the Sandwich Jail, of which his Father was Governor', witnessed by Rector Horace Gilder.",
+      "EXACT DEATH IN OFFICE (13 AUGUST 1855): The Dover Telegraph (25 August 1855, p. 8) reports: 'Aug. 13, of apoplexy, Mr. Thomas Aris, Governor of Sandwich Prison, aged 55 years', while the Kent Herald (18 October 1855, p. 3) records the Borough's vote for his successor alongside Mrs. Aris's continued role as Matron. Together with his grandfather Thomas (Coldbath Fields 1794–1810), father Samuel (Canterbury County Gaol 1808–1821), uncles James and Daniel Aris (Coldbath Fields turnkeys), and kinsman William Aris (Sandwich Gaol 1842, HO 18/86/36), he anchored three consecutive generations of English prison governors."
     ],
     "parents": [
-      "samuel_aris_1770"
+      "samuel_aris_1770",
+      "elizabeth_middleton_fairweather_aris"
     ],
     "sources": [],
-    "kinship": "Tessa's 3× great-grandfather"
+    "kinship": "Tessa's 3× great-grandfather",
+    "spouses": [
+      "emily_hall_aris"
+    ]
   },
   {
     "id": "arabella_goodred_1741",
@@ -8925,7 +8971,7 @@ window.HERITAGE_PEOPLE = [
     "branch": "paternal",
     "direct": true,
     "tier": "standard",
-    "dates": "m. Q4 1867 Manchester Cathedral",
+    "dates": "b. 1851 (Manchester) – Q2 1891 (Birmingham, age 39) · m. 25 Dec 1867",
     "roleShort": "Dublin & Ancoats Matriarch",
     "relation": "Geoff's great-grandmother",
     "tagline": "Married Irish roller-skate inventor James Nicholas Donnaven at Manchester Cathedral in 1867; mother of Eliza Ann, Ada Maud, Albert Nicholas, Lilly, and Florence.",
@@ -8933,20 +8979,32 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/victorian_roller_skates_1876.jpg",
         "caption": "Hand-coloured c. 1876 London sheet-music chromolithograph ('The Rink Galop', performed at the Royal Aquarium, Westminster, Chappell & Co., New Bond Street) capturing Britain's 1875–76 'Rinkomania' boom — the exact London craze during which James Nicholas Donnaven filed UK Patent No. 1701 for improved roller skates in May 1876."
+      },
+      {
+        "src": "photos/clippings/handbag18_1867_nicholas_donnavan_elizabeth_smith_cert.jpg",
+        "caption": "ORIGINAL CHRISTMAS DAY 1867 MARRIAGE CERTIFICATE · Preserved in Winifred Kay's handbag: Nicholas Donnavan & Elizabeth Smith, married 25 December 1867 at Manchester Cathedral by Rev. J. Troutbeck M.A."
       }
     ],
     "locations": [
       "ire_12c_lower_abbey_dublin",
       "nth_15_george_leigh_st",
       "nth_40_henry_st_ancoats",
-      "mid_blucher_st_birmingham"
+      "mid_blucher_st_birmingham",
+      "nth_manchester_cathedral_collegiate"
     ],
     "bio": [
-      "Married [[james_nicholas_donnaven|James Nicholas Donnaven]] at Manchester Cathedral in Q4 1867, raising their five children across Ancoats and Manchester (The George on George Leigh Street and Lever Street Sawmills) and raising [[eliza_ann_donnaven|Eliza Ann]] and [[albert_nicholas_donovan|Albert Nicholas Donovan]]."
+      "Married [[james_nicholas_donnaven|James Nicholas Donnaven]] at Manchester Cathedral in Q4 1867, raising their five children across Ancoats and Manchester (The George on George Leigh Street and Lever Street Sawmills) and raising [[eliza_ann_donnaven|Eliza Ann]] and [[albert_nicholas_donovan|Albert Nicholas Donovan]].",
+      "HANDBAG DOSE 18 — ORIGINAL CHRISTMAS DAY 1867 MARRIAGE CERTIFICATE & PARENTS SOLVED: Winifred Kay's handbag preserved BOTH Elizabeth's original Christmas Day marriage certificate ('Nicholas Donnavan, Bachelor, and Elizabeth Smith, Spinster, married 25 December 1867 in the Cathedral and Parish Church of Manchester by Rev. J. Troutbeck M.A., Minor Canon', penny revenue stamp cancelled 'Dec 25/67 C.A.') AND her own parents' charred 1835 Manchester Collegiate Church certificate! Born & baptised in Manchester in 1851 to plumber/glazier [[oswald_smith_1811|Oswald Smith]] & [[mary_ann_smith_ancoats|Mary Ann]], Elizabeth lived with her widowed mother in Ancoats in 1861 before wedding Nicholas Donnavan in 1867."
     ],
-    "parents": [],
+    "parents": [
+      "oswald_smith_1811",
+      "mary_ann_smith_ancoats"
+    ],
     "sources": [],
-    "kinship": "Geoff's great-grandmother"
+    "kinship": "Geoff's great-grandmother",
+    "spouses": [
+      "james_nicholas_donnaven"
+    ]
   },
   {
     "id": "bryan_kay_fred_son",
@@ -15556,16 +15614,21 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "sarah_a_aris",
-    "name": "Sarah A. Aris (b. c.1836, Limehouse)",
+    "name": "Sarah Ann Aris (c.1836–1920)",
     "shortName": "Sarah A. Aris",
     "gen": 3,
     "branch": "maternal",
     "direct": true,
-    "dates": "b. c.1836, Limehouse",
+    "dates": "b. c.1836 (Limehouse) – 28 Apr 1920 (£847)",
     "roleShort": "Bow Matriarch",
     "relation": "2× Great-Grandmother (Maternal Aris Line)",
     "tagline": "Born c.1836 in Limehouse, East London; married Sandwich-born Customs Gauger [[thomas_aris|Thomas Aris Jr.]] and raised daughters [[stella_bedford|Alice ('Stella Bedford')]], Sarah, Celia, and Julia Emily at 52 Lyal Road, Mile End Old Town / Bow (1881 Census RG11/484/119/35).",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/clippings/aris_1920_sarah_ann_southend_hmcts.jpg",
+        "caption": "HMCTS 1920 PROBATE CALENDAR · Administration of Sarah Ann Aris of 39 Wimborne-road, Southend-on-Sea (d. 28 Apr 1920, £847 12s. 6d.) granted 7 Oct 1920 to daughters Julia Emily Aris, Celia Baker, and Sarah Alice Bedford."
+      }
+    ],
     "locations": [
       "lon_52_lyal_rd_bow",
       "se_prittlewell_southend_aris",
@@ -15575,7 +15638,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Born c.1836 in Limehouse, East London; married Sandwich-born Customs Gauger [[thomas_aris|Thomas Aris Jr.]] and raised daughters [[stella_bedford|Alice ('Stella Bedford')]], Sarah, Celia, and Julia Emily at 52 Lyal Road, Mile End Old Town / Bow (1881 Census RG11/484/119/35).",
-      "PARENTS CRACKED (1851 LIMEHOUSE): Daughter of Deptford-born hairdresser [[john_elizabeth_taylor_limehouse|John Taylor]] & Poplar-born Elizabeth at Causeway, St Anne Limehouse (1851), with sisters Julia and Celia (exact namesakes of her daughters Julia Emily & Celia Aris!). Died Q2 1920 Rochford."
+      "PARENTS CRACKED (1851 LIMEHOUSE): Daughter of Deptford-born hairdresser [[john_elizabeth_taylor_limehouse|John Taylor]] & Poplar-born Elizabeth at Causeway, St Anne Limehouse (1851), with sisters Julia and Celia (exact namesakes of her daughters Julia Emily & Celia Aris!). Died Q2 1920 Rochford.",
+      "HMCTS 1920 PROBATE GRANT: The Principal Probate Registry Calendar (1920) records: 'ARIS Sarah Ann of 39 Wimborne-road Southend-on-Sea Essex widow died 28 April 1920 Administration London 7 October to Julia Emily Aris spinster Celia Baker (wife of Thomas Baker) and Sarah Alice Bedford widow. Effects £847 12s. 6d.' — uniting all three surviving daughters (including Tessa's great-great-grandmother [[stella_bedford|Sarah Alice 'Stella' Bedford]]) in settling her Southend estate."
     ],
     "parents": [],
     "sources": [
@@ -15585,7 +15649,10 @@ window.HERITAGE_PEOPLE = [
       }
     ],
     "tier": "compact",
-    "kinship": "Tessa's 2× great-grandmother"
+    "kinship": "Tessa's 2× great-grandmother",
+    "spouses": [
+      "thomas_aris"
+    ]
   },
   {
     "id": "celia_aris_baker",
@@ -20154,23 +20221,32 @@ window.HERITAGE_PEOPLE = [
     "gen": 4,
     "branch": "paternal",
     "direct": true,
-    "tier": "mini",
-    "dates": "b. c.1817, Manchester · fl. 1871",
+    "tier": "compact",
+    "dates": "c.1817 (Manchester) – post-1871 · m. 1835 Oswald Smith",
     "roleShort": "Mother of Elizabeth Smith Donnaven",
     "relation": "Geoff's 2× great-grandmother",
-    "kinship": "Geoff's 2× great-grandmother",
+    "kinship": "Geoff’s 2× great-grandmother (Philip’s 3×)",
     "tagline": "Widowed Manchester needlewoman at 40 Henry Street, Ancoats in 1871 (RG10/4028), sheltering newlyweds [[james_nicholas_donnaven|James Nicholas Donnaven]] & [[elizabeth_smith_donnaven|Elizabeth Smith]] with infant Eliza Ann and Florence.",
     "bio": [
-      "Enumerated aged 54, Head, Widow, Needlewoman, born Manchester, at 40 Henry Street, Ancoats in the 1871 Census (RG10/4028 f.44 p.29, Sched. 136)."
+      "Married Manchester plumber, glazier, and painter [[oswald_smith_1811|Oswald Smith (c.1811–1860)]] at Manchester Collegiate & Parish Church in 1835 — the couple whose fire-damaged, charred 1835 marriage certificate survived inside great-granddaughter [[winifred_kay|Winifred Kay]]'s handbag! With Oswald she raised six Manchester children: Elizabeth Ann (1836), Jane (1837), Ann (1840), John Gustavus (1842), Oswald Standley (1844), and [[elizabeth_smith_donnaven|Elizabeth Smith]] (1851). Widowed in Q3 1860, she lived in Ancoats with children John and Elizabeth in 1861 and headed the household as a 54-year-old needlewoman at 40 Henry Street, Ancoats in 1871 (RG10/4028 f.44 p.29) alongside son-in-law [[james_nicholas_donnaven|James Nicholas Donnaven]], daughter Elizabeth, and toddler [[eliza_ann_donnaven|Eliza Ann]]."
     ],
     "locations": [
-      "nth_40_henry_st_ancoats"
+      "nth_40_henry_st_ancoats",
+      "nth_manchester_cathedral_collegiate"
     ],
     "parents": [],
     "sources": [
       "1871 Census RG10/4028 f.44 p.29"
     ],
-    "photos": []
+    "photos": [
+      {
+        "src": "photos/clippings/handbag18_1835_oswald_smith_forensic_zoom.jpg",
+        "caption": "CHARRED 1835 COLLEGIATE CHURCH CERTIFICATE · Surviving corners confirming Oswald Smith & Mary Ann's 1835 Manchester Collegiate Church marriage."
+      }
+    ],
+    "spouses": [
+      "oswald_smith_1811"
+    ]
   },
   {
     "id": "florence_donnaven_1871",
@@ -20790,24 +20866,22 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "thomas_aris_coldbath_1742",
-    "name": "Thomas Aris (c.1742–post-1840) — Governor of Coldbath Fields Prison",
-    "shortName": "Thos. Aris (Coldbath)",
+    "name": "Thomas Aris (c.1742–1840) — Governor of Coldbath Fields Prison",
+    "shortName": "Thomas Aris (Coldbath)",
     "gen": 6,
     "branch": "maternal",
-    "direct": false,
-    "tier": "compact",
-    "dates": "c.1742 – post-1840 (aged ~98–100)",
-    "roleShort": "Clerkenwell Prison Governor (Coleridge/Southey)",
-    "relation": "Probable kinsman of Sandwich Gaol's Thomas Aris",
-    "kinship": "Probable kinsman of Thomas Aris Sr.",
-    "tagline": "Notorious Governor of Coldbath Fields Prison, Clerkenwell (1794–1810) immortalized in James Gillray's 1799 etching & Coleridge's The Devil's Thoughts, and oldest Royal Maundy recipient (1839–40, aged ~98) — probable senior kinsman of Clerkenwell-born Sandwich Gaol Governor [[thomas_aris_sr_sandwich|Thomas Aris Sr.]].",
+    "direct": true,
+    "tier": "featured",
+    "dates": "c.1742 (Buckinghamshire) – Q4 1840 (Lambeth, aged ~98)",
+    "roleShort": "Clerkenwell Baker & Governor of Coldbath Fields Prison",
+    "relation": "Tessa's 5× Great-Grandfather (Maternal Aris Line)",
+    "kinship": "Tessa's 5× great-grandfather",
+    "tagline": "Buckinghamshire-born Clerkenwell baker (apprenticed 1763 to kinsman Samuel Aris, Baker of St Giles) who won the Middlesex House of Correction bread contract (1786) and governed Coldbath Fields Prison (1794–1810) — immortalised in James Gillray's 1799 etching and Coleridge & Southey's 'The Devil's Thoughts', and surviving to receive Queen Victoria's Royal Maundy Alms in April 1840 in his late nineties.",
     "bio": [
-      "Governed the Middlesex House of Correction at Coldbath Fields, Clerkenwell from c.1790 until dismissal in Oct 1810 (investigated by Sir Francis Burdett; employed sons including Goldsmiths apprentice Daniel Aris of Cold Bath Square as turnkeys; adjacent to Benjamin Aris at Clerkenwell New Prison, TNA HO 42/50). Satirized by Coleridge & Southey (1799): 'As he passed through Coldbath Fields he look'd / At a solitary cell; / And he was well-pleased, for it gave him a hint / For improving the prisons of Hell.'",
-      "Lived into his late nineties on Webber Row, Southwark, receiving the Royal Maundy Alms in 1839 (aged 97) and 1840 ('nearly in the hundredth year of his age'). While direct baptism proof remains to be located, the rare surname, Clerkenwell birthplace, and hereditary prison-governor calling strongly link Sandwich Gaol's [[thomas_aris_sr_sandwich|Thomas Aris Sr.]] (b. c.1800 Clerkenwell) to this exact Clerkenwell Aris dynasty.",
-      "OLD BAILEY PRIMARY TRANSCRIPTS (1802–1813): Three newly verified Old Bailey trials illuminate the Clerkenwell Aris prison dynasty: (1) t18020428-50 (28 Apr 1802), \"JAMES ARIS sworn: I am son to Mr. Aris, who keeps the Cold Bathfields-prison\"; (2) t18050918-30 (18 Sep 1805), manslaughter trial over the fatal assault on Benjamin Aris near Lincoln's Inn Fields (d. 12 Sep 1805, St Bartholomew's Hospital); and (3) t18130407-23 (7 Apr 1813), sworn examination revealing that after Thomas Aris Senior was displaced as Governor of Coldbath Fields in 1810, a dramatic paternity & maintenance dispute reached the Old Bailey (with Sarah Evans acquitted).",
-      "JAMES GILLRAY'S 1799 CARICATURE, COLERIDGE'S POEM & PARLIAMENTARY SCANDALS (1794–1810): Originally a Clerkenwell baker at 5 Rosamond Street (Sun Fire policies 1790–91) who also insured property near the Old Globe, Mile End in 1802 (uncannily foreshadowing where [[thomas_aris|Thomas Aris Jr.]] & [[stella_bedford|Stella Bedford]] lived sixty years later!), Thomas Aris took over Coldbath Fields House of Correction in April 1794. By 1798 Londoners nicknamed it 'the English Bastille' — satirised in James Gillray's famous 16 January 1799 etching 'Citizens Visiting the Bastille' (showing an unlabelled Coldbath Fields gaoler with giant keys barring MP Sir Francis Burdett at the studded gate during Aris's governorship) and mocked in Coleridge & Southey's 1799 satire 'The Devil's Thoughts': 'As he went through Cold-Bath Fields he saw / A solitary cell; / And the Devil was pleased, for it gave him a hint / For improving his prisons in Hell.'",
-      "HOME OFFICE, OLD BAILEY & THE 1810 BANK OF ENGLAND ESCAPE: Home Office files show Aris guarding state prisoners Col. Edward Marcus Despard, United Irishmen, Nore mutineers, and Urban Metcalf — who had thrown a knife at King George III at Weymouth theatre and went 'raving mad' in Aris's cells (HO 42/79/45, June 1804) — while the future King William IV (Duke of Clarence) corresponded directly with him (HO 42/50/154). Surviving two Royal Commissions despite admitting he borrowed money from prisoners and beat inmates, Aris finally fell in August–October 1810 when Bank of England forger Robert Roberts escaped through nine unlocked doors after an inmate overheard Aris's son Daniel Aris whispering with Roberts in the night (HO 42/108/52) — prompting the Gentleman's Magazine to report 'All the family of the Arises have been discharged.' Three years later, Old Bailey trial t18130407-23 (7 Apr 1813) further exposed Aris's secret relationship with Sarah Evans, mother of five children by him whose half-guinea weekly allowance he cut off upon dismissal.",
-      "1789 GOLDSMITHS APPRENTICESHIP PROOF FOR SON SAMUEL ARIS (GC/TR/1/2/10): On 3 June 1789, [[samuel_aris_1770|Samuel Aris]] (residing at Rosoman Street, Clerkenwell — matching Thomas Aris's 1790–91 Sun Fire bakery policy at 5 Rosoman Street!) was apprenticed to coal merchant Thomas King as the 'son of Thomas Aris, Baker'. Samuel went on to become First Governor of St Augustine's County Gaol, Canterbury (1808–1821), buried at St Nicholas, Plumstead on 14 April 1850 aged 80 — providing the direct father-son link connecting Coldbath Fields to East Kent."
+      "BUCKINGHAMSHIRE ORIGINS & 1763 BAKERY APPRENTICESHIP: In his own sworn Old Bailey testimony on 7 April 1813 (t18130407-23), Thomas Aris revealed his Buckinghamshire roots: asked whether he had any sister, he answered verbatim: 'Yes, her name is Mary. I believe she is seventy-four [b. c.1739]. She live in the town of Buckingham. She was in town three or four or five and forty years ago [c.1768].' Findmypast's Buckinghamshire Burial Index matches her directly to [[mary_aris_buckingham_1739|Mary Aris]] of Buckingham, buried 5 June 1817 aged 75 (D/A/T/209/1). Moving to London as a youth, Thomas Aris was bound apprentice baker in 1763 (TNA IR 1/23 f.141, SoG Vol. 34 p. 26 #205980) to senior kinsman [[samuel_aris_baker_1710|Samuel Aris, Baker of St Giles in the Fields]] (bap. 31 Dec 1710 Ludgershall, Bucks; bur. 5 Apr 1781 Compton St Clerkenwell aged 71) for a nominal £1 family premium.",
+      "CLERKENWELL BAKER, MARRIAGES AT HORNSEY & PRISON BREAD CONTRACT (1769–1793): Thomas married first Sarah Dyson on 30 July 1769 at St Mary, Hornsey, and second [[priscilla_perkins_aris|Priscilla Perkins]] (c.1748–1793) by Vicar-General Licence (6 Aug 1771) at St Mary, Hornsey on 11 August 1771 — the exact church where his master Samuel Aris had married Grace Wilkes in 1755. By August–September 1773 (London Lives LMSMPS50632PS506320009 & 0025), 'Thos Aris of St. James Clerkenwell, Baker' was bailed by fellow Clerkenwell baker [[john_aris_compton_1740|John Aris of Wood's Close]] (later 1 Compton Street). Sun Fire Policy 408306 (23 August 1779, £400) insures 'THOMAS ARIS, BAKER, ROSAMONDS STREET, CLERKENWELL' — renewed at 5 Rosomon Street in January 1790, literally one day after infant daughter Priscilla Aris was buried from Rosomon Street (3 Jan 1790). In December 1782 he petitioned to become Baker to the Prisons (LMSMPS50761PS507610151) and won the Clerkenwell New Prison and House of Correction bread contract in May 1786 by offering a 7% discount on best wheaten bread (LMSMGO55609GO556090245).",
+      "GOVERNOR OF COLDBATH FIELDS PRISON — GILLRAY, COLERIDGE & PARLIAMENTARY INQUIRIES (1793–1810): Barely a month after wife [[priscilla_perkins_aris|Priscilla]] died aged 45 and was buried at Bunhill Fields Dissenters' Burial Ground on 4 September 1793 (TNA RG4/3987 p. 100), Middlesex magistrates elected Thomas Aris Governor of the brand-new Coldbath Fields House of Correction in October 1793 by a landslide ballot of 41 votes to 12 (LMSMGO55610GO556100326), taking office in April 1794 (while Charles John Aris submitted the £191 prison bread bills). Nicknamed 'the English Bastille' while holding Col. Edward Marcus Despard, United Irishmen, Nore mutineers, and royal knife-attacker Urban Metcalf (HO 42/79/45), Coldbath Fields inspired James Gillray's celebrated 16 January 1799 etching 'Citizens Visiting the Bastille' (depicting MP Sir Francis Burdett at the studded prison gate) and Coleridge & Southey's 1799 satire 'The Devil's Thoughts': 'As he went through Cold-Bath Fields he saw / A solitary cell; / And the Devil was pleased, for it gave him a hint / For improving his prisons in Hell.'",
+      "FAMILY COMPACT, 1810 FALL & QUEEN VICTORIA'S ROYAL MAUNDY (1810–1840): Inside Coldbath Fields, Thomas established what Sir Francis Burdett called in the Commons (3 Jul 1812) 'a sort of family compact': eldest son [[samuel_aris_1770|Samuel Aris]] (1770–1850) served as Office Clerk & Chapel Clerk (praised by the 1809 Parliamentary Commission before moving to govern Canterbury County Gaol in July 1808); sons James (OBP t18020428-50) and Daniel Aris served as turnkeys; son-in-law Thomas Amos (m. daughter Sarah Aris, Nov 1800) served as storekeeper and taskmaster; and younger son Thomas Aris Jr. (b. c.1783) lodged in the Governor's house. Thomas Aris was finally dismissed in October 1810 after Bank of England forger Robert Roberts escaped through nine unlocked doors following a midnight conversation with son Daniel (HO 42/108/52). Retiring 'over the water' to Webber Row, Southwark/Lambeth — where his April 1813 Old Bailey testimony (t18130407-23) noted he had eight legitimate children plus children by Sarah Evans — Thomas lived to extraordinary longevity, featured across nearly fifty British newspapers in March 1839 (aged 97) and April 1840 (London Courier, 20 Apr 1840: 'nearly in the hundredth year of his age') as the oldest recipient of Queen Victoria's Royal Maundy Alms before dying in Lambeth in Q4 1840 (GRO Vol. 4, p. 151; absent from the June 1841 Census)."
     ],
     "locations": [
       "lon_coldbath_fields_clerkenwell",
@@ -20819,8 +20893,12 @@ window.HERITAGE_PEOPLE = [
       "lon_chapel_royal_whitehall_maundy",
       "lon_old_globe_mile_end",
       "lon_clerkenwell_new_prison",
-      "lon_st_barts_hospital_ec1",
-      "lon_st_james_clerkenwell_ec1"
+      "lon_st_james_clerkenwell_ec1",
+      "se_buckingham_town_aris",
+      "lon_st_giles_fields",
+      "lon_st_mary_hornsey_n8",
+      "lon_bunhill_fields_ec1",
+      "lon_spa_fields_chapel_ec1"
     ],
     "parents": [],
     "sources": [
@@ -20838,7 +20916,34 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/historical/coldbath_fields_1808_rowlandson_yard.jpg",
         "caption": "AQUATINT · Ackermann's Microcosm of London (1808, Rowlandson & Pugin): Inside the yard of Coldbath Fields Prison during Thomas Aris's final years as Governor."
+      },
+      {
+        "src": "photos/clippings/aris_1763_thomas_apprentice_samuel_baker.jpg",
+        "caption": "INLAND REVENUE APPRENTICESHIP (1763 · TNA IR 1/23 f.141) · Thomas Aris bound apprentice baker to Samuel Aris, Baker of St Giles in the Fields, Middlesex for a nominal £1 family premium."
+      },
+      {
+        "src": "photos/clippings/aris_1773_thomas_clerkenwell_baker.jpg",
+        "caption": "LONDON LIVES (SEPT 1773 · LMSMPS50632PS506320009) · Earliest Clerkenwell baker record for \"Thos Aris late of the Parish of St. James Clerkenwell Baker\", bailed by John Aris of Wood's Close, Baker."
+      },
+      {
+        "src": "photos/clippings/aris_1779_thomas_rosoman_sunfire.jpg",
+        "caption": "SUN FIRE POLICY 408306 (23 AUG 1779) · £400 fire insurance for \"THOMAS ARIS, BAKER, ROSAMONDS STREET, CLERKENWELL\"."
+      },
+      {
+        "src": "photos/clippings/aris_1793_thomas_coldbath_ballot.jpg",
+        "caption": "MIDDLESEX SESSIONS (OCT 1793 · LMSMGO55610GO556100326) · Magistrate ballot electing Thomas Aris Governor of Coldbath Fields Prison by 41 votes to 12."
+      },
+      {
+        "src": "photos/clippings/aris_1813_pilot_sister_mary_bucks.jpg",
+        "caption": "THE PILOT (12 APR 1813, p. 4) & OLD BAILEY (t18130407-23) · Sworn testimony naming his 74-year-old sister Mary Aris living in the town of Buckingham and his retirement home on Webber Row, Southwark."
+      },
+      {
+        "src": "photos/clippings/aris_1840_thomas_royal_maundy_100th.jpg",
+        "caption": "LONDON COURIER (20 APR 1840, p. 4) · Final Royal Maundy report profiling former Coldbath Fields Governor Thomas Aris \"nearly in the hundredth year of his age\", months before his Q4 1840 Lambeth death."
       }
+    ],
+    "spouses": [
+      "priscilla_perkins_aris"
     ]
   },
   {
@@ -20933,7 +21038,7 @@ window.HERITAGE_PEOPLE = [
     "branch": "maternal",
     "direct": false,
     "tier": "compact",
-    "dates": "b. 6 Jul 1843, Sandwich · RN 1857+",
+    "dates": "6 Jul 1843 (Sandwich Gaol) – died in or since 1895 (£164)",
     "roleShort": "Royal Navy Boy Seaman (Age 14)",
     "relation": "Tessa's 2× great-granduncle",
     "kinship": "Tessa's 2× great-granduncle",
@@ -20941,7 +21046,8 @@ window.HERITAGE_PEOPLE = [
     "bio": [
       "Born 6 July 1843 in Sandwich, Kent (GRO Q3 1843 Eastry, MMN Hall; enumerated aged 7 in 1851 Sandwich Gaol); TNA Royal Navy Continuous Service register ADM 139/348/34723 (D7883300) proves he volunteered on 24 October 1857 aged 14 under Continuous Service Number 34723.",
       "PRIMARY ROYAL NAVY MANUSCRIPT (TNA ADM 139/348/34723, pp. 1–7): His original 1857 Continuous Service Engagement (#34723) records his full name as John Harris Aris (explaining why his niece [[stella_bedford|Stella Bedford]]'s daughters later carried the maiden name \"Harris\" on GRO registrations!). Born 6 July 1843 \"In the Sandwich Jail, of which his Father was Governor\", he resided at New Street, Sandwich as a labourer recommended by Sandwich antiquarian Mr W. H. Rolfe. Aged 14, he stood 5 feet tall, fair complexion, brown hair, grey eyes, no marks — certified \"a well grown, stout lad... active, and intelligent\" — and entered H.M.S. Southampton on 24 October 1857 as Boy 2nd Class for ten years' service from age 18. On 26 October 1857 his widowed mother [[emily_hall_aris|Emily Aris]] signed her sweeping handwritten consent alongside his boyish signature, witnessed by Horace Gilder, Rector of St Peter's, Sandwich, and Asst. Paymaster James S. Bignell.",
-      "ROYAL NAVY CONTINUOUS SERVICE ENGAGEMENT VERIFIED (TNA ADM 139/348/34723, D7883300): Born inside Sandwich Gaol on 6 July 1843, John Aris volunteered for the Royal Navy on 24 October 1857 aged just 14 (Continuous Service No. 34723). His full 1853–1872 Royal Navy service folio (containing ship-by-ship postings, physical description, and conduct) survives as a free-downloadable 1.5 MB PDF at The National Archives (ADM 139/348/34723)."
+      "ROYAL NAVY CONTINUOUS SERVICE ENGAGEMENT VERIFIED (TNA ADM 139/348/34723, D7883300): Born inside Sandwich Gaol on 6 July 1843, John Aris volunteered for the Royal Navy on 24 October 1857 aged just 14 (Continuous Service No. 34723). His full 1853–1872 Royal Navy service folio (containing ship-by-ship postings, physical description, and conduct) survives as a free-downloadable 1.5 MB PDF at The National Archives (ADM 139/348/34723).",
+      "1902 HMCTS PROBATE CALENDAR (PRESUMED DEATH): The Principal Probate Registry Calendar (1902) records: 'ARIS John of Sandwich Kent died in or since 1895 at ———— Administration London 19 August [1902] to Thomas Aris gentleman. Effects £164 15s. 6d.' — documenting his elder brother [[thomas_aris|Thomas Aris Jr.]] administering the estate seven years after the Royal Navy mariner's last recorded sighting."
     ],
     "locations": [
       "se_new_street_sandwich",
@@ -20963,6 +21069,10 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/tna_adm139_john_harris_aris_1857_sig.jpg",
         "caption": "PRIMARY TNA RECORD (ADM 139/348/34723, p. 5) · 26 October 1857 Royal Navy consent form for 14-year-old John Harris Aris (\"Place where born: In the Sandwich Jail, of which his Father was Governor\"), bearing the original handwritten signatures of his mother Emily Aris and John Aris."
+      },
+      {
+        "src": "photos/clippings/aris_1902_john_sandwich_hmcts.jpg",
+        "caption": "HMCTS 1902 PROBATE CALENDAR · Administration of John Aris of Sandwich, Kent (\"died in or since 1895\") granted 19 August 1902 to his elder brother Thomas Aris (£164 15s. 6d.)."
       }
     ],
     "facts": [
@@ -21975,39 +22085,407 @@ window.HERITAGE_PEOPLE = [
   {
     "id": "samuel_aris_1770",
     "name": "Samuel Aris (1770–1850) — First Governor, Canterbury County Gaol",
-    "shortName": "Samuel Aris (1770)",
+    "shortName": "Samuel Aris (Canterbury)",
     "gen": 5,
     "branch": "maternal",
-    "direct": false,
-    "tier": "standard",
-    "dates": "c.1770 (Clerkenwell) – bur. 14 Apr 1850 (Plumstead, age 80)",
-    "roleShort": "First Governor, St Augustine's County Gaol, Canterbury (1808–21)",
-    "relation": "Son of Coldbath Fields Governor Thomas Aris · Probable father of Sandwich Gaol Governor Thomas Aris Sr.",
-    "kinship": "Aris Prison Dynasty Bridge (1770–1850)",
-    "tagline": "Apprenticed in 1789 as the son of 'Thomas Aris, Baker' of Rosoman Street, Clerkenwell (future Coldbath Fields Governor), Samuel became First Governor of St Augustine's County Gaol, Canterbury (1808–21) — bridging the Aris prison dynasty into East Kent.",
+    "direct": true,
+    "tier": "featured",
+    "dates": "c.1770 (Clerkenwell) – 7 Apr 1850 (Shooter's Hill, age 80)",
+    "roleShort": "Coldbath Clerk & First Governor, Canterbury Gaol",
+    "relation": "Tessa's 4× Great-Grandfather (Maternal Aris Line)",
+    "kinship": "Tessa's 4× great-grandfather",
+    "tagline": "Eldest son of Coldbath Fields Governor Thomas Aris, praised by the 1809 Parliamentary Commissioners for keeping Coldbath's books 'in admirable order', and First Governor of St. Augustine's County Gaol, Canterbury (1808–1821) — father of Sandwich Gaol Governor Thomas Aris Sr. and Canterbury Alderman John Aris, Esq.",
     "locations": [
       "lon_5_rosoman_st_clerkenwell_aris",
       "lon_st_james_clerkenwell_ec1",
       "se_st_augustines_gaol_canterbury",
       "lon_grove_hall_bow_e3",
-      "lon_st_nicholas_plumstead_se18"
+      "lon_st_nicholas_plumstead_se18",
+      "lon_coldbath_fields_clerkenwell",
+      "se_st_pauls_and_st_georges_canterbury",
+      "lon_hoxton_miles_asylum",
+      "lon_grove_hall_poplar_aris",
+      "lon_spa_fields_chapel_ec1"
     ],
     "parents": [
-      "thomas_aris_coldbath_1742"
+      "thomas_aris_coldbath_1742",
+      "priscilla_perkins_aris"
     ],
     "bio": [
-      "PROVEN SON OF COLDBATH FIELDS GOVERNOR THOMAS ARIS (1789 GOLDSMITHS REGISTER): The City of London Goldsmiths' Company Apprenticeship Register (GC/TR/1/2/10, 3 June 1789) locks the generational bridge between Clerkenwell and Kent: 'Samuel Aris, residence Rosoman Street, Clerkenwell, Middx, father Thomas Aris, Baker,' bound for seven years to coal merchant Thomas King. Sun Fire Insurance policies (1790–91) independently confirm that [[thomas_aris_coldbath_1742|Thomas Aris]] was indeed a baker at 5 Rosoman Street, Clerkenwell before becoming Governor of Coldbath Fields Prison in April 1794.",
-      "FIRST GOVERNOR OF CANTERBURY COUNTY GAOL (1808–1821): Following his father into prison administration, Samuel Aris was appointed on 14 December 1808 as the very first Governor of the brand-new St Augustine's County Gaol and Bridewell at Longport, Canterbury (£200/year salary plus coals, candles, and soap; praised by prison reformer James Neild in 1812 for running a strict no-fees, no-garnish regime; TNA HO 42/99/70 & HO 44/10/55) — just 12 miles from Sandwich, where Clerkenwell-born [[thomas_aris_sr_sandwich|Thomas Aris Sr.]] later governed Sandwich Borough Gaol from 1831 to 1855. Second cousin Josephine Gallagher's 2015 Ancestry/LMA research notes cite Thomas Aris Sr.'s baptism on 22 March 1802 at St James's, Clerkenwell as son of Samuel Aris (1770–1850) (LMA original register scan still awaiting visual confirmation).",
-      "FINAL YEARS IN BOW & PLUMSTEAD (1841–1850): On the 1841 Census (HO107/695/5/3/2, Sched. 481), 'Samuel Aris' (age 70, b. Middlesex) resided at Grove Hall Establishment on Fairfield Road, Bow/Poplar — Edward Byas's private pauper institution/asylum barely half a mile from where his Aris descendants would later settle in Bow! He died in Q2 1850 (Lewisham RD, Vol. 5, p. 209) and was buried on 14 April 1850 at St Nicholas Church, Plumstead, Kent, aged 80."
+      "ELDEST SON OF COLDBATH FIELDS GOVERNOR THOMAS ARIS (1789 GOLDSMITHS & 1809 PARLIAMENTARY REPORT): On 3 June 1789, Samuel Aris of Rosoman Street, Clerkenwell was apprenticed via the Worshipful Company of Goldsmiths (GC/TR/1/2/10) to coal merchant Thomas King as 'son of Thomas Aris, Baker' — locking him directly onto [[thomas_aris_coldbath_1742|Thomas Aris]]'s bakery at 5 Rosoman Street and wife [[priscilla_perkins_aris|Priscilla Perkins]]. By January 1799 Middlesex Sessions Papers (London Lives LMSMPS50957PS509570188) record 'Saml Aris Junr.' testifying inside Coldbath Fields Prison alongside 'Mr Aris Ser'. In the 1809 Parliamentary Commission Report on Cold Bath Fields (Appendix, pp. 39–40), Samuel swore verbatim: 'I am the eldest son of Thomas Aris, the governor. I am clerk in the office, and my duty is to keep the books in the office; I am also clerk of the chapel... appointed clerk in the office in October 1802, and clerk of the chapel the 3rd October 1804.' Even amid intense criticism of his father, the Commissioners formally praised him (p. 12): 'We found great regularity in the books, which are kept in admirable order by Mr. Samuel Aris.'",
+      "MARRIAGE TO ELIZABETH MIDDLETON FAIRWEATHER & CHILDREN FROM SOUTHWARK TO CANTERBURY (1798–1810): With wife [[elizabeth_middleton_fairweather_aris|Elizabeth Middleton Fairweather (c.1767–1839)]], Samuel raised a family bridging Clerkenwell, Southwark, and East Kent: infant Samuel Arris (bur. 22 Aug 1799 aged 1y 3m at Spa Fields Chapel, Clerkenwell, TNA RG4/4318), Charles Dickinson Aris (b. 1799, bp. 8 Jan 1800 Southwark, parents Samuel Aris & Elizabeth Middleton), [[thomas_aris_sr_sandwich|Thomas Aris Sr.]] (bp. 22 Mar 1802 St James Clerkenwell — future Governor of Sandwich Borough Gaol), [[alderman_john_aris_1807|John Aris, Esq.]] (b. c.1806/07 St James Clerkenwell — future Alderman, J.P. & 28-year Clerk to the City Justices of Canterbury), and infant Charles Aris (bp. 24 Dec 1809 at St Paul's, Canterbury right beside St Augustine's Gaol as 'Charles Son of Samuel & Elizabeth Middleton Aris', CCA U3/81/1/4; bur. 25 Mar 1810 aged 4 months).",
+      "FIRST GOVERNOR OF ST. AUGUSTINE'S COUNTY GAOL, CANTERBURY (JULY 1808 – FEBRUARY 1821): The Kentish Weekly Post (29 July 1808, p. 4) announced Samuel Aris's appointment as First Keeper of East Kent's brand-new octagonal County Gaol and House of Correction built on the site of St. Augustine's Abbey, Longport, Canterbury — transferring prisoners from Old St. Dunstan's Gaol on 14 December 1808. Prison reformer James Neild (State of the Prisons, 1812, pp. 101–104) recorded: 'Gaoler, Samuel Aris. Salary, 200l. with coals, candles, and soap. Fees, none. Garnish prohibited.' On 3 March 1820 (Kentish Weekly Post, p. 3) Samuel remitted a £1 note offering his services during the Cato Street Conspiracy. Following a Visiting Justices' special meeting on 21 August 1820 'relating to the Gaol and Gaoler at St. Augustine's' and a November 1820 replacement advertisement, the Kentish Weekly Post (13 Feb 1821, p. 4) reported: 'Mr Thomas Le Breton is appointed Governor of the East Kent Gaol and House of Correction at St. Augustines, near this city, in the room of Mr. Samuel Aris.'",
+      "LATER LIFE — GROVE HALL POPLAR (1841) & DEATH AT SHOOTER'S HILL (7 APRIL 1850): Two years after wife [[elizabeth_middleton_fairweather_aris|Elizabeth Middleton Fairweather]] died at Sir Jonathan Miles' Asylum in Hoxton on 30 January 1839, the 6 June 1841 Census (HO107/695/5 f.3 p.2) enumerates 'Sam.l Aris, age 70, Boarder, Born in Middlesex (Y)' at Grove Hall Establishment, St Mary Poplar — Edward Byas's private retreat in Bow/Poplar, the exact East London parish where his grandson Thomas Aris Jr. and great-granddaughter Stella Bedford later lived. He spent his final years in Kent: the Dover Telegraph (13 April 1850, p. 8) announced 'April 7, at Shooter's Hill, Kent, Mr. Samuel Aris, many years Governor of St. Augustine's Prisons, aged 80 years' (GRO Q2 1850 Lewisham 5/209; buried 14 April 1850 at St Nicholas, Plumstead, age 80, LMA P97-NIC-030 p. 57 #456)."
     ],
     "photos": [
       {
         "src": "photos/historical/canterbury_st_augustines_gaol.jpg",
         "caption": "EAST KENT PRISON · Entrance to St. Augustine's County Gaol, Longport, Canterbury — where Samuel Aris served as First Governor from December 1808 to c.1821 (£200/yr)."
+      },
+      {
+        "src": "photos/clippings/aris_1799_samuel_jr_coldbath_testimony.jpg",
+        "caption": "LONDON LIVES (JAN 1799 · LMSMPS50957PS509570188) · Middlesex Sessions testimony of \"Saml Aris Junr.\" working inside Coldbath Fields Prison under his father \"Mr Aris Ser\", nine years before taking charge of Canterbury County Gaol."
+      },
+      {
+        "src": "photos/clippings/aris_1800_charles_dickinson_southwark.jpg",
+        "caption": "SOUTHWARK BAPTISM (8 JAN 1800) · Charles Dickinson Aris (b. 1799), son of Samuel Aris & Elizabeth Middleton — locking Samuel and Elizabeth Middleton Fairweather together in London before moving to Canterbury."
+      },
+      {
+        "src": "photos/clippings/aris_1809_charles_canterbury_st_paul_orig.jpg",
+        "caption": "ST PAUL CANTERBURY BAPTISM (24 DEC 1809 · CCA U3/81/1/4) · Charles Aris, son of Samuel & Elizabeth Middleton Aris, baptised 200 yards from St. Augustine's County Gaol."
+      },
+      {
+        "src": "photos/clippings/aris_1821_samuel_canterbury_successor.jpg",
+        "caption": "KENTISH WEEKLY POST (13 FEB 1821) · Appointment of Thomas Le Breton as Governor of St. Augustine's Gaol \"in the room of Mr. Samuel Aris\" — printed directly beneath notices concerning his father's old adversary Sir Francis Burdett."
+      },
+      {
+        "src": "photos/clippings/aris_1841_samuel_grove_hall_poplar.jpg",
+        "caption": "1841 CENSUS (HO107/695/5 f.3 p.2) · Original manuscript scan enumerating \"Sam.l Aris, 70, Boarder, Y [born Middlesex]\" at Grove Hall Establishment, St Mary Poplar."
+      },
+      {
+        "src": "photos/clippings/aris_1850_samuel_shooters_hill_bna.jpg",
+        "caption": "DOVER TELEGRAPH (13 APR 1850, p. 8) · Death notice of \"Mr. Samuel Aris, many years Governor of St. Augustine's Prisons, aged 80 years\" at Shooter's Hill, Kent on 7 April 1850 (buried 14 Apr 1850, St Nicholas Plumstead)."
       }
     ],
     "sources": [
       "Goldsmiths' Company Apprentices GC/TR/1/2/10 (3 Jun 1789); James Neild, State of the Prisons (1812); TNA HO 42/99/70 & HO 44/10/55; 1841 Census HO107/695/5/3/2; Kent Burials (St Nicholas Plumstead 14 Apr 1850); GRO Deaths Q2 1850 Lewisham 5/209"
+    ],
+    "spouses": [
+      "elizabeth_middleton_fairweather_aris"
     ]
+  },
+  {
+    "id": "elizabeth_middleton_fairweather_aris",
+    "name": "Elizabeth Middleton (Fairweather) Aris (c.1767–1839)",
+    "shortName": "Eliz. Fairweather Aris",
+    "gen": 5,
+    "branch": "maternal",
+    "direct": true,
+    "tier": "standard",
+    "dates": "c.1767 – 30 Jan 1839 (Hoxton, bur. Shoreditch age 72)",
+    "roleShort": "Wife of Canterbury Gaol Governor Samuel Aris",
+    "relation": "Tessa's 4× Great-Grandmother (Maternal Aris–Fairweather Line)",
+    "kinship": "Tessa's 4× great-grandmother",
+    "parents": [],
+    "spouses": [
+      "samuel_aris_1770"
+    ],
+    "tagline": "Wife of First Canterbury County Gaol Governor Samuel Aris (1770–1850), whose full maiden identity — Elizabeth Middleton Fairweather — unlocked the direct bloodline to Sandwich Gaol via granddaughters Hannah Middleton Aris (1838) and Elizabeth Middleton Aris (1841).",
+    "photos": [
+      {
+        "src": "photos/clippings/aris_1839_elizabeth_middleton_fairweather_bna.jpg",
+        "caption": "SOUTH EASTERN GAZETTE (12 FEB 1839, p. 4) · Obituary naming \"Elizabeth Middleton Fairweather, the wife of Mr. Samuel Aris, formerly Governor of St. Augustine's Gaol, Canterbury\", who died 30 January 1839 at Sir Jonathan Miles' Asylum, Hoxton."
+      },
+      {
+        "src": "photos/clippings/aris_1839_elizabeth_middleton_shoreditch.jpg",
+        "caption": "ST LEONARD SHOREDITCH BURIAL REGISTER (3 FEB 1839 · ENTRY #1372) · Primary burial entry for Elizabeth Middleton Aris, residence \"Miles Hoxton\", aged 72 (born c.1767)."
+      },
+      {
+        "src": "photos/clippings/aris_1800_charles_dickinson_southwark.jpg",
+        "caption": "SOUTHWARK BAPTISM (8 JAN 1800) · Naming parents Samuel Aris & Elizabeth Middleton for son Charles Dickinson Aris (b. 1799)."
+      }
+    ],
+    "locations": [
+      "lon_st_james_clerkenwell_ec1",
+      "se_st_augustines_gaol_canterbury",
+      "se_st_pauls_and_st_georges_canterbury",
+      "lon_hoxton_miles_asylum",
+      "lon_st_leonard_shoreditch"
+    ],
+    "bio": [
+      "UNLOCKING THE MIDDLETON–FAIRWEATHER LINK (1839 KENT PRESS & SHOREDITCH REGISTER): Four Kent newspapers — the Kentish Gazette (5 Feb 1839, p. 3), Kent Herald (7 Feb 1839, p. 3), Kentish Mercury (9 Feb 1839), and South Eastern Gazette (12 Feb 1839, p. 4) — published the vital notice: 'Jan. 30, at Sir J. Miles' Asylum, Hoxton, Elizabeth Middleton Fairweather, the wife of Mr. Samuel Aris, formerly Governor of St. Augustine's Gaol, Canterbury.' Her civil death registration (GRO Q1 1839 Shoreditch, Vol. 2, p. 316) enters her as 'Elizabeth Middleton Aris', and the original St Leonard's Shoreditch burial register (3 Feb 1839, Entry #1372, residence 'Miles Hoxton') records her exact age at death as 72 — placing her birth at c.1767.",
+      "THE NAME SIGNATURE THAT PROVED THE BLOODLINE: Across three parishes — Southwark (Charles Dickinson Aris, bp. 8 Jan 1800, father Samuel Aris, mother Elizabeth Middleton), St James Clerkenwell ([[thomas_aris_sr_sandwich|Thomas Aris Sr.]], bp. 22 Mar 1802; [[alderman_john_aris_1807|John Aris, Esq.]], b. c.1806/07), and St Paul's, Canterbury right beside St Augustine's Gaol (Charles Aris, bp. 24 Dec 1809, 'Charles Son of Samuel & Elizabeth Middleton Aris', CCA U3/81/1/4) — she consistently carried her distinctive middle name Middleton. When son [[thomas_aris_sr_sandwich|Thomas Aris Sr.]] became Governor of Sandwich Borough Gaol, he honoured his mother twice over by naming his Sandwich-born daughters [[hannah_middleton_aris_1838|Hannah Middleton Aris]] (1838) and [[mary_ann_elizabeth_aris_1839|Elizabeth Middleton Aris]] (c.1841), and in 1844 even transferred a mentally ill Sandwich prisoner directly to Sir Jonathan Miles' Hoxton House Asylum."
+    ],
+    "sources": []
+  },
+  {
+    "id": "alderman_john_aris_1807",
+    "name": "Alderman John Aris, Esq., J.P. (1806–1878) — Canterbury Justices' Clerk",
+    "shortName": "Ald. John Aris (Canterbury)",
+    "gen": 4,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "c.1806/07 (St James Clerkenwell) – 7 Apr 1878 (Canterbury, age 72, £1,000)",
+    "roleShort": "Clerk to the City Justices, Alderman & J.P. of Canterbury",
+    "relation": "Tessa's 3× Great-Granduncle (Brother of Sandwich Governor Thomas Aris Sr.)",
+    "kinship": "Tessa's 3× great-granduncle",
+    "parents": [
+      "samuel_aris_1770",
+      "elizabeth_middleton_fairweather_aris"
+    ],
+    "spouses": [],
+    "tagline": "Clerkenwell-born younger brother of Sandwich Gaol Governor Thomas Aris Sr., brought to Canterbury as a toddler in 1808 — rising to serve 28 years as Clerk to the Canterbury City Justices (1838–1866), Stamp Distributor, Magistrate, and Alderman who twice declined the Mayoralty of Canterbury.",
+    "photos": [
+      {
+        "src": "photos/clippings/aris_1878_alderman_john_canterbury_obit.jpg",
+        "caption": "WHITSTABLE TIMES & HERNE BAY HERALD (13 APR 1878, p. 2) · Full biographical obituary of Alderman & Magistrate John Aris, Esq. (aged 72), noting he lived in Canterbury nearly all his life, served 28 years as Clerk to the City Bench, and twice declined the civic chair of Mayor."
+      }
+    ],
+    "locations": [
+      "lon_st_james_clerkenwell_ec1",
+      "se_st_pauls_and_st_georges_canterbury",
+      "se_st_augustines_gaol_canterbury",
+      "se_sandwich_kent"
+    ],
+    "bio": [
+      "FROM CLERKENWELL TO THE CANTERBURY BENCH (1806/07–1878): Born in St James, Clerkenwell (explicitly confirmed in the 1861 Census, RG09/521 f.56 p.13, 'St James Clerkenwell, Middlesex') just before father [[samuel_aris_1770|Samuel Aris]] moved to East Kent in July 1808 to open St. Augustine's County Gaol, John Aris trained as a solicitor in the office of Canterbury Justices' Clerk J. J. Peirce. Appointed Canterbury District Registrar in February 1837 (3 Bridge Street), he was unanimously elected Clerk to the City Justices on 23 April 1838 — filling that judicial advisory office for 28 years until 1866 with such authority that his obituary noted 'his decisions being very rarely appealed against and still more rarely upset by the superior Courts.'",
+      "ALDERMAN, MAGISTRATE, STAMP DISTRIBUTOR & SANDWICH TIE: Appointed Stamp Distributor for Canterbury in October 1856 (holding the post until his fatal stroke at the Stamp Office on 3 April 1878), John served as Alderman and Justice of the Peace for Canterbury, acted as local Liberal agent, and was more than once offered the Mayoralty of Canterbury (formally declining on 9 November 1867, Kentish Chronicle 16 Nov 1867). He married first Hannah Coates (eldest daughter of Charles Coates of Birmingham) on 13 October 1832 at St Mary Bredin, Canterbury (bur. 3 Apr 1867 St Martin's), and second Susannah Philadelphia Pilbrow on 2 December 1869 at St George's, Hanover Square (GRO Q4 1869 1A/495). Dying at Ivy Lane House, Canterbury on 7 April 1878 aged 72 (bur. 11 Apr 1878, St Martin's, U3/96/1/7 p. 85), his £1,000 will (proved 8 May 1878, resworn Mar 1879) named Sandwich gentleman James Addley of Wellesley Terrace as co-executor."
+    ],
+    "sources": []
+  },
+  {
+    "id": "priscilla_perkins_aris",
+    "name": "Priscilla (Perkins) Aris (c.1748–1793) — Bunhill Fields",
+    "shortName": "Priscilla Perkins Aris",
+    "gen": 6,
+    "branch": "maternal",
+    "direct": true,
+    "tier": "standard",
+    "dates": "c.1748 – bur. 4 Sep 1793 (Bunhill Fields, age 45)",
+    "roleShort": "Wife of Baker & Coldbath Governor Thomas Aris",
+    "relation": "Tessa's 5× Great-Grandmother (Maternal Aris–Perkins Line)",
+    "kinship": "Tessa's 5× great-grandmother",
+    "parents": [],
+    "spouses": [
+      "thomas_aris_coldbath_1742"
+    ],
+    "tagline": "Married Clerkenwell baker Thomas Aris by Vicar-General Licence at St Mary, Hornsey on 11 August 1771; raised their large family at 5 Rosoman Street, Clerkenwell before being laid to rest at Bunhill Fields Dissenters' Burial Ground on 4 September 1793 aged 45 — one month before Thomas won the Coldbath Fields governorship.",
+    "photos": [
+      {
+        "src": "photos/clippings/aris_1793_priscilla_bunhill_fields_rg4.jpg",
+        "caption": "BUNHILL FIELDS BURIAL REGISTER (4 SEP 1793 · TNA RG4/3987 p. 100) · Original Public Record Office manuscript reading: \"Sept.r 4 | Priscilla Arris | 45 | Rosamans Street\"."
+      },
+      {
+        "src": "photos/clippings/aris_1790_priscilla_infant_rosomon.jpg",
+        "caption": "ST JAMES CLERKENWELL BURIAL (3 JAN 1790) · Infant daughter Priscilla Aris of Rosomon Street, buried the day before Thomas Aris renewed his 5 Rosomon Street bakery policy."
+      }
+    ],
+    "locations": [
+      "lon_st_mary_hornsey_n8",
+      "lon_5_rosoman_st_clerkenwell_aris",
+      "lon_bunhill_fields_ec1",
+      "lon_st_james_clerkenwell_ec1"
+    ],
+    "bio": [
+      "MARRIAGE AT HORNSEY (11 AUGUST 1771) & ROSOMAN STREET BAKERY HOUSEHOLD: Following a Vicar-General Marriage Licence issued on 6 August 1771 ('ARIS x PERKINS', Province of Canterbury), Priscilla Perkins married [[thomas_aris_coldbath_1742|Thomas Aris]] at St Mary, Hornsey, Middlesex on 11 August 1771 (Greater London Marriage Index / Boyd's). Living at 5 Rosoman Street, Clerkenwell — where Thomas operated his bakery and won the 1786 Middlesex prison bread contract — she raised their children (eight legitimate children cited by Thomas in 1813, including [[samuel_aris_1770|Samuel]], James, Daniel, Sarah [Amos], and Thomas Jr.), while losing a young child buried at Bunhill Fields on 27 July 1772 ('Mrs Ariss's Child from Clarkenwell', TNA RG4/3984) and infant namesake Priscilla Aris buried from Rosomon Street at St James Clerkenwell on 3 January 1790.",
+      "BURIAL AT BUNHILL FIELDS DISSENTERS' BURIAL GROUND (4 SEPTEMBER 1793): Original Public Record Office register TNA RG4/3987 (p. 100, image 221) records her burial on 4 September 1793 in London's celebrated Nonconformist cemetery on City Road: 'Sept.r 4 | Priscilla Arris | 45 | Rosamans Street' (also indexed in Greater London Burial Index as 2 Sep 1793, aged 45, born c.1748). Her burial there — alongside seven later Clerkenwell Aris burials across the road at Countess of Huntingdon's Spa Fields Chapel (1799–1818) — reveals the Nonconformist burial traditions of the Clerkenwell Aris household. She died barely a month before Thomas Aris won the October 1793 magistrate ballot for Governor of Coldbath Fields."
+    ],
+    "sources": []
+  },
+  {
+    "id": "mary_aris_buckingham_1739",
+    "name": "Mary Aris of Buckingham (c.1739–1817)",
+    "shortName": "Mary Aris (Buckingham)",
+    "gen": 6,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "mini",
+    "dates": "c.1739 – bur. 5 Jun 1817 (Buckingham, age 75)",
+    "roleShort": "Sister of Coldbath Fields Governor Thomas Aris",
+    "relation": "Tessa's 5× Great-Grandaunt (Buckingham Town Anchor)",
+    "kinship": "Tessa's 5× great-grandaunt",
+    "parents": [],
+    "spouses": [],
+    "tagline": "Sworn sister of Coldbath Fields Governor Thomas Aris — living in the town of Buckingham for 45 years without visiting London and buried there on 5 June 1817 aged 75.",
+    "photos": [
+      {
+        "src": "photos/clippings/aris_1817_mary_aris_buckingham_burial.jpg",
+        "caption": "BUCKINGHAMSHIRE BURIAL INDEX (5 JUN 1817 · D/A/T/209/1) · Mary Aris, Residence: Buckingham, aged 75 — matching Thomas Aris's sworn 1813 Old Bailey testimony."
+      }
+    ],
+    "locations": [
+      "se_buckingham_town_aris"
+    ],
+    "bio": [
+      "In Old Bailey trial t18130407-23 (7 April 1813; reported in The Pilot, 12 Apr 1813 p. 4), [[thomas_aris_coldbath_1742|Thomas Aris]] testified verbatim: 'Q. Have you any sister — A. Yes, her name is Mary. I believe she is seventy-four. She live in the town of Buckingham. She was in town three or four or five and forty years ago [c.1768]. She never was in London since that time to my knowledge.' Four years later, Buckingham Bishop's Transcripts (Buckinghamshire Archives D/A/T/209/1, pp. 38–39) record the burial of 'Mary Aris', residence Buckingham, on 5 June 1817 aged 75 — anchoring the Governor's sibling line directly in the historic county town of Buckingham."
+    ],
+    "sources": []
+  },
+  {
+    "id": "john_aris_compton_1740",
+    "name": "John Aris (c.1740–1817) — Baker of 1 Compton St, Clerkenwell",
+    "shortName": "John Aris (Compton St)",
+    "gen": 6,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "mini",
+    "dates": "c.1740 – bur. 26 Oct 1817 (St James Clerkenwell, age 77)",
+    "roleShort": "Clerkenwell Master Baker & Parish Officer",
+    "relation": "Clerkenwell Aris Bakery Kinsman (Bailed Thomas Aris, 1773)",
+    "kinship": "Clerkenwell Aris bakery kinsman",
+    "parents": [],
+    "spouses": [],
+    "tagline": "Apprenticed 1761 to master baker John Aris of St James Clerkenwell (£1), bailed Thomas Aris in Sept 1773 from Wood's Close, and ran the neighbouring bakery at 1 Compton Street for forty years.",
+    "photos": [
+      {
+        "src": "photos/clippings/aris_1761_john_apprentice_baker_clerkenwell.jpg",
+        "caption": "INLAND REVENUE APPRENTICESHIP (1761 · TNA IR 1/24 f.22) · John Aris bound apprentice to John Aris, Baker of St James Clerkenwell for a £1 family premium."
+      },
+      {
+        "src": "photos/clippings/aris_1773_john_woods_close_bail.jpg",
+        "caption": "LONDON LIVES (SEPT 1773 · LMSMPS50632PS506320025) · \"John Aris of Woods close in the County of Middlesex Baker\" standing bail for fellow Clerkenwell baker Thomas Aris."
+      }
+    ],
+    "locations": [
+      "lon_1_compton_st_clerkenwell_aris",
+      "lon_st_james_clerkenwell_ec1"
+    ],
+    "bio": [
+      "Apprenticed in 1761 to master baker John Aris of St James Clerkenwell for a £1 family premium (TNA IR 1/24 f.22), John Aris stood bail as 'John Aris of Woods close, Baker' for [[thomas_aris_coldbath_1742|Thomas Aris]] in September 1773 (London Lives LMSMPS50632PS506320025) and insured his bakery at 1 Compton Street, Clerkenwell for £400 on 13 November 1779 (Sun Fire Policy 385732) — just 300 yards from Thomas's Rosoman Street ovens. He served as Paving Commissioner and parish signatory of St James Clerkenwell (1792), testified at the Old Bailey in 1801 (t18011202-19) and 1813 (t18130407-17), married Elizabeth Watts by Faculty Office Licence (7 Sep 1782), fathered Founders' Company apprentice John Rhodes Aris (b. 1784 Clerkenwell, d. 1866 Bow Road; father of wealthy London wine merchant Alexander Anderson Aris, £5,904), and was buried from Stratton Place at St James Clerkenwell on 26 October 1817 aged 77."
+    ],
+    "sources": []
+  },
+  {
+    "id": "samuel_aris_baker_1710",
+    "name": "Samuel Aris (1710–1781) — St Giles Baker & Ludgershall Bridge",
+    "shortName": "Samuel Aris (1710–1781)",
+    "gen": 7,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "bp. 31 Dec 1710 (Ludgershall, Bucks) – bur. 5 Apr 1781 (Compton St, age 71)",
+    "roleShort": "Baker & Overseer of St Giles in the Fields; Thomas Aris's Master (1763)",
+    "relation": "Senior Kinsman & Master Baker of Coldbath Governor Thomas Aris",
+    "kinship": "Senior kinsman & master baker",
+    "parents": [
+      "buckinghamshire_oxon_aris_cradle_1555"
+    ],
+    "spouses": [],
+    "tagline": "The sole Samuel Aris/Ariss baptised in England & Wales (1704–1716) — at Ludgershall, Buckinghamshire (31 Dec 1710, son of John Arise & Ann Shorley) — matching the St Giles in the Fields Master Baker who bound Thomas Aris for £1 in 1763, served as St Giles Overseer of the Poor (1770), and was buried from Compton Street, Clerkenwell in 1781 aged 71.",
+    "photos": [
+      {
+        "src": "photos/clippings/aris_1710_samuel_ludgershall_bucks.jpg",
+        "caption": "BUCKINGHAMSHIRE BAPTISM INDEX (31 DEC 1710 · D/A/T/125) · Samuel Ariss, son of John Ariss & Anne, baptised at Ludgershall, Buckinghamshire — the exact village where George Calvert retired 216 years later!"
+      },
+      {
+        "src": "photos/clippings/aris_1770_samuel_st_giles_overseer.jpg",
+        "caption": "LONDON LIVES (SEPT 1770 · LMSMPS50603PS506030052) · \"Sams Aris\" signing as Overseer of the Poor of St Giles in the Fields, seven years after taking Thomas Aris as baker apprentice."
+      },
+      {
+        "src": "photos/clippings/aris_1781_samuel_compton_st_burial.jpg",
+        "caption": "GREATER LONDON BURIAL INDEX (5 APR 1781) · Samuel Aris buried from Compton Street, St James Clerkenwell aged 71 (born 1710), beside baker John Aris."
+      }
+    ],
+    "locations": [
+      "se_ludgershall",
+      "lon_st_giles_fields",
+      "lon_st_mary_hornsey_n8",
+      "lon_1_compton_st_clerkenwell_aris",
+      "lon_st_james_clerkenwell_ec1"
+    ],
+    "bio": [
+      "LUDGERSHALL, BUCKINGHAMSHIRE TO ST GILES & CLERKENWELL (1710–1781): On 5 April 1781, Samuel Aris was buried at St James, Clerkenwell from Compton Street aged 71 — fixing his birth year to 1710 (Greater London Burial Index). Across all of England and Wales (1704–1716), Findmypast indexes only ONE Samuel Aris/Ariss baptism: Samuel Ariss, baptised 31 December 1710 at Ludgershall, Buckinghamshire (Buckinghamshire Archives D/A/T/125), youngest of eight children of John Arise & Ann Shorley (married 1695 at Ludgershall; John Airiss Sr. buried 30 Apr 1736). Unlike his brothers who remained in Ludgershall and adjacent Wotton Underwood, Samuel left zero further Buckinghamshire marriage, baptism, or burial records — while his nephew Edward Ariss (bp. 1733 Ludgershall) likewise moved south to become Master Baker of Putney, Surrey (d. Jan 1797, PROB 11/1292/123).",
+      "MASTER BAKER TO COLDBATH GOVERNOR THOMAS ARIS (1763) & ST GILES OVERSEER (1770): By Faculty Office Marriage Licence (17 Nov 1755), Samuel Aris married Grace Wilkes on 18 November 1755 at St Mary, Hornsey — the exact church where [[thomas_aris_coldbath_1742|Thomas Aris]] later wed in 1769 and 1771. In 1763 (TNA IR 1/23 f.141), 'Samuel Aris, Baker of St Giles in the Fields, Middlesex' bound young Thomas Aris apprentice for a nominal £1 family premium. By September 1770 Middlesex Sessions Papers (LMSMPS50603PS506030052) record 'Sams Aris' serving as Overseer of the Poor of St Giles in the Fields. Retiring to [[john_aris_compton_1740|John Aris]]'s street at Compton Street, Clerkenwell, Samuel was buried on 5 April 1781 aged 71, followed by widow Grace Aris from Compton Street on 13 January 1790 aged 52. In a remarkable geographic echo across two centuries, Tessa's maternal grandfather [[george_calvert|George Calvert]] retired to The Ramblers in Ludgershall from 1926 to 1959 — the exact village of Samuel's 1710 baptism."
+    ],
+    "sources": []
+  },
+  {
+    "id": "buckinghamshire_oxon_aris_cradle_1555",
+    "name": "North Bucks & North Oxon Aris Cradle (1555–1772)",
+    "shortName": "Bucks–Oxon Aris (1555+)",
+    "gen": 8,
+    "branch": "maternal",
+    "direct": false,
+    "tier": "compact",
+    "dates": "1555 – 1772 · Deddington, Adderbury, Ludgershall & Buckingham",
+    "roleShort": "Tudor–Georgian Aris Cradle & Regional Baking Clan",
+    "relation": "Ancient Regional Cradle of the Buckinghamshire–Clerkenwell Aris Clan",
+    "kinship": "Ancient regional Aris cradle (1555–1772)",
+    "parents": [],
+    "spouses": [],
+    "tagline": "Across a 12-mile North Oxfordshire / North Buckinghamshire / South Northamptonshire triangle — from 1555 Deddington wills and 1695 Ludgershall (John Arise & Ann Shorley) to Buckingham town and seven Aris bakeries in Adderbury, Brackley, Twyford, Clerkenwell, and Putney.",
+    "photos": [
+      {
+        "src": "photos/clippings/aris_1631_timothy_middle_claydon_prob11.jpg",
+        "caption": "TNA PROB 11/160/378 (8 Sept 1631): Will of Timothy Aris of Middle Claydon, Bucks — bequeathing 20 shillings \"To the poore of Buckingham\" and appointing \"my brother John Aris Parson of Middle Claydon my sole Executor\"!"
+      },
+      {
+        "src": "photos/clippings/aris_1710_samuel_ludgershall_bucks.jpg",
+        "caption": "LUDGERSHALL, BUCKINGHAMSHIRE (31 DEC 1710) · Baptism of Samuel Ariss, youngest of eight children of John Arise & Ann Shorley (m. 1695)."
+      }
+    ],
+    "locations": [
+      "se_deddington_adderbury_oxon_aris",
+      "se_ludgershall",
+      "se_buckingham_town_aris"
+    ],
+    "bio": [
+      "TUDOR & STUART CRADLE (1555–1695): Primary probate and parish registers trace the rare English surname Aris/Ariss to a compact 12-mile tri-county triangle straddling North Oxfordshire, North Buckinghamshire, and South Northamptonshire. Oxfordshire Wills Index preserves a continuous cluster at Deddington & Hempton beginning with Thomas Aris (1555, 181.19), Richard & widow Anne Aris (1557), Yeoman William Aris (1577), Shoemaker John Aris (1599), and Shepherd Edward Aris (1633), alongside Islip (1593), Finmere (Joes Aris b. c.1550, bur. 1635), Adderbury (Husbandman Samuel Aris, 1686 Admin 107.241), Souldern (Yeoman Samuel Aris, 1711), Middle & Steeple Claydon (Rev. John Aris, Rector 1630–1657), and Buckingham town (Mary Aris widow 1672; White Hart Inn deeds of John & Joseph Aris 1725–1756; Thomas Aris gallery faculty 1734; John Aris, bonesetter & surgeon 1735).",
+      "THE LUDGERSHALL–BUCKINGHAM–LONDON BAKING NETWORK (1695–1779): At Ludgershall, Bucks (0.8 miles from the Oxfordshire border), John Arise married Ann Shorley in 1695 and baptised eight children (1695–1710), including Edward (1698 — father of Putney Baker Edward Aris, bp. 1733, d. 1797), William (1702 — married Elizabeth White at adjacent Wotton Underwood 1727, father of Thomas 1736 & Mary 1749), and [[samuel_aris_baker_1710|Samuel Ariss]] (bp. 31 Dec 1710). Between 1741 and 1779, seven interconnected Aris master bakers radiated directly out of this corridor: James Aris (Adderbury 1741), Samuel Aris (Brackley 1758–71), James Aris (Twyford 1767–72), Samuel Aris (St Giles in the Fields 1763), John Aris (St James Clerkenwell 1761 & 1 Compton St 1779), Edward Aris (Putney 1760–97), and [[thomas_aris_coldbath_1742|Thomas Aris]] (5 Rosoman St Clerkenwell 1773–93 -> Governor of Coldbath Fields).",
+      "TNA PROB 11 & CHANCERY LINKING MIDDLE CLAYDON DIRECTLY TO BUCKINGHAM (1631–1797): Prerogative Court of Canterbury Will PROB 11/160/378 (proved 8 September 1631) of Timothy Aris of Middle Claydon, Buckinghamshire directly ties the Claydon Aris clan to the town of Buckingham itself — bequeathing 20 shillings \"To the poore of Buckingham\" and naming \"my brother John Aris Parson of Middle Claydon my sole Executor\"! Follow-on Chancery suits C 9/26/3 (1661, naming Nicholas, Thomas, and Mary Aris in Parson John Aris’s Middle Claydon estate) and C 11/233/4 (1715, John Aris & wife Anne of Steeple Claydon, 3 miles from Ludgershall), alongside PROB 11/269/131 (1657, John Aris of Great Linford) and PROB 11/1292/123 (12 June 1797, Edward Aris, Baker of Putney, Surrey, naming children Mary, Edward, Charlotte, John, Thomas, and Jane), illuminate the full Stuart-to-Georgian North Bucks and London bakery network behind Tessa’s direct Coldbath Fields ancestor [[thomas_aris_coldbath_1742|Thomas Aris]]."
+    ],
+    "sources": []
+  },
+  {
+    "id": "john_donovan_margaret_manning",
+    "name": "John Donovan & Margaret (Manning) Donovan (fl. 1848–1853)",
+    "shortName": "John & Margt. Donovan",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": true,
+    "tier": "compact",
+    "dates": "fl. 1848 – 1853 · St Chad Cheetham & Collyhurst, Manchester",
+    "roleShort": "Manchester Catholic Parents of James Nicholas Donnaven",
+    "relation": "Geoff's Maternal 3× Great-Grandparents (Donovan–Manning Line)",
+    "kinship": "Geoff’s 2× great-grandparents (Philip’s 3×)",
+    "parents": [],
+    "spouses": [],
+    "tagline": "Unlocked via St Chad's Roman Catholic register in Cheetham, Manchester — parents of inventor Nicholas Donovan / James Nicholas Donnaven (born 6 May 1851, baptised 11 May 1851) and daughters Margaret (1848 & 1853).",
+    "photos": [
+      {
+        "src": "photos/clippings/lanopc_1851_nicholas_donovan_st_chad.jpg",
+        "caption": "ST CHAD'S RC CHURCH, CHEETHAM (11 MAY 1851 · LANCASHIRE OPC) · Baptism of Nicholas Donovan (born 6 May 1851), child of John Donovan & Margaret (formerly Manning), godparents Pat. Donovan & Margaret Sullivan."
+      }
+    ],
+    "locations": [
+      "nth_st_chad_cheetham_donovan",
+      "nth_cheetham_clarence"
+    ],
+    "bio": [
+      "UNLOCKED IN ST CHAD'S CHEETHAM & ST PATRICK'S COLLYHURST CATHOLIC REGISTERS (1848–1853): Following the original Christmas Day 1867 Manchester Cathedral marriage certificate preserved in [[winifred_kay|Winifred Kay]]'s handbag ('Nicholas Donnavan x Elizabeth Smith'), Lancashire Online Parish Clerks original Catholic baptismal registers recover Geoff’s 2× great-grandparents (Philip’s 3×): John Donovan and Margaret (formerly Manning / Mannon). They baptised three documented Manchester children: Margaret Donovan (b. 7 Sep 1848, bp. 17 Sep 1848 St Chad, Cheetham, 'John Donovan & Marg. (formerly Mannon), Conj.', sponsors Thomas Palmer & Esther Hoy), [[james_nicholas_donnaven|Nicholas Donovan]] (b. 6 May 1851, bp. 11 May 1851 St Chad, Cheetham, p. 89 entry 2, 'John Donovan & Margaret (formerly Manning), Conj.', sponsors Pat. Donovan & Margaret Sullivan, priest Robert Croskell), and a second Margaret Donovan (b. 1 Jun 1853, bp. 19 Jun 1853 St Patrick, Collyhurst, p. 60 entry 17) — matching GRO birth Q2 1851 Manchester (MMN Mannon)."
+    ],
+    "sources": []
+  },
+  {
+    "id": "oswald_smith_1811",
+    "name": "Oswald Smith (c.1811–1860) — Manchester Plumber & Glazier",
+    "shortName": "Oswald Smith (1811–60)",
+    "gen": 2,
+    "branch": "paternal",
+    "direct": true,
+    "tier": "compact",
+    "dates": "c.1811 (Lancashire) – Q3 1860 (Manchester) · m. 1835",
+    "roleShort": "Manchester Plumber, Glazier & Painter (Charred 1835 Cert)",
+    "relation": "Geoff's Maternal 3× Great-Grandfather (Smith Line)",
+    "kinship": "Geoff’s 2× great-grandfather (Philip’s 3×)",
+    "parents": [],
+    "spouses": [
+      "mary_ann_smith_ancoats"
+    ],
+    "tagline": "Identified from the charred, fire-damaged 1835 Manchester Collegiate & Parish Church marriage certificate preserved inside Winifred Kay's handbag — Manchester plumber, glazier, and painter whose daughter Elizabeth Smith married Nicholas Donnavan on Christmas Day 1867.",
+    "photos": [
+      {
+        "src": "photos/clippings/handbag18_1835_oswald_smith_forensic_zoom.jpg",
+        "caption": "HANDBAG DOSE 18 FORENSIC IDENTIFICATION · 3x–4x zoom on the surviving corners of the fire-damaged marriage certificate from Winifred Kay's handbag: \"Oswald [Smith]\" beneath \"County of La[ncaster]\" and \"[Coll]egiate and Paris[h Church] ... 1835 ... Chaplain\"."
+      },
+      {
+        "src": "photos/clippings/handbag18_1835_oswald_smith_charred_collegiate_cert.jpg",
+        "caption": "FULL ORIGINAL CHARRED 1835 CERTIFICATE · Preserved for nearly two centuries inside Great-Grandmother Winifred (Kay) Linnell's handbag right beside her grandparents' 1867 Manchester Cathedral certificate."
+      },
+      {
+        "src": "photos/clippings/lanopc_1836_1844_oswald_smith_children.jpg",
+        "caption": "MANCHESTER COLLEGIATE CHURCH BAPTISMS (1836–1844 · LANCASHIRE OPC) · Children of Plumber, Glazier & Painter Oswald Smith & Mary Ann: Elizabeth Ann (1836), Jane (1837), Ann (1840), John Gustavus (1842), and Oswald Standley Smith (1844)."
+      }
+    ],
+    "locations": [
+      "nth_manchester_cathedral_collegiate",
+      "nth_40_henry_st_ancoats"
+    ],
+    "bio": [
+      "SOLVING THE CHARRED 1835 MANCHESTER COLLEGIATE CHURCH CERTIFICATE: Tucked directly beside the Christmas Day 1867 marriage certificate of [[james_nicholas_donnaven|Nicholas Donnavan]] & [[elizabeth_smith_donnaven|Elizabeth Smith]] inside [[winifred_kay|Winifred Kay]]'s handbag survived a fragile, badly charred pre-1837 Manchester Collegiate & Parish Church marriage certificate showing only 'Oswald' beneath 'County of La[ncaster]' and '[Coll]egiate and Paris[h Church] ... 1835 ... Chaplain'. Cross-referencing England Marriages 1538–1973 (R_853134337), Lancashire OPC Manchester Collegiate baptisms, and the 1851–1861 Ancoats Censuses identifies him with 100% precision as Oswald Smith (born c.1811, Lancashire; died Q3 1860, Manchester), who married [[mary_ann_smith_ancoats|Mary Ann]] at Manchester Collegiate Church in 1835.",
+      "PLUMBER, GLAZIER & PAINTER OF MANCHESTER (1835–1860): Across five Manchester Collegiate Church baptisms (Lancashire OPC) and the 1851 Ancoats Census, Oswald Smith worked as a Plumber, Glazier, and Painter, baptising six Manchester children with Mary Ann: Elizabeth Ann (b. 7 Feb, bp. 21 Feb 1836), Jane (bp. 20 Dec 1837), Ann (bp. 22 Mar 1840), John Gustavus (bp. 16 Jan 1842), Oswald Standley Smith (bp. 19 May 1844 — inspiring Nicholas & Elizabeth Donnaven to name their 1879 baby Harry Stanley Donnaven), and [[elizabeth_smith_donnaven|Elizabeth Smith]] (b. & bp. 1851, Manchester, England Births & Baptisms R_878116755). Following Oswald's Q3 1860 death, widow Mary Ann raised John and Elizabeth in Ancoats (1861 Census, 1871 at 40 Henry Street)."
+    ],
+    "sources": []
   }
 ];

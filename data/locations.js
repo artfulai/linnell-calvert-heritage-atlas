@@ -1241,9 +1241,10 @@ window.HERITAGE_LOCATIONS = [
     "people": [
       "George Calvert (Tessa's grandfather)",
       "Gwendoline Schalleaux (George Calvert's housekeeper)",
-      "Rfn. Aubrey Calvert (KIA 1942) (Tessa's uncle (KIA 1942))"
+      "Rfn. Aubrey Calvert (KIA 1942) (Tessa's uncle (KIA 1942))",
+      "Samuel Aris (1710–1781) (Senior kinsman & master baker)"
     ],
-    "summary": "Buckinghamshire retirement home of George Calvert (1878–1959), recorded in the 1939 Register as Philatelist & Bookseller alongside housekeeper Gwendoline Schalleaux (arrested here June 1937 per Faringdon Advertiser); named on Rifleman Aubrey Cecil Calvert's 1942 CWGC Alamein Memorial roll.",
+    "summary": "Buckinghamshire retirement home of George Calvert (1878–1959), recorded in the 1939 Register as Philatelist & Bookseller alongside housekeeper Gwendoline Schalleaux (arrested here June 1937 per Faringdon Advertiser); named on Rifleman Aubrey Cecil Calvert's 1942 CWGC Alamein Memorial roll. Remarkably, 216 years before George Calvert retired here in 1926, Samuel Ariss (son of John Arise & Ann Shorley, m. 1695) was baptised in Ludgershall on 31 December 1710 (Bucks Archives D/A/T/125) — the sole Samuel Aris baptism in England & Wales (1704–1716) matching St Giles & Clerkenwell Master Baker Samuel Aris (1710–1781).",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.85875,-1.04250",
     "precision": "village",
     "confidence": "[CONFIRMED]",
@@ -1266,6 +1267,12 @@ window.HERITAGE_LOCATIONS = [
         "id": "aubrey_cecil_calvert",
         "name": "Rfn. Aubrey Calvert (KIA 1942)",
         "kinship": "Tessa's uncle (KIA 1942)",
+        "branch": "maternal"
+      },
+      {
+        "id": "samuel_aris_baker_1710",
+        "name": "Samuel Aris (1710–1781)",
+        "kinship": "Senior kinsman & master baker",
         "branch": "maternal"
       }
     ],
@@ -9238,7 +9245,7 @@ window.HERITAGE_LOCATIONS = [
     "lon": -0.102,
     "people": [
       "G. B. Sowerby I (Tessa's 3× great-grandfather)",
-      "Thos. Aris (Coldbath) (Probable kinsman of Thomas Aris Sr.)"
+      "Thos. Aris (Coldbath) (Tessa's 5× great-grandfather)"
     ],
     "summary": "Site of G. B. Sowerby I's April 1838 prosecution for stolen shells from Great Russell Street, as well as John Aris's December 1801 prosecution (t18011202-19, sending apprentice-thief Charles Reid to Coldbath Fields) and dismissed Coldbath Fields Governor Thomas Aris's April 1813 appearance (t18130407-23, recorded living at Webber Row, Southwark).",
     "precision": "rooftop",
@@ -9253,7 +9260,7 @@ window.HERITAGE_LOCATIONS = [
       {
         "id": "thomas_aris_coldbath_1742",
         "name": "Thos. Aris (Coldbath)",
-        "kinship": "Probable kinsman of Thomas Aris Sr.",
+        "kinship": "Tessa's 5× great-grandfather",
         "branch": "maternal"
       }
     ],
@@ -16310,7 +16317,7 @@ window.HERITAGE_LOCATIONS = [
     "branch": "maternal",
     "people": [
       "Thomas Aris Sr. (1804) (Tessa's 3× great-grandfather)",
-      "Thos. Aris (Coldbath) (Probable kinsman of Thomas Aris Sr.)"
+      "Thos. Aris (Coldbath) (Tessa's 5× great-grandfather)"
     ],
     "people_links": [
       {
@@ -16322,7 +16329,7 @@ window.HERITAGE_LOCATIONS = [
       {
         "id": "thomas_aris_coldbath_1742",
         "name": "Thos. Aris (Coldbath)",
-        "kinship": "Probable kinsman of Thomas Aris Sr.",
+        "kinship": "Tessa's 5× great-grandfather",
         "branch": "maternal"
       }
     ],
@@ -18508,11 +18515,24 @@ window.HERITAGE_LOCATIONS = [
     "lon": 1.09139,
     "branch": "maternal",
     "people": [
+      "Samuel Aris (Canterbury) (Tessa's 4× great-grandfather)",
+      "Eliz. Fairweather Aris (Tessa's 4× great-grandmother)",
       "Thomas Aris Sr. (1804) (Tessa's 3× great-grandfather)",
-      "Thos. Aris (Coldbath) (Probable kinsman of Thomas Aris Sr.)",
-      "Samuel Aris (1770) (Aris Prison Dynasty Bridge (1770–1850))"
+      "Ald. John Aris (Canterbury) (Tessa's 3× great-granduncle)"
     ],
     "people_links": [
+      {
+        "id": "samuel_aris_1770",
+        "name": "Samuel Aris (Canterbury)",
+        "kinship": "Tessa's 4× great-grandfather",
+        "branch": "maternal"
+      },
+      {
+        "id": "elizabeth_middleton_fairweather_aris",
+        "name": "Eliz. Fairweather Aris",
+        "kinship": "Tessa's 4× great-grandmother",
+        "branch": "maternal"
+      },
       {
         "id": "thomas_aris_sr_sandwich",
         "name": "Thomas Aris Sr. (1804)",
@@ -18520,19 +18540,13 @@ window.HERITAGE_LOCATIONS = [
         "branch": "maternal"
       },
       {
-        "id": "thomas_aris_coldbath_1742",
-        "name": "Thos. Aris (Coldbath)",
-        "kinship": "Probable kinsman of Thomas Aris Sr.",
-        "branch": "maternal"
-      },
-      {
-        "id": "samuel_aris_1770",
-        "name": "Samuel Aris (1770)",
-        "kinship": "Aris Prison Dynasty Bridge (1770–1850)",
+        "id": "alderman_john_aris_1807",
+        "name": "Ald. John Aris (Canterbury)",
+        "kinship": "Tessa's 3× great-granduncle",
         "branch": "maternal"
       }
     ],
-    "summary": "Kent County Gaol and Bridewell at Longport, Canterbury where Samuel Aris (1770–1850, newly proven son of Coldbath Fields Governor Thomas Aris via 1789 Goldsmiths Register GC/TR/1/2/10) served as First Governor from 14 December 1808 to c.1821 (£200/yr), bridging the Aris prison dynasty 12 miles east to Sandwich.",
+    "summary": "East Kent County Gaol and House of Correction at Longport, Canterbury where Samuel Aris (1770–1850, eldest son of Coldbath Fields Governor Thomas Aris) and wife Elizabeth Middleton Fairweather (c.1767–1839) presided from 14 December 1808 to February 1821 (£200/yr; Neild 1812, Kentish Weekly Post 29 Jul 1808 & 13 Feb 1821), raising future Sandwich Gaol Governor Thomas Aris Sr. and Canterbury Alderman John Aris, Esq.",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.27841,1.09139",
     "precision": "building",
     "confidence": "[CONFIRMED]",
@@ -18579,13 +18593,13 @@ window.HERITAGE_LOCATIONS = [
     "lon": -0.10691,
     "branch": "maternal",
     "people": [
-      "Thos. Aris (Coldbath) (Probable kinsman of Thomas Aris Sr.)"
+      "Thos. Aris (Coldbath) (Tessa's 5× great-grandfather)"
     ],
     "people_links": [
       {
         "id": "thomas_aris_coldbath_1742",
         "name": "Thos. Aris (Coldbath)",
-        "kinship": "Probable kinsman of Thomas Aris Sr.",
+        "kinship": "Tessa's 5× great-grandfather",
         "branch": "maternal"
       }
     ],
@@ -18604,20 +18618,20 @@ window.HERITAGE_LOCATIONS = [
     "lon": -0.1082,
     "branch": "maternal",
     "people": [
-      "Thos. Aris (Coldbath) (Probable kinsman of Thomas Aris Sr.)",
-      "Samuel Aris (1770) (Aris Prison Dynasty Bridge (1770–1850))"
+      "Thos. Aris (Coldbath) (Tessa's 5× great-grandfather)",
+      "Samuel Aris (1770) (Tessa's 4× great-grandfather)"
     ],
     "people_links": [
       {
         "id": "thomas_aris_coldbath_1742",
         "name": "Thos. Aris (Coldbath)",
-        "kinship": "Probable kinsman of Thomas Aris Sr.",
+        "kinship": "Tessa's 5× great-grandfather",
         "branch": "maternal"
       },
       {
         "id": "samuel_aris_1770",
         "name": "Samuel Aris (1770)",
-        "kinship": "Aris Prison Dynasty Bridge (1770–1850)",
+        "kinship": "Tessa's 4× great-grandfather",
         "branch": "maternal"
       }
     ],
@@ -18637,7 +18651,7 @@ window.HERITAGE_LOCATIONS = [
     "branch": "maternal",
     "people": [
       "Thomas Aris Sr. (1804) (Tessa's 3× great-grandfather)",
-      "Thos. Aris (Coldbath) (Probable kinsman of Thomas Aris Sr.)"
+      "Thos. Aris (Coldbath) (Tessa's 5× great-grandfather)"
     ],
     "people_links": [
       {
@@ -18649,7 +18663,7 @@ window.HERITAGE_LOCATIONS = [
       {
         "id": "thomas_aris_coldbath_1742",
         "name": "Thos. Aris (Coldbath)",
-        "kinship": "Probable kinsman of Thomas Aris Sr.",
+        "kinship": "Tessa's 5× great-grandfather",
         "branch": "maternal"
       }
     ],
@@ -18668,13 +18682,13 @@ window.HERITAGE_LOCATIONS = [
     "lon": -0.12593,
     "branch": "maternal",
     "people": [
-      "Thos. Aris (Coldbath) (Probable kinsman of Thomas Aris Sr.)"
+      "Thos. Aris (Coldbath) (Tessa's 5× great-grandfather)"
     ],
     "people_links": [
       {
         "id": "thomas_aris_coldbath_1742",
         "name": "Thos. Aris (Coldbath)",
-        "kinship": "Probable kinsman of Thomas Aris Sr.",
+        "kinship": "Tessa's 5× great-grandfather",
         "branch": "maternal"
       }
     ],
@@ -18821,13 +18835,13 @@ window.HERITAGE_LOCATIONS = [
     "lon": -0.04068,
     "branch": "maternal",
     "people": [
-      "Thos. Aris (Coldbath) (Probable kinsman of Thomas Aris Sr.)"
+      "Thos. Aris (Coldbath) (Tessa's 5× great-grandfather)"
     ],
     "people_links": [
       {
         "id": "thomas_aris_coldbath_1742",
         "name": "Thos. Aris (Coldbath)",
-        "kinship": "Probable kinsman of Thomas Aris Sr.",
+        "kinship": "Tessa's 5× great-grandfather",
         "branch": "maternal"
       }
     ],
@@ -19024,27 +19038,20 @@ window.HERITAGE_LOCATIONS = [
     "lon": -0.10659,
     "branch": "maternal",
     "people": [
-      "Thomas Aris Sr. (1804) (Tessa's 3× great-grandfather)",
-      "Thos. Aris (Coldbath) (Probable kinsman of Thomas Aris Sr.)"
+      "Thos. Aris (Coldbath) (Tessa’s 5× great-grandfather)"
     ],
     "people_links": [
       {
-        "id": "thomas_aris_sr_sandwich",
-        "name": "Thomas Aris Sr. (1804)",
-        "kinship": "Tessa's 3× great-grandfather",
-        "branch": "maternal"
-      },
-      {
         "id": "thomas_aris_coldbath_1742",
         "name": "Thos. Aris (Coldbath)",
-        "kinship": "Probable kinsman of Thomas Aris Sr.",
+        "kinship": "Tessa’s 5× great-grandfather",
         "branch": "maternal"
       }
     ],
-    "summary": "Middlesex house of detention just 300m east of Coldbath Fields where Aris kinsman Benjamin Aris served as prison officer in 1800 alongside Thomas Aris's Coldbath Fields dynasty.",
+    "summary": "Middlesex house of detention 300m east of Coldbath Fields for which Clerkenwell baker Thomas Aris won the May 1786 prison bread contract (7% discount on best wheaten bread, London Lives LMSMGO55609GO556090245) seven years before winning the Coldbath Fields governorship.",
     "precision": "rooftop",
     "confidence": "[CONFIRMED]",
-    "verified_by": "postcodes.io EC1R 0AT",
+    "verified_by": "postcodes.io EC1R 0AT + London Lives LMSMGO55609GO556090245",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.52413,-0.10659",
     "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.52413,-0.10659"
   },
@@ -20774,31 +20781,6 @@ window.HERITAGE_LOCATIONS = [
     "verified_by": "postcodes.io SW1A 2NH + 1881 England Census",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.50213,-0.1257",
     "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.50213,-0.1257"
-  },
-  {
-    "id": "lon_st_barts_hospital_ec1",
-    "name": "St Bartholomew's Hospital, West Smithfield, City of London EC1",
-    "region": "London & Greater London",
-    "lat": 51.51775,
-    "lon": -0.10038,
-    "branch": "maternal",
-    "people": [
-      "Thos. Aris (Coldbath) (Probable kinsman of Thomas Aris Sr.)"
-    ],
-    "people_links": [
-      {
-        "id": "thomas_aris_coldbath_1742",
-        "name": "Thos. Aris (Coldbath)",
-        "kinship": "Probable kinsman of Thomas Aris Sr.",
-        "branch": "maternal"
-      }
-    ],
-    "summary": "Historic Smithfield hospital where Clerkenwell prison officer Benjamin Aris died on 12 September 1805 following a fatal assault near Lincoln's Inn Fields (Old Bailey Proceedings).",
-    "precision": "rooftop",
-    "confidence": "[CONFIRMED]",
-    "verified_by": "postcodes.io EC1A 7BE + Old Bailey Proceedings (1805)",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.51775,-0.10038",
-    "canonical_url": "https://www.google.com/maps/search/?api=1&query=51.51775,-0.10038"
   },
   {
     "id": "lon_grays_inn_chapel_wc1",
@@ -22934,8 +22916,8 @@ window.HERITAGE_LOCATIONS = [
     "branch": "maternal",
     "people": [
       "Thomas Aris Sr. (1804) (Tessa's 3× great-grandfather)",
-      "Thos. Aris (Coldbath) (Probable kinsman of Thomas Aris Sr.)",
-      "Samuel Aris (1770) (Aris Prison Dynasty Bridge (1770–1850))"
+      "Thos. Aris (Coldbath) (Tessa's 5× great-grandfather)",
+      "Samuel Aris (1770) (Tessa's 4× great-grandfather)"
     ],
     "people_links": [
       {
@@ -22947,13 +22929,13 @@ window.HERITAGE_LOCATIONS = [
       {
         "id": "thomas_aris_coldbath_1742",
         "name": "Thos. Aris (Coldbath)",
-        "kinship": "Probable kinsman of Thomas Aris Sr.",
+        "kinship": "Tessa's 5× great-grandfather",
         "branch": "maternal"
       },
       {
         "id": "samuel_aris_1770",
         "name": "Samuel Aris (1770)",
-        "kinship": "Aris Prison Dynasty Bridge (1770–1850)",
+        "kinship": "Tessa's 4× great-grandfather",
         "branch": "maternal"
       }
     ]
@@ -22973,13 +22955,13 @@ window.HERITAGE_LOCATIONS = [
     "audit_note": "Grove Hall Park, Bow E3 2TW exact site",
     "branch": "maternal",
     "people": [
-      "Samuel Aris (1770) (Aris Prison Dynasty Bridge (1770–1850))"
+      "Samuel Aris (1770) (Tessa's 4× great-grandfather)"
     ],
     "people_links": [
       {
         "id": "samuel_aris_1770",
         "name": "Samuel Aris (1770)",
-        "kinship": "Aris Prison Dynasty Bridge (1770–1850)",
+        "kinship": "Tessa's 4× great-grandfather",
         "branch": "maternal"
       }
     ]
@@ -22999,13 +22981,13 @@ window.HERITAGE_LOCATIONS = [
     "audit_note": "St Nicholas Church, Plumstead SE18 1HJ exact church",
     "branch": "maternal",
     "people": [
-      "Samuel Aris (1770) (Aris Prison Dynasty Bridge (1770–1850))"
+      "Samuel Aris (1770) (Tessa's 4× great-grandfather)"
     ],
     "people_links": [
       {
         "id": "samuel_aris_1770",
         "name": "Samuel Aris (1770)",
-        "kinship": "Aris Prison Dynasty Bridge (1770–1850)",
+        "kinship": "Tessa's 4× great-grandfather",
         "branch": "maternal"
       }
     ]
@@ -23068,5 +23050,460 @@ window.HERITAGE_LOCATIONS = [
         "branch": "paternal"
       }
     ]
+  },
+  {
+    "id": "lon_hoxton_miles_asylum",
+    "name": "Sir Jonathan Miles' Asylum (Hoxton House), Hoxton Street, Shoreditch N1",
+    "region": "London & Middlesex",
+    "lat": 51.5293,
+    "lon": -0.0799,
+    "branch": "maternal",
+    "people": [
+      "Eliz. Fairweather Aris (Tessa's 4× great-grandmother)",
+      "Samuel Aris (Canterbury) (Tessa's 4× great-grandfather)",
+      "Thomas Aris Sr. (1804) (Tessa's 3× great-grandfather)"
+    ],
+    "people_links": [
+      {
+        "id": "elizabeth_middleton_fairweather_aris",
+        "name": "Eliz. Fairweather Aris",
+        "kinship": "Tessa's 4× great-grandmother",
+        "branch": "maternal"
+      },
+      {
+        "id": "samuel_aris_1770",
+        "name": "Samuel Aris (Canterbury)",
+        "kinship": "Tessa's 4× great-grandfather",
+        "branch": "maternal"
+      },
+      {
+        "id": "thomas_aris_sr_sandwich",
+        "name": "Thomas Aris Sr. (1804)",
+        "kinship": "Tessa's 3× great-grandfather",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Historic private asylum at Hoxton House where Elizabeth Middleton Fairweather, wife of former Canterbury Gaol Governor Samuel Aris, died on 30 January 1839 (South Eastern Gazette 12 Feb 1839; St Leonard Shoreditch burial 'Miles Hoxton', aged 72) — and the exact institution to which her son Sandwich Gaol Governor Thomas Aris Sr. transferred prisoner Edward Curling in July 1844 (TNA HO 18/137/51).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.5293,-0.0799",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "South Eastern Gazette 12 Feb 1839 + St Leonard Shoreditch Burials Entry #1372 + TNA HO 18/137/51",
+    "audit_note": "Historic Hoxton House Asylum site, Hoxton Street N1"
+  },
+  {
+    "id": "lon_st_leonard_shoreditch",
+    "name": "St Leonard's Church, Shoreditch High Street, London E1",
+    "region": "London & Middlesex",
+    "lat": 51.5269,
+    "lon": -0.0777,
+    "branch": "maternal",
+    "people": [
+      "Eliz. Fairweather Aris (Tessa's 4× great-grandmother)"
+    ],
+    "people_links": [
+      {
+        "id": "elizabeth_middleton_fairweather_aris",
+        "name": "Eliz. Fairweather Aris",
+        "kinship": "Tessa's 4× great-grandmother",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Parish church of Shoreditch where Elizabeth Middleton Aris (née Fairweather, residence 'Miles Hoxton') was buried on 3 February 1839 aged 72 (Entry #1372; GRO Q1 1839 Shoreditch 2/316).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.5269,-0.0777",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "St Leonard's Shoreditch Burial Register, 3 Feb 1839, Entry #1372",
+    "audit_note": "St Leonard Church, 119 Shoreditch High St E1 6JN"
+  },
+  {
+    "id": "lon_grove_hall_poplar_aris",
+    "name": "Grove Hall Establishment, Fairfield Road, Bow / St Mary Poplar E3",
+    "region": "London & Middlesex",
+    "lat": 51.5284,
+    "lon": -0.0195,
+    "branch": "maternal",
+    "people": [
+      "Samuel Aris (Canterbury) (Tessa's 4× great-grandfather)"
+    ],
+    "people_links": [
+      {
+        "id": "samuel_aris_1770",
+        "name": "Samuel Aris (Canterbury)",
+        "kinship": "Tessa's 4× great-grandfather",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Private retreat run by Edward Byas in Bow / St Mary Poplar where widowed Canterbury County Gaol Governor Samuel Aris (1770–1850) was enumerated on 6 June 1841 (HO107/695/5 f.3 p.2) as 'Sam.l Aris, age 70, Boarder, Born in Middlesex (Y)'.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.5284,-0.0195",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "1841 Census HO107/695/5 f.3 p.2 (Grove Hall, St Mary Poplar)",
+    "audit_note": "Historic Grove Hall site, Fairfield Road, Bow E3"
+  },
+  {
+    "id": "lon_bunhill_fields_ec1",
+    "name": "Bunhill Fields Burial Ground, City Road, London EC1",
+    "region": "London & Middlesex",
+    "lat": 51.5236,
+    "lon": -0.0886,
+    "branch": "maternal",
+    "people": [
+      "Priscilla Perkins Aris (Tessa's 5× great-grandmother)",
+      "Thomas Aris (Coldbath) (Tessa's 5× great-grandfather)"
+    ],
+    "people_links": [
+      {
+        "id": "priscilla_perkins_aris",
+        "name": "Priscilla Perkins Aris",
+        "kinship": "Tessa's 5× great-grandmother",
+        "branch": "maternal"
+      },
+      {
+        "id": "thomas_aris_coldbath_1742",
+        "name": "Thomas Aris (Coldbath)",
+        "kinship": "Tessa's 5× great-grandfather",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "London's celebrated Dissenters' burial ground where Priscilla (Perkins) Aris ('Priscilla Arris, 45, Rosamans Street') was buried on 4 September 1793 (TNA RG4/3987 p. 100) alongside 'Mrs Ariss's Child from Clarkenwell' (27 July 1772, RG4/3984).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.5236,-0.0886",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "TNA RG4/3987 p. 100 (4 Sep 1793) & RG4/3984 (27 Jul 1772)",
+    "audit_note": "Bunhill Fields Burial Ground, 38 City Road EC1Y 2BG"
+  },
+  {
+    "id": "lon_spa_fields_chapel_ec1",
+    "name": "Spa Fields Chapel & Burial Ground, Exmouth Market, Clerkenwell EC1",
+    "region": "London & Middlesex",
+    "lat": 51.5256,
+    "lon": -0.1095,
+    "branch": "maternal",
+    "people": [
+      "Thomas Aris (Coldbath) (Tessa's 5× great-grandfather)",
+      "Samuel Aris (Canterbury) (Tessa's 4× great-grandfather)"
+    ],
+    "people_links": [
+      {
+        "id": "thomas_aris_coldbath_1742",
+        "name": "Thomas Aris (Coldbath)",
+        "kinship": "Tessa's 5× great-grandfather",
+        "branch": "maternal"
+      },
+      {
+        "id": "samuel_aris_1770",
+        "name": "Samuel Aris (Canterbury)",
+        "kinship": "Tessa's 4× great-grandfather",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Countess of Huntingdon's Connexion chapel standing directly across from 5 Rosoman Street and Coldbath Fields Prison, holding seven Clerkenwell Aris family burials (1799–1818, TNA RG4/4318–4322), beginning with infant 'Saml Arris' (22 Aug 1799, age 1y 3m) and 'Eliz Jane Aris' (30 Aug 1804).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.5256,-0.1095",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "TNA RG4/4318–4322 (Spa Fields Chapel Burials, 1799–1818)",
+    "audit_note": "Former Spa Fields Chapel / Our Most Holy Redeemer site, Exmouth Market EC1R"
+  },
+  {
+    "id": "lon_st_mary_hornsey_n8",
+    "name": "St Mary's Church, Hornsey High Street, Middlesex N8",
+    "region": "London & Middlesex",
+    "lat": 51.5867,
+    "lon": -0.1193,
+    "branch": "maternal",
+    "people": [
+      "Thomas Aris (Coldbath) (Tessa's 5× great-grandfather)",
+      "Priscilla Perkins Aris (Tessa's 5× great-grandmother)",
+      "Samuel Aris (1710–1781) (Senior kinsman & master baker)"
+    ],
+    "people_links": [
+      {
+        "id": "thomas_aris_coldbath_1742",
+        "name": "Thomas Aris (Coldbath)",
+        "kinship": "Tessa's 5× great-grandfather",
+        "branch": "maternal"
+      },
+      {
+        "id": "priscilla_perkins_aris",
+        "name": "Priscilla Perkins Aris",
+        "kinship": "Tessa's 5× great-grandmother",
+        "branch": "maternal"
+      },
+      {
+        "id": "samuel_aris_baker_1710",
+        "name": "Samuel Aris (1710–1781)",
+        "kinship": "Senior kinsman & master baker",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Historic Middlesex parish church hosting three linked Aris weddings: Master Baker Samuel Aris x Grace Wilkes (18 Nov 1755, Faculty Office Licence), Thomas Aris x Sarah Dyson (30 Jul 1769), and Thomas Aris x Priscilla Perkins (11 Aug 1771, Vicar-General Licence 6 Aug 1771).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.5867,-0.1193",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Greater London Marriage Index, Boyd's, Faculty Office (1755) & Vicar-General (1771)",
+    "audit_note": "Old St Mary Church Tower, Hornsey High Street N8"
+  },
+  {
+    "id": "se_st_pauls_and_st_georges_canterbury",
+    "name": "St Paul's Church & 1 St George's Place, Canterbury, Kent CT1",
+    "region": "Southern & Eastern England, Wales & Cornwall",
+    "lat": 51.2775,
+    "lon": 1.0872,
+    "branch": "maternal",
+    "people": [
+      "Samuel Aris (Canterbury) (Tessa's 4× great-grandfather)",
+      "Eliz. Fairweather Aris (Tessa's 4× great-grandmother)",
+      "Ald. John Aris (Canterbury) (Tessa's 3× great-granduncle)"
+    ],
+    "people_links": [
+      {
+        "id": "samuel_aris_1770",
+        "name": "Samuel Aris (Canterbury)",
+        "kinship": "Tessa's 4× great-grandfather",
+        "branch": "maternal"
+      },
+      {
+        "id": "elizabeth_middleton_fairweather_aris",
+        "name": "Eliz. Fairweather Aris",
+        "kinship": "Tessa's 4× great-grandmother",
+        "branch": "maternal"
+      },
+      {
+        "id": "alderman_john_aris_1807",
+        "name": "Ald. John Aris (Canterbury)",
+        "kinship": "Tessa's 3× great-granduncle",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Adjacent to St Augustine's County Gaol: St Paul's parish register records 'Charles Son of Samuel & Elizabeth Middleton Aris' (bp. 24 Dec 1809, CCA U3/81/1/4), while 1 St George's Place was the long-standing Canterbury home of their son Alderman & Justices' Clerk John Aris, Esq. (1806/07–1878, 1851–1861 Censuses).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.2775,1.0872",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "CCA U3/81/1/4 (1809) + 1851/1861 Censuses + Whitstable Times 13 Apr 1878",
+    "audit_note": "St Paul's Church & St George's Place, Canterbury CT1 1UT"
+  },
+  {
+    "id": "se_buckingham_town_aris",
+    "name": "Buckingham Town (St Peter & St Paul & White Hart), Buckinghamshire MK18",
+    "region": "Southern & Eastern England, Wales & Cornwall",
+    "lat": 51.999,
+    "lon": -0.9875,
+    "branch": "maternal",
+    "people": [
+      "Thomas Aris (Coldbath) (Tessa's 5× great-grandfather)",
+      "Mary Aris (Buckingham) (Tessa's 5× great-grandaunt)",
+      "Bucks–Oxon Aris (1555+) (Ancient regional Aris cradle)"
+    ],
+    "people_links": [
+      {
+        "id": "thomas_aris_coldbath_1742",
+        "name": "Thomas Aris (Coldbath)",
+        "kinship": "Tessa's 5× great-grandfather",
+        "branch": "maternal"
+      },
+      {
+        "id": "mary_aris_buckingham_1739",
+        "name": "Mary Aris (Buckingham)",
+        "kinship": "Tessa's 5× great-grandaunt",
+        "branch": "maternal"
+      },
+      {
+        "id": "buckinghamshire_oxon_aris_cradle_1555",
+        "name": "Bucks–Oxon Aris (1555+)",
+        "kinship": "Ancient regional Aris cradle",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "County town of Buckingham, where Coldbath Fields Governor Thomas Aris swore on 7 April 1813 (OBP t18130407-23) his 74-year-old sister Mary Aris resided — confirmed by her burial at Buckingham on 5 June 1817 aged 75 (D/A/T/209/1) alongside earlier Buckingham Aris townsmen (1672–1756).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.9990,-0.9875",
+    "precision": "parish",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "OBP t18130407-23 + Bucks Archives D/A/T/209/1, D-A/X/9, D-X_1281/2",
+    "audit_note": "Buckingham Market Square & Parish Church MK18"
+  },
+  {
+    "id": "se_deddington_adderbury_oxon_aris",
+    "name": "Deddington & Adderbury (North Oxon Aris Cradle, 1555–1759), Oxfordshire OX15",
+    "region": "Midlands & Heart of England",
+    "lat": 51.9788,
+    "lon": -1.3266,
+    "branch": "maternal",
+    "people": [
+      "Bucks–Oxon Aris (1555+) (Ancient regional Aris cradle)"
+    ],
+    "people_links": [
+      {
+        "id": "buckinghamshire_oxon_aris_cradle_1555",
+        "name": "Bucks–Oxon Aris (1555+)",
+        "kinship": "Ancient regional Aris cradle",
+        "branch": "maternal"
+      }
+    ],
+    "summary": "Tudor–Stuart heartland of the Aris surname, anchored by continuous Oxfordshire Wills from 1555 (Thomas Aris of Hempton, Deddington; Richard & Anne 1557; William 1577; John 1599; Edward 1633) and Adderbury (Samuel Aris 1686 Admin 107.241; Baker James Aris 1741).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.9788,-1.3266",
+    "precision": "parish",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Oxfordshire Wills Index 1516–1857 (1555–1759) & Country Apprentices 1741",
+    "audit_note": "Deddington & Adderbury corridor, North Oxfordshire OX15/OX17"
+  },
+  {
+    "id": "nth_111_linnett_st_clayton",
+    "name": "111 Linnett Street, Clayton, Manchester M11",
+    "region": "Northern England & Midlands",
+    "lat": 53.4795,
+    "lon": -2.1766,
+    "branch": "paternal",
+    "people": [
+      "Alfred Hilton Kay (Geoff's maternal grandfather)",
+      "Eliza Ann Donnaven (Geoff's maternal grandmother)"
+    ],
+    "people_links": [
+      {
+        "id": "alfred_hilton_kay",
+        "name": "Alfred Hilton Kay",
+        "kinship": "Geoff's maternal grandfather",
+        "branch": "paternal"
+      },
+      {
+        "id": "eliza_ann_donnaven",
+        "name": "Eliza Ann Donnaven",
+        "kinship": "Geoff's maternal grandmother",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "Exact 1897–1898 Manchester home of Alfred Hilton Kay and Eliza Ann Donnaven — birthplace of daughter Beatrice (24 Feb 1897) and exact destination of Retford friend Harry Parker's 4 March 1898 welcome envelope ('Mr. A. Kay, 111 Linnett Street, Clayton, Manchester').",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.4795,-2.1766",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Winifred Kay Handbag Dose 18 (4 Mar 1898 Retford envelope) + 1911 Factory Act form",
+    "audit_note": "Linnett Street, Clayton, East Manchester M11"
+  },
+  {
+    "id": "nth_kirby_house_pennington_walk_retford",
+    "name": "Kirby House, Pennington Walk, East Retford, Nottinghamshire DN22",
+    "region": "Northern England & Midlands",
+    "lat": 53.3216,
+    "lon": -0.9465,
+    "branch": "paternal",
+    "people": [
+      "Alfred Hilton Kay (Geoff's maternal grandfather)"
+    ],
+    "people_links": [
+      {
+        "id": "alfred_hilton_kay",
+        "name": "Alfred Hilton Kay",
+        "kinship": "Geoff's maternal grandfather",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "Home of Alfred Hilton Kay's Retford friend Harry Parker, who lobbied Northern Rubber Co. director Francis Pegler on Alfred's behalf and posted his warm 4 March 1898 letter offering Alfred and Eliza Ann temporary lodgings while house-hunting in Retford.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.3216,-0.9465",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Winifred Kay Handbag Dose 18 (Harry Parker letter, 4 Mar 1898)",
+    "audit_note": "Pennington Walk, East Retford DN22"
+  },
+  {
+    "id": "mid_51_coton_rd_nuneaton",
+    "name": "51 Coton Road, Nuneaton, Warwickshire CV11",
+    "region": "Midlands & Heart of England",
+    "lat": 52.5194,
+    "lon": -1.4666,
+    "branch": "paternal",
+    "people": [
+      "Maud ('Aunt Nell') Kay (Geoff's maternal aunt)"
+    ],
+    "people_links": [
+      {
+        "id": "maud_eleanor_kay",
+        "name": "Maud ('Aunt Nell') Kay",
+        "kinship": "Geoff's maternal aunt",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "August 1935 residence of Aunt Nell (Maud Eleanor Kay, 1899–1973), documented on her original Liverpool Victoria Friendly Society £25 Endowment Policy (No. N3303533614, entered 10 Aug 1935).",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.5194,-1.4666",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Winifred Kay Handbag Dose 18 (Liverpool Victoria Policy N3303533614, 10 Aug 1935)",
+    "audit_note": "51 Coton Road, Nuneaton CV11 5TJ"
+  },
+  {
+    "id": "nth_manchester_cathedral_collegiate",
+    "name": "Manchester Cathedral (Collegiate & Parish Church), Victoria Street, Manchester M3",
+    "region": "Northern England & Midlands",
+    "lat": 53.4852,
+    "lon": -2.2443,
+    "branch": "paternal",
+    "people": [
+      "Oswald Smith (1811–60) (Geoff’s 2× great-grandfather)",
+      "Mary Ann Smith (Geoff's 3× great-grandmother)",
+      "James Nicholas Donnaven (Geoff's 2× great-grandfather)",
+      "Elizabeth Smith (Geoff's 2× great-grandmother)"
+    ],
+    "people_links": [
+      {
+        "id": "oswald_smith_1811",
+        "name": "Oswald Smith (1811–60)",
+        "kinship": "Geoff’s 2× great-grandfather",
+        "branch": "paternal"
+      },
+      {
+        "id": "mary_ann_smith_ancoats",
+        "name": "Mary Ann Smith",
+        "kinship": "Geoff's 3× great-grandmother",
+        "branch": "paternal"
+      },
+      {
+        "id": "james_nicholas_donnaven",
+        "name": "James Nicholas Donnaven",
+        "kinship": "Geoff's 2× great-grandfather",
+        "branch": "paternal"
+      },
+      {
+        "id": "elizabeth_smith_donnaven",
+        "name": "Elizabeth Smith",
+        "kinship": "Geoff's 2× great-grandmother",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "Site of BOTH heirloom marriage certificates preserved in Winifred Kay's handbag: Oswald Smith x Mary Ann (1835, charred Collegiate Church certificate) and their daughter Elizabeth Smith x Nicholas Donnavan (25 December 1867, Christmas Day Cathedral certificate by Rev. J. Troutbeck M.A.), plus five 1836–1844 baptisms of Oswald & Mary Ann's children.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.4852,-2.2443",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Winifred Kay Handbag Dose 18 (1835 charred cert & 25 Dec 1867 cert) + Lancashire OPC (1836–44)",
+    "audit_note": "Manchester Cathedral, Victoria Street M3 1SX"
+  },
+  {
+    "id": "nth_st_chad_cheetham_donovan",
+    "name": "St Chad's Roman Catholic Church, Cheetham Hill Road, Manchester M8",
+    "region": "Northern England & Midlands",
+    "lat": 53.4926,
+    "lon": -2.2387,
+    "branch": "paternal",
+    "people": [
+      "John & Margt. Donovan (Geoff’s 2× great-grandparents)",
+      "James Nicholas Donnaven (Geoff's 2× great-grandfather)"
+    ],
+    "people_links": [
+      {
+        "id": "john_donovan_margaret_manning",
+        "name": "John & Margt. Donovan",
+        "kinship": "Geoff’s 2× great-grandparents",
+        "branch": "paternal"
+      },
+      {
+        "id": "james_nicholas_donnaven",
+        "name": "James Nicholas Donnaven",
+        "kinship": "Geoff's 2× great-grandfather",
+        "branch": "paternal"
+      }
+    ],
+    "summary": "Historic Catholic mother church of Manchester where John Donovan & Margaret (formerly Manning) baptised inventor Nicholas Donovan / James Nicholas Donnaven on 11 May 1851 (born 6 May 1851, p. 89 entry 2) and sister Margaret in September 1848.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.4926,-2.2387",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Lancashire OPC (St Chad Cheetham RC Baptisms 1847–1856, p. 19 & p. 89)",
+    "audit_note": "St Chad's RC Church, Cheetham Hill Road M8 8GG"
   }
 ];
