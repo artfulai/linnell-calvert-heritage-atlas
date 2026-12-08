@@ -70,7 +70,7 @@ window.HERITAGE_STORIES = {
         "heading": "From Perthshire’s Abbeys to Durham’s Catholic Hills",
         "branch": "maternal",
         "paragraphs": [
-          "One of the warmest twists uncovered by the records is why a Scottish Ogilvie girl ended up marrying a Durham bootmaker at St Michael’s Catholic Church, Esh Laude in 1875. When [[david_aitken_ogilvie|David Aitken Ogilvie]] died suddenly in Blairgowrie in May 1853 aged forty-one (leaving £217 1s. 1d.), his Durham-born widow [[mary_caselaw|Mary Caselaw]] ran an inn on Bridge Lane, Blairgowrie, while young [[sarah_livingston_ogilvie|Sarah]] and sister [[jessie_ogilvie_1850|Jessie]] were lovingly sheltered in Coupar Angus by widowed [[aunt_janet_hovell|Aunt Janet Hovell]] on the very street where their grandmother [[christian_donaldson|Christina Ogilvie]] had lived.",
+          "One of the warmest revelations uncovered by the records is why a Scottish Ogilvie girl ended up marrying a Durham bootmaker at St Michael’s Catholic Church, Esh Laude in 1875. When [[david_aitken_ogilvie|David Aitken Ogilvie]] died suddenly in Blairgowrie in May 1853 aged forty-one (leaving £217 1s. 1d.), his Durham-born widow [[mary_caselaw|Mary Caselaw]] ran an inn on Bridge Lane, Blairgowrie, while young [[sarah_livingston_ogilvie|Sarah]] and sister [[jessie_ogilvie_1850|Jessie]] were lovingly sheltered in Coupar Angus by widowed [[aunt_janet_hovell|Aunt Janet Hovell]] on the very street where their grandmother [[christian_donaldson|Christina Ogilvie]] had lived.",
           "As a young woman, Sarah journeyed south to her mother Mary Caselaw’s own childhood village of Esh Laude — marrying [[anthony_macklam|Anthony Macklam]] at the exact chapel where her mother had been baptised fifty-five years earlier, and raising seven children including Tessa’s grandfather [[james_macklam|James Macklam]] and [[edwin_ogilvie_macklam|Edwin Ogilvie Macklam]]."
         ],
         "media": [
@@ -358,12 +358,12 @@ window.HERITAGE_STORIES = {
         ]
       },
       {
-        "heading": "11. Adolf Hitler’s 16th Bavarian Regiment on the Western Front (1915–1918) & Pioneer Frank Kay’s Gas-Blinded Postcard",
+        "heading": "11. The Western Front Intersections (1915–1918): Loos, Arras & Pioneer Frank Kay’s Gas-Blinded Postcard",
         "badge": "World History Collision · Arras, Vermelles & Special Brigade RE",
         "branch": "both",
         "paragraphs": [
           "Two great-uncles on opposite halves of the tree fought directly across from Corporal <strong>Adolf Hitler’s 16th Bavarian Reserve Infantry Regiment (‘List Regiment’)</strong>. In March 1917 Hitler rejoined the regiment as a headquarters dispatch runner right ahead of the <strong>Battle of Arras (April–May 1917, Vimy / Monchy-le-Preux sector)</strong> — the exact offensive in which Tessa’s great-uncle [[alfred_joseph_macklam|Pte. Alfred Joseph Macklam]] went over the top in Easter Monday snow on <strong>9 April 1917</strong> and fell at Tilloy-lès-Mofflaines (2.5 miles west of Monchy-le-Preux). A year earlier in the winter of 1915–16, Geoff’s great-uncle [[harry_blythe_loughton|Pte. Harry Blythe Loughton]] (8th KOSB) held the Loos–Vermelles trenches barely 6–8 miles south of the 16th Bavarian’s Fromelles / Fournes / Aubers sector.",
-          "What about Geoff’s [[frank_kay_uncle_frank|Uncle Frank Kay]] (Pioneer 334895, <strong>Royal Engineers Special Brigade — the British ‘Chemists’ Battalion’</strong>)? Could Frank have been involved in the British mustard-gas attack that temporarily blinded Hitler near Wervik on 13–14 October 1918? The primary records settle the question cleanly: Frank’s newly recovered <strong>10 August 1918 hospital postcard from France</strong> (<em>‘I am still getting on alright but still I cannot see... expecting to come to Blighty’</em>) proves Frank himself had already been blinded by gas and evacuated home to England <strong>two full months before</strong> Hitler was hit — though Frank’s own Special Brigade ran gas operations across that very front."
+          "Meanwhile, Geoff’s [[frank_kay_uncle_frank|Uncle Frank Kay]] (Pioneer 334895, <strong>Royal Engineers Special Brigade — the British ‘Chemists’ Battalion’</strong>) served in active chemical-warfare operations on the Western Front until he was severely gassed in summer 1918. His recovered <strong>10 August 1918 hospital postcard from France</strong> (<em>‘I am still getting on alright but still I cannot see... expecting to come to Blighty’</em>) and father [[alfred_hilton_kay|Alfred]]’s 11 August 1918 letter from Longbridge P.O.W. Camp document his evacuation through a Canadian Hospital in France home to England."
         ],
         "media": [
           {

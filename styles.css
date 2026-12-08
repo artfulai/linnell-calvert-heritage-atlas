@@ -541,8 +541,8 @@ body {
 .center-cartouche {
   position: absolute;
   transform: translate(-50%, -50%);
-  width: 310px;
-  padding: 18px 20px 16px;
+  width: 360px;
+  padding: 16px 16px 14px;
   text-align: center;
   background: radial-gradient(ellipse at 50% 35%, #fffef9 0%, #f7ebd0 100%);
   border: 2.2px solid var(--gold);
@@ -562,15 +562,25 @@ body {
 
 .center-couple {
   display: flex;
-  align-items: center;
+  align-items: stretch;
   justify-content: center;
   gap: 8px;
-  margin: 4px 0 8px;
+  margin: 4px 0 10px;
+}
+
+.center-spouse-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 7px;
+  min-width: 0;
 }
 
 .center-spouse {
-  flex: 1;
-  padding: 6px 8px;
+  width: 100%;
+  padding: 5px 6px;
   border-radius: 6px;
   cursor: pointer;
   transition: background 0.15s ease;
@@ -594,10 +604,53 @@ body {
   margin-top: 2px;
 }
 .center-amp {
+  align-self: center;
   font-family: 'Cormorant Garamond', serif;
   font-size: 24px;
   font-style: italic;
   color: var(--gold);
+  margin-bottom: 24px;
+}
+
+.center-book-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  width: 100%;
+  padding: 5px 8px;
+  border-radius: 999px;
+  font-family: 'Cinzel', serif;
+  font-size: 9.4px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(36, 25, 16, 0.16);
+  transition: transform 0.14s ease, box-shadow 0.14s ease, filter 0.14s ease;
+}
+.center-book-btn .book-icon {
+  font-size: 11px;
+  line-height: 1;
+}
+.center-book-btn.book-pat {
+  background: linear-gradient(180deg, #255d48 0%, #194232 100%);
+  color: #fbf4e4;
+  border: 1px solid #d4b67c;
+}
+.center-book-btn.book-mat {
+  background: linear-gradient(180deg, #8e2d31 0%, #6b1d20 100%);
+  color: #fbf4e4;
+  border: 1px solid #d4b67c;
+}
+.center-book-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(36, 25, 16, 0.24);
+  filter: brightness(1.08);
+}
+.center-book-btn:active {
+  transform: translateY(0);
 }
 
 .center-children {

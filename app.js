@@ -486,7 +486,7 @@
     });
     svgLines.appendChild(svgFrag);
 
-    // 4. Render Center Cartouche: Geoffrey & Tessa (noting Kristian & Philip)
+    // 4. Render Center Cartouche: Geoffrey & Tessa (with heirloom PDF book buttons beneath Dad & Mum)
     const center = document.createElement('div');
     center.className = 'center-cartouche';
     center.style.left = `${CX}px`;
@@ -494,14 +494,24 @@
     center.innerHTML = `
       <div class="center-kicker">The Heart of the Tree</div>
       <div class="center-couple">
-        <div class="center-spouse" data-pid="geoffrey_frank_linnell">
-          <span class="sp-name">Geoffrey Frank Linnell</span>
-          <span class="sp-dates">b. 19 March 1944</span>
+        <div class="center-spouse-col">
+          <div class="center-spouse" data-pid="geoffrey_frank_linnell">
+            <span class="sp-name">Geoffrey Frank Linnell</span>
+            <span class="sp-dates">b. 19 March 1944</span>
+          </div>
+          <a class="center-book-btn book-pat" href="books/The_Linnells.pdf" target="_blank" rel="noopener" draggable="false" title="Open or download The Linnells illustrated family history book (PDF)">
+            <span class="book-icon" aria-hidden="true">&#128214;</span><span>The Linnells (PDF)</span>
+          </a>
         </div>
         <div class="center-amp">&amp;</div>
-        <div class="center-spouse" data-pid="tessa_mary_calvert">
-          <span class="sp-name">Tessa Mary Ogilvie Calvert</span>
-          <span class="sp-dates">b. 20 March 1944</span>
+        <div class="center-spouse-col">
+          <div class="center-spouse" data-pid="tessa_mary_calvert">
+            <span class="sp-name">Tessa Mary Ogilvie Calvert</span>
+            <span class="sp-dates">b. 20 March 1944</span>
+          </div>
+          <a class="center-book-btn book-mat" href="books/The_Calverts.pdf" target="_blank" rel="noopener" draggable="false" title="Open or download The Calverts illustrated family history book (PDF)">
+            <span class="book-icon" aria-hidden="true">&#128214;</span><span>The Calverts (PDF)</span>
+          </a>
         </div>
       </div>
       <div class="center-children">Parents of <strong>Kristian</strong> &amp; <strong>Philip</strong></div>
@@ -514,6 +524,18 @@
         if (performance.now() < suppressClickUntil) return;
         e.stopPropagation();
         openPerson(pid, true);
+      });
+    });
+
+    center.querySelectorAll('.center-book-btn').forEach(btn => {
+      btn.addEventListener('mousedown', (e) => e.stopPropagation());
+      btn.addEventListener('touchstart', (e) => e.stopPropagation(), { passive: true });
+      btn.addEventListener('click', (e) => {
+        if (performance.now() < suppressClickUntil) {
+          e.preventDefault();
+          return;
+        }
+        e.stopPropagation();
       });
     });
 
@@ -570,7 +592,7 @@
         id: 'ancient_linnell',
         kicker: 'Paternal · 1181–1654',
         title: "Geoff's Linnell Roots",
-        sub: "1198 Normandy Bessin vs. Lunel, France & Tudor Northants"
+        sub: "1198 Normandy Bessin, Farthingstone Knights & Tudor Northants"
       },
       {
         id: 'ancient_calvert',
@@ -580,9 +602,9 @@
       },
       {
         id: 'ancient_sowerby_ogilvie_macklam',
-        kicker: 'Maternal · 1086–1777',
+        kicker: 'Maternal · 1086–1844',
         title: "Tessa's Ogilvie · Sowerby · Macklam Roots",
-        sub: "Temple Sowerby Templars, Battle of Arbroath (1446) & Killaghy Castle"
+        sub: "Temple Sowerby Templars, Battle of Arbroath (1446) & Doonane, Laois"
       },
       {
         id: 'ancient_paternal_allied',

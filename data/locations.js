@@ -1641,7 +1641,7 @@ window.HERITAGE_LOCATIONS = [
       "Catherine Rider (St Winnow Calvert matriarch)",
       "Mary Bennell (St Winnow collateral)"
     ],
-    "summary": "Grade I riverside parish on the east bank of the River Fowey; confirmed birthplace of geologist John Calvert and home of Blakean printmaker Edward Calvert's family [POSSIBLE / UNVERIFIED kinship].",
+    "summary": "Grade I riverside parish on the east bank of the River Fowey; confirmed birthplace of geologist John Calvert and home of Blakean printmaker Edward Calvert.",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.38234,-4.65228",
     "precision": "village",
     "confidence": "[CONFIRMED]",
@@ -2495,7 +2495,7 @@ window.HERITAGE_LOCATIONS = [
       "Tudor Whitmells (1531–1653) (Geoff's 1500s–1600s Crick forebears)",
       "Abraham Linnell (Geoff's 1700s Linnell kin)"
     ],
-    "summary": "South-west Northamptonshire village of the only other Elisha Linnell in the 1777 Militia Lists (yeoman farmer and parish thirdborough), prime father/uncle candidate for Elisha Linnell Sr. [LIKELY / STRONG LEAD].",
+    "summary": "South-west Northamptonshire village of the only other Elisha Linnell in the 1777 Militia Lists (yeoman farmer and parish thirdborough), prime father/uncle candidate for Elisha Linnell Sr..",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=52.16754,-1.11019",
     "precision": "village",
     "confidence": "[LIKELY / STRONG LEAD]",
@@ -5243,7 +5243,7 @@ window.HERITAGE_LOCATIONS = [
       "James Macklam (Tessa's grandfather)",
       "Mary ('Marie') Tobin (Tessa's grandmother)"
     ],
-    "summary": "Former Leeds municipal geriatric hospital (closed 1991; clock tower preserved on Castle Lodge Ave) lying inside Lower Agbrigg RD, where Mary's mother Marie Macklam almost certainly died in Q2 1952 [LIKELY / STRONG LEAD].",
+    "summary": "Former Leeds municipal geriatric hospital (closed 1991; clock tower preserved on Castle Lodge Ave) lying inside Lower Agbrigg RD, where Mary's mother Marie Macklam almost certainly died in Q2 1952.",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.75620,-1.49910",
     "precision": "building",
     "confidence": "[LIKELY / STRONG LEAD]",
@@ -6395,7 +6395,7 @@ window.HERITAGE_LOCATIONS = [
     "people": [
       "Gordon Roland Calvert (Tessa's uncle)"
     ],
-    "summary": "Botany Street, Waterloo specialist satellite of Sydney Technical College where 'Gordon R. Calvert' passed Stage III (Grade A) Tanning & Leather Dressing in January 1934 [LIKELY / STRONG LEAD].",
+    "summary": "Botany Street, Waterloo specialist satellite of Sydney Technical College where 'Gordon R. Calvert' passed Stage III (Grade A) Tanning & Leather Dressing in January 1934.",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-33.89950,151.20520",
     "precision": "building",
     "confidence": "[LIKELY / STRONG LEAD]",
@@ -6613,7 +6613,7 @@ window.HERITAGE_LOCATIONS = [
       "Edward Linnell (1803) (Geoff's 4× great-uncles & aunt)",
       "John Linnell (1793) (Geoff's 4× great-uncles & aunt)"
     ],
-    "summary": "South Island port to which Daventry-born Mary Ann Faulkner (daughter of Catherine Faulkner, likely Elisha Linnell Sr.'s daughter Catherine) emigrated aboard Emma Colvin in 1856 [LIKELY / STRONG LEAD].",
+    "summary": "South Island port to which Daventry-born Mary Ann Faulkner (daughter of Catherine Faulkner, likely Elisha Linnell Sr.'s daughter Catherine) emigrated aboard Emma Colvin in 1856.",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-41.27080,173.28390",
     "precision": "city",
     "confidence": "[LIKELY / STRONG LEAD]",
@@ -6677,7 +6677,7 @@ window.HERITAGE_LOCATIONS = [
     "people": [
       "WOII Roy Austin Sowerby (PNG) (Tessa's 1st cousin once removed)"
     ],
-    "summary": "Volcanic harbour town in East New Britain where Roy Austin Sowerby won the 1953 Easter Open Golf championship [LIKELY / STRONG LEAD].",
+    "summary": "Volcanic harbour town in East New Britain where Roy Austin Sowerby won the 1953 Easter Open Golf championship.",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-4.19846,152.17283",
     "precision": "city",
     "confidence": "[LIKELY / STRONG LEAD]",
@@ -6759,7 +6759,7 @@ window.HERITAGE_LOCATIONS = [
     "people": [
       "John Calvert (Tessa's Calvert circle patriarch)"
     ],
-    "summary": "Ivy League university whose mineralogical collections received rare specimens from John Calvert's 1938 Museum House dispersal — marketed in America under 'Lord Baltimore Collection' dealer labels.",
+    "summary": "Ivy League university whose mineralogical collections acquired rare specimens from John Calvert's 1938 Museum House dispersal.",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.34530,-74.65610",
     "precision": "building",
     "confidence": "[CONFIRMED]",
@@ -6770,63 +6770,6 @@ window.HERITAGE_LOCATIONS = [
         "id": "john_calvert",
         "name": "John Calvert",
         "kinship": "Tessa's Calvert circle patriarch",
-        "branch": "maternal"
-      }
-    ],
-    "branch": "maternal"
-  },
-  {
-    "id": "amr_barnstable_ma",
-    "name": "Barnstable, Massachusetts (1638 Robert Linnell Puritan Settlement), USA",
-    "region": "The Americas",
-    "lat": 41.7,
-    "lon": -70.3,
-    "people": [
-      "Ancient Linnell (de Lunel) (Geoff's medieval surname roots (1181))",
-      "Tudor Linnells (1520–1654) (Geoff's 1500s–1600s forebears)"
-    ],
-    "summary": "Cape Cod settlement co-founded in 1639 by 1638 Puritan emigrant Robert Linnell, almost certainly originating within ten miles of Daventry and Whilton in Northamptonshire [POSSIBLE / UNVERIFIED direct kinship].",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=41.70000,-70.30000",
-    "precision": "city",
-    "confidence": "[POSSIBLE / UNVERIFIED]",
-    "verification_source": "Wikipedia Barnstable + OSM Reverse-Verified Village of Barnstable, MA 02630 (on land)",
-    "canonical_url": "https://en.wikipedia.org/wiki/Barnstable,_Massachusetts",
-    "people_links": [
-      {
-        "id": "ancient_linnell",
-        "name": "Ancient Linnell (de Lunel)",
-        "kinship": "Geoff's medieval surname roots (1181)",
-        "branch": "ancient"
-      },
-      {
-        "id": "tudor_linnells_1520",
-        "name": "Tudor Linnells (1520–1654)",
-        "kinship": "Geoff's 1500s–1600s forebears",
-        "branch": "paternal"
-      }
-    ],
-    "branch": "both"
-  },
-  {
-    "id": "amr_los_angelos_siuna",
-    "name": "Siuna / La Luz y Los Angelos Gold Mine District (Possible Match for 1892 'Los Angelos Gold Mines'), Nicaragua",
-    "region": "The Americas",
-    "lat": 13.7333,
-    "lon": -84.7772,
-    "people": [
-      "John Frederick Calvert (Tessa's 2× great-uncle (m.))"
-    ],
-    "summary": "Candidate match for the 'Los Angelos Gold Mines, South America' cited in Grace Calvert's April 1892 Morning Advertiser death notice: the Prinzapolka/Siuna goldfield (discovered 1891, listed in Pan American Union records as 'Los Angelos') — exact South/Central American mine remains unproven [POSSIBLE / UNVERIFIED].",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.73330,-84.77720",
-    "precision": "village",
-    "confidence": "[POSSIBLE / UNVERIFIED]",
-    "verification_source": "OSM Reverse-Verified Siuna, Costa Caribe Norte, Nicaragua (on land); provenance unproven",
-    "canonical_url": "https://en.wikipedia.org/wiki/Siuna",
-    "people_links": [
-      {
-        "id": "john_frederick_calvert",
-        "name": "John Frederick Calvert",
-        "kinship": "Tessa's 2× great-uncle (m.)",
         "branch": "maternal"
       }
     ],
@@ -15024,7 +14967,7 @@ window.HERITAGE_LOCATIONS = [
       "Eliza Ann Curnock (Geoff's 1st cousin 3× removed (Hilton Kay's maternal first cousin))",
       "Mary Curnock (Epping) (Curnock family kin)"
     ],
-    "summary": "Epping residence (Telephone: 7 Epping, near St John's & Hartland Road) of widowed executrix Mary Emma (Leslie) Curnock (wife of dental surgeon George Dennis Curnock & mother of Dr. Dennis Reginald Curnock), whence she wrote on 12 August 1920 enclosing Alfred Hilton Kay's £25 7s. 2d. legacy cheque and offering to return Cousin Eliza Ann Curnock's Electro-Silver Tea Tray to Eliza Ann Kay [CONFIRMED].",
+    "summary": "Epping residence (Telephone: 7 Epping, near St John's & Hartland Road) of widowed executrix Mary Emma (Leslie) Curnock (wife of dental surgeon George Dennis Curnock & mother of Dr. Dennis Reginald Curnock), whence she wrote on 12 August 1920 enclosing Alfred Hilton Kay's £25 7s. 2d. legacy cheque and offering to return Cousin Eliza Ann Curnock's Electro-Silver Tea Tray to Eliza Ann Kay.",
     "image": "photos/clippings/handbag5_1920_epping_envelope.jpg",
     "branch": "paternal",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.6989,0.1118",
@@ -22678,7 +22621,7 @@ window.HERITAGE_LOCATIONS = [
         "branch": "maternal"
       }
     ],
-    "summary": "Founded in Taiyuan in 1901–02 with Boxer indemnity funds to foster modern education rather than vengeance, right in Rev. Arthur Sowerby's 40-year Shanxi mission station.",
+    "summary": "Founded in Taiyuan in 1901–02 as one of China's earliest modern universities, at the heart of Rev. Arthur Sowerby's forty-year Shanxi ministry and the Sowerby family's educational legacy.",
     "precision": "rooftop",
     "confidence": "[CONFIRMED]",
     "verified_by": "Nominatim (Shanxi University, Taiyuan)",
@@ -22754,7 +22697,7 @@ window.HERITAGE_LOCATIONS = [
     "confidence": "[CONFIRMED]",
     "verification_source": "OSM Nominatim (Doonane, Co. Laois) + 1901/1911 Censuses (RG13/4671 & RG14PN29904)",
     "canonical_url": "",
-    "audit_note": "Replaces generic Tipperary surname legend pin with Edward Tobin's verified 1911 Irish birthplace",
+    "audit_note": "Doonane, County Laois — Edward Tobin's verified 1911 Census Irish birthplace",
     "branch": "both",
     "people": [
       "Ancient Sowerby · Ogilvie · Macklam (Tessa's ancient allied clans)",
