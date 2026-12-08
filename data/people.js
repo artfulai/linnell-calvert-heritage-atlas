@@ -4613,6 +4613,14 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/handbag19_dublin_franco_art_back.jpg",
         "caption": "HANDBAG DOSE 19 (c.1917–1919) · Five-branch Dublin studio reverse of Harry Cowan's The Franco Art Co., Grafton Studios (111 Grafton St., 85 Talbot St., 11 Lower Camden St., 39 Mary St., & 46 Harrington St., Dublin)."
+      },
+      {
+        "src": "photos/portraits/hb2_1880_oberg_77_oldham_st_front.jpg",
+        "caption": "BEST GUESS CANDIDATE (c.1876–1884 · HANDBAG #2 WAVE 1 · L. OBERG, 77 OLDHAM ST., MANCHESTER): Vivid chrome-yellow Manchester carte-de-visite of a seated bearded gentleman (~30–42) in a dark three-piece suit, pocket-watch chain, and pinky ring, photographed at 77 Oldham Street — literally one block from James Nicholas Donnaven's 52 Lever Street steam sawing mills (and the exact studio later taken over by C. Duval where daughter Ada Maud sat in 1890!). Leading candidate: James Nicholas Donnaven (b. 1851, aged 27–33 in 1878–84); secondary Manchester candidates: brother-in-law John Gustavus Smith (b. 1842) or Hilton Kay (1816–1887)."
+      },
+      {
+        "src": "photos/clippings/hb2_1880_oberg_77_oldham_st_back.jpg",
+        "caption": "REVERSE OF L. OBERG CDV (NEG. 6824): Ornate red-on-chrome-yellow scroll backstamp 'FROM THE PHOTOGRAPHIC STUDIO OF L. Oberg, 77, Oldham Street, MANCHESTER. NEGATIVES KEPT — COPIES CAN ALWAYS BE HAD.'"
       }
     ],
     "locations": [
@@ -4629,14 +4637,17 @@ window.HERITAGE_PEOPLE = [
       "nth_ardwick_cemetery_mcr",
       "nth_ormskirk_sawmill",
       "nth_st_chad_cheetham_donovan",
-      "nth_manchester_cathedral_collegiate"
+      "nth_manchester_cathedral_collegiate",
+      "nth_19_paget_st_queens_park_manchester",
+      "nth_77_oldham_st_manchester_oberg_duval"
     ],
     "bio": [
       "Geoffrey Linnell's hunch that his maternal grandmother was a Donovan proved 100% right — hidden behind the Victorian spelling DONNAVEN! Married to Elizabeth Smith at Manchester Cathedral (Q4 1867), inventive machinist James Nicholas Donnaven was living at Northumberland Square, Dublin at the fever pitch of 1876's 'Rinkomania' craze when the Crown granted him UK Patent No. 1701 for 'improvements in the construction of roller skates' (London Gazette, 5 May 1876).",
       "Returning to Manchester, he operated the City Sawing, Plane, and Moulding Mills at 52 Lever Street with American partner Edward Kirk Chamberlin (1877–79), kept 'The George' beerhouse at 15 George Leigh Street, Ancoats in 1881, and by 1886 promoted 'The Simplex Tap' — an automatic beer-measuring bar tap from 16 Wilkinson Street! His children were [[eliza_ann_donnaven|Eliza Ann]], Ada Maud (whose son married in Sierra Leone!), and Slough factory founder [[albert_nicholas_donovan|Albert Nicholas Donovan]].",
       "1879 TIMBER DISSOLUTION & 1884 MANCHESTER CLUB VENTURE: Findmypast Newspapers add two new business records: dissolution of his Manchester timber-merchant partnership 'J. N. Donnaven and L. R. Chamberlin' (York Herald, 8 Feb 1879, p. 7) and his subscription as wood merchant/machinist to a Manchester social club company (Financial News, 10 May 1884; Manchester Courier, 12 May 1884).",
       "COMPLETE BIRTH-TO-GRAVE RECONSTRUCTION (1851–1907): Born Q2 1851 Manchester (20/708, MMN Mannon); wed [[elizabeth_smith_donnaven|Elizabeth Smith]] on Christmas Day 1867 (Manchester 8D/435). The 1871 Census (40 Henry St, Ancoats, RG10/4028) records him (as 'Michael Donaven', 20, Machine Joiner) with Elizabeth, widowed needlewoman mother-in-law [[mary_ann_smith_ancoats|Mary Ann Smith]], and daughters Eliza Ann & Florence. By April 1876 he lived at Northumberland Square, Dublin, filing Roller Skate Patent #1701 (The Engineer, 19 May 1876, p. 383) just as 8-month-old son [[charles_albert_donnaven_1875|Charles Albert]] died in Dublin North (bur. 23 Mar 1876 Ardwick Cemetery, Manchester). Returning to Manchester (timber/Ormskirk sawmill partner 1877–79), he marketed his automatic beer-measuring 'SIMPLEX TAP' from 15 Wilkinson Street, Rochdale Road (Empire News, 25 Apr 1886, p. 8). Moved to Blucher Street, Birmingham by 1891 (where Elizabeth died Q2 1891 aged 39), then to Everton, Liverpool (57 Phoebe Ann St) with 2nd wife [[edith_alice_walker_donovan|Edith Alice Walker]] and four more children, dying Q1 1907 West Derby aged 56 (8B/340).",
-      "HANDBAG DOSE 18 & ST CHAD CHEETHAM RC BAPTISM (1851–1886): Winifred Kay's handbag preserved his original Christmas Day 1867 Manchester Cathedral marriage certificate ('Nicholas Donnavan, Bachelor, and Elizabeth Smith, Spinster, 25 December 1867, by Rev. J. Troutbeck M.A., Minor Canon'). Lancashire OPC original registers simultaneously unlocked his exact birth and Catholic baptism at St Chad's, Cheetham — born 6 May 1851, baptised 11 May 1851 as 'Nicholas Donovan', son of [[john_donovan_margaret_manning|John Donovan & Margaret (formerly Manning)]] (godparents Pat. Donovan & Margaret Sullivan) — plus three St Paul, Manchester baptisms tracing his Manchester career: Machine Joiner at 32 Henry St (Florence, bp. 29 Jan 1871), Timber Merchant at 30 Henry St ([[albert_nicholas_donovan|Albert Nicholas]], b. 1 Jun 1877, bp. 28 Apr 1878), and Publican at The Crown, Oldham Road (James Herbert, b. 15 Aug, bp. 31 Oct 1886)!"
+      "HANDBAG DOSE 18 & ST CHAD CHEETHAM RC BAPTISM (1851–1886): Winifred Kay's handbag preserved his original Christmas Day 1867 Manchester Cathedral marriage certificate ('Nicholas Donnavan, Bachelor, and Elizabeth Smith, Spinster, 25 December 1867, by Rev. J. Troutbeck M.A., Minor Canon'). Lancashire OPC original registers simultaneously unlocked his exact birth and Catholic baptism at St Chad's, Cheetham — born 6 May 1851, baptised 11 May 1851 as 'Nicholas Donovan', son of [[john_donovan_margaret_manning|John Donovan & Margaret (formerly Manning)]] (godparents Pat. Donovan & Margaret Sullivan) — plus three St Paul, Manchester baptisms tracing his Manchester career: Machine Joiner at 32 Henry St (Florence, bp. 29 Jan 1871), Timber Merchant at 30 Henry St ([[albert_nicholas_donovan|Albert Nicholas]], b. 1 Jun 1877, bp. 28 Apr 1878), and Publican at The Crown, Oldham Road (James Herbert, b. 15 Aug, bp. 31 Oct 1886)!",
+      "HANDBAG #2 DISCOVERIES — 19 PAGET STREET (1890), TWO MORE CHILDREN & THE 77 OLDHAM STREET PORTRAIT: Daughter [[ada_maud_donnaven_gallagher|Ada Maud Donnaven]]'s 7 March 1890 letter reveals a brand-new Manchester family residence at 19 Paget Street, Queen's Park, Collyhurst, showing 'Dad' living at home with 'Mamma' ([[elizabeth_smith_donnaven|Elizabeth Smith Donnaven]]) — correcting a neighbourhood rumour during the 1889–90 Russian Flu epidemic — alongside five younger children alive in March 1890: newly revealed siblings Ivy and Bertie ('getting quite a man he is as rough as anybody he gets the model of poor Pater Gee both in ways and build'), plus [[lily_smith_donnaven_clay|Lilly]] (top of her class), [[florence_hill_donnaven_parkinson|Flossie]], and [[albert_nicholas_donovan|Albert]]. Handbag #2 also yielded a striking chrome-yellow carte-de-visite (Neg. 6824) by L. Oberg of 77 Oldham Street, Manchester (c.1876–1884) — taken a single street from James Nicholas's 52 Lever Street steam sawing mills and the exact studio later operated by C. Duval where Ada Maud had her portraits taken — standing as the strongest candidate portrait of the inventor in his prime."
     ],
     "parents": [
       "john_donovan_margaret_manning"
@@ -5148,6 +5159,22 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/handbag18_1919_alfred_kay_inside_envelope_appeal.jpg",
         "caption": "ALFRED HILTON KAY'S OWN HANDWRITING (LATE 1919 / EARLY 1920) · Draft protest letter to the Pensions Committee (\"Ref No Z/R.D.C./1067, Sec 3.\") written inside a torn-open envelope addressed to Mrs Kay at 20 Attleborough Road, Nuneaton."
+      },
+      {
+        "src": "photos/clippings/hb2_1906_curnock_churchill_p2.jpg",
+        "caption": "HANDBAG #2 WAVE 1 (11 JANUARY 1906 · PAGE 2): Cousin E. A. Curnock writes from Ryecroft, Buxton hoping 'if Alfred can get regular employment as well things will be easier for you' and enclosing her Postal Order ('cheque' crossed out to 'P.O.')."
+      },
+      {
+        "src": "photos/clippings/hb2_1906_curnock_env_53_victoria.jpg",
+        "caption": "11 JANUARY 1906 ENVELOPE FRONT: Postmarked 'BUXTON 12:45 PM JA 11 [06]' addressed to 'Mrs. A. H. Kay, 53, Victoria Street, Nuneaton'."
+      },
+      {
+        "src": "photos/clippings/hb2_1906_curnock_env_back_same_day.jpg",
+        "caption": "11 JANUARY 1906 ENVELOPE BACK: Embossed 'THE \"PEVERIL\" Book, CASH STATIONERS' with same-day receiving stamp 'NUNEATON / 4.30 PM / JA 11 / 06' — 60 miles across the Peak District & Midlands delivered in just 3 hours 45 minutes!"
+      },
+      {
+        "src": "photos/clippings/hb2_1905_curnock_env_38_oaston.jpg",
+        "caption": "10 OCTOBER 1905 ENVELOPE: Edward VII 1d Buxton cover addressed to 'Mrs Alfred Kay — 38 Oaston Street, Nuneaton' during the autumn of 1905."
       }
     ],
     "locations": [
@@ -5182,7 +5209,8 @@ window.HERITAGE_PEOPLE = [
       "nth_st_wilfrids_grappenhall",
       "mid_84_lister_st_attleborough",
       "nth_111_linnett_st_clayton",
-      "nth_kirby_house_pennington_walk_retford"
+      "nth_kirby_house_pennington_walk_retford",
+      "nth_leyland_rubber_works_golden_hill"
     ],
     "bio": [
       "Born in Cheetham, Manchester to [[hilton_kay|Hilton Kay]] and Mary Ann Burch, Alfred began as a 17-year-old solicitor's clerk in Salford (1881) before managing works on Victoria Street, East Retford (likely the Northern Rubber Co., Victoria Works — continuing his father's rubber trade!).",
@@ -5204,7 +5232,8 @@ window.HERITAGE_PEOPLE = [
       "NEXT-MORNING SEQUEL LETTER FROM LONGBRIDGE P.O.W. CAMP (SUNDAY 11 AUGUST 1918 — WRITTEN ON A NOTE-PAPER WRAPPER): Dose 15 of [[winifred_kay|Winifred]]'s handbag recovers a SECOND handwritten pencil letter from Alfred — penned less than 24 hours after his Saturday 10 August letter, datelined 'Longbridge P of W Camp / Sunday 11th Aug/18' and mailed in a George V 1½d envelope postmarked Birmingham 12 AU[G 18] to 'Mrs Kay, 20 Attleboro Rd, Nuneaton'. Revealing he was guarding and escorting German prisoners of war at Longbridge P.O.W. Camp ('I have come off guard this morning, & am for escort duty to-morrow Monday all day so I don't get back until about 6 o'clock to-morrow night. I go on duty at 8 A.M... no one seems to care about you [at all] here, it is all duty'), Alfred rejoices that badly gassed son [[frank_kay_uncle_frank|Frank]] had reached a Canadian Hospital ('some of our men who have been there... say it is very likely in Boulogne & that he will soon be in England, it is a very good hospital'), runs out of paper and scribbles sideways across the printed 'Superfine Cream Laid Note Paper' packet cover ('Should be glad if only a card signed by him'), and closes tenderly about 16-year-old daughter [[mary_irene_kay|'Pol' (Mary Irene / Aunt Queen)]]: 'I suppose Pol will have come home by the time you get this letter, I hope she is not upset, she won't have the suspense to endure, as we have. Excuse paper, I must have a rest now, I have written this early hours to catch post, Love to all, Dad.'",
       "OLDEST PERSONAL LETTER IN THE HANDBAG (13 NOVEMBER 1879 — TO 15-YEAR-OLD ALFRED): Tucked inside Alfred's Ministry of National Service envelope survived a cherished one-page letter dated 'November 13th 1879' from his unmarried cousin [[eliza_ann_nuttall_curnock|Eliza A. Nuttall]] (later Mrs. Curnock), praising 15-year-old Alfred as he entered Manchester business life: 'My dear Alfred — I am very much pleased to see that you can write such a nice hand. I consider the letter I recd from you yesterday does you very great credit. I hope you will do well in business. Work hard, be steady, fear God & you will prosper. Accept love from Your affte. Cousin, Eliza A. Nuttall.' Alfred kept it for forty-five years until his death.",
       "COMPLETE 1919–1920 WWI DISABILITY PENSION FILE, BLUE EYES & PRIOR ROYAL WARWICKSHIRE REGIMENT SERVICE (HANDBAG DOSE 17): An entire Ministry of National Service OHMS envelope (5 Queen's Road, Coventry) preserved Alfred's complete post-war military pension dossier (Ref Z/R.D.C./1067, Identity Certificate S.F.L. 26813), unlocking his full four-stage WWI career: (1) Former service in the Royal Warwickshire Regiment (confirmed by Burton Court's 13 June 1919 Form 104c requesting a certified copy of his discharge relating to 'your former service in the Warwick Regt.' — matching the 1914–16 Supernumerary Protection Companies amalgamated into the RDC in March 1916, AND strongly identifying Dose 3's Horace Dudley Nuneaton portrait of a blue-eyed, moustached ~50-year-old soldier in Royal Warwickshire antelope cap badge as Alfred himself!); (2) 253rd Company RDC at Larkhill (1917); (3) 260th Company RDC ('Late of Royal Defence Corp 260 Coy', Form 105 A, 31 Mar 1919) at Longbridge P.O.W. Camp (1918); and (4) Medical Board examination on 25 January 1919 and discharge with a Temporary Allowance Pension of 6/10d. a week from 26 February 1919 (first lump sum £3 1s. 6d. on 23 Apr 1919) for himself and 'One' child (13-year-old [[winifred_kay|Winifred]]). Certificate of Identity I.C. 5 records his physical description ('Eyes: Blue · Age: 54 years'), and its inside grid carries 18 consecutive weekly Post Office ink stamps (30 Apr – 22 Aug 1919: first at Attleborough, then 17 weekly Wednesdays at Lister Street Post Office, Nuneaton). On 24 September 1919 Burton Court revised his weekly pension to a final £35 Gratuity (disablement assessed under 20%), formally reiterated on 29 January 1920 after Alfred queried the cutoff on 5 January 1920.",
-      "HANDBAG DOSE 18 — HARRY PARKER'S 4 MARCH 1898 RETFORD WELCOME LETTER & ALFRED'S HANDWRITTEN WWI PENSION PROTEST INSIDE AN ENVELOPE: Two deeply personal manuscripts from [[winifred_kay|Winifred]]'s handbag illuminate pivotal moments in Alfred's life. First, postmarked 'RETFORD 9 PM MR 4 [98]' (Queen Victoria 1d lilac stamp) — mailed the very same evening Francis Pegler typed Alfred's 4 March 1898 Northern Rubber Co. job offer — Retford friend Harry Parker of Kirby House, Pennington Walk wrote to 'Mr. A. Kay, 111 Linnett Street, Clayton, Manchester' (pinpointing the exact Manchester house number!): 'I have had several little chats to Mr Pegler about you. I am glad you have decided to come. I write especially to tell you that empty houses are scarce here at present. Do not bother about that. You can put up here for a few days until you have looked around, if you like. This also applies to Mrs Kay if she comes with you at first... I offer this in friendship's name, not from any selfish motive... If you let me know time and date that you are likely to arrive at Retford I will try and meet you.' Second, torn open from an old envelope addressed to 'Mrs Kay, 20 Attleboro Rd, Nuneaton, Warwickshire' (George V 1d red stamp), Alfred's own handwritten draft appeal ('To The Pen Com. / Ref No Z/R.D.C./1067, Sec 3.') is only the second surviving manuscript in his own hand, politely challenging the Ministry of Pensions' £35 gratuity cutoff: 'I have received your communication on A18/9 relating to the Gratuity award & note that this is in lieu of former awards. But I would point out that on my previous papers you state that I should have a medical examination before my pension ceased. & I should esteem it a favour if you will give me a full explanation as to whether my pension has finished & if so what is done with regard to the medical examination.'"
+      "HANDBAG DOSE 18 — HARRY PARKER'S 4 MARCH 1898 RETFORD WELCOME LETTER & ALFRED'S HANDWRITTEN WWI PENSION PROTEST INSIDE AN ENVELOPE: Two deeply personal manuscripts from [[winifred_kay|Winifred]]'s handbag illuminate pivotal moments in Alfred's life. First, postmarked 'RETFORD 9 PM MR 4 [98]' (Queen Victoria 1d lilac stamp) — mailed the very same evening Francis Pegler typed Alfred's 4 March 1898 Northern Rubber Co. job offer — Retford friend Harry Parker of Kirby House, Pennington Walk wrote to 'Mr. A. Kay, 111 Linnett Street, Clayton, Manchester' (pinpointing the exact Manchester house number!): 'I have had several little chats to Mr Pegler about you. I am glad you have decided to come. I write especially to tell you that empty houses are scarce here at present. Do not bother about that. You can put up here for a few days until you have looked around, if you like. This also applies to Mrs Kay if she comes with you at first... I offer this in friendship's name, not from any selfish motive... If you let me know time and date that you are likely to arrive at Retford I will try and meet you.' Second, torn open from an old envelope addressed to 'Mrs Kay, 20 Attleboro Rd, Nuneaton, Warwickshire' (George V 1d red stamp), Alfred's own handwritten draft appeal ('To The Pen Com. / Ref No Z/R.D.C./1067, Sec 3.') is only the second surviving manuscript in his own hand, politely challenging the Ministry of Pensions' £35 gratuity cutoff: 'I have received your communication on A18/9 relating to the Gratuity award & note that this is in lieu of former awards. But I would point out that on my previous papers you state that I should have a medical examination before my pension ceased. & I should esteem it a favour if you will give me a full explanation as to whether my pension has finished & if so what is done with regard to the medical examination.'",
+      "HANDBAG #2 DISCOVERIES — THE LEYLAND RUBBER LINK (1888–89) & BUXTON'S 1905–06 LIFELINE: Sister-in-law [[ada_maud_donnaven_gallagher|Ada Maud Donnaven]]'s 7 March 1890 Manchester letter reveals that [[eliza_ann_donnaven|Eliza Ann]] was commuting home to Manchester Victoria Station from Leyland — home of the expanding Leyland Rubber Company — immediately before sailing to New York to marry Alfred in October 1889, while Alfred's own portrait circulated back in Manchester ('Lizzie Brewton has seen Alf photo', even as Maud marvelled at having a brother-in-law she had never met!). Sixteen years later in Nuneaton, Cousin [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]]'s newly discovered Buxton covers trace Alfred's hard winter search for permanent work from 38 Oaston Street (10 October 1905) to 53 Victoria Street (11 January 1906 — delivered same-day in 3 hrs 45 mins), writing warmly: 'if Alfred can get regular employment as well things will be easier for you. I enclose the P.O. as usual with all good wishes.'"
     ],
     "parents": [
       "hilton_kay"
@@ -5355,6 +5384,26 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/handbag19_1917_frank_crawshawbooth_env.jpg",
         "caption": "HANDBAG DOSE 19 (20 NOV 1917) · George V 1d scarlet envelope from son Frank Kay at 918 Burnley Road, Crawshawbooth addressed to 'Mrs. E A Kay, 20 Attleboro Rd, Nuneaton', thanking her for her parcel and requesting collars, socks, and his white shirt."
+      },
+      {
+        "src": "photos/clippings/hb2_1890_maud_donnaven_p1.jpg",
+        "caption": "HANDBAG #2 WAVE 1 (7 MARCH 1890): Sixteen-year-old sister Ada Maud Donnaven's six-page transatlantic letter from 19 Paget Street, Queen's Park, Manchester to newlywed Eliza Ann ('Annie') Kay in New York — unlocking Eliza Ann's 1888–89 Leyland rubber-works chapter before sailing to America!"
+      },
+      {
+        "src": "photos/clippings/hb2_1905_curnock_env_38_oaston.jpg",
+        "caption": "HANDBAG #2 WAVE 1 (10 OCTOBER 1905): Edward VII 1d Buxton cover ('BUXTON 5:15 PM OC 10 [05]') from Cousin Eliza Ann Curnock addressed to 'Mrs Alfred Kay — 38 Oaston Street, Nuneaton' — pinning the Kays' autumn 1905 Nuneaton home two months before baby Winifred's birth."
+      },
+      {
+        "src": "photos/clippings/hb2_1906_curnock_churchill_p1.jpg",
+        "caption": "HANDBAG #2 WAVE 1 (11 JANUARY 1906 · PAGE 1): Cousin Eliza Ann Curnock writes from Ryecroft, Buxton (delivered to 53 Victoria Street, Nuneaton the very same afternoon in 3 hours 45 minutes!) — mentioning Winston Churchill's historic January 1906 North-West Manchester election campaign ('No! Esther did not hear Mr Churchill — it was a terrible day') and celebrating Eliza Ann's prospect of Monday work 33 days after Winifred's birth."
+      },
+      {
+        "src": "photos/portraits/hb2_1900_hinkins_retford_15july_front.jpg",
+        "caption": "HANDBAG #2 WAVE 1 (c.1898–1902 · A. HINKINS, EXCHANGE ST., RETFORD): Companion studio cabinet portrait from Alfred & Eliza Ann's Retford years showing a fair-haired mother looking tenderly down at a sleeping newborn girl beside a blonde elder sister in white hair bows — inscribed on the back 'She was born 15th July' (Retford family circle portrait preserved in Winifred Kay's second handbag)."
+      },
+      {
+        "src": "photos/clippings/hb2_1900_hinkins_retford_15july_back.jpg",
+        "caption": "REVERSE OF A. HINKINS RETFORD PORTRAIT: Crisp Victorian pencil inscription 'She was born 15th July' — recording the birth date of the sleeping baby girl photographed at A. Hinkins's Exchange Street studio during the Kays' 1898–1904 Retford years."
       }
     ],
     "locations": [
@@ -5372,7 +5421,9 @@ window.HERITAGE_PEOPLE = [
       "mid_116_carolgate_retford",
       "mid_38_oaston_rd_nuneaton",
       "mid_longbridge_austin_guard_1918",
-      "lon_caxton_house_westminster"
+      "lon_caxton_house_westminster",
+      "nth_leyland_rubber_works_golden_hill",
+      "nth_19_paget_st_queens_park_manchester"
     ],
     "bio": [
       "Born in Ancoats, Manchester (Q3 1868) to Dublin roller-skate inventor [[james_nicholas_donnaven|James Nicholas Donnaven]] and Elizabeth Smith, Eliza Ann grew up amidst sawmills, inventions, and 'The George' beerhouse before uniting with [[alfred_hilton_kay|Alfred Hilton Kay]] and raising seven bright, enterprising children (plus adopted son [[frederick_kay_uncle_fred|Fred]]) at 20 and 8 Attleborough Road, Nuneaton.",
@@ -5388,7 +5439,8 @@ window.HERITAGE_PEOPLE = [
       "SECRET VOCATION REVEALED — ELIZA ANN (DONNAVEN) KAY WAS A MIDWIFE (6 NOVEMBER 1911): Signed in her own hand on 14-year-old daughter [[beatrice_kay_cure|Beatrice]]'s 6 November 1911 Factory and Workshop Act 1901 birth-certificate requisition ('Medical examination for use in Factory', 20 Attleborough Rd, Nuneaton), Eliza Ann explicitly enters her own occupation as 'Midwife' — instantly illuminating TWO mysteries from the handbag at once: why she quietly kept the Edwardian 'How to Avoid Large Families' & 'A Food for Infants' pamphlet, and how Birmingham-born newborn [[frederick_kay_uncle_fred|Frederick ('Uncle Fred') Kay]] (b. Apr–May 1910) came to be informally adopted into her home! The form also pinpoints a new 1897 Manchester address where Beatrice was born on 24 February 1897: Linnet Street, Clayton, Manchester.",
       "CENTRAL MIDWIVES BOARD EXAM (3 OCTOBER 1910) & MATERNITY LYING-IN HOME AT 20 ATTLEBOROUGH ROAD: Dose 14 of [[winifred_kay|Winifred]]'s handbag recovers Eliza Ann's original Central Midwives Board receipt (No. 11908, Caxton House, Westminster, S.W., stamped 3 OCT 1910, signed G. W. Duncan, Secretary) acknowledging One Guinea (£1 1s. 0d.) 'being the Entrance Fee for the next Examination' — taken just six months after the Midwives Act 1902's 31 March 1910 statutory bar on uncertified practice! She passed: the 2 April 1911 Census (RG14/18464/0557/2) lists her at 20 Attleborough Road as 'Midwife' (with 7 children born, 7 living, 0 died), and her verbatim Midland Counties Tribune advertisements (22 Sept & 7 Oct 1911, p. 1) announce: 'MRS. KAY, Certificated Midwife (by examination). Terms 10s. 6d. Also open to receive patients at own home pending or during accouchement; terms reasonable.—20, Attleborough-rd., Nuneaton.' On 14 May 1915 the same paper praised 'Nurse Kay, of Attleborough-road' for rendering emergency aid at a street accident, and the 1921 Census still lists her practising as 'Midwife (Own Account)' — illuminating both her household's Edwardian 'How to Avoid Large Families' neo-Malthusian contraceptive booklet (J. Johnson, 530 Bordesley Green, Birmingham) and her standing in Attleborough.",
       "RETIREMENT OF HER MATERNITY PRACTICE (JANUARY 1924): Notices in the Midland Counties Tribune (11 Jan 1924, p. 1) and Nuneaton Chronicle (1 Feb 1924, p. 1) announce that 'Nurse Cooper is now carrying on the Maternity Practice of Nurse Kay at 109 Attleborough-road' — just three months before husband [[alfred_hilton_kay|Alfred]] died at Lister's Mills (where Nurse Cooper sent a funeral wreath).",
-      "1929 PROBATE GRANT & COMPLETE MANCHESTER SIBLING ROSTER: The 1929 Principal Probate Registry Calendar records: \"KAY Eliza Ann of 8 Attleborough-road Nuneaton Warwickshire widow died 13 January 1929; Administration (with Will) Birmingham 13 April [1929] to Marion Elizabeth Kay spinster. Effects £144 15s. 5d.\" — confirming both her final address at 8 Attleborough Road and that unmarried eldest daughter [[marion_kay_perry|Aunt Marion]] settled her estate. GRO Online also confirms all eight children born in Manchester to James Donnaven & Elizabeth Smith (MMN SMITH): Eliza Ann (Q3 1868), Florence (Q1 1871), Ada Maud (Q2 1873), Albert Nicholas (Q3 1877), infant Harry Stanley (Q2 1879 – Q1 1880), Florence Hill (Q2 1882), infant Bertha Ethel (Q2–Q3 1884), and James Herbert (Q3 1886)."
+      "1929 PROBATE GRANT & COMPLETE MANCHESTER SIBLING ROSTER: The 1929 Principal Probate Registry Calendar records: \"KAY Eliza Ann of 8 Attleborough-road Nuneaton Warwickshire widow died 13 January 1929; Administration (with Will) Birmingham 13 April [1929] to Marion Elizabeth Kay spinster. Effects £144 15s. 5d.\" — confirming both her final address at 8 Attleborough Road and that unmarried eldest daughter [[marion_kay_perry|Aunt Marion]] settled her estate. GRO Online also confirms all eight children born in Manchester to James Donnaven & Elizabeth Smith (MMN SMITH): Eliza Ann (Q3 1868), Florence (Q1 1871), Ada Maud (Q2 1873), Albert Nicholas (Q3 1877), infant Harry Stanley (Q2 1879 – Q1 1880), Florence Hill (Q2 1882), infant Bertha Ethel (Q2–Q3 1884), and James Herbert (Q3 1886).",
+      "HANDBAG #2 DISCOVERIES — LEYLAND RUBBER WORKS (1888–89), WINSTON CHURCHILL'S 1906 CAMPAIGN & THE RETFORD CIRCLE: A second treasured family handbag unlocked three fresh chapters of Eliza Ann's life. First, younger sister [[ada_maud_donnaven_gallagher|Ada Maud Donnaven]]'s six-page transatlantic letter of 7 March 1890 (from 19 Paget Street, Queen's Park, Manchester) reveals how Eliza Ann lived and worked at Leyland (where the Leyland Rubber Company was expanding its waterproof India-rubber spreading rooms in 1888–89 — the exact trade of her future husband [[alfred_hilton_kay|Alfred Hilton Kay]]!), with Maud longing to kiss her at Liverpool Dock 'as I used to at Victoria Station when you were coming from Leyland' while Ancoats gossips told Nelly Mogg she had married 'some Yankee'. Second, two newly discovered Buxton letters from devoted Cousin [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]] chart the Kays' early Nuneaton months: an Edward VII cover postmarked 10 October 1905 to 'Mrs Alfred Kay, 38 Oaston Street, Nuneaton' (two months before Winifred's birth), followed on 11 January 1906 — delivered from Buxton to 53 Victoria Street in 3 hours 45 minutes — by a letter enclosing her regular Postal Order, cheering Eliza Ann's 'prospect of work on Monday' barely five weeks after giving birth to Winifred, and noting that cousin [[sarah_esther_kay_1865|Esther]] had missed hearing 'Mr Churchill' speak on the eve of his 13 January 1906 Manchester election victory. Third, a luminous cabinet portrait by Retford photographer A. Hinkins (Exchange St., c.1898–1902, companion to the girl-with-flowers portrait from Handbag #1) depicts a mother, blonde elder sister, and newborn girl inscribed 'She was born 15th July' from the Kays' Retford circle."
     ],
     "parents": [
       "james_nicholas_donnaven"
@@ -5425,12 +5477,14 @@ window.HERITAGE_PEOPLE = [
       "se_slough_trading",
       "afr_freetown",
       "afr_kambia",
-      "se_9_ledgers_rd_slough"
+      "se_9_ledgers_rd_slough",
+      "nth_19_paget_st_queens_park_manchester"
     ],
     "bio": [
       "Younger brother of [[eliza_ann_donnaven|Eliza Ann]], Albert standardized the surname to DONOVAN and carried on his father [[james_nicholas_donnaven|James Nicholas Donnaven]]'s woodworking genius by founding Donovan (Shopfitters) Ltd. on Buckingham Avenue, Slough Trading Estate (profiled in the Slough Observer, 8 Feb 1929, 'Industries In Our Midst – No. 49'; TNA BT 31/30325/233742, profitably liquidated on Kensington High Street in Dec 1929). Dying in Slough on 15 March 1938 (£3,875) — the exact quarter [[winifred_kay|Winifred]] bore her eldest son — he was honoured immediately in [[harry_donovan_linnell|Harry Donovan Linnell]]'s name!",
       "Meanwhile, sister Ada Maud Donnaven (b. 1873) married Ancoats restaurateur James Richard Gallagher — whose son James Albert ('Bert') Gallagher married in Kambia, Sierra Leone in 1928 and raised four sons in West Africa.",
-      "Findmypast & BNA unlocked Albert's personal life and post-1929 career: he married **Christina Caren** in Q4 1902 in Liverpool (8B/206; probate 1938 Bucks to widow Christina, d. Q4 1949 Eton aged 71), and after winding up Donovan (Shopfitters) Ltd. on Kensington High Street in Dec 1929 became **Works Manager to Messrs. Barker at Slough** (*Uxbridge & W. Drayton Gazette*, 21 Sep 1934, when a thief stole his 17s. 6d. tortoiseshell sunglasses from his car at Slough Trading Estate!). Meanwhile LancsBMD unlocked both sisters' marriages: **Lily Smith Donovan** m. **Frank Clay** (Q4 1908 Prestwich) & **Florence Hill Donovan** m. **John William Parkinson** (Q1 1908 Salford)."
+      "Findmypast & BNA unlocked Albert's personal life and post-1929 career: he married **Christina Caren** in Q4 1902 in Liverpool (8B/206; probate 1938 Bucks to widow Christina, d. Q4 1949 Eton aged 71), and after winding up Donovan (Shopfitters) Ltd. on Kensington High Street in Dec 1929 became **Works Manager to Messrs. Barker at Slough** (*Uxbridge & W. Drayton Gazette*, 21 Sep 1934, when a thief stole his 17s. 6d. tortoiseshell sunglasses from his car at Slough Trading Estate!). Meanwhile LancsBMD unlocked both sisters' marriages: **Lily Smith Donovan** m. **Frank Clay** (Q4 1908 Prestwich) & **Florence Hill Donovan** m. **John William Parkinson** (Q1 1908 Salford).",
+      "MARCH 1890 FAMILY SNAPSHOT: Living at 19 Paget Street, Queen's Park, Collyhurst at age 12 when older sister [[ada_maud_donnaven_gallagher|Ada Maud]] reported to [[eliza_ann_donnaven|Eliza Ann]] in New York on 7 March 1890: 'Albert is getting on very well indeed.'"
     ],
     "parents": [
       "james_nicholas_donnaven"
@@ -9066,11 +9120,13 @@ window.HERITAGE_PEOPLE = [
       "nth_15_george_leigh_st",
       "nth_40_henry_st_ancoats",
       "mid_blucher_st_birmingham",
-      "nth_manchester_cathedral_collegiate"
+      "nth_manchester_cathedral_collegiate",
+      "nth_19_paget_st_queens_park_manchester"
     ],
     "bio": [
       "Married [[james_nicholas_donnaven|James Nicholas Donnaven]] at Manchester Cathedral in Q4 1867, raising their five children across Ancoats and Manchester (The George on George Leigh Street and Lever Street Sawmills) and raising [[eliza_ann_donnaven|Eliza Ann]] and [[albert_nicholas_donovan|Albert Nicholas Donovan]].",
-      "HANDBAG DOSE 18 — ORIGINAL CHRISTMAS DAY 1867 MARRIAGE CERTIFICATE & PARENTS SOLVED: Winifred Kay's handbag preserved BOTH Elizabeth's original Christmas Day marriage certificate ('Nicholas Donnavan, Bachelor, and Elizabeth Smith, Spinster, married 25 December 1867 in the Cathedral and Parish Church of Manchester by Rev. J. Troutbeck M.A., Minor Canon', penny revenue stamp cancelled 'Dec 25/67 C.A.') AND her own parents' charred 1835 Manchester Collegiate Church certificate! Born & baptised in Manchester in 1851 to plumber/glazier [[oswald_smith_1811|Oswald Smith]] & [[mary_ann_smith_ancoats|Mary Ann]], Elizabeth lived with her widowed mother in Ancoats in 1861 before wedding Nicholas Donnavan in 1867."
+      "HANDBAG DOSE 18 — ORIGINAL CHRISTMAS DAY 1867 MARRIAGE CERTIFICATE & PARENTS SOLVED: Winifred Kay's handbag preserved BOTH Elizabeth's original Christmas Day marriage certificate ('Nicholas Donnavan, Bachelor, and Elizabeth Smith, Spinster, married 25 December 1867 in the Cathedral and Parish Church of Manchester by Rev. J. Troutbeck M.A., Minor Canon', penny revenue stamp cancelled 'Dec 25/67 C.A.') AND her own parents' charred 1835 Manchester Collegiate Church certificate! Born & baptised in Manchester in 1851 to plumber/glazier [[oswald_smith_1811|Oswald Smith]] & [[mary_ann_smith_ancoats|Mary Ann]], Elizabeth lived with her widowed mother in Ancoats in 1861 before wedding Nicholas Donnavan in 1867.",
+      "1890 COLLYHURST HOME (HANDBAG #2): Daughter [[ada_maud_donnaven_gallagher|Ada Maud]]'s 7 March 1890 letter from 19 Paget Street, Queen's Park, Manchester shows 'Mamma is quite well' and planning to write to [[eliza_ann_donnaven|Eliza Ann]] in New York by the next mail — a precious final domestic glimpse one year before Elizabeth's passing in Birmingham in Spring 1891 (age 39)."
     ],
     "parents": [
       "oswald_smith_1811",
@@ -9749,7 +9805,7 @@ window.HERITAGE_PEOPLE = [
     "branch": "paternal",
     "direct": false,
     "tier": "standard",
-    "dates": "b. 1873 (Ancoats) · m. Dec 1893",
+    "dates": "27 Mar 1873 (Ancoats) · m. Dec 1893",
     "roleShort": "Eliza Ann Donnaven's Sister · Ancoats",
     "relation": "Daughter of James Nicholas Donnaven & Elizabeth Smith",
     "kinship": "Geoff's maternal great-aunt",
@@ -9762,13 +9818,33 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/portraits/handbag15_sharp_couple_rppc_c1920.jpg",
         "caption": "BEST GUESS CANDIDATE (c.1918–1922) · Crisp studio postcard couple from Winifred Kay’s handbag (moustached gentleman in tweed suit & woman in crocheted white blouse). The seated woman carries unmistakable Donnaven eyes, nose, and smile lines (aged ~35–45 in c.1920), pointing to one of Eliza Ann’s married sisters & husband — led by Florence Hill (Donnaven) Parkinson (b. 1882) & John William Parkinson (m. 1908) or Ada Maud (Donnaven) Gallagher (b. 1873) & James Richard Gallagher (with the moustached gentleman closely echoing the older uncle on the far right of Uncle Frank’s wedding group)."
+      },
+      {
+        "src": "photos/clippings/hb2_1890_maud_donnaven_p1.jpg",
+        "caption": "HANDBAG #2 WAVE 1 (FRIDAY 7 MARCH 1890 · PAGE 1): Sixteen-year-old Ada Maud Donnaven writes from '19 Paget St, Queens Park' [Collyhurst, Manchester] to newlywed elder sister Eliza Ann ('Annie') Kay in America — sending New Year's cards and Ancoats gossip from Nelly Mogg!"
+      },
+      {
+        "src": "photos/clippings/hb2_1890_maud_donnaven_p23.jpg",
+        "caption": "7 MARCH 1890 LETTER (PAGES 2 & 3): Reporting Ancoats rumours that Eliza Ann had married 'some Yankee', Cousin Alice & Ted trading as 'Wheeler & Co', closing her Leyland correspondence with Mrs Darbishire, and giving the full Donnaven sibling roll call — Ivy, Lilly ('at the top of her class'), Flossie, Albert, and Bertie ('the model of poor Pater Gee both in ways and build')."
+      },
+      {
+        "src": "photos/clippings/hb2_1890_maud_donnaven_p46.jpg",
+        "caption": "7 MARCH 1890 LETTER (PAGES 4 & 6): Eyewitness news of the 1889–90 Russian Flu epidemic, 'Lizzie Brewton has seen Alf photo', her exact birthday ('I will be seventeen on the twenty-seventh of this month fancy only 17 I feel about forty' — confirming 27 March 1873!), and longing to meet Eliza Ann at Liverpool Dock 'as I used to at Victoria Station when you were coming from Leyland. I am your Loving sis Maud.'"
+      },
+      {
+        "src": "photos/clippings/hb2_1890_maud_donnaven_p5.jpg",
+        "caption": "7 MARCH 1890 LETTER (PAGE 5): Ada Maud laughs at her winter studio sitting at 'Duvals in Oldham St' (77 Oldham Street, direct successor to L. Oberg!) — '& they have made such Brutes of them I would not send one' — and marvels at having a brother-in-law she has never yet met."
       }
     ],
     "locations": [
-      "nth_15_george_leigh_st"
+      "nth_15_george_leigh_st",
+      "nth_19_paget_st_queens_park_manchester",
+      "nth_77_oldham_st_manchester_oberg_duval",
+      "nth_leyland_rubber_works_golden_hill"
     ],
     "bio": [
-      "Born in Ancoats, Manchester in 1873 to Dublin roller-skate inventor [[james_nicholas_donnaven|James Nicholas Donnaven]] and [[elizabeth_smith_donnaven|Elizabeth Smith]], Ada Maud married James Richard Gallagher in December 1893. Recorded at 432 Oldham Street, Ancoats in 1901 (Calico Printer Salesman, later restaurateur), they raised daughter Winifred ('Wyn', 1896–1982) and son [[james_albert_bert_gallagher|James Albert ('Bert') Gallagher]], who carried the family to West Africa."
+      "Born in Ancoats, Manchester in 1873 to Dublin roller-skate inventor [[james_nicholas_donnaven|James Nicholas Donnaven]] and [[elizabeth_smith_donnaven|Elizabeth Smith]], Ada Maud married James Richard Gallagher in December 1893. Recorded at 432 Oldham Street, Ancoats in 1901 (Calico Printer Salesman, later restaurateur), they raised daughter Winifred ('Wyn', 1896–1982) and son [[james_albert_bert_gallagher|James Albert ('Bert') Gallagher]], who carried the family to West Africa.",
+      "HANDBAG #2 BREAKTHROUGH — 7 MARCH 1890 TRANSATLANTIC LETTER & EXACT BIRTHDAY (27 MARCH 1873): One of the liveliest voices in the entire archive comes from Ada Maud's own six-page ink letter dated 'Friday March 7, 1890' from '19 Paget St, Queens Park' (Collyhurst, Manchester) to her newlywed sister [[eliza_ann_donnaven|Eliza Ann ('Annie') Kay]] in New York. Declaring 'I will be seventeen on the twenty-seventh of this month fancy only 17 I feel about forty', she pins her exact birthday to 27 March 1873! Across six sparkling pages she recalls greeting Eliza Ann at Manchester Victoria Station 'when you were coming from Leyland' (revealing Eliza Ann's 1888–89 spell at the expanding Leyland Rubber Company before sailing to New York with Alfred Hilton Kay), reports Ancoats friend Nelly Mogg hearing Annie was engaged 'to some Yankee', gives a complete family roll call — Mamma ([[elizabeth_smith_donnaven|Elizabeth Smith Donnaven]]) alive and well, Dad ([[james_nicholas_donnaven|James Nicholas Donnaven]]) correcting a Russian Flu epidemic rumour, Cousin Alice & Ted launching 'Wheeler & Co', and younger siblings Ivy, [[lily_smith_donnaven_clay|Lilly]] ('at the top of her class'), [[florence_hill_donnaven_parkinson|Flossie]], [[albert_nicholas_donovan|Albert]], and Bertie ('the model of poor Pater Gee both in ways and build') — and laughs that portraits taken at 'Duvals in Oldham St' (77 Oldham Street, direct successor to L. Oberg) 'have made such Brutes of them I would not send one'."
     ],
     "sources": [
       {
@@ -12007,6 +12083,26 @@ window.HERITAGE_PEOPLE = [
       {
         "src": "photos/clippings/handbag20_1914_curnock_env_20_attleborough.jpg",
         "caption": "HANDBAG DOSE 20 · February 1914 George V 1d scarlet envelope from Ryecroft, Buxton to 'Mrs Kay, 20, Attleborough Road, Nuneaton, Warwickshire'."
+      },
+      {
+        "src": "photos/clippings/hb2_1906_curnock_churchill_p1.jpg",
+        "caption": "HANDBAG #2 WAVE 1 (11 JANUARY 1906 · PAGE 1): From 'Ryecroft - Buxton', 72-year-old Eliza Ann Curnock walks out to post her letter on a fine morning, notes that cousin Esther missed hearing 'Mr Churchill' on the eve of his 13 January 1906 Manchester election win, and rejoices at Eliza Ann Kay's prospect of Monday work."
+      },
+      {
+        "src": "photos/clippings/hb2_1906_curnock_churchill_p2.jpg",
+        "caption": "11 JANUARY 1906 LETTER (PAGE 2): Hoping Alfred finds regular employment and enclosing 'the P.O. as usual with all good wishes. Accept united love, Yours sincerely, E. A. Curnock.'"
+      },
+      {
+        "src": "photos/clippings/hb2_1906_curnock_env_53_victoria.jpg",
+        "caption": "11 JANUARY 1906 COVER FRONT: Postmarked 'BUXTON 12:45 PM JA 11 [06]' to 'Mrs. A. H. Kay, 53, Victoria Street, Nuneaton'."
+      },
+      {
+        "src": "photos/clippings/hb2_1906_curnock_env_back_same_day.jpg",
+        "caption": "11 JANUARY 1906 COVER BACK: 'THE \"PEVERIL\" Book, CASH STATIONERS' with same-day receiving postmark 'NUNEATON / 4.30 PM / JA 11 / 06' (3 hours 45 minutes door-to-door!)."
+      },
+      {
+        "src": "photos/clippings/hb2_1905_curnock_env_38_oaston.jpg",
+        "caption": "10 OCTOBER 1905 COVER: Edward VII 1d stamp postmarked 'BUXTON 5:15 PM OC 10 [05]' to 'Mrs Alfred Kay — 38 Oaston Street, Nuneaton'."
       }
     ],
     "locations": [
@@ -12042,7 +12138,8 @@ window.HERITAGE_PEOPLE = [
       "Contemporary press obituaries illuminate both Eliza Ann and her husband Rev. George Curnock's remarkable public standing. Following George's death on 20 July 1887 (Herts Advertiser 23 Jul 1887, p. 5), St Albans mourned its beloved four-year Wesleyan minister and Precentor of the Wesleyan Conference. Thirty years later, the Buxton Herald (17 Oct 1917, p. 4) reported Eliza Ann's death on 15 October 1917 aged 81, celebrating her as a long-serving Wesleyan Circuit Stewardess ('a position not often held by a lady') and President of the local British Women's Temperance Association; she was brought home to Lancashire for burial at Heywood Cemetery on 18 October 1917, with her step-grandson Rev. Eric Waterhouse, M.A., B.D., assisting at the graveside.",
       "PARENTS & 1790 KAY LINK SOLVED: Original 1871 Broughton Census scan (RG10/4015 f.92 p.16) proves Eliza A. Nuttall (37, Unmarried Freeholder, b. Birtle-cum-Bamford) was a Nuttall by birth — daughter of [[thomas_betty_nuttall_bury|Thomas & Betty Nuttall]] of Barn Fold, Bury (adult bap. 22 Aug 1852) and granddaughter of Robert Nuttall & Susey Kay (married 4 Jan 1790 Bury)!",
       "13 NOVEMBER 1879 MAIDEN-NAME LETTER TO 15-YEAR-OLD ALFRED: Preserved for over 145 years inside Winifred's handbag is Eliza Ann's earliest known letter — written while still unmarried and signed 'Your affte. Cousin, Eliza A. Nuttall' (confirming her maiden surname directly in her own hand before her 1880s marriage to Rev. George Curnock!) — praising 15-year-old [[alfred_hilton_kay|Alfred Hilton Kay]]'s fine penmanship as he began in business ('Work hard, be steady, fear God & you will prosper').",
-      "HANDBAG DOSE 20 — 6 FEBRUARY 1914 RYECROFT LETTER ('80 YRS. OLD') PRAISING FRANK'S BRAVERY: Writing on embossed 'RYECROFT, BUXTON.' stationery on 6 February 1914 ('6th 2nd 14', George V 1d cover to 'Mrs Kay, 20, Attleborough Road, Nuneaton, Warwickshire') — barely two months after 18-year-old [[frank_kay_uncle_frank|Frank Kay]] received the Royal Humane Society vellum certificate for rescuing a drowning child from a Coton marl-pit (Nov–Dec 1913) — Cousin Eliza Ann warmly applauded him: \"I am sure you will have felt proud of your Son's bravery, it was a good thing that he had learned to swim & so was successful. I trust he will go on well in the future.\" After noting a winter illness and chill ('my age is against me being very active or venturesome'), she signed off with her exact age: 'Yours sincerely, E. A. Curnock — 80 yrs. old.' — locking her birth tightly to 1833/early 1834!"
+      "HANDBAG DOSE 20 — 6 FEBRUARY 1914 RYECROFT LETTER ('80 YRS. OLD') PRAISING FRANK'S BRAVERY: Writing on embossed 'RYECROFT, BUXTON.' stationery on 6 February 1914 ('6th 2nd 14', George V 1d cover to 'Mrs Kay, 20, Attleborough Road, Nuneaton, Warwickshire') — barely two months after 18-year-old [[frank_kay_uncle_frank|Frank Kay]] received the Royal Humane Society vellum certificate for rescuing a drowning child from a Coton marl-pit (Nov–Dec 1913) — Cousin Eliza Ann warmly applauded him: \"I am sure you will have felt proud of your Son's bravery, it was a good thing that he had learned to swim & so was successful. I trust he will go on well in the future.\" After noting a winter illness and chill ('my age is against me being very active or venturesome'), she signed off with her exact age: 'Yours sincerely, E. A. Curnock — 80 yrs. old.' — locking her birth tightly to 1833/early 1834!",
+      "HANDBAG #2 WAVE 1 — WINSTON CHURCHILL'S 1906 ELECTION & SAME-DAY BUXTON POST (10 OCT 1905 & 11 JAN 1906): Two further Buxton mailings emerged in Handbag #2: an Edward VII 1d envelope posted 10 October 1905 to 'Mrs Alfred Kay, 38 Oaston Street, Nuneaton', and a complete 11 January 1906 letter posted from Ryecroft at 12:45 PM and stamped in Nuneaton at 4:30 PM the very same afternoon (3 hours 45 minutes!). Written just two days before Winston Churchill won North-West Manchester in the 1906 Liberal landslide — and 33 days after baby Winifred Kay's birth — she remarks: 'No! Esther did not hear Mr Churchill — it was a terrible day & she had a cold & sore throat, but she is better & out for a walk with Cecil', before cheering Eliza Ann's prospect of Monday work and enclosing her unfailing Postal Order."
     ],
     "sources": [
       {
@@ -13987,7 +14084,12 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Alfred's 1st Cousins · 'The Rochdalians'",
     "relation": "Children of William Kay & Elizabeth Spencer (Geoff's 1st Cousins Twice Removed)",
     "tagline": "Daughter of [[william_kay_elizabeth_spencer|William Kay]] & Elizabeth Spencer; warmly named as 'Esther' visiting Bangor in cousin Eliza Ann Curnock's 1 September 1905 Buxton letter.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/clippings/hb2_1906_curnock_churchill_p1.jpg",
+        "caption": "HANDBAG #2 WAVE 1 (11 JANUARY 1906): Cousin Eliza Ann Curnock writes from Ryecroft, Buxton: 'No! Esther did not hear Mr Churchill — it was a terrible day & she had a cold & sore throat, but she is better & out for a walk with Cecil.'"
+      }
+    ],
     "locations": [
       "nth_74_long_st_middleton",
       "nth_rochdale",
@@ -13995,7 +14097,8 @@ window.HERITAGE_PEOPLE = [
       "mid_ryecroft_buxton"
     ],
     "bio": [
-      "Daughter of [[william_kay_elizabeth_spencer|William Kay]] & Elizabeth Spencer; warmly named as 'Esther' visiting Bangor in cousin Eliza Ann Curnock's 1 September 1905 Buxton letter."
+      "Daughter of [[william_kay_elizabeth_spencer|William Kay]] & Elizabeth Spencer; warmly named as 'Esther' visiting Bangor in cousin Eliza Ann Curnock's 1 September 1905 Buxton letter.",
+      "11 JANUARY 1906 — WINSTON CHURCHILL'S ELECTION CAMPAIGN IN BUXTON (HANDBAG #2): Staying at Ryecroft, Buxton with Cousin [[eliza_ann_nuttall_curnock|Eliza Ann Curnock]] two days before Winston Churchill's landmark 13 January 1906 North-West Manchester election victory, Esther missed going to hear Mr Churchill speak because of foul winter weather and a cold and sore throat — recovering by the fine morning of 11 January to go out for a brisk walk with her brother Cecil (Herbert Cecil Kay)."
     ],
     "parents": [
       "william_kay_elizabeth_spencer"
@@ -17645,9 +17748,12 @@ window.HERITAGE_PEOPLE = [
         "caption": "BEST GUESS CANDIDATE (August 1925) · Glamour studio portrait by Fielding, Albion Place, Leeds inscribed ‘To Dearest Aunty / Love, Lili, August / 25’ from Winifred Kay’s handbag. Expressive dark Donnaven eyes, arched brows, and bright smile (resembling Beatrice Kay) point to a teenage/early-20s Donnaven-side niece writing to Aunt Eliza Ann Kay — led by a daughter of Eliza Ann’s sister Lily Smith (Donnaven) Clay (m. Frank Clay, 1908)."
       }
     ],
-    "locations": [],
+    "locations": [
+      "nth_19_paget_st_queens_park_manchester"
+    ],
     "bio": [
-      "Daughter of Dublin roller-skate patentee [[james_nicholas_donnaven|James Nicholas Donnaven]] & [[elizabeth_smith_donnaven|Elizabeth Smith]]; married Frank Clay in 1908."
+      "Daughter of Dublin roller-skate patentee [[james_nicholas_donnaven|James Nicholas Donnaven]] & [[elizabeth_smith_donnaven|Elizabeth Smith]]; married Frank Clay in 1908.",
+      "MARCH 1890 SCHOOL HONOURS: Living at 19 Paget Street, Queen's Park, Manchester when older sister [[ada_maud_donnaven_gallagher|Ada Maud]] proudly wrote to [[eliza_ann_donnaven|Eliza Ann]] in New York (7 March 1890): 'Lilly is at the top of her class.'"
     ],
     "parents": [
       "james_nicholas_donnaven",
@@ -17682,9 +17788,12 @@ window.HERITAGE_PEOPLE = [
         "caption": "HANDBAG DOSE 20 (FEB 1897) · Reverse of Arnold G. Mountfort's 'X RAYS STUDIO, 536 Coventry Road, Small Heath, Birmingham' cabinet card showing faint pencil date/negative 'No. 15 2 97'."
       }
     ],
-    "locations": [],
+    "locations": [
+      "nth_19_paget_st_queens_park_manchester"
+    ],
     "bio": [
-      "Youngest daughter of [[james_nicholas_donnaven|James Nicholas Donnaven]] & [[elizabeth_smith_donnaven|Elizabeth Smith]]; married John Parkinson in 1908."
+      "Youngest daughter of [[james_nicholas_donnaven|James Nicholas Donnaven]] & [[elizabeth_smith_donnaven|Elizabeth Smith]]; married John Parkinson in 1908.",
+      "MARCH 1890 SCHOOL SNAPSHOT: Living at 19 Paget Street, Queen's Park, Manchester at age 7 when older sister [[ada_maud_donnaven_gallagher|Ada Maud]] wrote to [[eliza_ann_donnaven|Eliza Ann]] in New York (7 March 1890): 'Lilly is at the top of her class, Flossie following her.'"
     ],
     "parents": [
       "james_nicholas_donnaven",

@@ -23557,5 +23557,137 @@ window.HERITAGE_LOCATIONS = [
         "branch": "paternal"
       }
     ]
+  },
+  {
+    "id": "nth_19_paget_st_queens_park_manchester",
+    "name": "19 Paget Street, Queen's Park, Collyhurst, Manchester M40 8AP",
+    "region": "Northern England (Lancs, Cheshire & Yorks)",
+    "lat": 53.499322,
+    "lon": -2.218259,
+    "branch": "paternal",
+    "people": [
+      "Ada Maud (Donnaven) Gallagher (b. 1873)",
+      "James Nicholas Donnaven (1851–1907) — Inventor",
+      "Elizabeth Smith / Donnaven (m. 1867)",
+      "Albert Nicholas Donovan (1877–1938)",
+      "Lily Smith (Donnaven) Clay",
+      "Florence Hill (Donnaven) Parkinson"
+    ],
+    "summary": "Newly uncovered 1890 Manchester home of the Donnaven family off Rochdale Road beside Queen's Park, Collyhurst! From here on Friday 7 March 1890 — twenty days before her 17th birthday on 27 March — Ada Maud Donnaven wrote a vibrant six-page transatlantic letter (Handbag #2, Wave 1) to newlywed elder sister Eliza Ann ('Annie') Kay in New York, sending word of Mamma (Elizabeth Smith Donnaven), Dad (James Nicholas Donnaven), younger siblings Ivy, Lilly ('at the top of her class'), Flossie, Albert, and Bertie ('the model of poor Pater Gee both in ways and build'), Cousin Alice & Ted trading as 'Wheeler & Co', and the 1889–90 Russian Flu epidemic sweeping Manchester.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.499322,-2.218259",
+    "precision": "street",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Postcodes.io M40 8AP + Nominatim + Ada Maud Donnaven's original 7 March 1890 letter ('19 Paget St, Queens Park', Handbag #2 Wave 1)",
+    "canonical_url": "https://api.postcodes.io/postcodes/M408AP",
+    "audit_note": "Paget Street off Rochdale Road, Queen's Park, Collyhurst, Manchester M40 8AP",
+    "people_links": [
+      {
+        "id": "ada_maud_donnaven_gallagher",
+        "name": "Ada Maud Gallagher",
+        "kinship": "Geoff's maternal great-aunt",
+        "branch": "paternal"
+      },
+      {
+        "id": "james_nicholas_donnaven",
+        "name": "James Nicholas Donnaven",
+        "kinship": "Geoff's 2× great-grandfather",
+        "branch": "paternal"
+      },
+      {
+        "id": "elizabeth_smith_donnaven",
+        "name": "Elizabeth Smith",
+        "kinship": "Geoff's 2× great-grandmother",
+        "branch": "paternal"
+      },
+      {
+        "id": "albert_nicholas_donovan",
+        "name": "Albert Nicholas Donovan",
+        "kinship": "Geoff's maternal great-uncle",
+        "branch": "paternal"
+      },
+      {
+        "id": "lily_smith_donnaven_clay",
+        "name": "Lily Smith Clay",
+        "kinship": "Geoff's maternal great-aunt",
+        "branch": "paternal"
+      },
+      {
+        "id": "florence_hill_donnaven_parkinson",
+        "name": "Florence Hill Parkinson",
+        "kinship": "Geoff's maternal great-aunt",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "nth_77_oldham_st_manchester_oberg_duval",
+    "name": "77 Oldham Street (L. Oberg & C. Duval Photographic Studios), Northern Quarter, Manchester M4 1LW",
+    "region": "Northern England (Lancs, Cheshire & Yorks)",
+    "lat": 53.483973,
+    "lon": -2.233691,
+    "branch": "paternal",
+    "people": [
+      "James Nicholas Donnaven (1851–1907) — Inventor",
+      "Ada Maud (Donnaven) Gallagher (b. 1873)"
+    ],
+    "summary": "Historic Northern Quarter photographic studio one block from James Nicholas Donnaven's 52 Lever Street steam sawing mills! Operated by Manchester portraitist L. Oberg (c.1876–1884) — who created the vivid chrome-yellow Manchester carte-de-visite (Neg. 6824, Handbag #2 Wave 1; leading candidate portrait of James Nicholas Donnaven) — and directly succeeded at 77 Oldham Street by C. Duval, where 16-year-old Ada Maud Donnaven sat in winter 1889–90 before laughing to Eliza Ann in New York on 7 March 1890: 'I have had some taken at Duvals in Oldham St & they have made such Brutes of them I would not send one.'",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.483973,-2.233691",
+    "precision": "building",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Nominatim 77 Oldham Street Manchester + Original L. Oberg CDV (Neg. 6824) & Ada Maud Donnaven's 7 March 1890 letter (Handbag #2 Wave 1)",
+    "audit_note": "77 Oldham Street, Northern Quarter, Manchester M4 1LW (L. Oberg studio, succeeded by C. Duval)",
+    "people_links": [
+      {
+        "id": "james_nicholas_donnaven",
+        "name": "James Nicholas Donnaven",
+        "kinship": "Geoff's 2× great-grandfather",
+        "branch": "paternal"
+      },
+      {
+        "id": "ada_maud_donnaven_gallagher",
+        "name": "Ada Maud Gallagher",
+        "kinship": "Geoff's maternal great-aunt",
+        "branch": "paternal"
+      }
+    ]
+  },
+  {
+    "id": "nth_leyland_rubber_works_golden_hill",
+    "name": "The Leyland Rubber Company Works, Golden Hill Lane, Leyland, Lancashire PR25",
+    "region": "Northern England (Lancs, Cheshire & Yorks)",
+    "lat": 53.698375,
+    "lon": -2.707103,
+    "branch": "paternal",
+    "people": [
+      "Eliza Ann Donnaven / Kay (1868–1929)",
+      "Alfred Hilton Kay (1864–1924)",
+      "Ada Maud (Donnaven) Gallagher (b. 1873)"
+    ],
+    "summary": "Major Lancashire waterproof India-rubber manufactory — which opened a brand-new spreading room in 1888 and weaving shed in 1889 — revealed by Ada Maud Donnaven's 7 March 1890 letter (Handbag #2 Wave 1) as the Lancashire rubber town where elder sister Eliza Ann lived and worked right before sailing to New York to marry fellow waterproof-rubber craftsman Alfred Hilton Kay on 18 October 1889! Maud longed to 'see you and kiss you at the dock in Liverpool welcoming you home as I used to at Victoria Station when you were coming from Leyland', and wrote coldly to Mrs Darbishire to close her Leyland correspondence.",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.698375,-2.707103",
+    "precision": "rooftop",
+    "confidence": "[CONFIRMED]",
+    "verification_source": "Nominatim Golden Hill Lane Leyland + Ada Maud Donnaven's 7 March 1890 letter (Handbag #2 Wave 1)",
+    "audit_note": "Historic site of The Leyland Rubber Company (later Leyland & Birmingham Rubber Co.), Golden Hill Lane, Leyland, Lancashire PR25",
+    "people_links": [
+      {
+        "id": "eliza_ann_donnaven",
+        "name": "Eliza Ann Donnaven",
+        "kinship": "Geoff's maternal grandmother",
+        "branch": "paternal"
+      },
+      {
+        "id": "alfred_hilton_kay",
+        "name": "Alfred Hilton Kay",
+        "kinship": "Geoff's maternal grandfather",
+        "branch": "paternal"
+      },
+      {
+        "id": "ada_maud_donnaven_gallagher",
+        "name": "Ada Maud Gallagher",
+        "kinship": "Geoff's maternal great-aunt",
+        "branch": "paternal"
+      }
+    ]
   }
 ];
