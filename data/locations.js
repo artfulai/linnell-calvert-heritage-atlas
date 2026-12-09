@@ -1411,7 +1411,7 @@ window.HERITAGE_LOCATIONS = [
     "lon": 0.80302,
     "people": [
       "Ancient Sowerby · Ogilvie · Macklam (Tessa's ancient allied clans)",
-      "Matthew Brettingham (Tessa's 5×–6× great-kin (Holkham))",
+      "Matthew Brettingham (Tessa's 6× great-grand-uncle)",
       "Anne de Carle (Tessa's 4× great-grandmother)",
       "Lancelot Brettingham (Tessa's 5×–6× great-kin (Holkham))",
       "Robert De Carle Sr. (Tessa's 5×–6× great-kin (Holkham))"
@@ -1463,7 +1463,7 @@ window.HERITAGE_LOCATIONS = [
     "lat": 52.62856,
     "lon": 1.2924,
     "people": [
-      "Matthew Brettingham (Tessa's 5×–6× great-kin (Holkham))",
+      "Matthew Brettingham (Tessa's 6× great-grand-uncle)",
       "James Sowerby (Tessa's 4× great-grandfather)",
       "Anne de Carle (Tessa's 4× great-grandmother)",
       "de Carle Strangers (1565) (Tessa's 1500s–1600s Norwich forebears)",
@@ -7003,7 +7003,7 @@ window.HERITAGE_LOCATIONS = [
     "lat": 51.27525,
     "lon": 1.34083,
     "people": [
-      "Matthew Brettingham (Tessa's 5×–6× great-kin (Holkham))",
+      "Matthew Brettingham (Tessa's 6× great-grand-uncle)",
       "Thomas Aris Jr. (Tessa's 2× great-grandfather)",
       "Thomas Aris Sr. (1804) (Tessa's 3× great-grandfather)",
       "Lancelot Brettingham (Tessa's 5×–6× great-kin (Holkham))",
@@ -10147,7 +10147,7 @@ window.HERITAGE_LOCATIONS = [
     "lon": 1.29822,
     "people": [
       "Ancient Sowerby · Ogilvie · Macklam (Tessa's ancient allied clans)",
-      "Matthew Brettingham (Tessa's 5×–6× great-kin (Holkham))",
+      "Matthew Brettingham (Tessa's 6× great-grand-uncle)",
       "Anne de Carle (Tessa's 4× great-grandmother)",
       "de Carle Strangers (1565) (Tessa's 1500s–1600s Norwich forebears)",
       "Lancelot Brettingham (Tessa's 5×–6× great-kin (Holkham))",
@@ -10206,7 +10206,7 @@ window.HERITAGE_LOCATIONS = [
     "lat": 52.63815,
     "lon": 1.292,
     "people": [
-      "Matthew Brettingham (Tessa's 5×–6× great-kin (Holkham))",
+      "Matthew Brettingham (Tessa's 6× great-grand-uncle)",
       "de Carle Strangers (1565) (Tessa's 1500s–1600s Norwich forebears)",
       "Lancelot Brettingham (Tessa's 5×–6× great-kin (Holkham))",
       "Robert De Carle Sr. (Tessa's 5×–6× great-kin (Holkham))"
@@ -13629,7 +13629,7 @@ window.HERITAGE_LOCATIONS = [
     "lon": 0.71252,
     "people": [
       "Ancient Sowerby · Ogilvie · Macklam (Tessa's ancient allied clans)",
-      "Matthew Brettingham (Tessa's 5×–6× great-kin (Holkham))",
+      "Matthew Brettingham (Tessa's 6× great-grand-uncle)",
       "Anne de Carle (Tessa's 4× great-grandmother)"
     ],
     "summary": "East Anglian monumental masonry hub purchased in July 1792 by Anne Brettingham de Carle's sculptor kinsmen John and Robert de Carle II, frequent collaborators with Sir John Soane.",
@@ -13669,7 +13669,7 @@ window.HERITAGE_LOCATIONS = [
     "lon": -0.13402,
     "people": [
       "Ancient Sowerby · Ogilvie · Macklam (Tessa's ancient allied clans)",
-      "Matthew Brettingham (Tessa's 5×–6× great-kin (Holkham))",
+      "Matthew Brettingham (Tessa's 6× great-grand-uncle)",
       "Anne de Carle (Tessa's 4× great-grandmother)"
     ],
     "summary": "London's grandest Palladian town palace (1748–1752), designed solely by Matthew Brettingham the Elder (great-uncle of Tessa's 4× great-grandmother Anne Brettingham de Carle) for the 9th Duke of Norfolk.",
@@ -16085,7 +16085,7 @@ window.HERITAGE_LOCATIONS = [
     "lon": -0.1168,
     "branch": "maternal",
     "people": [
-      "Matthew Brettingham (Tessa's 5×–6× great-kin (Holkham))",
+      "Matthew Brettingham (Tessa's 6× great-grand-uncle)",
       "Anne de Carle (Tessa's 4× great-grandmother)",
       "Lancelot Brettingham (Tessa's 5×–6× great-kin (Holkham))",
       "Robert De Carle Sr. (Tessa's 5×–6× great-kin (Holkham))",
@@ -17485,7 +17485,7 @@ window.HERITAGE_LOCATIONS = [
     "lon": 1.29252,
     "branch": "maternal",
     "people": [
-      "Matthew Brettingham (Tessa's 5×–6× great-kin (Holkham))",
+      "Matthew Brettingham (Tessa's 6× great-grand-uncle)",
       "Matthew Brettingham Jr. (Brettingham architectural kin)"
     ],
     "people_links": [
@@ -17674,7 +17674,7 @@ window.HERITAGE_LOCATIONS = [
     "lon": -0.17218,
     "branch": "maternal",
     "people": [
-      "Matthew Brettingham (Tessa's 5×–6× great-kin (Holkham))",
+      "Matthew Brettingham (Tessa's 6× great-grand-uncle)",
       "James Sowerby (Tessa's 4× great-grandfather)"
     ],
     "people_links": [
@@ -18195,7 +18195,7 @@ window.HERITAGE_LOCATIONS = [
     "branch": "maternal",
     "lat": 52.9445,
     "people": [
-      "Matthew Brettingham (Tessa's 5×–6× great-kin (Holkham))"
+      "Matthew Brettingham (Tessa's 6× great-grand-uncle)"
     ],
     "people_links": [
       {
@@ -18218,7 +18218,7 @@ window.HERITAGE_LOCATIONS = [
     "branch": "maternal",
     "lat": 51.5076,
     "people": [
-      "Matthew Brettingham (Tessa's 5×–6× great-kin (Holkham))"
+      "Matthew Brettingham (Tessa's 6× great-grand-uncle)"
     ],
     "people_links": [
       {
@@ -18228,7 +18228,7 @@ window.HERITAGE_LOCATIONS = [
         "branch": "maternal"
       }
     ],
-    "summary": "Palladian London town mansion designed 1748–49 by Tessa's 5× great-grandfather Matthew Brettingham the Elder (Historic England Grade II* #1264938 — one of 45 NHLE buildings crediting him!).",
+    "summary": "Palladian London town mansion designed 1748–49 by Tessa's 6× great-grand-uncle Matthew Brettingham the Elder (Historic England Grade II* #1264938 — one of 45 NHLE buildings crediting him!).",
     "lon": -0.1355,
     "precision": "verified",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.50760,-0.13550",
@@ -19617,7 +19617,7 @@ window.HERITAGE_LOCATIONS = [
     "lon": 0.71816,
     "branch": "maternal",
     "people": [
-      "Matthew Brettingham (Tessa's 5×–6× great-kin (Holkham))",
+      "Matthew Brettingham (Tessa's 6× great-grand-uncle)",
       "Anne de Carle (Tessa's 4× great-grandmother)"
     ],
     "people_links": [
@@ -19649,7 +19649,7 @@ window.HERITAGE_LOCATIONS = [
     "lon": 1.16211,
     "branch": "maternal",
     "people": [
-      "Matthew Brettingham (Tessa's 5×–6× great-kin (Holkham))",
+      "Matthew Brettingham (Tessa's 6× great-grand-uncle)",
       "1561–1633 Norfolk Roots (16th–17th c. Norfolk predecessors)"
     ],
     "people_links": [
@@ -20974,7 +20974,7 @@ window.HERITAGE_LOCATIONS = [
     "lon": -0.14732,
     "branch": "maternal",
     "people": [
-      "Matthew Brettingham (Tessa's 5×–6× great-kin (Holkham))"
+      "Matthew Brettingham (Tessa's 6× great-grand-uncle)"
     ],
     "people_links": [
       {
@@ -20999,7 +20999,7 @@ window.HERITAGE_LOCATIONS = [
     "lon": -0.13496,
     "branch": "maternal",
     "people": [
-      "Matthew Brettingham (Tessa's 5×–6× great-kin (Holkham))"
+      "Matthew Brettingham (Tessa's 6× great-grand-uncle)"
     ],
     "people_links": [
       {
@@ -21270,7 +21270,7 @@ window.HERITAGE_LOCATIONS = [
     "lon": 1.28696,
     "branch": "maternal",
     "people": [
-      "Matthew Brettingham (Tessa's 5×–6× great-kin (Holkham))"
+      "Matthew Brettingham (Tessa's 6× great-grand-uncle)"
     ],
     "people_links": [
       {
@@ -21295,7 +21295,7 @@ window.HERITAGE_LOCATIONS = [
     "lon": 1.46695,
     "branch": "maternal",
     "people": [
-      "Matthew Brettingham (Tessa's 5×–6× great-kin (Holkham))"
+      "Matthew Brettingham (Tessa's 6× great-grand-uncle)"
     ],
     "people_links": [
       {
@@ -21320,7 +21320,7 @@ window.HERITAGE_LOCATIONS = [
     "lon": 1.28998,
     "branch": "maternal",
     "people": [
-      "Matthew Brettingham (Tessa's 5×–6× great-kin (Holkham))",
+      "Matthew Brettingham (Tessa's 6× great-grand-uncle)",
       "Anne de Carle (Tessa's 4× great-grandmother)"
     ],
     "people_links": [
@@ -21587,7 +21587,7 @@ window.HERITAGE_LOCATIONS = [
     "lon": -1.53654,
     "branch": "maternal",
     "people": [
-      "Matthew Brettingham (Tessa's 5×–6× great-kin (Holkham))"
+      "Matthew Brettingham (Tessa's 6× great-grand-uncle)"
     ],
     "people_links": [
       {
