@@ -3123,7 +3123,8 @@ window.HERITAGE_PEOPLE = [
     "bio": [
       "When [[tessa_mary_calvert|Tessa]] saw a sixth Calvert child on the 1921 Census, she had never heard of him. FreeBMD solved why: born in Edmonton RD (Q2 1911) to [[george_calvert|George]] and [[ideal_rose_bedford|Ideal Rose]] and annotated 'Not fit' at age 10 in 1921, Jack Malcolm Calvert died aged just 23 in Q2 1934 in Barnet RD — a full decade before Tessa's birth.",
       "Death Certificate (5 June 1934, Barnet 3a/538) finally resolves why Tessa never heard of her uncle Jack: home address 8 White Hart Lane, Wood Green ('of no occupation'), Jack died aged 23 at Middlesex Colony, Shenley, Hertfordshire (Middlesex County Council's residential mental-deficiency colony opened in 1931 — matching his 1921 Census annotation 'Not fit') of Pulmonary Tuberculosis ('many months'), registered by Acting Medical Superintendent Dr. E. D. Taylor.",
-      "A targeted press and inquest sweep across 1930–1935 confirms Jack Malcolm Calvert's death in Q2 1934 (Barnet RD, aged 23) attracted no inquest or newspaper report, fully matching the natural pulmonary tuberculosis recorded on his death certificate."
+      "A targeted press and inquest sweep across 1930–1935 confirms Jack Malcolm Calvert's death in Q2 1934 (Barnet RD, aged 23) attracted no inquest or newspaper report, fully matching the natural pulmonary tuberculosis recorded on his death certificate.",
+      "OFFICIAL GRO DEATH CERTIFICATE (COL780617/2026, Barnet / South Mimms Entry 242): Died 5 June 1934 at Middlesex Colony, Shenley, aged 23, 'of 8 White Hart Lane, Wood Green M.B., of no occupation'; cause 'Pulmonary Tuberculosis many months' (certified by H. C. Beasley M.B., informant Acting Medical Superintendent E. D. Taylor M.B., B.S., registered 19 June 1934)."
     ],
     "parents": [
       "george_calvert",
@@ -16130,7 +16131,7 @@ window.HERITAGE_PEOPLE = [
     "gen": 0,
     "branch": "maternal",
     "direct": true,
-    "dates": "b. 1 Nov 1808 (Queenborough) – 1891 (Sandwich)",
+    "dates": "1 Nov 1808 Queenborough, Kent – Q1 1891 Eastry (reg. age 79)",
     "roleShort": "Matron of Sandwich Gaol",
     "relation": "3× Great-Grandmother (Maternal Aris Line)",
     "tagline": "Married [[thomas_aris_sr_sandwich|Thomas Aris Sr.]] at St Clement, Sandwich on 2 July 1832. The Kent Herald (18 October 1855, p. 3) confirms that 'Mrs. Aris' served officially alongside her husband as Matron of Sandwich Gaol, Kent.",
@@ -16155,7 +16156,8 @@ window.HERITAGE_PEOPLE = [
       "OFFICIAL MATRON OF SANDWICH GAOL: Born c.1811 in Queenborough, Isle of Sheppey, Kent; married Thomas Aris 2 Jul 1832 at Sandwich St Clement (U3/17/1/5 p. 39); Kent Herald (18 Oct 1855) & Kentish Gazette (16 Oct 1855) confirm Mrs. Anne Hill was elected 'matron, in the room of Mrs. Aris.' Widowed at New Street, Sandwich St Peter (1861–81), raising grandsons Robert & Walter Aris; died Q1 1891 Eastry.",
       "SURVIVING 1857 SIGNATURE (TNA ADM 139/348/34723): Two years after Governor [[thomas_aris_sr_sandwich|Thomas Aris]]'s death, Emily was living at New Street, Sandwich when she signed her bold handwritten consent (\"Emily Aris, Mother\") on 26 October 1857 for her 14-year-old son [[john_aris_rn_1843|John Harris Aris]] — explicitly recorded as born \"In the Sandwich Jail, of which his Father was Governor\" — to enter H.M.S. Southampton.",
       "QUEENBOROUGH TWIN & OFFICIAL GAOL MATRON: Born 1 November and baptized 3 November 1808 (\"Emmala Hall\", twin of L. Hall — the sole Emily/Emmala Hall in Queenborough 1808–1816!) at Queenborough Bethel Independent Chapel, Isle of Sheppey, daughter of [[seering_hall_elizabeth_matthews|Seering Hall & Elizabeth Matthews]]. Married Sandwich Gaol Governor [[thomas_aris_sr_sandwich|Thomas Aris]] on 2 July 1832 at St Clement, Sandwich (double-confirmed by GRO Eastry births of Hannah Middleton 1838, Elizabeth Middleton 1841, and RN boy John Harris Aris 1843, MMN Hall). Served officially as Matron of Sandwich Gaol until October 1855 (Kent Herald, 18 Oct 1855) and lived in Sandwich until 1891.",
-      "QUEENBOROUGH MIDNIGHT-CROSSING TWINS & ORPHANED AT SIX (FREEREG KENT): Queenborough Bethel Independent Chapel records reveal a deeply moving childhood behind Sandwich Gaol's future Matron: \"Emmala [Emily] Hall\" was born 1 November 1808 — across midnight from twin sister \"L. Hall\" (born 31 October 1808) — and both twins were baptised urgently together on 3 November 1808 (\"The preceeding (L Hall) And Emmala are twins\"). Four days later, on 7 November 1808 (bur. 10 Nov age 33), her mother [[seering_hall_elizabeth_matthews|Elizabeth (Matthews) Hall]] died in childbed; her father [[seering_hall_elizabeth_matthews|Seering Hall Jr.]] remarried Frances Springate in 1810 (having a second pair of twins, Robert & Frances, 10 May 1811) before dying himself aged 39 in December 1814 (bur. 27 Dec) — leaving six-year-old Emily an orphan."
+      "QUEENBOROUGH MIDNIGHT-CROSSING TWINS & ORPHANED AT SIX (FREEREG KENT): Queenborough Bethel Independent Chapel records reveal a deeply moving childhood behind Sandwich Gaol's future Matron: \"Emmala [Emily] Hall\" was born 1 November 1808 — across midnight from twin sister \"L. Hall\" (born 31 October 1808) — and both twins were baptised urgently together on 3 November 1808 (\"The preceeding (L Hall) And Emmala are twins\"). Four days later, on 7 November 1808 (bur. 10 Nov age 33), her mother [[seering_hall_elizabeth_matthews|Elizabeth (Matthews) Hall]] died in childbed; her father [[seering_hall_elizabeth_matthews|Seering Hall Jr.]] remarried Frances Springate in 1810 (having a second pair of twins, Robert & Frances, 10 May 1811) before dying himself aged 39 in December 1814 (bur. 27 Dec) — leaving six-year-old Emily an orphan.",
+      "EXACT CIVIL DEATH LOCKED (GRO): Outliving Sandwich Gaol Governor Thomas Aris Sr. (d. 1855) by thirty-six years, Matron Emily (Hall) Aris died aged 79 in Q1 1891 in Eastry Registration District (the Sandwich district, 02A/668)."
     ],
     "parents": [],
     "sources": [],
@@ -21074,7 +21076,7 @@ window.HERITAGE_PEOPLE = [
       "Born 24 January 1801 and baptised 13 September 1801 at St Oswald Shincliffe (entry noting 'Residence: Scotland', father Smith, mother Elizabeth Foster). Married first Elizabeth Hutchinson (14 Feb 1829 Auckland St Andrew; d. 1837 leaving Durham Diocese Will DPR/I/1/1846/M1), fathering [[william_hutchinson_macklam_1829|William Hutchinson]] (1829) and [[john_james_macklam_1832|John James Macklam]] (1832).",
       "Married second [[mary_macklam_sr|Mary Shaw]] of Hill Top, Esh (Q1 1844 Houghton-le-Spring 24/127), baptising [[elizabeth_hannah_macklam_1844|Elizabeth Hannah]] (21 Apr 1844) and [[anthony_macklam|Anthony Macklam]] (31 Dec 1845) at St Giles, Durham before dying aged 45 on c.20 May 1846 (bur. 24 May 1846 St Giles, Durham, Q2 1846 24/59) — proving Mary was a young widow returning home to Hill Top, Esh!",
       "Born 24 January 1801 (bp. 13 Sep 1801 Durham St Oswald, \"Father of Glasgow, Scotland\"). Joiner of Gilesgate, Durham; baptized son [[anthony_macklam|Anthony Macklam]] at Durham St Giles on 31 December 1845 (GRO Q1 1846 Durham 24/81, MMN Shaw) and died tragically five months later — GRO Q2 1846 Durham & Lanchester (age 44), buried 24 May 1846 at Durham St Giles, explaining why widow [[mary_macklam_sr|Mary (Shaw) Macklam]] returned to her home village of Hill Top, Esh!",
-      "FIRST MARRIAGE & SURVIVING DURHAM CONSISTORY COURT WILL (Durham University Probate Records, Ref. DPRI/1/1846/M1, Will Registers Vol. 54 pp. 307–309): Before marrying Tessa's 2× great-grandmother Mary Shaw in Q1 1844, Gilesgate joiner James Macklam was first married to Elizabeth Macklam (mother of elder sons William Hutchinson, b. 1829, and John James, bp. 1832). Elizabeth wrote a five-page will on 23 June 1834, died on 14 July 1840, and had her will proved in the Durham Diocesan Court on 28 May 1846 — the exact month James himself was buried at St Giles, Durham."
+      "FIRST MARRIAGE & SURVIVING DURHAM CONSISTORY COURT WILL (Durham University Probate Records, Ref. DPRI/1/1846/M1, Will Registers Vol. 54 pp. 307–309): Before marrying Tessa's 2× great-grandmother Mary Shaw in Q1 1844, Gilesgate joiner James Macklam was first married to Elizabeth Macklam (mother of elder sons William Hutchinson, b. 1829, and John James, bp. 1832). Elizabeth wrote a five-page will on 23 June 1834, died on 14 July 1840, and had her will proved in the Durham Diocesan Court on 28 May 1846 — the exact month James himself was buried at St Giles, Durham. Civil death registration confirms Elizabeth Macklam died aged 47 (b. c.1793), Q3 1840 Durham & Lanchester (25/44). MARRIAGE UNLOCKED (Durham Marriages, Ref. GBPRS/M/356000524/1): James Macklam married his first wife Elizabeth Hutchinson on Valentine's Day, 14 February 1829, at Auckland St Andrew, County Durham — directly explaining the middle name of their eldest son William Hutchinson Macklam (b. 1829)."
     ],
     "locations": [
       "ne_st_giles_gilesgate_durham"
@@ -21084,7 +21086,8 @@ window.HERITAGE_PEOPLE = [
       "elizabeth_foster_macklam"
     ],
     "sources": [
-      "St Oswald Shincliffe Bap 1801; Durham BT St Giles 1844–46; GRO Q1 1844 24/127 & Q2 1846 24/59"
+      "St Oswald Shincliffe Bap 1801; Durham BT St Giles 1844–46; GRO Q1 1844 24/127 & Q2 1846 24/59",
+      "Durham Marriages — Auckland St Andrew, 14 Feb 1829: James Macklam & Elizabeth Hutchinson (Ref. GBPRS/M/356000524/1)"
     ],
     "photos": []
   },
@@ -22582,7 +22585,7 @@ window.HERITAGE_PEOPLE = [
     "branch": "maternal",
     "direct": true,
     "tier": "standard",
-    "dates": "c.1844 (Doonane, Co. Laois) – c.Apr 1921 (13 Hill Top, Ushaw, age 77)",
+    "dates": "bp. 13 Sep 1845 Mayo & Doonane, Co. Laois – Q1 1921 Lanchester (age 77)",
     "roleShort": "Coal Miner & Underground Stoneman (Laois → Durham)",
     "relation": "Tessa's maternal great-grandfather",
     "kinship": "Tessa's great-grandfather",
@@ -22595,7 +22598,10 @@ window.HERITAGE_PEOPLE = [
       "nth_lanchester_durham",
       "nth_13_hill_top_ushaw_tobin"
     ],
-    "parents": [],
+    "parents": [
+      "james_tobin_laois",
+      "hope_keating_laois"
+    ],
     "spouses": [
       "maria_ryans_tobin_1850"
     ],
@@ -22603,7 +22609,8 @@ window.HERITAGE_PEOPLE = [
       "Born around 1844 in Doonane, Queen's County (modern County Laois) — the heart of Ireland's historic Leinster Anthracite Coalfield, where Ireland's first steam engine was installed around 1740 to drain the pits — Edward Tobin migrated across the Irish Sea to the booming County Durham collieries.",
       "In Q4 1866 (Weardale RD, Vol. 10A, p. 384) he married Durham City-born [[maria_ryans_tobin_1850|Maria Ryans]] (c.1850–1926). Census returns trace their fifty-five-year colliery life house by house: coal miner hewer at Ludworth, Shadforth (1871, RG10/4969/25/16), 12 Pit Row, Sherburn (1881, RG11/4964/76/3), 30 Engine Row, Sherburn Hill (1891, RG12/4105/115/5 — where daughter [[marie_tobin|Maria ('Marie') Tobin]] was born on 10 May 1882, GRO BXBZ 046254), 3 North Street, Langley Park (1901, RG13/4671/121/38), and finally 7 Church Street, Langley Park (1908–1911).",
       "1911 ORIGINAL SIGNED SCHEDULE (RG14PN29904, Sched. 215, 7 Church Street, Langley Park): In handsome copperplate script signed 'Edward Tobin', the 67-year-old 'Coal Miner Stoneman Underground' recorded his exact Irish birthplace as 'Doonaore [Doonane] Queen's County Ireland' and tallied the stark reality of Victorian pit-village life: 44 years married to Maria, 11 children born alive, 5 still living, and 6 lost in childhood — including surviving children Michael, John, Edward, [[marie_tobin|Marie]], Margaret, James, and Joseph. Edward died in Lanchester district in Q1 1921 aged 77 (10A/499); Maria followed in Q4 1926 aged 76 (10A/347).",
-      "GREAT-GRANDPARENT DEEP DIVE — THE JARROW SEAM CORRIDOR, 13 HILL TOP USHAW & SON FR. JOSEPH TOBIN: Historical mining research illuminates Edward's journey from Doonane (spelled 'Doonaore' in his own neat 1911 hand) atop the Castlecomer Plateau in Queen's County (Co. Laois) — home to one of Ireland's earliest Newcomen steam engines (c.1740) and its richest anthracite vein, famously named the 'Jarrow Seam' after County Durham colliers imported there by the Wandesforde estate in the 1820s–30s! Reversing that exact corridor after post-Famine clearances, Edward worked across Ludworth (1871), Sherburn Hill (1881–91), and Langley Park (1901–11) — raising children Michael (1868), John (1871), Edward (1873), [[marie_tobin|Marie]] (1882), Margaret (1885), James (1888), and Catholic priest [[fr_joseph_tobin_1890|Rev. Fr. Joseph Tobin]] (1890–1929)! Astoundingly, his newly discovered obituary in the Wearside Catholic News (9 April 1921, p. 12) reveals that in retirement Edward moved up the hill to 13 Hill Top, Ushaw — becoming a literal neighbour of his daughter Marie's father-in-law [[anthony_macklam|Anthony Macklam]]! Both of Tessa's Durham maternal great-grandfathers died in the same tiny hamlet within days of each other in early April 1921; Edward was laid to rest at St Michael's, Esh Laude by Canon Harris, Fr. Michael Shelley, and Fr. Edward Beech."
+      "GREAT-GRANDPARENT DEEP DIVE — THE JARROW SEAM CORRIDOR, 13 HILL TOP USHAW & SON FR. JOSEPH TOBIN: Historical mining research illuminates Edward's journey from Doonane (spelled 'Doonaore' in his own neat 1911 hand) atop the Castlecomer Plateau in Queen's County (Co. Laois) — home to one of Ireland's earliest Newcomen steam engines (c.1740) and its richest anthracite vein, famously named the 'Jarrow Seam' after County Durham colliers imported there by the Wandesforde estate in the 1820s–30s! Reversing that exact corridor after post-Famine clearances, Edward worked across Ludworth (1871), Sherburn Hill (1881–91), and Langley Park (1901–11) — raising children Michael (1868), John (1871), Edward (1873), [[marie_tobin|Marie]] (1882), Margaret (1885), James (1888), and Catholic priest [[fr_joseph_tobin_1890|Rev. Fr. Joseph Tobin]] (1890–1929)! Astoundingly, his newly discovered obituary in the Wearside Catholic News (9 April 1921, p. 12) reveals that in retirement Edward moved up the hill to 13 Hill Top, Ushaw — becoming a literal neighbour of his daughter Marie's father-in-law [[anthony_macklam|Anthony Macklam]]! Both of Tessa's Durham maternal great-grandfathers died in the same tiny hamlet within days of each other in early April 1921; Edward was laid to rest at St Michael's, Esh Laude by Canon Harris, Fr. Michael Shelley, and Fr. Edward Beech.",
+      "IRISH CATHOLIC BAPTISM & PARENTS UNLOCKED (NLI / Findmypast Ireland Roman Catholic Parish Baptisms, Ref. IRE/PRS/BAP/5229561, Microfilm 04190/07 p. 16): Edward Tobin was baptised on 13 September 1845 in the Catholic parish of Mayo and Doonane, County Laois (Queen's County), son of [[james_tobin_laois|James ('Jas') Tobin]] and [[hope_keating_laois|Hope Keating]] — locking Tessa's 13th and 14th proven great-great-grandparents directly to Ireland's Leinster Anthracite Coalfield!"
     ],
     "photos": [
       {
@@ -22620,7 +22627,8 @@ window.HERITAGE_PEOPLE = [
       }
     ],
     "sources": [
-      "GRO Marriage Index Q4 1866 Weardale 10A/384; GRO Birth Cert BXBZ 046254 (10 May 1882); 1871–1911 Censuses (RG10/4969, RG11/4964, RG12/4105, RG13/4671, RG14PN29904); GRO Deaths Q1 1921 Lanchester 10A/499"
+      "GRO Marriage Index Q4 1866 Weardale 10A/384; GRO Birth Cert BXBZ 046254 (10 May 1882); 1871–1911 Censuses (RG10/4969, RG11/4964, RG12/4105, RG13/4671, RG14PN29904); GRO Deaths Q1 1921 Lanchester 10A/499",
+      "NLI Ireland Roman Catholic Parish Baptisms — Mayo & Doonane, Co. Laois, 13 Sep 1845 (Ref. IRE/PRS/BAP/5229561, Microfilm 04190/07 p. 16)"
     ]
   },
   {
@@ -22631,7 +22639,7 @@ window.HERITAGE_PEOPLE = [
     "branch": "maternal",
     "direct": true,
     "tier": "standard",
-    "dates": "c.1850/51 (Durham City) – 12 Nov 1926 (Esh Laude, age 76)",
+    "dates": "Q3 1850 Durham – Q4 1926 Lanchester (age 76)",
     "roleShort": "Matriarch of Sherburn Hill & Langley Park",
     "relation": "Tessa's maternal great-grandmother",
     "kinship": "Tessa's great-grandmother",
@@ -22653,7 +22661,8 @@ window.HERITAGE_PEOPLE = [
     "bio": [
       "Born in Durham City around 1850, Maria Ryans married County Laois coal miner [[edward_tobin_1844|Edward Tobin]] in Weardale district in Q4 1866 (10A/384) when only about sixteen years old.",
       "Her daughter [[marie_tobin|Maria ('Marie') Tobin]]'s certified 1882 birth certificate (GRO BXBZ 046254, 10 May 1882, Sherburn Hill R.S.D., St Nicholas sub-district, Durham) names her as 'Maria Tobin formerly Ryans' and bears her clear signature as informant on 12 June 1882. On the 1911 Census at 7 Church Street, Langley Park (RG14PN29904), she and Edward recorded 44 years of marriage and 11 children born alive (5 living, 6 died). Maria died in Lanchester district in Q4 1926 aged 76 (10A/347).",
-      "GREAT-GRANDPARENT DEEP DIVE — IRISH-IMMIGRANT PARENTS IDENTIFIED & TRAGIC 1926 ESH LAUDE INQUEST: The 1861 Census of Sherburn, County Durham pushes Maria's ancestry back another full generation into Ireland — placing young Maria Ryans (b. c.1851, Durham) inside the nine-person household of Irish-born parents [[edward_ryans_1817|Edward Ryans]] (b. c.1817, Ireland) and [[julia_ryans_1824|Julia Ryans]] (b. c.1824, Ireland), whose four elder sons (Michael 1841, John 1843, James 1846, Daniel 1848) were born in Ireland right through the Famine years before the family crossed to County Durham around 1849–50! Equally poignant is the newly uncovered coroner's inquest explaining Maria's death (Newcastle Evening Chronicle & Newcastle Daily Chronicle, 16 Nov 1926, p. 5): on the misty evening of Friday 12 November 1926 around 8:30 p.m., while walking near her home at Esh Laude, elderly Maria — who a son testified was hard of hearing though fairly clear-sighted — failed to hear an oncoming motorcycle ridden at 12 m.p.h. by James Percival Herkes of Poplar House, Quebec, and suffered fatal head and shoulder injuries examined by Dr. Erskine of Langley Park. Deputy Coroner A. E. E. Boulton returned a verdict of accidental death."
+      "GREAT-GRANDPARENT DEEP DIVE — IRISH-IMMIGRANT PARENTS IDENTIFIED & TRAGIC 1926 ESH LAUDE INQUEST: The 1861 Census of Sherburn, County Durham pushes Maria's ancestry back another full generation into Ireland — placing young Maria Ryans (b. c.1851, Durham) inside the nine-person household of Irish-born parents [[edward_ryans_1817|Edward Ryans]] (b. c.1817, Ireland) and [[julia_ryans_1824|Julia Ryans]] (b. c.1824, Ireland), whose four elder sons (Michael 1841, John 1843, James 1846, Daniel 1848) were born in Ireland right through the Famine years before the family crossed to County Durham around 1849–50! Equally poignant is the newly uncovered coroner's inquest explaining Maria's death (Newcastle Evening Chronicle & Newcastle Daily Chronicle, 16 Nov 1926, p. 5): on the misty evening of Friday 12 November 1926 around 8:30 p.m., while walking near her home at Esh Laude, elderly Maria — who a son testified was hard of hearing though fairly clear-sighted — failed to hear an oncoming motorcycle ridden at 12 m.p.h. by James Percival Herkes of Poplar House, Quebec, and suffered fatal head and shoulder injuries examined by Dr. Erskine of Langley Park. Deputy Coroner A. E. E. Boulton returned a verdict of accidental death.",
+      "EXACT CIVIL BIRTH & DEATH LOCKED (GRO): Registered at birth as Maria Ryan (MMN McGraugh), Q3 1850 Durham & Lanchester (24/109); died aged 76 as Maria Tobin in Q4 1926, Lanchester Registration District (10A/347)."
     ],
     "photos": [
       {
@@ -23128,13 +23137,13 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "edward_ryans_1817",
-    "name": "Edward Ryans (b. c.1817, Ireland)",
+    "name": "Edward Ryans (c.1816–1891)",
     "shortName": "Edward Ryans",
     "gen": 2,
     "branch": "maternal",
     "direct": true,
     "tier": "compact",
-    "dates": "b. c.1817 (Ireland) · fl. 1861 (Sherburn, Durham)",
+    "dates": "c.1816 Ireland – Q4 1891 Durham (age 75)",
     "roleShort": "Irish Immigrant Patriarch (Sherburn, Durham)",
     "relation": "Tessa's maternal 2× great-grandfather",
     "kinship": "Tessa's 2× great-grandfather",
@@ -23148,7 +23157,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "IDENTIFIED VIA 1861 SHERBURN CENSUS: Born around 1817 in Ireland, Edward Ryans and his Irish-born wife [[julia_ryans_1824|Julia]] raised four elder sons in Ireland through the Great Famine — Michael (b. 1841), John (1843), James (1846), and Daniel (1848) — before crossing to County Durham around 1849–50.",
-      "In the 1861 Census of Sherburn, County Durham, Edward heads a nine-person household including Durham-born daughter [[maria_ryans_tobin_1850|Maria Ryans]] (b. c.1850/51, who married fellow Irish-mining family member [[edward_tobin_1844|Edward Tobin]] in Q4 1866) alongside younger Durham-born children Julia (1855) and Joseph E. Ryans (1860)."
+      "In the 1861 Census of Sherburn, County Durham, Edward heads a nine-person household including Durham-born daughter [[maria_ryans_tobin_1850|Maria Ryans]] (b. c.1850/51, who married fellow Irish-mining family member [[edward_tobin_1844|Edward Tobin]] in Q4 1866) alongside younger Durham-born children Julia (1855) and Joseph E. Ryans (1860).",
+      "EXACT CIVIL DEATH & FAMILY CONFIRMED (GRO): Husband of Julia McGrath and father of Maria (Q3 1850), Julia (1854), Joseph Edward (1859), and Francis Michael (Q4 1861 Houghton-le-Spring 10A/329). Edward Ryans died aged 75 in Q4 1891, Durham Registration District (10A/253)."
     ],
     "photos": [],
     "sources": [
@@ -23157,17 +23167,17 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "julia_ryans_1824",
-    "name": "Julia Ryans (b. c.1824, Ireland)",
-    "shortName": "Julia Ryans",
+    "name": "Julia (McGrath) Ryans (c.1824–1895)",
+    "shortName": "Julia McGrath",
     "gen": 2,
     "branch": "maternal",
     "direct": true,
     "tier": "compact",
-    "dates": "b. c.1824 (Ireland) · fl. 1861 (Sherburn, Durham)",
+    "dates": "c.1824 Ireland – Q2 1895 Stockton, Co. Durham (age 71)",
     "roleShort": "Irish Immigrant Matriarch (Sherburn, Durham)",
     "relation": "Tessa's maternal 2× great-grandmother",
     "kinship": "Tessa's 2× great-grandmother",
-    "tagline": "Irish-born mother of seven children spanning the 1840s Famine migration from Ireland into County Durham, including Tessa's great-grandmother Maria (Ryans) Tobin.",
+    "tagline": "Irish-born maternal 2× great-grandmother (née McGrath) who crossed from Ireland with husband Edward Ryans c.1849–50 to County Durham, raising Maria (Q3 1850), Julia (1854), Joseph Edward (1859), and Francis Michael (1861).",
     "locations": [
       "nth_sherburn_hill_durham"
     ],
@@ -23176,7 +23186,8 @@ window.HERITAGE_PEOPLE = [
       "edward_ryans_1817"
     ],
     "bio": [
-      "Born around 1824 in Ireland, Julia married [[edward_ryans_1817|Edward Ryans]] and bore four sons in Ireland during the 1840s before migrating across the Irish Sea to County Durham around 1849–50, where daughter [[maria_ryans_tobin_1850|Maria Ryans]] (Tessa's maternal great-grandmother) was born alongside younger children Julia (1855) and Joseph E. (1860)."
+      "Born around 1824 in Ireland, Julia married [[edward_ryans_1817|Edward Ryans]] and bore four sons in Ireland during the 1840s before migrating across the Irish Sea to County Durham around 1849–50, where daughter [[maria_ryans_tobin_1850|Maria Ryans]] (Tessa's maternal great-grandmother) was born alongside younger children Julia (1855) and Joseph E. (1860).",
+      "MAIDEN SURNAME & DEATH LOCKED IN CIVIL REGISTERS (GRO): Birth registrations of four County Durham children prove her maiden surname was McGrath (recorded 'McGraugh' on Maria Ryan, Q3 1850 Durham & Lanchester 24/109; 'McGrath' on Julia Ryans, Q3 1854 Durham 10A/203; Joseph Edward Ryans, Q2 1859 Durham 10A/308; and newly found youngest son Francis Michael Ryans, Q4 1861 Houghton-le-Spring 10A/329). Likely died as Julia Ryan aged 71 in Q2 1895, Stockton, Co. Durham (10A/59 — sole Co. Durham match)."
     ],
     "photos": [],
     "sources": [
@@ -23215,6 +23226,56 @@ window.HERITAGE_PEOPLE = [
     "photos": [],
     "sources": [
       "1891 & 1901 Censuses (Sherburn & Esh, Durham); South Wales Daily News 3 Jun 1918 p. 3; Wearside Catholic News 9 Apr 1921 p. 12, 17 Jul 1926 pp. 8–9 & 3 Aug 1929 p. 3; South Wales Daily Post 7 Jul 1926 p. 10; Western Mail 29 Jul 1929 p. 8; Hampshire Telegraph 2 Aug 1929 p. 10"
+    ]
+  },
+  {
+    "id": "james_tobin_laois",
+    "name": "James ('Jas') Tobin (Mayo & Doonane, Co. Laois)",
+    "shortName": "James Tobin",
+    "gen": 2,
+    "branch": "maternal",
+    "direct": true,
+    "dates": "fl. 1845, Mayo & Doonane, Co. Laois",
+    "relation": "Maternal 2× Great-Grandfather of Tessa",
+    "role": "Leinster Coalfield Patriarch (Father of Edward Tobin)",
+    "locations": [
+      "ire_doonane_laois_tobin"
+    ],
+    "parents": [],
+    "spouses": [
+      "hope_keating_laois"
+    ],
+    "bio": [
+      "IRISH CATHOLIC BAPTISM UNLOCKED (NLI / Findmypast Ireland Roman Catholic Parish Baptisms, Ref. IRE/PRS/BAP/5229561, Microfilm 04190/07 p. 16): Recorded as 'Jas Tobin' alongside wife [[hope_keating_laois|Hope Keating]] at the 13 September 1845 Catholic baptism of their son [[edward_tobin_1844|Edward Tobin]] in the parish of Mayo and Doonane, County Laois (Queen's County) — right in the heart of Ireland's historic Leinster Anthracite Coalfield on the eve of the Great Famine."
+    ],
+    "photos": [],
+    "sources": [
+      "National Library of Ireland Roman Catholic Parish Baptisms — Mayo & Doonane, Co. Laois, 13 Sep 1845 (Ref. IRE/PRS/BAP/5229561, Microfilm 04190/07 p. 16)"
+    ]
+  },
+  {
+    "id": "hope_keating_laois",
+    "name": "Hope (Keating) Tobin (Mayo & Doonane, Co. Laois)",
+    "shortName": "Hope Keating",
+    "gen": 2,
+    "branch": "maternal",
+    "direct": true,
+    "dates": "fl. 1845, Mayo & Doonane, Co. Laois",
+    "relation": "Maternal 2× Great-Grandmother of Tessa",
+    "role": "Leinster Coalfield Matriarch (Mother of Edward Tobin)",
+    "locations": [
+      "ire_doonane_laois_tobin"
+    ],
+    "parents": [],
+    "spouses": [
+      "james_tobin_laois"
+    ],
+    "bio": [
+      "IRISH CATHOLIC BAPTISM UNLOCKED (NLI / Findmypast Ireland Roman Catholic Parish Baptisms, Ref. IRE/PRS/BAP/5229561, Microfilm 04190/07 p. 16): Mother of County Durham coal miner [[edward_tobin_1844|Edward Tobin]] (baptised 13 September 1845 in Mayo and Doonane, County Laois) and wife of [[james_tobin_laois|James ('Jas') Tobin]], preserving Tessa's historic Irish Keating–Tobin line on the Castlecomer Plateau."
+    ],
+    "photos": [],
+    "sources": [
+      "National Library of Ireland Roman Catholic Parish Baptisms — Mayo & Doonane, Co. Laois, 13 Sep 1845 (Ref. IRE/PRS/BAP/5229561, Microfilm 04190/07 p. 16)"
     ]
   }
 ];
