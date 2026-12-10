@@ -11135,7 +11135,7 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "joseph_sowerby_grace_seguier",
-    "name": "Joseph Sowerby (c.1829–1870)",
+    "name": "Joseph Sowerby (c.1829–1879)",
     "shortName": "Joseph Sowerby",
     "gen": 4,
     "branch": "maternal",
@@ -16865,11 +16865,11 @@ window.HERITAGE_PEOPLE = [
     "dates": "d. 22 Aug 1950, Upper Norwood",
     "roleShort": "Royal Horse Guards Composer",
     "relation": "First Cousin of George Calvert (Brother of Albert)",
-    "tagline": "Australian-born wife of [[eudolphine_john_calvert|Eudolphine John ('Dolphe') Calvert]] at 25 Cintra Park, Upper Norwood. Our Findmypast sweep revealed she was an accomplished composer whose marches were performed by the Royal Horse Guards Band (Norwood Press, 15 Apr & 9 Dec 1938)! She died 22 August 1950 — just 38 days after Dolphe (£1,024 5s. 2d., executor John Wallace).",
+    "tagline": "Australian-born wife of [[eudolphine_john_calvert|Eudolphine John ('Dolphe') Calvert]] at 25 Cintra Park, Upper Norwood. Surrey newspapers reveal she was an accomplished composer whose marches were performed by the Royal Horse Guards Band (Norwood Press, 15 Apr & 9 Dec 1938)! She died 22 August 1950 — just 38 days after Dolphe (£1,024 5s. 2d., executor John Wallace).",
     "photos": [],
     "locations": [],
     "bio": [
-      "Australian-born wife of [[eudolphine_john_calvert|Eudolphine John ('Dolphe') Calvert]] at 25 Cintra Park, Upper Norwood. Our Findmypast sweep revealed she was an accomplished composer whose marches were performed by the Royal Horse Guards Band (Norwood Press, 15 Apr & 9 Dec 1938)! She died 22 August 1950 — just 38 days after Dolphe (£1,024 5s. 2d., executor John Wallace)."
+      "Australian-born wife of [[eudolphine_john_calvert|Eudolphine John ('Dolphe') Calvert]] at 25 Cintra Park, Upper Norwood. Surrey newspapers reveal she was an accomplished composer whose marches were performed by the Royal Horse Guards Band (Norwood Press, 15 Apr & 9 Dec 1938)! She died 22 August 1950 — just 38 days after Dolphe (£1,024 5s. 2d., executor John Wallace)."
     ],
     "parents": [],
     "sources": [
@@ -19627,7 +19627,7 @@ window.HERITAGE_PEOPLE = [
     "dates": "c.1772 (Middlewich) – 18 Mar 1858",
     "roleShort": "Clergyman",
     "relation": "Tessa's 3× great-grandfather",
-    "tagline": "Born Middlewich, Cheshire c.1772; ministered 55 years — including Atherstone Independent Chapel, Warwickshire (1805–1809, just five miles from Geoff’s home town of Nuneaton!), Tattenhall, Hockliffe, Totteridge, Odiham, and Camden Town.",
+    "tagline": "Nonconformist minister (s/o Thomas Hitchin, timber merchant & deacon of Middlewich), disciple of Job Wilson; pastored Atherstone (1805–09, 5 miles from Nuneaton!), planted Tattenhall (c.1810), built Hockliffe's 1825 chapel (£566 12s. 11d.), founded Edgware Congregational Church (Jan 1833), and retired to Camden Town.",
     "photos": [
       {
         "src": "photos/clippings/news_1826_hitchin_hockliffe_school.jpg",
@@ -19640,7 +19640,8 @@ window.HERITAGE_PEOPLE = [
     ],
     "bio": [
       "Born c.1772 in Middlewich, Cheshire (1851 Census, Providence Cottages, Camden Town) and author of The Christian Friend and Companion of Youth and Pastoral Piety Improved (1835), Rev. Thomas Hitchin began his 55-year Independent (Congregational) ministry in Warwickshire around 1795 (The Patriot, 26 Mar 1858, p. 8).",
-      "UNCANNY WARWICKSHIRE OVERLAP: After ministering in Stafford (c.1803), he led Atherstone Independent Chapel, Warwickshire (1805–1809, TNA RG4/3201) — literally FIVE MILES up Watling Street from Geoff Linnell’s home town of Nuneaton! — where he and wife [[susannah_maria_hitchin|Susannah Maria]] baptized Mary Anne (1805), William (1807), and Thomas Jr. (1809, later Clerk in the Bible Society). He then ministered at Tattenhall, Cheshire (c.1811, birthplace of [[margaret_hitchen_sowerby|Margaret]]), Hockliffe, Bedfordshire (1826, where \"The Misses Hitchin\" ran a Young Ladies’ Boarding School, Northampton Mercury 1 Jul 1826), Totteridge, Herts (1835), Odiham, Hampshire (1841 Census), and Park Chapel, Camden Town (1848–58), dying 18 March 1858 aged 86 (GRO Pancras 1B/110)."
+      "UNCANNY WARWICKSHIRE OVERLAP: After ministering in Stafford (c.1803), he led Atherstone Independent Chapel, Warwickshire (1805–1809, TNA RG4/3201) — literally FIVE MILES up Watling Street from Geoff Linnell’s home town of Nuneaton! — where he and wife [[susannah_maria_hitchin|Susannah Maria]] baptized Mary Anne (1805), William (1807), and Thomas Jr. (1809, later Clerk in the Bible Society). He then ministered at Tattenhall, Cheshire (c.1811, birthplace of [[margaret_hitchen_sowerby|Margaret]]), Hockliffe, Bedfordshire (1826, where \"The Misses Hitchin\" ran a Young Ladies’ Boarding School, Northampton Mercury 1 Jul 1826), Totteridge, Herts (1835), Odiham, Hampshire (1841 Census), and Park Chapel, Camden Town (1848–58), dying 18 March 1858 aged 86 (GRO Pancras 1B/110).",
+      "PRIMARY NONCONFORMIST ARCHIVE BREAKTHROUGH (Atherstone RG4/3201, Hockliffe 1825 & VCH Middlesex Vol. 4): Atherstone Independent Chapel baptism registers identify Rev. Thomas Hitchin as son of Thomas Hitchin, timber merchant and Independent Church deacon of Middlewich, Cheshire, and prove his wife was Susannah Maria Symmonds (daughter of John and Mary Symmonds of Westminster), baptising Mary Anne (1805), William (1807), and Thomas (1809). A disciple of Cheshire evangelist Job Wilson, he planted the Independent cause at Tattenhall (c.1810, birthplace of Margaret Hitchin), ministered at Hockliffe Congregational Church, Bedfordshire (1822–30) — walking across the shires and London to raise £566 12s. 11d. for its 62,000-brick 1825 chapel — and founded Edgware Congregational Church, Middlesex in January 1833 amidst local agricultural-labourer unrest, bringing his family into North London two years before daughter Margaret married George Brettingham Sowerby II at Totteridge (Christmas Day 1835)."
     ],
     "parents": [],
     "sources": [],
@@ -21010,9 +21011,9 @@ window.HERITAGE_PEOPLE = [
     "tier": "featured",
     "dates": "c.1769 Scotland – bur. 4 Feb 1855 (86)",
     "roleShort": "Scottish-Born Durham Whitesmith Patriarch",
-    "relation": "Tessa's 4× great-grandfather",
-    "kinship": "Tessa's 4× great-grandfather",
-    "tagline": "OVERFLOWING OVERNIGHT BREAKTHROUGH: Scottish-born whitesmith of New Elvet & Water Lane, Durham (m. [[elizabeth_foster_macklam|Elizabeth Foster]] 7 Mar 1797 St Giles) — newly discovered common ancestor of BOTH Ushaw bootmaker [[anthony_macklam|Anthony Macklam]] AND Preston Acting Governor [[charles_macklam_preston_1855|Charles Macklam]]!",
+    "relation": "Tessa's 3× great-grandfather",
+    "kinship": "Tessa's 3× great-grandfather",
+    "tagline": "Scottish-born whitesmith of New Elvet & Water Lane, Durham (m. [[elizabeth_foster_macklam|Elizabeth Foster]] 7 Mar 1797 St Giles) — newly discovered common ancestor of BOTH Ushaw bootmaker [[anthony_macklam|Anthony Macklam]] AND Preston Acting Governor [[charles_macklam_preston_1855|Charles Macklam]]!",
     "bio": [
       "Newly uncovered in Durham Bishop's Transcripts and the 1841/1851 Durham censuses (HO107/320/9/16/26 New Elvet & HO107/2390 f.317 p.45 Water Lane), Scottish-born whitesmith John Macklam (employing 1 man at age 82!) pushes Tessa's direct patrilineal Macklam ancestry back two full generations to c.1769 Scotland (prime ScotlandsPeople OPR candidates: John McAllum, 26 Nov 1769 Baldernock, Stirlingshire, s/o Malcom McAllum & Marrion Mitchell, or John Maiklom, 11 Oct 1772 Stirling, s/o Duncan Maiklom).",
       "Married [[elizabeth_foster_macklam|Elizabeth Foster]] at St Giles, Durham on 7 March 1797 (DDR/EA/PBT/2/82), fathering direct ancestor [[james_macklam_1801|James Macklam]] (b. 24 Jan 1801, bap. 13 Sep 1801 St Oswald Shincliffe with 'Residence: Scotland'), John (1806), [[elizabeth_macklam_mcqueen|Elizabeth McQueen]] (1816), and [[william_henry_macklam_1818|William Henry Macklam]] (1818). Buried 4 February 1855 at St Giles, Durham aged 86 (Q1 1855 Durham 10A/145).",
@@ -21066,13 +21067,14 @@ window.HERITAGE_PEOPLE = [
     "tier": "compact",
     "dates": "24 Jan 1801 – May 1846 (age 44/45)",
     "roleShort": "Father of Anthony Macklam",
-    "relation": "Tessa's 3× great-grandfather",
-    "kinship": "Tessa's 3× great-grandfather",
+    "relation": "Tessa's 2× great-grandfather",
+    "kinship": "Tessa's 2× great-grandfather",
     "tagline": "SOLVED THE HILL TOP MYSTERY: Gilesgate joiner (s/o [[john_macklam_1769_scotland|John Macklam]] & [[elizabeth_foster_macklam|Elizabeth Foster]]) who married [[mary_macklam_sr|Mary Shaw]] (Q1 1844) and fathered [[anthony_macklam|Anthony Macklam]] — before dying just five months after Anthony's baptism!",
     "bio": [
       "Born 24 January 1801 and baptised 13 September 1801 at St Oswald Shincliffe (entry noting 'Residence: Scotland', father Smith, mother Elizabeth Foster). Married first Elizabeth Hutchinson (14 Feb 1829 Auckland St Andrew; d. 1837 leaving Durham Diocese Will DPR/I/1/1846/M1), fathering [[william_hutchinson_macklam_1829|William Hutchinson]] (1829) and [[john_james_macklam_1832|John James Macklam]] (1832).",
       "Married second [[mary_macklam_sr|Mary Shaw]] of Hill Top, Esh (Q1 1844 Houghton-le-Spring 24/127), baptising [[elizabeth_hannah_macklam_1844|Elizabeth Hannah]] (21 Apr 1844) and [[anthony_macklam|Anthony Macklam]] (31 Dec 1845) at St Giles, Durham before dying aged 45 on c.20 May 1846 (bur. 24 May 1846 St Giles, Durham, Q2 1846 24/59) — proving Mary was a young widow returning home to Hill Top, Esh!",
-      "Born 24 January 1801 (bp. 13 Sep 1801 Durham St Oswald, \"Father of Glasgow, Scotland\"). Joiner of Gilesgate, Durham; baptized son [[anthony_macklam|Anthony Macklam]] at Durham St Giles on 31 December 1845 (GRO Q1 1846 Durham 24/81, MMN Shaw) and died tragically five months later — GRO Q2 1846 Durham & Lanchester (age 44), buried 24 May 1846 at Durham St Giles, explaining why widow [[mary_macklam_sr|Mary (Shaw) Macklam]] returned to her home village of Hill Top, Esh!"
+      "Born 24 January 1801 (bp. 13 Sep 1801 Durham St Oswald, \"Father of Glasgow, Scotland\"). Joiner of Gilesgate, Durham; baptized son [[anthony_macklam|Anthony Macklam]] at Durham St Giles on 31 December 1845 (GRO Q1 1846 Durham 24/81, MMN Shaw) and died tragically five months later — GRO Q2 1846 Durham & Lanchester (age 44), buried 24 May 1846 at Durham St Giles, explaining why widow [[mary_macklam_sr|Mary (Shaw) Macklam]] returned to her home village of Hill Top, Esh!",
+      "FIRST MARRIAGE & SURVIVING DURHAM CONSISTORY COURT WILL (Durham University Probate Records, Ref. DPRI/1/1846/M1, Will Registers Vol. 54 pp. 307–309): Before marrying Tessa's 2× great-grandmother Mary Shaw in Q1 1844, Gilesgate joiner James Macklam was first married to Elizabeth Macklam (mother of elder sons William Hutchinson, b. 1829, and John James, bp. 1832). Elizabeth wrote a five-page will on 23 June 1834, died on 14 July 1840, and had her will proved in the Durham Diocesan Court on 28 May 1846 — the exact month James himself was buried at St Giles, Durham."
     ],
     "locations": [
       "ne_st_giles_gilesgate_durham"
@@ -22252,7 +22254,7 @@ window.HERITAGE_PEOPLE = [
   },
   {
     "id": "susannah_maria_hitchin",
-    "name": "Susannah Maria Hitchin (c.1771 – 4 Oct 1841)",
+    "name": "Susannah Maria (Symmonds) Hitchin (c.1771 – 4 Oct 1841)",
     "shortName": "Susannah Maria Hitchin",
     "gen": 5,
     "branch": "maternal",
@@ -22262,10 +22264,11 @@ window.HERITAGE_PEOPLE = [
     "roleShort": "Wife of Rev. Thomas Hitchin",
     "relation": "Tessa's maternal 3× great-grandmother",
     "kinship": "Tessa's 3× great-grandmother",
-    "tagline": "Devoted partner in Rev. Thomas Hitchin’s 55-year Independent ministry across Atherstone (Warwickshire), Tattenhall (Cheshire), Hockliffe (Beds), and Totteridge; died aged 70 at her son’s home in Greenwich.",
+    "tagline": "Born Susannah Maria Symmonds (daughter of John & Mary Symmonds of Westminster); devoted partner in Rev. Thomas Hitchin's 55-year Independent ministry across Atherstone, Tattenhall, Hockliffe, Edgware & Totteridge; died aged 70 in Greenwich.",
     "bio": [
       "Susannah Maria Hitchin (born c.1771) raised children across [[rev_thomas_hitchen|Rev. Thomas Hitchin]]’s ministry: Maria Jane (Stafford 1803), Mary Anne (1805), William (1807), and Thomas (1809) at Atherstone Independent Chapel, Warwickshire (TNA RG4/3201), [[margaret_hitchen_sowerby|Margaret]] at Tattenhall, Cheshire (c.1811), and youngest son Samuel.",
-      "She died on 4 October 1841 aged 70 \"at the house of her son at Greenwich\" (announced in The Patriot 7 & 11 Oct 1841 and seven London papers; GRO Q4 1841 Greenwich 5/153) and was buried 9 October 1841 at Greenwich Road Independent Chapel (TNA RG4/1662)."
+      "She died on 4 October 1841 aged 70 \"at the house of her son at Greenwich\" (announced in The Patriot 7 & 11 Oct 1841 and seven London papers; GRO Q4 1841 Greenwich 5/153) and was buried 9 October 1841 at Greenwich Road Independent Chapel (TNA RG4/1662).",
+      "MAIDEN SURNAME & PARENTS PROVEN (Atherstone Independent Chapel Register, TNA RG4/3201): Baptismal entries for children Mary Anne (1805), William (1807), and Thomas (1809) explicitly record her maiden name as Susannah Maria Symmonds, daughter of John Symmonds of Westminster and his wife Mary."
     ],
     "photos": [],
     "locations": [
