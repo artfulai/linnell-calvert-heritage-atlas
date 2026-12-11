@@ -1466,7 +1466,6 @@
         regionSelectId: 'map-region-filter',
         searchInputId: 'map-search',
         showingBadgeId: 'map-showing-badge',
-        dirListId: 'map-dir-list',
         kmlBtnId: 'btn-export-kml',
         gpxBtnId: 'btn-export-gpx',
         branchBtns: { all: 'branch-all', paternal: 'branch-pat', maternal: 'branch-mat', gold: 'branch-gold' },

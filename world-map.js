@@ -350,6 +350,268 @@ ${wpts}
 
     renderPins(false);
 
+    // =========================================================================
+    // MOBILE & DESKTOP LIVE GPS LOCATE CONTROL ("My Location" + Nearest Pin)
+    // =========================================================================
+    let gpsWatchId = null;
+    let gpsMarker = null;
+    let gpsCircle = null;
+    let gpsLastPos = null;
+    let gpsFollowing = false;
+    let gpsLocating = false;
+    let gpsBtnEl = null;
+    let gpsToastEl = null;
+    let gpsToastTimer = null;
+
+    function haversineMiles(lat1, lon1, lat2, lon2) {
+      const R = 3958.7613;
+      const toRad = d => (d * Math.PI) / 180;
+      const dLat = toRad(lat2 - lat1);
+      const dLon = toRad(lon2 - lon1);
+      const a = Math.sin(dLat / 2) ** 2 +
+        Math.cos(toRad(lat1)) * Math.cos(toRad(lat2)) * Math.sin(dLon / 2) ** 2;
+      return 2 * R * Math.asin(Math.sqrt(a));
+    }
+
+    function findNearestPin(lat, lon) {
+      const pool = currentFiltered.length ? currentFiltered : LOCATIONS;
+      let best = null;
+      let bestDist = Infinity;
+      for (let i = 0; i < pool.length; i++) {
+        const l = pool[i];
+        const d = haversineMiles(lat, lon, l.lat, l.lon);
+        if (d < bestDist) {
+          bestDist = d;
+          best = l;
+        }
+      }
+      return best ? { loc: best, miles: bestDist } : null;
+    }
+
+    function showGpsToast(msg, durationMs) {
+      if (!gpsToastEl) {
+        gpsToastEl = document.createElement('div');
+        gpsToastEl.className = 'gps-toast';
+        gpsToastEl.setAttribute('role', 'status');
+        gpsToastEl.setAttribute('aria-live', 'polite');
+        mapEl.appendChild(gpsToastEl);
+      }
+      gpsToastEl.textContent = msg;
+      gpsToastEl.classList.add('visible');
+      clearTimeout(gpsToastTimer);
+      if (durationMs !== 0) {
+        gpsToastTimer = setTimeout(() => {
+          if (gpsToastEl) gpsToastEl.classList.remove('visible');
+        }, durationMs || 4200);
+      }
+    }
+
+    function updateGpsBtnState() {
+      if (!gpsBtnEl) return;
+      gpsBtnEl.classList.toggle('is-locating', gpsLocating);
+      gpsBtnEl.classList.toggle('is-tracking', gpsWatchId !== null && gpsFollowing && !gpsLocating);
+      gpsBtnEl.classList.toggle('is-located', gpsWatchId !== null && !gpsFollowing && !gpsLocating);
+      gpsBtnEl.setAttribute('aria-pressed', gpsWatchId !== null ? 'true' : 'false');
+      if (gpsLocating) {
+        gpsBtnEl.title = 'Locating GPS…';
+      } else if (gpsWatchId !== null && gpsFollowing) {
+        gpsBtnEl.title = 'GPS active (tap to turn off)';
+      } else if (gpsWatchId !== null) {
+        gpsBtnEl.title = 'Re-centre on my GPS location';
+      } else {
+        gpsBtnEl.title = 'Show my live GPS location';
+      }
+    }
+
+    function stopGps(silent) {
+      if (gpsWatchId !== null && navigator.geolocation) {
+        navigator.geolocation.clearWatch(gpsWatchId);
+      }
+      gpsWatchId = null;
+      gpsLocating = false;
+      gpsFollowing = false;
+      gpsLastPos = null;
+      if (gpsMarker) { map.removeLayer(gpsMarker); gpsMarker = null; }
+      if (gpsCircle) { map.removeLayer(gpsCircle); gpsCircle = null; }
+      updateGpsBtnState();
+      if (!silent) showGpsToast('GPS tracking turned off', 2000);
+    }
+
+    function onGpsPosition(pos) {
+      const lat = pos.coords.latitude;
+      const lon = pos.coords.longitude;
+      const acc = Math.max(5, Math.round(pos.coords.accuracy || 25));
+      const isFirstFix = gpsLocating || !gpsLastPos;
+      gpsLastPos = { lat, lon, acc };
+      gpsLocating = false;
+
+      const nearest = findNearestPin(lat, lon);
+      const distStr = nearest
+        ? (nearest.miles < 0.25
+            ? `${Math.round(nearest.miles * 1760)} yds`
+            : `${nearest.miles.toFixed(1)} mi`)
+        : '';
+
+      const userPopupHtml = `
+        <div class="wm-popup gps-user-popup">
+          <div class="wm-pop-title">Your Live Location</div>
+          <div class="wm-pop-meta">${lat.toFixed(5)}, ${lon.toFixed(5)} &middot; &plusmn;${acc} m</div>
+          ${nearest ? `
+            <div class="wm-pop-summary">
+              <strong>Nearest heritage pin (${esc(distStr)}):</strong><br/>
+              ${esc(nearest.loc.name)}
+            </div>
+            <div class="wm-pop-actions">
+              <a href="#" class="gps-jump-nearest" data-loc-id="${esc(nearest.loc.id)}">Show nearest pin</a>
+              <a href="${gmapsWalkUrl(nearest.loc)}" target="_blank" rel="noopener">Walk there ↗</a>
+            </div>
+          ` : ''}
+        </div>
+      `;
+
+      if (!gpsCircle) {
+        gpsCircle = L.circle([lat, lon], {
+          radius: acc,
+          color: '#2563eb',
+          weight: 1.5,
+          opacity: 0.55,
+          fillColor: '#3b82f6',
+          fillOpacity: 0.14,
+          interactive: false
+        }).addTo(map);
+      } else {
+        gpsCircle.setLatLng([lat, lon]);
+        gpsCircle.setRadius(acc);
+      }
+
+      if (!gpsMarker) {
+        const userIcon = L.divIcon({
+          className: 'gps-user-wrap',
+          html: '<div class="gps-user-pulse"></div><div class="gps-user-dot"></div>',
+          iconSize: [22, 22],
+          iconAnchor: [11, 11]
+        });
+        gpsMarker = L.marker([lat, lon], {
+          icon: userIcon,
+          zIndexOffset: 2000,
+          title: 'Your GPS location'
+        }).addTo(map).bindPopup(userPopupHtml, { maxWidth: 280 });
+        gpsMarker.on('popupopen', (ev) => {
+          const el = ev.popup.getElement();
+          if (!el) return;
+          const jump = el.querySelector('.gps-jump-nearest');
+          if (jump) {
+            jump.addEventListener('click', (e) => {
+              e.preventDefault();
+              gpsFollowing = false;
+              updateGpsBtnState();
+              focusLocationById(jump.getAttribute('data-loc-id'));
+            });
+          }
+        });
+      } else {
+        gpsMarker.setLatLng([lat, lon]);
+        gpsMarker.setPopupContent(userPopupHtml);
+      }
+
+      if (gpsFollowing) {
+        const targetZoom = Math.max(map.getZoom(), isFirstFix ? 14 : map.getZoom());
+        if (isFirstFix) {
+          map.setView([lat, lon], targetZoom, { animate: true });
+        } else {
+          map.panTo([lat, lon], { animate: true });
+        }
+      }
+
+      if (isFirstFix && nearest) {
+        showGpsToast(`GPS locked (±${acc}m) · Nearest pin: ${nearest.loc.name} (${distStr})`, 5200);
+      }
+      updateGpsBtnState();
+    }
+
+    function onGpsError(err) {
+      gpsLocating = false;
+      if (err && err.code === 1) {
+        stopGps(true);
+        showGpsToast('Location permission denied — enable Location in browser settings.', 5500);
+      } else if (err && err.code === 3) {
+        if (!gpsLastPos) {
+          stopGps(true);
+          showGpsToast('GPS signal timed out — step outside or tap again to retry.', 4500);
+        } else {
+          updateGpsBtnState();
+        }
+      } else {
+        stopGps(true);
+        showGpsToast('Could not determine GPS location right now.', 4500);
+      }
+    }
+
+    function locateMe() {
+      if (!navigator.geolocation) {
+        showGpsToast('GPS is not supported by this browser.', 4500);
+        return;
+      }
+      if (gpsWatchId !== null) {
+        if (!gpsFollowing && gpsLastPos) {
+          gpsFollowing = true;
+          map.setView([gpsLastPos.lat, gpsLastPos.lon], Math.max(map.getZoom(), 14), { animate: true });
+          updateGpsBtnState();
+          showGpsToast('Re-centred on your GPS location', 2200);
+        } else {
+          stopGps(false);
+        }
+        return;
+      }
+      gpsLocating = true;
+      gpsFollowing = true;
+      updateGpsBtnState();
+      showGpsToast('Finding your GPS location…', 0);
+      gpsWatchId = navigator.geolocation.watchPosition(onGpsPosition, onGpsError, {
+        enableHighAccuracy: true,
+        timeout: 15000,
+        maximumAge: 5000
+      });
+    }
+
+    map.on('dragstart', () => {
+      if (gpsWatchId !== null && gpsFollowing) {
+        gpsFollowing = false;
+        updateGpsBtnState();
+      }
+    });
+
+    const GpsControl = L.Control.extend({
+      options: { position: 'topleft' },
+      onAdd: function () {
+        const container = L.DomUtil.create('div', 'leaflet-bar leaflet-control gps-locate-control');
+        const btn = L.DomUtil.create('button', 'gps-locate-btn', container);
+        btn.type = 'button';
+        btn.title = 'Show my live GPS location';
+        btn.setAttribute('aria-label', 'Show my live GPS location');
+        btn.setAttribute('aria-pressed', 'false');
+        btn.innerHTML = `
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="3.4"></circle>
+            <circle cx="12" cy="12" r="7.5"></circle>
+            <line x1="12" y1="1.8" x2="12" y2="4.5"></line>
+            <line x1="12" y1="19.5" x2="12" y2="22.2"></line>
+            <line x1="1.8" y1="12" x2="4.5" y2="12"></line>
+            <line x1="19.5" y1="12" x2="22.2" y2="12"></line>
+          </svg>
+        `;
+        L.DomEvent.disableClickPropagation(container);
+        L.DomEvent.on(btn, 'click', (e) => {
+          L.DomEvent.stop(e);
+          locateMe();
+        });
+        gpsBtnEl = btn;
+        return container;
+      }
+    });
+    new GpsControl().addTo(map);
+    window.addEventListener('pagehide', () => stopGps(true));
+
     // Support URL hash #loc=<id> on standalone map.html!
     function focusLocationById(lid) {
       const loc = LOCATIONS.find(x => x.id === lid);
@@ -367,6 +629,6 @@ ${wpts}
       }
     }
 
-    return { map, renderPins, setLayer, focusLocationById };
+    return { map, renderPins, setLayer, focusLocationById, locateMe, stopGps };
   };
 })();
